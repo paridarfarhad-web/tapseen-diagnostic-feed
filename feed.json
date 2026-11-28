@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-28T20:09:38.676Z"
+    "updated_at": "2026-11-28T20:13:38.132Z"
   },
   "articles": [
+    {
+      "id": "3eff5c01-eafc-4f08-8255-62c0c450c692",
+      "title": "I’ve Been Waiting For Ocean’s 14 Updates, So I’m Glad Two More Franchise Vets Are Down To Return",
+      "summary": "The crew is re-assembling!",
+      "content": "Did you know there’s a little Ocean’s reunion on the big screen this weekend? That’s right, Brad Pitt and Scott Caan are together again on the 2026 movie schedule thanks to The Further Mis-Adventures of Cliff Booth . If that wasn't exciting enough, it turns out they’ll apparently come together again for the upcoming Ocean’s 14 movie , alongside another alum, per new comments. This is the kind of update on the star-studded sequel I’ve been waiting for.\n\nThe Malloy brothers famously like to bicker while serving as the crew’s getaway drivers and mechanics. It wouldn’t be the same without them, especially as we expect a ton of the original cast to return, with George Clooney , Brad Pitt, Matt Damon , Julia Roberts , Andy Garcia and Don Cheadle reportedly on board.\n\nOcean’s 14 was first confirmed to be in the works back in 2024 by George Clooney before John Wick and Bullet Train director David Leitch signed on to direct. It was a year ago when Clooney said they had their budget approved by Warner Bros. , but shooting is still a ways off. In a recent update from Brad Pitt, he said cameras probably won’t roll on the long-awaited sequel until late next year (per Variety ).\n\nLeitch also told People this month that aligning the schedules of a bunch of movie stars hasn’t exactly been easy even though “everybody’s excited about moving it forward”. As far as the script goes, George Clooney has teased that Ocean’s 14 will be different from any of the previous movies for one specific reason. In his words:\n\nWildly enough, the last Ocean’s movie starring all the guys came out in 2007. I’m happy enough with the latest updates on Ocean’s 14 , it’s just such a waiting game now. We will, however, be getting another Ocean’s movie on the 2027 movie schedule to hold us over until then! Margot Robbie is leading a prequel written/directed and co-starring Bradley Cooper . That’ll hit theaters on June 25.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/oceans-14-updates-glad-two-franchise-vets-down-return-scott-caan-casey-affleck",
+      "published_at": "2026-11-28T20:09:40+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ua7V7D7fsHfzT6Tpc28Jie-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 336,
+      "extracted_at": "2026-11-28T20:13:24.373691+00:00",
+      "updated_at": "2026-11-28T20:13:24.373691+00:00"
+    },
     {
       "id": "670e273c-cb47-4240-b482-b9c8bff14651",
       "title": "Madoka Magica Execs Break Silence on 13-Year-Long Wait for New Movie",
@@ -742,21 +757,6 @@
       "word_count": 1603,
       "extracted_at": "2026-11-28T15:35:11.846477+00:00",
       "updated_at": "2026-11-28T15:35:11.846477+00:00"
-    },
-    {
-      "id": "b04c0243-6905-4c96-9f31-0a1d150754c9",
-      "title": "Why Do Macy’s Thanksgiving Day Parade Performers Lip Sync? Here’s What We Know",
-      "summary": "There are good reasons for this.",
-      "content": "The Macy’s Thanksgiving Day Parade is back amid the 2026 TV schedule , and this marks the 100th year of the annual event . While the parade is being held on Saturday, November 28, this year instead of on Turkey Day due to inclement weather, it’ll still feature plenty of floats as well as performances. Those who’ve faithfully watched over the years may have noticed that a lot of the performers lip sync their songs amid the event. Well, as it turns out, there are very specific reasons for that.\n\nLet’s be real, fans love when an artist performs music live, and they usually aren’t too pleased when said singer is just mouthing the lyrics to the music. (Of course, unless it’s Tom Holland performing “Umbrella” or another star is living it up on Lip Sync Battle.) In 2018, Rita Ora was actually called out on X (then Twitter) for lip syncing after performing during the parade. However, John Legend – who also performed during that year’s parade – came to her defense and provided a logical explanation :\n\nThis definitely makes sense, as a float’s physical integrity can be quite fragile, making it difficult for the necessary gear to be hooked up for a proper live performance. It takes quite a bit for live music to be set up for a given venue, and the thought of having to do that for a parade just seems like a logistical nightmare. To that point, the reason folks really noticed the lip syncing in 2018 was due to a technical issue Macy’s later apologized for. As for Rita Ora, she later added a comment of her own:\n\nAdditionally, there are other practical reasons for artists to lip sync, as chilling temperatures and possible precipitation can also make it hard for someone to sing live on a moving float. So audiences probably shouldn’t be too surprised if or when they see singers lip syncing during the 2026 iteration of the parade.\n\nHistorically, Macy’s always seeks to land a wide range of talent for the parade, and 2026 is no different. RAYE is opening the broadcast with a performance, while Megan Moroney and Teddy Swims will be performing as well. KPop Demon Hunters star Ejae is also set to have a featured performance. As for artists who will be on floats, here’s a list:\n\nTalk about a serious lineup. Of course, aside from the musical performances, viewers can also take in the sights, specifically the various balloons on display. There have been some excellent ones over the years (and I’m particularly fond of the Spider-Man balloon ). Of course, not everyone may be a parade person , but I’d argue that this storied event is worth checking out.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/why-macys-thanksgiving-day-parade-performers-lip-sync",
-      "published_at": "2026-11-28T15:32:31+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/cEsuz37UnvvZ3aRrhtHUX4-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 455,
-      "extracted_at": "2026-11-28T15:35:11.497711+00:00",
-      "updated_at": "2026-11-28T15:35:11.497711+00:00"
     }
   ]
 }
