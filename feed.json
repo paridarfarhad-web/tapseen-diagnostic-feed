@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-28T21:43:42.298Z"
+    "updated_at": "2026-11-28T21:47:41.990Z"
   },
   "articles": [
+    {
+      "id": "2783eef1-bf09-45cd-a20f-ed7fb30403ab",
+      "title": "Leos Carax Will Reunite With Adam Driver For ‘Lily May B,’ His Post-Apocalyptic Fairy Tale Starring Jenna Ortega",
+      "summary": "Five years after collaborating on the wonderfully strange musical “ Annette, ” featuring the music and story by oddball art-rockers Sparks, French auteur Leos Carax and Adam Driver are reuniting. Earlier this year, Jenna Ortega signed on to star in Carax’s seventh feature, “ Lily May B ,” and now the filmmaker has revealed that Driver will join her in what sounds like another deliriously unconventional cinematic endeavor. Continue reading Leos Carax Will Reunite With Adam Driver For ‘Lily May B,’ His Post-Apocalyptic Fairy Tale Starring Jenna Ortega at The Playlist.",
+      "content": "Five years after collaborating on the wonderfully strange musical “ Annette, ” featuring the music and story by oddball art-rockers Sparks, French auteur Leos Carax and Adam Driver are reuniting. Earlier this year, Jenna Ortega signed on to star in Carax’s seventh feature, “ Lily May B ,” and now the filmmaker has revealed that Driver will join her in what sounds like another deliriously unconventional cinematic endeavor. Continue reading Leos Carax Will Reunite With Adam Driver For ‘Lily May B,’ His Post-Apocalyptic Fairy Tale Starring Jenna Ortega at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/leos-carax-lily-may-b-adam-driver-jenna-ortega-post-apocalyptic-20261128",
+      "published_at": "2026-11-28T21:45:58+00:00",
+      "image_url": "https://www.youtube.com/embed/-Wx4svTwO-g",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 91,
+      "extracted_at": "2026-11-28T21:47:29.576504+00:00",
+      "updated_at": "2026-11-28T21:47:29.576504+00:00"
+    },
     {
       "id": "c763c8f9-a911-4528-bc7c-655ac7153d1d",
       "title": "The Great British Bake Off Finale Had Me Crying Tears Of Joy, But One Thing Had Me Yelling At The TV",
@@ -742,21 +757,6 @@
       "word_count": 544,
       "extracted_at": "2026-11-28T16:45:15.781527+00:00",
       "updated_at": "2026-11-28T16:45:15.781527+00:00"
-    },
-    {
-      "id": "cff7256f-d4d7-4bd7-9a38-b810b1c04d8e",
-      "title": "Chris Rock Sees A Huge Difference Between His Generation Of Comics And Younger Ones Like Druski",
-      "summary": "A shorter road to success isn’t a bad thing.",
-      "content": "There is a long-running belief about stand-up comedians that, at least those of a certain generation, they are misanthropes. Chris Rock seems to believe that about his generation of comics, at least in some ways, as he discussed with Ben Stiller recently on the A24 podcast. It’s something that Rock doesn’t see in some newer comedians on the scene, specifically Druski, who hosted Saturday Night Live recently.\n\nDruski, as they discuss, didn’t need to come up through the nightclubs and make unfunded short films and pray they got noticed. Instead, they can do their thing and get noticed by thousands, or millions, of people all at once on platforms like YouTube. That builds confidence in young comedians, because they aren’t beaten back by the harsh realities of the entertainment industry as it existed 30 or 40 years ago for Rock and Stiller.\n\nMurphy’s first special was Delirious (one of the best stand-up specials ever), which is still iconic 43 years later, and I actually watched it again recently. It’s remarkable to see that confidence Rock is talking about. After all, Murphy was 22 years old at the time, but oozed more confidence than some successful comedians twice his age. Watching Druski’s SNL (and I’ll admit I didn’t know much about the YouTube star before the episode), you see what Rock is talking about. It’s pretty remarkable.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/chris-rock-see-a-huge-difference-between-his-generation-comics-eddie-murphy-younger-ones-like-druski",
-      "published_at": "2026-11-28T16:26:46+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/XJ2QdoN6AcKYffRJ96YLyH-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 226,
-      "extracted_at": "2026-11-28T16:31:13.941433+00:00",
-      "updated_at": "2026-11-28T16:31:13.941433+00:00"
     }
   ]
 }
