@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-28T22:57:45.161Z"
+    "updated_at": "2026-11-28T23:09:44.206Z"
   },
   "articles": [
+    {
+      "id": "e5f569b5-0360-46e9-863e-6305b9896854",
+      "title": "Hershey's Cast And Crew DID NOT Mess Around When It Came To The Chocolate",
+      "summary": "They took the chocolate seriously.",
+      "content": "Obviously, in a movie about Milton Hershey , there is going to be a ton of chocolate. That meant there was a bunch on set too. So, as this project came out on the 2026 movie schedule , I spoke to the cast and director about having the sweet treat around them constantly. What I learned is they did not mess around when it came to chocolate.\n\nIn Hershey , we see Milton Hershey really figure out how to make the chocolate we know and love Hershey for. It also shows the invention of the Hershey Kiss, and overall, there’s just a lot of chocolate and candy in this movie. When I asked director Mark Waters about the process of making it, here’s what he had to say:\n\nIt’s important to note that Hershey takes place in the late 1800s and early 1900s, so the technology used in it is not nearly as efficient as it is today. To that point, Waters told me that he learned a lot about just how nuanced the process of making chocolate was through making this movie:\n\nAlong with talking about making the chocolate, Waters also told me they ate their “fair share” of it on set too. He explained that he was happy to get away from set after being around it so much. However, he also noted that it was a “treat” to be around.\n\nWhen I spoke to the Hershey cast about their costumes and playing their characters through the ages, I also had to ask about how much chocolate they got to eat. When I initially posed the question, Alexandra Daddario , who plays Kitty Hershey, told me they could eat “any amount that [they] wanted.” Then, after asking if I meant how much they had to eat or wanted to eat, Finn Wittrock, who plays Milton Hershey, said:\n\nThere are quite a few cooking scenes in Hershey that show the creation of his various confections. And I have to say, this is a pretty delicious movie, especially if you have a big sweet tooth. That meant the cast and crew were around a lot of chocolate, and as Wittrock said, it was “all real.” To that point, Daddario started the following back-and-forth about the sweet treats they ate:\n\nWell, I’m very happy they got to eat so much chocolate, and that the production team committed so hard to getting the sweets right.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/hershey-cast-director-did-not-mess-around-chocolate-finn-wittrock-alexandra-daddario-mark-waters",
+      "published_at": "2026-11-28T23:06:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LBS7k2ATcce9uS3xtjHBkN-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 403,
+      "extracted_at": "2026-11-28T23:09:32.182262+00:00",
+      "updated_at": "2026-11-28T23:09:32.182262+00:00"
+    },
     {
       "id": "9895fffb-8152-46cf-b7e5-84bb1ed17168",
       "title": "40 True-Crime Series to Binge Right Now",
@@ -742,21 +757,6 @@
       "word_count": 1097,
       "extracted_at": "2026-11-28T17:59:19.558545+00:00",
       "updated_at": "2026-11-28T17:59:19.558545+00:00"
-    },
-    {
-      "id": "1adca33f-2714-4f39-89ed-79b3c0237cc8",
-      "title": "Strong Earthquake Rattles Los Angeles Area",
-      "summary": "A strong earthquake woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy's Thanksgiving Day Parade or college football (or both). The quake hit at 9:30 a.m. PT and had its epicenter about 6 miles west of Manhattan Beach. The U.S. Geological Survey estimated […]",
-      "content": "A strong earthquake woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy's Thanksgiving Day Parade or college football (or both).\n\nThe quake hit at 9:30 a.m. PT and had its epicenter about 6 miles west of Manhattan Beach. The U.S. Geological Survey estimated it had a magnitude of 4.7 on the Richter scale, downgraded from an initial estimate of a 5.0.\n\nThere were no immediate reports of significant damage or injury. Los Angeles' local TV stations slowly began breaking in to scheduled programming with news reports on the temblor. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033",
-      "published_at": "2026-11-28T17:55:43+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/11/GettyImages-1405918955.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 122,
-      "extracted_at": "2026-11-28T17:57:18.983793+00:00",
-      "updated_at": "2026-11-28T17:57:18.983793+00:00"
     }
   ]
 }
