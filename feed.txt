@@ -1,15 +1,37 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-11-28T17:37:31.843Z
+Last Updated: 2026-11-28T17:45:30.607Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Box Office: ‘Hunger Games: Sunrise on the Reaping’ Continues Its Rule With $22.5 Million as ‘Focker-In-Law’ Makes $10.5 Million on Friday
+[1] Strong Earthquake Strikes Los Angeles Area
+Source: Deadline | Status: expanded | Words: 324
+Published: 2026-11-28T17:45:05+00:00
+URL: https://deadline.com/2026/11/earthquake-los-angeles-1237234661
+------------------------------------------------------------
+SUMMARY:
+A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. It was felt in California and Mexico. According to the Los Angeles Fire Department, a preliminary-magnitude 4.7 earthquake occurred at 9:30 AM PDT, centered near Manhattan Beach, California. "Pursuant to protocol, […]
+
+CONTENT / EXTRACTED DETAILS:
+A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. It was felt in California and Mexico.
+
+According to the Los Angeles Fire Department, a preliminary-magnitude 4.7 earthquake occurred at 9:30 AM PDT, centered near Manhattan Beach, California.
+
+"Pursuant to protocol, the LAFD is now in earthquake mode, as personnel from all 106 neighborhood fire stations conduct a strategic survey by land, air and sea of their districts, examining critical infrastructure and areas of local concern across our 470 square mile City of Los Angeles jurisdiction. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News 'Sunrise On The Reaping' Warming Up $83M+ 5-Day As Thanksgiving Stretch Box Office Sees $220M+ - Update News Broadway Gets Speed-Dating-Style Tribute At Macy's Thanksgiving Day Parade
+
+"Once this process is complete and reports are consolidated, assuming there is no significant damage, LAFD Earthquake Mode will be complete. This process typically takes less than one hour. There are currently no initial reports of structural damage or injuries." Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+The department said an update will be provided once LAFD Earthquake Mode is complete.
+
+Firefighters are asking that people be for aftershocks. "If inside when shaking starts: Drop, Cover, Hold On! Protect your head and neck while taking cover under sturdy furniture or near a sturdy interior wall, away from windows and doorways until the shaking stops. After surveying your home and/or workplace for earthquake damage and assuring no injuries, please check on your pets and at-risk neighbors, especially seniors living alone."
+
+============================================================
+[2] Box Office: ‘Hunger Games: Sunrise on the Reaping’ Continues Its Rule With $22.5 Million as ‘Focker-In-Law’ Makes $10.5 Million on Friday
 Source: Variety | Status: expanded | Words: 602
 Published: 2026-11-28T17:35:56+00:00
 URL: https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-the-reaping-focker-in-law-1236960026
 ------------------------------------------------------------
 SUMMARY:
-“The Hunger Games” may have first hit theaters 14 years ago, but moviegoers still can’t get enough of the dystopian franchise as “Sunrise on the Reaping,” the latest entry, continues to rule the box office. “Sunrise on the Reaping” took the No. 1 spot on Friday, generating $22.5 million from 4,018 North American theaters. The […]
+“The Hunger Games” may have first hit theaters 14 years ago, but moviegoers are proving they still can’t get enough of the dystopian franchise as “Sunrise on the Reaping,” the latest entry, continues to rule the box office. “Sunrise on the Reaping” took the No. 1 spot on Friday, generating $22.5 million from 4,018 North […]
 
 CONTENT / EXTRACTED DETAILS:
 &#x201C;The Hunger Games&#x201D; may have first hit theaters 14 years ago, but moviegoers still can&#x2019;t get enough of the dystopian franchise as &#x201C; Sunrise on the Reaping ,&#x201D; the latest entry, continues to rule the box office.
@@ -33,7 +55,7 @@ Paramount Pictures&#x2019; &#x201C;Ebenezer&#x201D; followed in fourth place wit
 In fifth place was Amazon MGM&#x2019;s &#x201C;I Play Rocky,&#x201D; which earned $2.73 million on Friday from 2,711 North American theaters. The film, which tells the true story behind the tumultuous making of the 1976 boxing classic &#x201C;Rocky,&#x201D; is expected to add $6.6 million by Sunday, bringing its cumulative gross to $22.532 million. Anthony Ippolito portrays a young Sylvester Stallone, with AnnaSophia Robb, Kiki Seto, Matt Dillon, Stephan James and more also starring.
 
 ============================================================
-[2] South Park Season 29 Finale Officially Brings Back Kenny After Horrifying Twist
+[3] South Park Season 29 Finale Officially Brings Back Kenny After Horrifying Twist
 Source: ComicBook.com | Status: expanded | Words: 587
 Published: 2026-11-28T17:22:17+00:00
 URL: https://comicbook.com/tv-shows/news/south-park-season-29-finale-officially-brings-back-kenny-after-horrifying-twist
@@ -59,7 +81,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[3] How Miley Cyrus, Billy Ray Cyrus And Co. Reportedly Got Along At Her Wedding Post-Estrangement
+[4] How Miley Cyrus, Billy Ray Cyrus And Co. Reportedly Got Along At Her Wedding Post-Estrangement
 Source: CinemaBlend | Status: expanded | Words: 169
 Published: 2026-11-28T17:22:05+00:00
 URL: https://www.cinemablend.com/television/how-miley-cyrus-billy-ray-cyrus-got-along-wedding-post-estrangement
@@ -77,7 +99,7 @@ Along with Elizabeth, her son, Damian Hurley, was also at the wedding. Adding to
 Adding to that, the insider claimed that Miley was “really happy to have her dad there,” and they did share a dance during the wedding festivities.
 
 ============================================================
-[4] GTA 6 Secret Lets You Own a Police Car
+[5] GTA 6 Secret Lets You Own a Police Car
 Source: ComicBook.com | Status: expanded | Words: 523
 Published: 2026-11-28T17:09:21+00:00
 URL: https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car
@@ -103,7 +125,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[5] People Keep Comparing Hexed’s Beef To The Cheshire Cat, But He Reminds Me Of A Back To The Future Character
+[6] People Keep Comparing Hexed’s Beef To The Cheshire Cat, But He Reminds Me Of A Back To The Future Character
 Source: CinemaBlend | Status: expanded | Words: 211
 Published: 2026-11-28T17:09:05+00:00
 URL: https://www.cinemablend.com/movies/people-comparing-hexed-beef-cheshire-cat-reminds-me-back-to-the-future-character
@@ -121,7 +143,7 @@ Doc and Beef are also both outcasts in their respective worlds, leaving them to 
 And then the trailer’s wheels turn upward, looking oddly similar to the way the DeLorean converts from a car into a flying time machine at the end of Back to the Future.
 
 ============================================================
-[6] The Dune Franchise Should Continue After Part Three Because I Still Want to See the Weirdest Stories
+[7] The Dune Franchise Should Continue After Part Three Because I Still Want to See the Weirdest Stories
 Source: ComicBook.com | Status: expanded | Words: 708
 Published: 2026-11-28T16:56:00+00:00
 URL: https://comicbook.com/movies/feature/the-dune-franchise-should-continue-after-part-three-because-i-still-want-to-see-the-weirdest-stories
@@ -151,7 +173,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] Transformers: Peter Cullen's Final Optimus Prime Performance Is Free Online for Very Limited Time - Watch Now
+[8] Transformers: Peter Cullen's Final Optimus Prime Performance Is Free Online for Very Limited Time - Watch Now
 Source: ComicBook.com | Status: expanded | Words: 570
 Published: 2026-11-28T16:53:43+00:00
 URL: https://comicbook.com/movies/news/transformers-peter-cullens-final-optimus-prime-performance-is-free-online-for-very-limited-time-watch-now
@@ -177,7 +199,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] Curry Barker Has An “Absolutely Insane” Idea for Obsession 2, But What Could It Mean for Nikki
+[9] Curry Barker Has An “Absolutely Insane” Idea for Obsession 2, But What Could It Mean for Nikki
 Source: ComicBook.com | Status: expanded | Words: 544
 Published: 2026-11-28T16:44:36+00:00
 URL: https://comicbook.com/movies/news/curry-barker-has-an-absolutely-insane-idea-for-obsession-2-but-what-could-it-mean-for-nikki
@@ -199,7 +221,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] Chris Rock Sees A Huge Difference Between His Generation Of Comics And Younger Ones Like Druski
+[10] Chris Rock Sees A Huge Difference Between His Generation Of Comics And Younger Ones Like Druski
 Source: CinemaBlend | Status: expanded | Words: 226
 Published: 2026-11-28T16:26:46+00:00
 URL: https://www.cinemablend.com/television/chris-rock-see-a-huge-difference-between-his-generation-comics-eddie-murphy-younger-ones-like-druski
@@ -215,7 +237,7 @@ Druski, as they discuss, didn’t need to come up through the nightclubs and mak
 Murphy’s first special was Delirious (one of the best stand-up specials ever), which is still iconic 43 years later, and I actually watched it again recently. It’s remarkable to see that confidence Rock is talking about. After all, Murphy was 22 years old at the time, but oozed more confidence than some successful comedians twice his age. Watching Druski’s SNL (and I’ll admit I didn’t know much about the YouTube star before the episode), you see what Rock is talking about. It’s pretty remarkable.
 
 ============================================================
-[10] ‘His Weakest Creatures’ Director on Offering Hope to Egyptians With His Feel-Good Crime Comedy, Starring Ahmed Helmy and Hend Sabry
+[11] ‘His Weakest Creatures’ Director on Offering Hope to Egyptians With His Feel-Good Crime Comedy, Starring Ahmed Helmy and Hend Sabry
 Source: Variety | Status: expanded | Words: 989
 Published: 2026-11-28T16:24:42+00:00
 URL: https://variety.com/2026/film/global/his-weakest-creatures-crime-comedy-ahmed-helmy-hend-sabry-1236959991
@@ -261,7 +283,7 @@ It&#x2019;s a feeling that he wanted to evoke in &#x201C;His Weakest Creatures,&
 The Marrakech Film Festival runs Nov. 20 &#x2013; 28.
 
 ============================================================
-[11] 'Clarissa' Directing Duo on How Sophie Okonedo and Star-Studded Ensemble Brought Neon's Lagos-Set 'Mrs. Dalloway' Adaptation to Life
+[12] 'Clarissa' Directing Duo on How Sophie Okonedo and Star-Studded Ensemble Brought Neon's Lagos-Set 'Mrs. Dalloway' Adaptation to Life
 Source: Variety | Status: expanded | Words: 1215
 Published: 2026-11-28T16:24:01+00:00
 URL: https://variety.com/2026/film/global/clarissa-sophie-okonedo-neon-lagos-mrs-dalloway-1236959943
@@ -313,7 +335,7 @@ For the Esiri Brothers, though, that rising generation of directors is just the 
 The Marrakech Film Festival runs Nov. 20 &#x2013; 28.
 
 ============================================================
-[12] GTA 6's Most-Hated Feature Is Also Its Most Basic &#038; Fans Can't Understand Why It's So Bad
+[13] GTA 6's Most-Hated Feature Is Also Its Most Basic &#038; Fans Can't Understand Why It's So Bad
 Source: ComicBook.com | Status: expanded | Words: 507
 Published: 2026-11-28T16:23:17+00:00
 URL: https://comicbook.com/gaming/news/gta-6s-most-hated-feature-is-also-its-most-basic-fans-cant-understand-why-its-so-bad
@@ -339,7 +361,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] Pokemon Anime Confirms 2027 Return After Longest Hiatus in 30 Years
+[14] Pokemon Anime Confirms 2027 Return After Longest Hiatus in 30 Years
 Source: ComicBook.com | Status: expanded | Words: 576
 Published: 2026-11-28T16:18:19+00:00
 URL: https://comicbook.com/anime/news/pokemon-anime-confirms-2027-return-after-longest-hiatus-in-30-years
@@ -365,7 +387,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] Jogja-Netpac Asian Film Festival Opens With Lawrence Fajardo's 'Silenced Nights' and a Call to Face Reality
+[15] Jogja-Netpac Asian Film Festival Opens With Lawrence Fajardo's 'Silenced Nights' and a Call to Face Reality
 Source: Variety | Status: expanded | Words: 436
 Published: 2026-11-28T16:16:24+00:00
 URL: https://variety.com/2026/film/festivals/jogja-netpac-festival-opens-lawrence-fajardo-silenced-nights-1236960014
@@ -393,7 +415,7 @@ The main competition includes two Cannes titles: Zou Jing's "A Girl Unknown," wh
 JAFF Market , the industry arm of the Jogja-Netpac Asian Film Festival, runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs through Dec. 5.
 
 ============================================================
-[15] What’s It Really Like Directing A James Bond Movie? Denis Villeneuve’s Take Is Stressing Me Out
+[16] What’s It Really Like Directing A James Bond Movie? Denis Villeneuve’s Take Is Stressing Me Out
 Source: CinemaBlend | Status: expanded | Words: 201
 Published: 2026-11-28T16:14:24+00:00
 URL: https://www.cinemablend.com/movies/denis-villeneuve-shares-stressful-take-directing-james-bond-movie
@@ -409,7 +431,7 @@ I can understand what he means. When directing Dune: Part Two, Villeneuve spoke 
 For 007 fans, it's sure to be a relief that Villeneuve is not only a skilled director but someone who genuinely loves the franchise. Someone could argue that the filmmaker is following the advice GoldenEye and Casino Royale director Martin Campbell shared: don't “break what’s not broken.” In other words, don't change the flavor of a beloved franchise if it's working as is. All in all, I think the franchise is in good hands, given Villeneuve's reverence for the franchise's longstanding legacy.
 
 ============================================================
-[16] Scout Willis, Will Peltz and Kurt Deimer to Star in Indie Thriller 'The Prostitute' (EXCLUSIVE)
+[17] Scout Willis, Will Peltz and Kurt Deimer to Star in Indie Thriller 'The Prostitute' (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 375
 Published: 2026-11-28T16:08:43+00:00
 URL: https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003
@@ -433,7 +455,7 @@ Barrett added, &#x201C;Paul has written a provocative and timely thriller that f
 Peltz is represented by Thruline Entertainment and Buchwald. Deimer is represented by Jade Waechter, Bald Man, LLC, DRPR, High Roads Collective and Regime Music Group. Willis is represented by Alex Cole of Elevate Entertainment, Hard Launch Partner Group, WME, Atlantic (10K Projects), Warner Chappell, 42West and CCGG, LLP.
 
 ============================================================
-[17] An Unlikely Final Fantasy Game Now Has Multiplayer Thanks to Fan Mods
+[18] An Unlikely Final Fantasy Game Now Has Multiplayer Thanks to Fan Mods
 Source: ComicBook.com | Status: expanded | Words: 932
 Published: 2026-11-28T16:00:00+00:00
 URL: https://comicbook.com/gaming/feature/an-unlikely-final-fantasy-game-now-has-multiplayer-thanks-to-fan-mods
@@ -467,7 +489,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] The Ultimate Hollywood Holiday Gift Guide
+[19] The Ultimate Hollywood Holiday Gift Guide
 Source: The Hollywood Reporter | Status: expanded | Words: 626
 Published: 2026-11-28T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/shopping/ultimate-hollywood-holiday-gift-guide-1236763187
@@ -511,7 +533,7 @@ If Gloria Sawnson&#x2019;s Norma Desmond had put this leopard-print Saint Lauren
 This story appears in the Dec. 2 issue of The Hollywood Reporter magazine. Click here to subscribe .
 
 ============================================================
-[19] Rishab Shetty Wins Best Actor for 'Kantara: A Legend - Chapter 1&#8242; as Tiago Guedes' 'Aqui' Takes Golden Peacock at International Film Festival of India
+[20] Rishab Shetty Wins Best Actor for 'Kantara: A Legend - Chapter 1&#8242; as Tiago Guedes' 'Aqui' Takes Golden Peacock at International Film Festival of India
 Source: Variety | Status: expanded | Words: 646
 Published: 2026-11-28T15:57:32+00:00
 URL: https://variety.com/2026/film/festivals/rishab-shetty-iffi-best-actor-aqui-golden-peacock-1236960006
@@ -563,7 +585,7 @@ ICFT-UNESCO Gandhi Medal "Rahma," dir. Faysal Soysal
 Special Mention "Kantara: A Legend Chapter 1"
 
 ============================================================
-[20] Overgeared Reveals First Look at Final Episodes With New Climax Trailer - Watch
+[21] Overgeared Reveals First Look at Final Episodes With New Climax Trailer - Watch
 Source: ComicBook.com | Status: expanded | Words: 577
 Published: 2026-11-28T15:50:21+00:00
 URL: https://comicbook.com/anime/news/overgeared-reveals-first-look-at-final-episodes-with-new-climax-trailer-watch
@@ -589,7 +611,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] RuneScape Players Should Circle December 2 in Their Calendars
+[22] RuneScape Players Should Circle December 2 in Their Calendars
 Source: ComicBook.com | Status: expanded | Words: 501
 Published: 2026-11-28T15:33:47+00:00
 URL: https://comicbook.com/gaming/news/runescape-players-should-circle-december-2-in-their-calendars
@@ -615,7 +637,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] DC Comics Is Sitting on 5 Great Characters From the '90s Who Deserve More Attention
+[23] DC Comics Is Sitting on 5 Great Characters From the '90s Who Deserve More Attention
 Source: ComicBook.com | Status: expanded | Words: 1603
 Published: 2026-11-28T15:33:00+00:00
 URL: https://comicbook.com/comics/list/dc-comics-is-sitting-on-5-great-characters-from-the-90s-who-deserve-more-attention
@@ -655,7 +677,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] Why Do Macy’s Thanksgiving Day Parade Performers Lip Sync? Here’s What We Know
+[24] Why Do Macy’s Thanksgiving Day Parade Performers Lip Sync? Here’s What We Know
 Source: CinemaBlend | Status: expanded | Words: 455
 Published: 2026-11-28T15:32:31+00:00
 URL: https://www.cinemablend.com/television/why-macys-thanksgiving-day-parade-performers-lip-sync
@@ -677,7 +699,7 @@ Historically, Macy’s always seeks to land a wide range of talent for the parad
 Talk about a serious lineup. Of course, aside from the musical performances, viewers can also take in the sights, specifically the various balloons on display. There have been some excellent ones over the years (and I’m particularly fond of the Spider-Man balloon ). Of course, not everyone may be a parade person , but I’d argue that this storied event is worth checking out.
 
 ============================================================
-[24] AAA First-Person Shooter Now Available on PS5 for $3
+[25] AAA First-Person Shooter Now Available on PS5 for $3
 Source: ComicBook.com | Status: expanded | Words: 555
 Published: 2026-11-28T15:22:49+00:00
 URL: https://comicbook.com/uncategorized/news/aaa-first-person-shooter-now-available-on-ps5-for-3
@@ -701,7 +723,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] HIDIVE Confirms 2027 Release for Major Isekai Movie Return After 4 Years - Watch New Trailer
+[26] HIDIVE Confirms 2027 Release for Major Isekai Movie Return After 4 Years - Watch New Trailer
 Source: ComicBook.com | Status: expanded | Words: 600
 Published: 2026-11-28T15:19:23+00:00
 URL: https://comicbook.com/anime/news/hidive-confirms-2027-release-for-major-isekai-movie-return-after-4-years-watch-new-trailer
@@ -727,7 +749,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[26] Broadway Gets Speed-Dating-Style Tribute At Macy's Thanksgiving Day Parade
+[27] Broadway Gets Speed-Dating-Style Tribute At Macy's Thanksgiving Day Parade
 Source: Deadline | Status: expanded | Words: 551
 Published: 2026-11-28T15:07:05+00:00
 URL: https://deadline.com/2026/11/macys-thanksgiving-parade-broadway-medley-1237234533
@@ -753,7 +775,7 @@ The final bit of the medley went to Wicked , with the current Broadway Elphaba (
 The medley, created and choreographed by Sarah O'Gleby with composer Tom Kitt arranging the music, was a solid and affectionate attempt at honoring Broadway, though many fans and industry insiders will likely be left with a little holiday nostalgic for the days when each show got its own spotlight to perform a full musical number.
 
 ============================================================
-[27] I Once Thought Attack On Titan Was The Greatest Anime I Had Ever Seen. I Stand Corrected
+[28] I Once Thought Attack On Titan Was The Greatest Anime I Had Ever Seen. I Stand Corrected
 Source: CinemaBlend | Status: expanded | Words: 210
 Published: 2026-11-28T15:05:00+00:00
 URL: https://www.cinemablend.com/television/once-thought-attack-on-titan-was-greatest-anime-had-ever-seen-stand-corrected-frieren-beyond-journeys-end
@@ -769,7 +791,7 @@ One thing I love about Attack on Titan is all of the emotions I felt while watch
 Now, here's the thing. Even though I love AoT , I don't think I would recommend Frieren to anybody who also likes AoT , and that's because they're completely different shows. Yes, I love action-oriented stories like The Vermilion Mask , which is a new gem that I recently discovered . But, I also love deep, introspective narratives like This Monster Wants to Eat Me, which is about deep-rooted depression.
 
 ============================================================
-[28] Rhea Ripley And More WWE Stars Pay Tribute To Bronson Reed With Touching Words And BTS Photos
+[29] Rhea Ripley And More WWE Stars Pay Tribute To Bronson Reed With Touching Words And BTS Photos
 Source: CinemaBlend | Status: expanded | Words: 524
 Published: 2026-11-28T15:02:12+00:00
 URL: https://www.cinemablend.com/wrestling/rhea-ripley-sheamus-dominik-mysterio-bronson-reed-tributes
@@ -791,7 +813,7 @@ For those of us in the wrestling community, our entire timelines have been fille
 In addition to all of his friends and fans within the wrestling industry, Reed leaves behind a wife, Paige, who he was with since high school, and a daughter Deja, who was born in 2024. Paige is currently pregnant with their second child. No information about a memorial or tributes have been announced, but WWE has put up some new merchandise to honor the fallen star . All proceeds will go directly to his family.
 
 ============================================================
-[29] 12 Years Ago, Telltale Reshaped One of Gaming's Most Beloved Franchises With a Surprisingly Deep Story
+[30] 12 Years Ago, Telltale Reshaped One of Gaming's Most Beloved Franchises With a Surprisingly Deep Story
 Source: ComicBook.com | Status: expanded | Words: 908
 Published: 2026-11-28T15:00:00+00:00
 URL: https://comicbook.com/gaming/feature/12-years-ago-telltale-reshaped-one-of-gamings-most-beloved-franchises-with-a-surprisingly-deep-story
@@ -825,7 +847,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] 3 Already Forgotten 2000s Movies That Actually Influenced Hollywood in Major Ways
+[31] 3 Already Forgotten 2000s Movies That Actually Influenced Hollywood in Major Ways
 Source: ComicBook.com | Status: expanded | Words: 897
 Published: 2026-11-28T14:51:00+00:00
 URL: https://comicbook.com/movies/list/3-already-forgotten-2000s-movies-that-actually-influenced-hollywood-in-major-ways-2
@@ -857,7 +879,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] ‘Bond 26’: Denis Villeneuve Wants An “Unapologetic” James Bond, Won’t Change 007’s DNA &#038; Expected A Casting “Hurricane”
+[32] ‘Bond 26’: Denis Villeneuve Wants An “Unapologetic” James Bond, Won’t Change 007’s DNA &#038; Expected A Casting “Hurricane”
 Source: The Playlist | Status: summary_only | Words: 101
 Published: 2026-11-28T14:25:00+00:00
 URL: https://theplaylist.net/bond-26-denis-villeneuve-unapologetic-james-bond-robert-pattinson-20261128
@@ -869,7 +891,7 @@ CONTENT / EXTRACTED DETAILS:
 Having spent the better part of a decade immersed in the dense mythology of Frank Herbert’ s “ Dune ,” filmmaker Denis Villeneuve sounds positively giddy about moving on to James Bond. And while there’s understandably a lot of curiosity about what the director’s particular sensibilities will bring to “Bond 26,” starring Robert Pattinson , Villeneuve seems less interested in deconstructing 007 than embracing the qualities that have made the character enduringly popular for more than six decades. Continue reading ‘Bond 26’: Denis Villeneuve Wants An “Unapologetic” James Bond, Won’t Change 007’s DNA & Expected A Casting “Hurricane” at The Playlist.
 
 ============================================================
-[32] Bruce Willis' Die Hard Beretta Is Heading to Auction and the Price Will Make You Say Yippee Ki-Yay
+[33] Bruce Willis' Die Hard Beretta Is Heading to Auction and the Price Will Make You Say Yippee Ki-Yay
 Source: ComicBook.com | Status: expanded | Words: 637
 Published: 2026-11-28T14:11:00+00:00
 URL: https://comicbook.com/collectibles/news/bruce-willis-die-hard-beretta-is-heading-to-auction-and-the-price-will-make-you-say-yippee-ki-yay
@@ -889,7 +911,7 @@ Bruce Willis played John McClane for the last time in 2013, and while there had 
 Is Die Hard a Christmas movie , and does it really matter? Let us know your thoughts on the movie in the comments.
 
 ============================================================
-[33] Ever Wondered Why Robert Pattinson Isn't Batman Bulky? His Take Is Not What I Expected
+[34] Ever Wondered Why Robert Pattinson Isn't Batman Bulky? His Take Is Not What I Expected
 Source: CinemaBlend | Status: expanded | Words: 407
 Published: 2026-11-28T14:10:17+00:00
 URL: https://www.cinemablend.com/movies/why-robert-pattinson-isnt-batman-bulky-his-take-not-what-i-expected
@@ -909,7 +931,7 @@ I have to admit, that's a pretty funny explanation. The guy apparently spent hou
 I'm curious whether he'll look noticeably different when we return to Gotham. Still, I don't think he needs to resemble a professional bodybuilder to convince audiences he's Batman. What matters to me is whether Pattinson can continue delivering the tortured, obsessive Bruce Wayne that made the first movie so compelling. Based on what we've seen so far, I'm feeling pretty good about that.
 
 ============================================================
-[34] $50 Nintendo Switch Game Now Available for $2.49
+[35] $50 Nintendo Switch Game Now Available for $2.49
 Source: ComicBook.com | Status: expanded | Words: 524
 Published: 2026-11-28T14:06:26+00:00
 URL: https://comicbook.com/gaming/news/nintendo-switch-game-sale-eshop-lego
@@ -933,7 +955,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[35] Planning a Holiday Trip to New York City? These Hilton Hotels Put You Steps From the City's Most Festive Attractions
+[36] Planning a Holiday Trip to New York City? These Hilton Hotels Put You Steps From the City's Most Festive Attractions
 Source: Variety | Status: expanded | Words: 388
 Published: 2026-11-28T14:00:00+00:00
 URL: https://variety.com/2026/shopping/news/best-new-york-city-hotels-holiday-travel-hilton-1236959533
@@ -955,7 +977,7 @@ But make sure to book your stay directly Hilton's website or Hilton Honors app, 
 Best of all, Hilton Honors Members save 20% when they book by December 22, for eligible stays through April 2, 2027. And with the More Points to Play offer, you can earn up to 3,000 Bonus Points on stays through December 31. Book now on Hilton.com or the Hilton Honors app. Terms apply.
 
 ============================================================
-[36] Can You Actually Take Mandy Home in GTA 6? Viral Romance Video Explained
+[37] Can You Actually Take Mandy Home in GTA 6? Viral Romance Video Explained
 Source: ComicBook.com | Status: expanded | Words: 508
 Published: 2026-11-28T14:00:00+00:00
 URL: https://comicbook.com/gaming/news/can-you-actually-take-mandy-home-in-gta-6-viral-romance-video-explained
@@ -981,7 +1003,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[37] Macy's Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday
+[38] Macy's Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday
 Source: Deadline | Status: expanded | Words: 911
 Published: 2026-11-28T13:51:21+00:00
 URL: https://deadline.com/2026/11/macys-thanksgiving-day-parade-2026-saturday-1237234526
@@ -1019,7 +1041,7 @@ As for that delay, while Thursday's weather began reasonably mild - prompting so
 Macy's has been especially careful with the giant balloons after a 1998 incident in which an inflatable Cat in the Hat was blown off course by gusts and smashed into a lamppost, sending a large piece of metal tumbling into the crowd of spectators, injuring four people, including a woman who spent nearly a month in a coma.
 
 ============================================================
-[38] One Cool Connection Georgie And Mandy Actually Has With Young Sheldon I Hadn't Realized Before
+[39] One Cool Connection Georgie And Mandy Actually Has With Young Sheldon I Hadn't Realized Before
 Source: CinemaBlend | Status: expanded | Words: 1317
 Published: 2026-11-28T13:42:55+00:00
 URL: https://www.cinemablend.com/television/cool-connection-georgie-and-mandy-has-young-sheldon-hadnt-realized
@@ -1067,7 +1089,7 @@ Streaming News I Just Found Out Why Young Sheldon Ended After Seven Seasons &nbs
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[39] ‘War’ Season 2 Teaser: Marisa Tomei &#038; Kelly Macdonald Face Off In HBO’s Legal Drama
+[40] ‘War’ Season 2 Teaser: Marisa Tomei &#038; Kelly Macdonald Face Off In HBO’s Legal Drama
 Source: The Playlist | Status: summary_only | Words: 113
 Published: 2026-11-28T13:38:00+00:00
 URL: https://theplaylist.net/war-season-2-teaser-marisa-tomei-kelly-macdonald-hbo-20261128
@@ -1079,7 +1101,7 @@ CONTENT / EXTRACTED DETAILS:
 New clients, new grievances, same lawyers. Following its first-season finale, HBO has released a teaser for season two of “ War ,” the London-set legal drama from creator George Kay (“Lupin,” “Hijack”). With Dominic West and Sienna Miller ’s divorce proceedings behind them, the show’s rival law firms take on a new dispute involving Oscar winner Marisa Tomei and Kelly Macdonald . HBO and Sky ordered two seasons of “War” from the outset, allowing Kay to develop a quasi-anthology that follows the lives of its lawyers through a different high-profile case each season. Continue reading ‘War’ Season 2 Teaser: Marisa Tomei & Kelly Macdonald Face Off In HBO’s Legal Drama at The Playlist.
 
 ============================================================
-[40] I Just Realized Hollywood Has Spent Hundreds Of Millions Trying To Get Matt Damon Home In Movies
+[41] I Just Realized Hollywood Has Spent Hundreds Of Millions Trying To Get Matt Damon Home In Movies
 Source: CinemaBlend | Status: expanded | Words: 357
 Published: 2026-11-28T13:36:44+00:00
 URL: https://www.cinemablend.com/movies/i-just-realized-hollywood-has-spent-hundreds-of-millions-trying-to-get-matt-damon-home-in-movies
@@ -1099,7 +1121,7 @@ I still remember watching Christopher Nolan's Interstellar in 2014 and being stu
 Then came The Odyssey , one of the biggest movies on the 2026 release calendar . Nolan cast Damon as Odysseus, the Greek king trying to return to Ithaca after the Trojan War. Considering how miserable Damon said he was during parts of filming , apparently getting home wasn't much easier for the actor than it was for his character. Monsters, storms, angry gods: no airports or baggage fees, and somehow getting home was still an absolute nightmare.
 
 ============================================================
-[41] DC Studios Has One Character It Absolutely Cannot Afford to Get Wrong
+[42] DC Studios Has One Character It Absolutely Cannot Afford to Get Wrong
 Source: ComicBook.com | Status: expanded | Words: 889
 Published: 2026-11-28T13:31:00+00:00
 URL: https://comicbook.com/movies/feature/dc-studios-has-one-character-it-absolutely-cannot-afford-to-get-wrong
@@ -1127,7 +1149,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] The $353M Superhero Movie That Saved a Marvel Franchise Is Going to Be Harder to Watch in America Ahead of Avengers: Doomsday
+[43] The $353M Superhero Movie That Saved a Marvel Franchise Is Going to Be Harder to Watch in America Ahead of Avengers: Doomsday
 Source: ComicBook.com | Status: expanded | Words: 668
 Published: 2026-11-28T13:17:59+00:00
 URL: https://comicbook.com/movies/news/the-353m-superhero-movie-that-saved-a-marvel-franchise-is-going-to-be-harder-to-watch-in-america-ahead-of-avengers-doomsday
@@ -1151,7 +1173,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] Here's Everything Coming to Prime Video in December 2026
+[44] Here's Everything Coming to Prime Video in December 2026
 Source: ComicBook.com | Status: expanded | Words: 311
 Published: 2026-11-28T12:49:00+00:00
 URL: https://comicbook.com/movies/news/heres-everything-coming-to-prime-video-in-december-2026
@@ -1197,7 +1219,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy 'Gokill' at JAFF Market
+[45] A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy 'Gokill' at JAFF Market
 Source: Variety | Status: expanded | Words: 475
 Published: 2026-11-28T12:19:48+00:00
 URL: https://variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976
@@ -1227,7 +1249,7 @@ The project is currently in development under Angin Segar Films, Kapsul Waktu St
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival, runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 28&#x2013;Dec. 5.
 
 ============================================================
-[45] DC's Most Militant Superteam Had a Surprisingly Complicated History, and It's Time to Revisit Them
+[46] DC's Most Militant Superteam Had a Surprisingly Complicated History, and It's Time to Revisit Them
 Source: ComicBook.com | Status: expanded | Words: 1056
 Published: 2026-11-28T12:09:00+00:00
 URL: https://comicbook.com/comics/feature/dcs-most-militant-superteam-had-a-surprisingly-complicated-history-and-its-time-to-revisit-them
@@ -1263,7 +1285,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] Much Has Already Been Said About Taxi Driver...I'm Here To Say Why It Still Matters In 2026
+[47] Much Has Already Been Said About Taxi Driver...I'm Here To Say Why It Still Matters In 2026
 Source: CinemaBlend | Status: expanded | Words: 220
 Published: 2026-11-28T12:05:00+00:00
 URL: https://www.cinemablend.com/movies/much-has-already-been-said-about-taxi-driver-here-say-some-more-robert-deniro-martin-scorsese
@@ -1283,7 +1305,7 @@ When talking about the best Breaking Bad characters, Walter White usually comes 
 I love the Rocky movies , but come on now. There is no way that the original Rocky should have beaten a movie like Taxi Driver for Best Picture.
 
 ============================================================
-[47] 'Beauty and the Beast' Becomes a Tale of Coercive Control in Romantic Thriller 'Wreck and Ruin' at JAFF Market
+[48] 'Beauty and the Beast' Becomes a Tale of Coercive Control in Romantic Thriller 'Wreck and Ruin' at JAFF Market
 Source: Variety | Status: expanded | Words: 513
 Published: 2026-11-28T12:02:39+00:00
 URL: https://variety.com/2026/film/markets-festivals/beauty-and-the-beast-flipped-thriller-wreck-and-ruin-jaff-1236959968
@@ -1313,7 +1335,7 @@ Alongside "Wreck and Ruin," Lourde is executive producing Nick Annas' "Crashout,
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 28&#x2013;Dec. 6.
 
 ============================================================
-[48] Indonesian Social Thriller 'A Quiet Sunshine' Speaks Up for Women's Bodily Autonomy at JAFF Market
+[49] Indonesian Social Thriller 'A Quiet Sunshine' Speaks Up for Women's Bodily Autonomy at JAFF Market
 Source: Variety | Status: expanded | Words: 466
 Published: 2026-11-28T11:45:39+00:00
 URL: https://variety.com/2026/film/markets-festivals/indonesian-thriller-quiet-sunshine-women-autonomy-1236959964
@@ -1343,7 +1365,7 @@ Backed by QUN Films and Catchlight Pictures, the project is at the advanced scri
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 29&#x2013;Dec. 6.
 
 ============================================================
-[49] Migrant Worker Tale 'Luz and Flor' Finds Prehistoric Filipino and Indonesian Humans in Spain at JAFF Market
+[50] Migrant Worker Tale 'Luz and Flor' Finds Prehistoric Filipino and Indonesian Humans in Spain at JAFF Market
 Source: Variety | Status: expanded | Words: 685
 Published: 2026-11-28T11:35:19+00:00
 URL: https://variety.com/2026/film/markets-festivals/migrant-worker-tale-luz-and-flor-prehistoric-humans-spain-1236959961
@@ -1377,32 +1399,4 @@ The screenplay is in its second draft, with the next draft underway, and the tea
 Barit, meanwhile, is preparing a short backed by the Film Development Council of the Philippines that he will shoot 50 times, each time with a different cast, and is in early development on a romance feature about pet custody.
 
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 29&#x2013;Dec. 6.
-
-============================================================
-[50] A Forgotten Ferris Bueller Sequel Premiered in the '90s, With Jennifer Aniston Replacing One Character
-Source: ComicBook.com | Status: expanded | Words: 684
-Published: 2026-11-28T11:28:00+00:00
-URL: https://comicbook.com/tv-shows/feature/a-forgotten-ferris-bueller-sequel-premiered-in-the-90s-with-jennifer-aniston-replacing-one-character
-------------------------------------------------------------
-SUMMARY:
-As iconic 1980 movies go, there really aren’t any more iconic than Ferris Bueller’s Day Off. The John Hughes film starred Matthew Broderick, Mia Sara, and Alan Ruck in the story of a high school slacker (Broderick’s Ferris Bueller) who skips school with his best friend and girlfriend and things get a little wild. The […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google As iconic 1980 movies go, there really aren’t any more iconic than Ferris Bueller’s Day Off . The John Hughes film starred Matthew Broderick, Mia Sara, and Alan Ruck in the story of a high school slacker (Broderick’s Ferris Bueller) who skips school with his best friend and girlfriend and things get a little wild. The fourth wall breaking elements and overall humor made it pretty much an instant classic. And, as is the case with instant classics, everyone looks for ways to capitalize. In the case of Ferris Bueller’s Day Off , that came in the form of a forgotten sequel that featured Jennifer Aniston well before she’d star in her own piece of iconic entertainment.
-
-On August 23, 1990, NBC debuted Ferris Bueller , a sitcom based on the Hughes film. However, while the series is seen as a sequel, it actually wasn’t canon or even a continuation. Instead, the series positioned itself to be the “real life” situations that inspired the film. The almost meta concept was a little strange and it didn’t exactly work. The series lasted for just one short, 13-episode season.
-
-In Ferris Bueller , Charlie Schlatter plays Ferris and we very quickly have it established that this “real” Ferris isn’t happy with the movie or Matthew Broderick. The first episode literally has Schlatter’s Ferris use a chainsaw to destroy a cardboard cutout of Broderick’s Ferris. Once that’s out of the way, the show pretends the movie never existed. We get a focus on the cool guy Ferris, his friend Cameron (Brandon Douglas), love interest Sloane (Ami Dolenz), and sister Jeannie (Jennifer Aniston pre-Friends) and their times in high school at Ocean Park High in California.
-
-Now, I’m not going to say that a Ferris Bueller television sequel would have worked in any format. The movie is kind of specific and very much its own, deeply loved thing. But the television series really didn’t have a good start. The concept was awkward, the recasting of beloved characters that were already a big part of pop culture never really took, and it was also just really poorly timed. The series had to compete with another, similar concepted series, Fox’s Parker Lewis Can’t Lose that was actually pretty popular. The deck was stacked against Ferris Bueller and that was almost immediately apparent. Critics hated it — the show got pretty much all negative reviews and has a 9% on Rotten Tomatoes. It did so badly that an NBC executive at the time noted that it was in danger of cancellation even before the ratings for the fourth episode hit.
-
-The issue, ultimately, with Ferris Bueller is that it didn’t really capture or preserve any of what made the movie great. The recasts didn’t win anyone over (Schlatter’s Ferris was nothing like Broderick’s and not in a good way) but the series also took the story from Chicago to California. And that really didn’t work. A big part of Ferris Bueller’s Day Off is its setting. The city of Chicago is, in many respects, a character all its own. It’s very much Hughes’ love letter to the city he grew up in. Many Hughes films are set in Chicago, including another iconic film, Home Alone . Stripping the story of everything that made Ferris Bueller’s Day Off what it was doomed the show.
-
-Of course, things ended up working out for Aniston. Even with Ferris Bueller being a disappointment, she went on to pick up some roles in other series (such as Quantum Leap) and eventually starred in 1994’s Friends , a series that would turn out to be one of the most popular shows of all time.
-
-Did you know about the Ferris Bueller television series? Let us know in the comments.
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
