@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-28T17:51:34.341Z"
+    "updated_at": "2026-11-28T17:57:30.223Z"
   },
   "articles": [
+    {
+      "id": "1adca33f-2714-4f39-89ed-79b3c0237cc8",
+      "title": "Strong Earthquake Rattles Los Angeles Area",
+      "summary": "A strong earthquake woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy's Thanksgiving Day Parade or college football (or both). The quake hit at 9:30 a.m. PT and had its epicenter about 6 miles west of Manhattan Beach. The U.S. Geological Survey estimated […]",
+      "content": "A strong earthquake woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy's Thanksgiving Day Parade or college football (or both).\n\nThe quake hit at 9:30 a.m. PT and had its epicenter about 6 miles west of Manhattan Beach. The U.S. Geological Survey estimated it had a magnitude of 4.7 on the Richter scale, downgraded from an initial estimate of a 5.0.\n\nThere were no immediate reports of significant damage or injury. Los Angeles' local TV stations slowly began breaking in to scheduled programming with news reports on the temblor. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033",
+      "published_at": "2026-11-28T17:55:43+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/11/GettyImages-1405918955.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 122,
+      "extracted_at": "2026-11-28T17:57:18.983793+00:00",
+      "updated_at": "2026-11-28T17:57:18.983793+00:00"
+    },
     {
       "id": "7f2032fc-8179-46d0-8c08-172d43585b53",
       "title": "Dragon Ball Super Trolls Fans Over Black Frieza's Future",
@@ -26,7 +41,7 @@
     {
       "id": "432e77b1-68c3-4a3e-b913-579f99294ec5",
       "title": "Strong Earthquake Strikes Los Angeles Area",
-      "summary": "A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. It was felt in California and Mexico. According to the Los Angeles Fire Department, a preliminary-magnitude 4.7 earthquake occurred at 9:30 AM PDT, centered near Manhattan Beach, California. \"Pursuant to protocol, […]",
+      "summary": "A strong earthquake has struck the Los Angeles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. It was felt in California and Mexico. According to the Los Angeles Fire Department, a preliminary-magnitude 4.7 earthquake occurred at 9:30 AM PDT, centered near Manhattan Beach, California. \"Pursuant to protocol, […]",
       "content": "A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. It was felt in California and Mexico.\n\nAccording to the Los Angeles Fire Department, a preliminary-magnitude 4.7 earthquake occurred at 9:30 AM PDT, centered near Manhattan Beach, California.\n\n\"Pursuant to protocol, the LAFD is now in earthquake mode, as personnel from all 106 neighborhood fire stations conduct a strategic survey by land, air and sea of their districts, examining critical infrastructure and areas of local concern across our 470 square mile City of Los Angeles jurisdiction. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News 'Sunrise On The Reaping' Warming Up $83M+ 5-Day As Thanksgiving Stretch Box Office Sees $220M+ - Update News Broadway Gets Speed-Dating-Style Tribute At Macy's Thanksgiving Day Parade\n\n\"Once this process is complete and reports are consolidated, assuming there is no significant damage, LAFD Earthquake Mode will be complete. This process typically takes less than one hour. There are currently no initial reports of structural damage or injuries.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe department said an update will be provided once LAFD Earthquake Mode is complete.\n\nFirefighters are asking that people be for aftershocks. \"If inside when shaking starts: Drop, Cover, Hold On! Protect your head and neck while taking cover under sturdy furniture or near a sturdy interior wall, away from windows and doorways until the shaking stops. After surveying your home and/or workplace for earthquake damage and assuring no injuries, please check on your pets and at-risk neighbors, especially seniors living alone.\"",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661",
@@ -35,8 +50,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 324,
-      "extracted_at": "2026-11-28T17:45:18.64646+00:00",
-      "updated_at": "2026-11-28T17:45:18.64646+00:00"
+      "extracted_at": "2026-11-28T17:57:18.287574+00:00",
+      "updated_at": "2026-11-28T17:57:18.287574+00:00"
     },
     {
       "id": "b6edd20b-41c5-4243-a0bd-d52fdf15dc44",
@@ -742,21 +757,6 @@
       "word_count": 220,
       "extracted_at": "2026-11-28T12:09:02.537963+00:00",
       "updated_at": "2026-11-28T12:09:02.537963+00:00"
-    },
-    {
-      "id": "fd073ace-7a07-40ea-84ff-402124061d5e",
-      "title": "'Beauty and the Beast' Becomes a Tale of Coercive Control in Romantic Thriller 'Wreck and Ruin' at JAFF Market",
-      "summary": "Australian director Rosie Lourde's debut project \"Wreck and Ruin\" is being presented at the 2026 JAFF Future Project at JAFF Market. Set in 1893 on a tropical volcanic island with black-sand coastlines, the story follows Elizabeth, who has just lost her sister Christina in a shipwreck, as she falls in love with Louis. As Christina's […]",
-      "content": "Australian director Rosie Lourde's debut project \" Wreck and Ruin \" is being presented at the 2026 JAFF Future Project at JAFF Market .\n\nSet in 1893 on a tropical volcanic island with black-sand coastlines, the story follows Elizabeth, who has just lost her sister Christina in a shipwreck, as she falls in love with Louis. As Christina's vision appears, Elizabeth realizes Louis is hiding a terrifying secret that could threaten her life. Related Stories Hulu, Disney+, Apple TV, HBO Max and More Streamers Offering Subscriptions Up to 80% Off for Black Friday Aspyn Ovard on Her Divorce, Being in a Throuple and Joining ‘The Secret Lives of Mormon Wives’ Universe: ‘I Hope People Can Understand Me a Little Bit Better’\n\nWritten by Katharine McPhee, who is also a producer on the project, the script turns the classic story of love as salvation on its head and asks: what happens when the lover doesn't want to be saved, but only wants to possess the other? blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\n\"I was drawn to the visceral tension of Katharine taking the classic fairy tale of ' Beauty and the Beast ' and flipping it into a survival thriller about coercive control,\" Lourde tells Variety . \"Setting that psychological trap against little-known Australian maritime history across the Indonesian archipelago felt electric, visually stunning and timely.\"\n\nThe $2.5 million project is in advanced development with a polished draft of the script, and is designed to combine on-location production in Indonesia with Australian grants and post-production. Cinematographer Nicola Daley (\"The Handmaid's Tale\") and award-winning composer Caitlin Yeo (\"The Butterfly Tree,\" \"The Rocket\") are on board.\n\n\"I want audiences, especially young women watching together, to experience a heart-pounding gothic 'romantasy' thrill ride that celebrates female solidarity and reminds them that real love never traps you; it sets you free,\" says the director. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nFor McPhee, the script is a passion project she has been personally committed to for several years. \"I believe in its strong commercial appeal as a genre film, as well as its timely story and themes,\" McPhee tells Variety. \"The attachment of Rosie as director and producer has bolstered the project. I'm so excited to see it continue to evolve as an enticing project in today's marketplace.\"\n\nAt JAFF Market, the team hopes to connect with equity financiers, regional buyers and key production partners.\n\nAlongside \"Wreck and Ruin,\" Lourde is executive producing Nick Annas' \"Crashout,\" which will world premiere at an A-list U.S. festival in early 2027. She is also developing her queer psychosexual thriller \"Blackout\" and is in post-production on the feature documentary \"The Long Game,\" which she is directing, about Chinese-Australian football history in the 1800s.\n\nJAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 28&#x2013;Dec. 6.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/markets-festivals/beauty-and-the-beast-flipped-thriller-wreck-and-ruin-jaff-1236959968",
-      "published_at": "2026-11-28T12:02:39+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/11/Wreck-and-Ruin-key-image.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 513,
-      "extracted_at": "2026-11-28T12:03:05.144707+00:00",
-      "updated_at": "2026-11-28T12:03:05.144707+00:00"
     }
   ]
 }
