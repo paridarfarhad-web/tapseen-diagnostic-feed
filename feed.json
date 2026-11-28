@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-28T18:23:34.896Z"
+    "updated_at": "2026-11-28T18:27:34.457Z"
   },
   "articles": [
+    {
+      "id": "3aaa58f1-5024-4cf2-b04b-dc781192fb8a",
+      "title": "Ex-60 Minutes Producer Doesn’t Hold Back About One Way Bari Weiss And Co. Have ‘Failed’ The Show",
+      "summary": "60 Minutes has reportedly seen some struggles as of late.",
+      "content": "Although Bari Weiss has been the editor-in-chief of CBS News for over a year now, the past several months have truly served as the test of her editorial prowess. That’s especially the case where 60 Minutes is concerned, given Season 59 is airing in the aftermath of her major behind-the-scenes changes. In recent weeks, the show has reportedly seen ratings setbacks , and series alums haven’t been holding back. Now, one former producer is weighing in on how Weiss and her colleagues have already “failed” the show.\n\nThat wasn’t all that was said by Campanile, who served as 60 ’s managing editor by the time he was let go. He also opined that Weiss was spearheading “the destruction of the most prestigious news program on American television” and creating unmemorable coverage as a result. Weiss herself recently responded to concerns about the show, stating that it had been doing “tremendously well” and that she’d been aiming to block out the noise surrounding it. Nevertheless, the numbers remain a major topic of discussion.\n\nAs previously alluded to, Guy Camanile isn’t the only series veteran to have weighed in on this new era of the show. Months before the season began, fired correspondent Scott Pelley criticized Bari Weiss’ leadership and argued that CBS News needed “adult supervision.” For another fired employee, veteran correspondent Cecilia Vega, it “hurts to watch” the show carry on as it has. Vega also admitted to still finding it “disturbing” that she still didn’t know the exact reason why she was fired.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/ex-60-minutes-producer-doesnt-hold-back-one-way-bari-weiss-failed-show",
+      "published_at": "2026-11-28T18:24:20+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/py9QjhjkPADk8WnRgJY2d4-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 254,
+      "extracted_at": "2026-11-28T18:27:19.431668+00:00",
+      "updated_at": "2026-11-28T18:27:19.431668+00:00"
+    },
     {
       "id": "7745eb86-69f2-4ffa-bb1d-14a53f3c8235",
       "title": "New Mobile Suit Gundam Seed Movie Revival Trailer Reveals Best Look Yet - Watch Now",
@@ -742,21 +757,6 @@
       "word_count": 1317,
       "extracted_at": "2026-11-28T13:49:06.898042+00:00",
       "updated_at": "2026-11-28T13:49:06.898042+00:00"
-    },
-    {
-      "id": "3b05995d-957b-4569-bcaf-8a95debe4a02",
-      "title": "‘War’ Season 2 Teaser: Marisa Tomei &#038; Kelly Macdonald Face Off In HBO’s Legal Drama",
-      "summary": "New clients, new grievances, same lawyers. Following its first-season finale, HBO has released a teaser for season two of “ War ,” the London-set legal drama from creator George Kay (“Lupin,” “Hijack”). With Dominic West and Sienna Miller ’s divorce proceedings behind them, the show’s rival law firms take on a new dispute involving Oscar winner Marisa Tomei and Kelly Macdonald . HBO and Sky ordered two seasons of “War” from the outset, allowing Kay to develop a quasi-anthology that follows the lives of its lawyers through a different high-profile case each season. Continue reading ‘War’ Season 2 Teaser: Marisa Tomei & Kelly Macdonald Face Off In HBO’s Legal Drama at The Playlist.",
-      "content": "New clients, new grievances, same lawyers. Following its first-season finale, HBO has released a teaser for season two of “ War ,” the London-set legal drama from creator George Kay (“Lupin,” “Hijack”). With Dominic West and Sienna Miller ’s divorce proceedings behind them, the show’s rival law firms take on a new dispute involving Oscar winner Marisa Tomei and Kelly Macdonald . HBO and Sky ordered two seasons of “War” from the outset, allowing Kay to develop a quasi-anthology that follows the lives of its lawyers through a different high-profile case each season. Continue reading ‘War’ Season 2 Teaser: Marisa Tomei & Kelly Macdonald Face Off In HBO’s Legal Drama at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/war-season-2-teaser-marisa-tomei-kelly-macdonald-hbo-20261128",
-      "published_at": "2026-11-28T13:38:00+00:00",
-      "image_url": "https://www.youtube.com/embed/lpY2Ao5JCc4",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 113,
-      "extracted_at": "2026-11-28T13:41:07.63206+00:00",
-      "updated_at": "2026-11-28T13:41:07.63206+00:00"
     }
   ]
 }
