@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-29T19:12:37.516Z"
+    "updated_at": "2026-11-29T19:28:36.883Z"
   },
   "articles": [
+    {
+      "id": "3d2daf81-52b8-4770-9b28-7be9b909c62c",
+      "title": "These Videos Of Universal Hollywood Dealing With Flooding After Earthquake Are Crazy",
+      "summary": "The Lower Lot looked like a water ride!",
+      "content": "Many Southern California residents were literally shook on Saturday morning when a magnitude-5 earthquake, the strongest to hit Los Angeles since 2014, struck. Then, it was reported that over one hundred smaller aftershocks followed. In a reported coincidence, a pipe broke that same day at Universal Studios Hollywood’s Lower Lot, and the videos of the ensuing flooding are wild.\n\nLooks a bit apocalyptic, doesn’t it? The flooding extended all the way to the entrance to the Transformers : The Ride - 3D and the Studio Cafe down the block, which is right next to Super Nintendo World. Here’s another angle:\n\nOf course, the cast members and other workers had to swiftly manage the situation with sandbags and more. You can see the whole situation being managed amidst a crowd of guests in this next video:\n\nWhile Universal Studios Hollywood wasn’t affected by the earthquake other Los Angeles structures were. LAX had multiple shattered windows as a result, there were several reports of chimneys collapsing and the Manhattan Beach Pier was closed in reaction to the quakes, per ABC . The 5.0 earthquake itself struck four miles off the coast of Manhattan Beach at 9:30 a.m. on Saturday.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/theme-parks/videos-universal-hollywood-dealing-flooding-earthquake-crazy",
+      "published_at": "2026-11-29T19:21:41+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dxYVtLw8jfPcKvfyRb8mX7-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 197,
+      "extracted_at": "2026-11-29T19:28:25.676278+00:00",
+      "updated_at": "2026-11-29T19:28:25.676278+00:00"
+    },
     {
       "id": "891c5069-af2c-4757-8e26-5edcbac21a8a",
       "title": "One of the Best RPGs of the Early 2000s Now Available on Steam for $0.97",
@@ -161,7 +176,7 @@
     {
       "id": "57b411f3-3cba-476d-9d8e-69dec13873f0",
       "title": "'Sunrise On The Reaping' Glows $420M WW Cume; 'Focker In-Law' $61M WW Start, 'Hexed' Loses Powers With $57M WW - Global Box Office",
-      "summary": "Refresh for more…Unlike the U.S., it wasn't a holiday overseas, which means it was a regular weekend, so moviegoing wasn't juiced ala Christmas. Lionsgate's The Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend, meaning $83.5M from the North American 5-day and another $54.5M from 84 territories. The pic's second […]",
+      "summary": "Unlike the U.S., it wasn't a holiday overseas, which means it was a regular weekend, so moviegoing wasn't juiced ala Christmas. Lionsgate's The Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend, meaning $83.5M from the North American 5-day and another $54.5M from 84 territories. The pic's second weekend global […]",
       "content": "Refresh for more… Unlike the U.S., it wasn't a holiday overseas, which means it was a regular weekend, so moviegoing wasn't juiced ala Christmas.\n\nLionsgate's The Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend , meaning $83.5M from the North American 5-day and another $54.5M from 84 territories. The pic's second weekend global hold is -39%. The sixth feature installment in the Suzanne Collins series has an international running cume of $187.5M which in like-for-likes (excluding Russia and China) is pacing -10% behind Mockingjay Part 2, -9% behind Mockingjay Part 1 , -7% behind Catching Fire, however, +86% ahead of The Ballad of Songbirds and Snakes and +92% above Hunger Games. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nAt $419.18M, the Francis Lawrence directed fifth title in franchise has already surpassed the lifetime worldwide and domestic cumes of previous 2023 pic, The Ballad of Songbirds & Snakes ($393.9M WW, $166.3M domestic). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nOlder skewing family property, Universal and Paramount's Focker In-Law , had the edge over Walt Disney Animation's younger skewing title, Hexed , in its global start, $60.5M to $57M.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899",
@@ -170,8 +185,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 251,
-      "extracted_at": "2026-11-29T18:32:26.47253+00:00",
-      "updated_at": "2026-11-29T18:32:26.47253+00:00"
+      "extracted_at": "2026-11-29T19:18:25.307035+00:00",
+      "updated_at": "2026-11-29T19:18:25.307035+00:00"
     },
     {
       "id": "a9dd643d-5758-4e1d-8cb0-236421015208",
@@ -742,21 +757,6 @@
       "word_count": 529,
       "extracted_at": "2026-11-29T15:04:15.765995+00:00",
       "updated_at": "2026-11-29T15:04:15.765995+00:00"
-    },
-    {
-      "id": "24b41e5d-1ce3-4895-98ed-42edc5c51443",
-      "title": "One of Disney’s Longest Traditions Is Back, And Pixar Will Do the Same in 2027",
-      "summary": "Movie-goers loved the mini shorts that accompanied Disney feature films, almost as much as they loved the films themselves. Disney’s tradition of cartoons before the feature film dates back to 1942 with the cartoon “How to Play Basketball” premiering before The Pride of the Yankees, with the practice becoming a standard part of yearly releases […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Movie-goers loved the mini shorts that accompanied Disney feature films, almost as much as they loved the films themselves. Disney’s tradition of cartoons before the feature film dates back to 1942 with the cartoon “How to Play Basketball” premiering before The Pride of the Yankees , with the practice becoming a standard part of yearly releases by 1950. For frequent Disney collaborator turned acquisition Pixar , they began pairing shorts with releases beginning in 1998 with their iconic film The Bug’s Life.\n\nIn recent years, this long-running storied tradition was put on pause. When Toy Story 4 released in 2019, it had no short film attached, and when the pandemic occurred, Disney shifted a few films to release straight to streaming, a practice that continued well into 2022 with Turning Red, skipping theaters and thus the pairing up of a short film. Additionally, in order to be paired with a feature film, the shorts have to be within two to five minutes typically. Zootopia 2 was intended to be paired with the short Versa , but Versa ’s runtime ended up being almost ten minutes long.\n\n2026, on many fronts, has felt like the return of cinema, and Disney is only the latest to return. When its latest feature release Hexed hit movie theaters on November 25, and it was accompanied by Lilo & Scratch. The short film was a direct follow up to the 2002 Lilo & Stitch and featured the return of original Stitch voice actor, Chris Sanders. Pixar is expected to do the same thing in 2027, premiering Loving Dory alongside feature film Gatto , with Ellen DeGeneres reprising her role as Dory . It will mark the third short film for Finding Nemo , but the first to be released theatrically.\n\nIt’s also going to be the first short produced by Pixar to hit theaters since 2023’s Carl’s Date. No doubt fans are excited to see these short films hit theaters again, but it’s worth noting that both are sequels to already existing films instead of new ideas. What exactly does it mean for short films' futures, and can it recapture why fans fell in love with them in the first place?\n\nThese shorts, from Disney and Pixar, were warmly received for pushing the bounds of animation. Yes, they accompanied the feature films in theaters but they weren’t held up to the same standards of universal accessibility. Take for instance, the 2019 Oscar Winner for Best Animated Short Film — Bao . Bao premiered in 2018 and played in front of The Incredibles 2 , but it couldn’t have been more different.&nbsp;\n\nThe Incredibles 2 was the follow-up to the incredibly successful The Incredibles from 2004, delivering a sequel fourteen years later. The film follows the Parr family, who even though they have superpowers, very much are supposed to resemble the “typical” American family. Bao however is relatable in the specific. It has fantasy elements, yes — to my knowledge, dumplings don’t typically come to life — but it’s specifically about a Chinese-Canadian mother coming to terms with being an empty nester. It felt original and fresh, and audiences loved it for that.\n\nThe case is similar to a personal favorite Lava. Lava premiered with the 2015 release of Disney Pixar’s Inside Out. Lava was a musical love story, with a song that gets in your head, between two lonely volcanos. There’s no dialogue in the short except for the song, something these shorts would experiment with going forward, eventually making shorts that contained no talking at all. Like Bao , Lava is an original idea with heart that isn’t attached to a franchise but rather perfectly expresses a sentiment in the time allotted. There doesn’t need to be a follow-up because it’s a complete story.&nbsp;\n\nAn Uncertain Future for Creativity The idea that Disney is less creative than it’s been in the past is hardly a new accusation. Its recent release Hexed is only the most recent to be accused of copying, with Hexed looking similar to other magical school films and not dissimilar in visuals or concept to the Disney cartoon The Owl House . Disney is no stranger to sequels, but there’s something to be said about the difference between a popular Disney Princess movie getting a direct-to-DVD sequel, and the theatrical releases reserved for Moana 2 and the Frozen sequels. There’s also a passionate fanbase disillusioned with all the live-action remakes, arguing for new ideas rather than just mining nostalgia.\n\nWhen Pixar stopped pairing up shorts with films, it wasn’t just done on a whim. It was done to encourage new ideas and professional development for artists. While pausing the feature short pairings, Pixar promoted the SparkShorts series, which allowed Pixar employees six months and a limited budget to develop animated short films. Instead of theaters, these films were released on YouTube before arriving on Disney+. Some of the films that came out of SparkShorts are Out, Float, Perl, and Loop , which depict more personal, almost autobiographical stories than the upcoming Loving Dory.&nbsp;\n\nWhether the creative heights previously reached with short films like Bao will be reached again is yet to be determined. The choice to bring them back to theaters with strict deadlines over continuing the SparkShorts program shows a pivot in priorities, one that could bring back the accessibility audiences love, even if not the reasons they loved it for.\n\nWhat hope is there for creativity in these shorts going forward? Is there too much cynicism towards Disney in this regard? Let us know in the comments!\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/feature/one-of-disneys-longest-traditions-is-back-and-pixar-will-do-the-same-in-2027",
-      "published_at": "2026-11-29T14:14:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 986,
-      "extracted_at": "2026-11-29T14:16:12.616499+00:00",
-      "updated_at": "2026-11-29T14:16:12.616499+00:00"
     }
   ]
 }
