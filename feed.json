@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-30T14:05:30.095Z"
+    "updated_at": "2026-11-30T14:17:27.612Z"
   },
   "articles": [
+    {
+      "id": "6b165974-4829-4a76-b98a-8c6755469c92",
+      "title": "'Lord Of The Rings': Sam Heughan Plays Berric In 'The Hunt For Gollum'",
+      "summary": "It's been revealed that Scottish actor Sam Heughan (\"Outlander\") has shot scenes in Andy Serkis and New Line Cinema 's \" The Lord of the Rings: The Hunt for Gollum ,\" helmed by directo r Andy Serkis (he'll also be returning as the creature known as Smegel/Gollum). This casting revelation comes after principal photography officially wrapped in New Zealand last week, as announced by Warner Bros. Continue reading 'Lord Of The Rings': Sam Heughan Plays Berric In 'The Hunt For Gollum' at The Playlist.",
+      "content": "It's been revealed that Scottish actor Sam Heughan (\"Outlander\") has shot scenes in Andy Serkis and New Line Cinema 's \" The Lord of the Rings: The Hunt for Gollum ,\" helmed by directo r Andy Serkis (he'll also be returning as the creature known as Smegel/Gollum). This casting revelation comes after principal photography officially wrapped in New Zealand last week, as announced by Warner Bros. Continue reading 'Lord Of The Rings': Sam Heughan Plays Berric In 'The Hunt For Gollum' at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/lord-of-the-rings-the-hunt-for-gollum-sam-heughan-20261130",
+      "published_at": "2026-11-30T14:16:54+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/11/30083550/SAM-HEUGHAN_LORD-OF-THE-RINGS-THE-HUNT-FOR-GOLLUM_WB_ANDY-SERKIS_-1024x682.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 84,
+      "extracted_at": "2026-11-30T14:17:16.561967+00:00",
+      "updated_at": "2026-11-30T14:17:16.561967+00:00"
+    },
     {
       "id": "541fc845-4663-4e3a-b5d5-30be63b14d4b",
       "title": "This '80s Christmas Movie Was a Success That Hollywood Has Never Been Able to Replicate",
@@ -356,7 +371,7 @@
     {
       "id": "ca68858b-de84-4247-8628-d6d5d915c5a7",
       "title": "Trump Posts That He's \"Working On Legislation To Bring Back Film &#038; TV To United States\"",
-      "summary": "President Trump took to Truth Social late last night to sound off on a range of topics. In between criticising Spain's outgoing Prime Minister, POTUS shared an update on new \"legislation\" aimed at \"bringing back\" film and TV production to the U.S. He posted last night: \"Working hard on legislation to bring back Motion Picture, […]",
+      "summary": "UPDATED: President Trump took to Truth Social late last night to sound off on a range of topics. In between criticising Spain's outgoing Prime Minister, POTUS shared an update on new \"legislation\" aimed at \"bringing back\" film and TV production to the U.S. He posted last night: \"Working hard on legislation to bring back Motion […]",
       "content": "President Trump took to Truth Social late last night to sound off on a range of topics.\n\nIn between criticising Spain's outgoing Prime Minister , POTUS shared a cryptic update on new \"legislation\" aimed at \"bringing back\" film and TV production to the U.S.\n\nHe posted last night: \"Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs.\"\n\nIt's not immediately clear whether Trump is referring to his threat to introduce a tariff on foreign productions, whether this refers to the bipartisan film and TV tax rebate bill which is in Congress, or something else. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nWe have reached out to the White House for clarity.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220",
@@ -365,8 +380,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 187,
-      "extracted_at": "2026-11-30T12:37:11.795057+00:00",
-      "updated_at": "2026-11-30T12:37:11.795057+00:00"
+      "extracted_at": "2026-11-30T14:17:16.287775+00:00",
+      "updated_at": "2026-11-30T14:17:16.287775+00:00"
     },
     {
       "id": "00b3439b-c8aa-4a19-9315-6958c62a88de",
@@ -742,21 +757,6 @@
       "word_count": 510,
       "extracted_at": "2026-11-30T09:19:04.179988+00:00",
       "updated_at": "2026-11-30T09:19:04.179988+00:00"
-    },
-    {
-      "id": "5de5fdf2-e1db-4b4e-9751-de184fd2d7dd",
-      "title": "What Happened to Every Original Avenger After Endgame?",
-      "summary": "Avengers: Doomsday is almost here, and while there are tons of new heroes joining the fight against Doom, several of the original Avengers are back. Chris Evans is back as Steve Rogers, and Chris Hemsworth is back as Thor, while Iron Man actor Robert Downey Jr. is making his debut as Doctor Doom. With several […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday is almost here, and while there are tons of new heroes joining the fight against Doom, several of the original Avengers are back . Chris Evans is back as Steve Rogers, and Chris Hemsworth is back as Thor, while Iron Man actor Robert Downey Jr. is making his debut as Doctor Doom.\n\nWith several key Avengers back, and rumors circling about the return of others like Mark Ruffalo's Hulk, some fans may need a refresher on what's been going on with these heroes. So, here is a recap of what the six original Avengers have been up to since Avengers: Endgame .\n\n6) Iron Man Tony Stark was the main character of the Infinity Saga, and while Avengers: Endgame was a crowded movie, Robert Downey Jr.'s iconic character stole the spotlight. However, Tony Stark hasn't been up to much since Endgame due to the fact that he's dead. Stark sacrificed his life at the end of Endgame , using the Infinity Stones to bring back the lives that Thanos ended. The Stones were so powerful that Stark's makeshift Gauntlet couldn't handle them, with Iron Man dying only moments later.\n\nNow, Robert Downey Jr. is back for Doomsday . This time, he's playing Victor von Doom, a character we know shockingly little about. He seems to originate from Earth-828, the home of the Fantastic Four. The Doomsday trailers hint that the team is familiar with Doom ahead of the film's story. However, we still have no idea whether Doom is related to Stark in any way.\n\nThe other character who has had very little going on since the events of Avengers: Endgame is Black Widow. Scarlett Johansson's acrobatic S.H.I.E.L.D. agent died during the journey to gather the Infinity Stones from throughout time, with her sacrificing her life by throwing herself off of the cliff on Vormir. This allowed Hawkeye to return home with the Soul Stone, with Natasha's sacrifice giving the Avengers the ability to undo Thanos' damage.\n\nWhile the character did return in the 2021 film Black Widow , this movie was set before Endgame . Natasha's legacy has been carried on by Florence Pugh's Yelena Belova, who has gone on to appear in projects like Hawkeye , Thunderbolts* , and Spider-Man: Brand New Day . Yelena will return in Avengers: Doomsday , creating the potential for some fun interactions between her and her sister's former teammates.\n\nJeremy Renner's Clint Barton, aka Hawkeye, survived the events of Avengers: Endgame . Ahead of rejoining the Avengers in the film, Clint took on the Ronin persona, with him violently wiping out the world of organized crime. This was a way for Clint to cope with the grief of losing his family in the Blip. However, even though Clint left his Ronin life behind, it has haunted him since Endgame wrapped up, leading to the events of Hawkeye .\n\nThe 2021 Disney+ series followed Clint Barton as he mentored Kate Bishop, played by Hailee Steinfeld . In the series, the duo has to deal with the fallout of Clint's Ronin days, which winds up pitting them against the powerful crime lord Wilson Fisk. On top of that, Yelena is told by Valentina Allegra de Fontaine that Clint was responsible for Natasha's death, causing her to hunt him down. By the end of Hawkeye , Fisk is taken down, and Clint explains the truth to Yelena. So, Clint goes home to his family, burns the Ronin suit, and hasn't been seen since.\n\nMark Ruffalo's Bruce Banner, aka Hulk, has appeared a few times since the events of Avengers: Endgame , in which he transformed himself into Smart Hulk. First, he appeared in the post-credits scene of Shang-Chi and the Legend of the Ten Rings , in which he, Captain Marvel, Shang-Chi, and some other heroes attempt to uncover the multiversal root of the titular artifact. Then, he appeared in She-Hulk: Attorney at Law , with him helping train Jennifer Walters as he continues to exist in his Smart Hulk form.\n\nMost significantly, however, Hulk appeared in Spider-Man: Brand New Day . Although his gamma inhibitor allowed him to maintain his human appearance, Jean Grey managed to bring out the Savage Hulk. The subsequent rampage landed Bruce in a facility, proving that Savage Hulk was permanently back. Then, a scene in Avengers: Endgame Encore revealed that Doom had found Hulk, with him teleporting the hero away for an unknown purpose.\n\nAt the end of Avengers: Endgame , Chris Hemsworth's Thor left Earth with the Guardians of the Galaxy, hoping to go on some intergalactic adventures with the team. The character next appeared in 2022's Thor: Love and Thunder , where it is revealed that New Asgard has been fully established on Earth. The arrival of a new villain named Gorr the God Butcher calls Thor back into action, with him joining Valkyrie, Korg, and other heroes in order to take on Gorr and save the Asgardian children.\n\nAt the end of the film, Gorr uses his Eternity wish to revive his daughter, Love. However, Gorr's death leaves Love an orphan, with Thor deciding to raise her as his own. While we haven't seen Thor or Love since Love and Thunder , the Doomsday marketing materials have revealed that they are still together. However, Thor has taken on a much more serious persona for unknown reasons, something that will likely be explained in Doomsday .\n\nChris Evans' Steve Rogers, the hero who was formerly known as Captain America, is back in Avengers: Doomsday . At the end of Endgame , Steve volunteers to travel through time to return the Infinity Stones. However, when the Avengers find Steve again, he is an old man. It is revealed that he chose to stay in the past and live a life with Peggy Carter, the love he lost when he became frozen at the end of Captain America: The First Avenger .\n\nThe Doomsday trailers have given a bit more insight into what's gone on with Steve while he was in the past. Steve and Peggy had a child together, but on separate occasions, they were visited by Loki and the Fantastic Four. It seems that Steve has realized that the Avengers' time travel is what has caused the incursions in Doomsday , meaning that every action he took after Endgame may have to be undone in order to save the multiverse.\n\nWhich original Avengers actor are you most excited to see return? Let us know on the ComicBook Forum !\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/list/what-happened-to-every-original-avenger-after-endgame",
-      "published_at": "2026-11-30T09:13:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 1142,
-      "extracted_at": "2026-11-30T09:15:02.901312+00:00",
-      "updated_at": "2026-11-30T09:15:02.901312+00:00"
     }
   ]
 }
