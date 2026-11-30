@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-30T17:01:40.886Z"
+    "updated_at": "2026-11-30T17:05:37.795Z"
   },
   "articles": [
     {
@@ -52,6 +52,21 @@
       "word_count": 1283,
       "extracted_at": "2026-11-30T17:01:24.642163+00:00",
       "updated_at": "2026-11-30T17:01:24.642163+00:00"
+    },
+    {
+      "id": "c73ec7eb-e78d-4e36-934c-c1737248a371",
+      "title": "‘Artificial’ Teaser: Yura Borisov Stars As OpenAI Co-Founder Ilya Sutskever In Luca Guadagnino’s AI Drama",
+      "summary": "Happy birthday, ChatGPT? Four years after OpenAI unleashed its chatbot on the world, NEON is marking the occasion with a new teaser for Luca Guadagnino’s “ Artificial ,” a darkly funny account of the personalities, egos, and competing ideologies behind the artificial intelligence revolution. While the original teaser spotlighted Andrew Garfield as OpenAI CEO Sam Altman, its companion piece shifts the focus to Oscar-nominated “Anora” breakout Yura Borisov as Ilya Sutskever, the OpenAI co-founder and arguably the film’s most compelling figure. Continue reading ‘Artificial’ Teaser: Yura Borisov Stars As OpenAI Co-Founder Ilya Sutskever In Luca Guadagnino’s AI Drama at The Playlist.",
+      "content": "Happy birthday, ChatGPT? Four years after OpenAI unleashed its chatbot on the world, NEON is marking the occasion with a new teaser for Luca Guadagnino’s “ Artificial ,” a darkly funny account of the personalities, egos, and competing ideologies behind the artificial intelligence revolution. While the original teaser spotlighted Andrew Garfield as OpenAI CEO Sam Altman, its companion piece shifts the focus to Oscar-nominated “Anora” breakout Yura Borisov as Ilya Sutskever, the OpenAI co-founder and arguably the film’s most compelling figure. Continue reading ‘Artificial’ Teaser: Yura Borisov Stars As OpenAI Co-Founder Ilya Sutskever In Luca Guadagnino’s AI Drama at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/artificial-teaser-yura-borisov-ilya-sutskever-luca-guadagnino-20261130",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/11/29224216/7VM7aCpUvw9icTXcar0ibvSZFPb-1024x576.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 101,
+      "extracted_at": "2026-11-30T17:05:25.576519+00:00",
+      "updated_at": "2026-11-30T17:05:25.576519+00:00"
     },
     {
       "id": "81ab0701-f1e7-4ca5-9895-39c1dc0803d6",
@@ -742,21 +757,6 @@
       "word_count": 814,
       "extracted_at": "2026-11-30T14:01:19.665683+00:00",
       "updated_at": "2026-11-30T14:01:19.665683+00:00"
-    },
-    {
-      "id": "c0c3e244-f6d9-4743-b015-502b48bff2d0",
-      "title": "Christopher Nolan Praises ‘Digger’ &#038; Alejandro González Iñárritu’s Fearless Filmmaking: “People Will Be Talking About This Film Forever”",
-      "summary": "For all its commercial woes and divisive critical reception, Alejandro González Iñárritu’s “ Digger ” continues to find some remarkably high-profile champions within Hollywood. And while the Tom Cruise -led apocalyptic satire may have been a disastrous financial gamble for Warner Bros. , fellow filmmakers seem particularly appreciative of the enormous creative swing Iñárritu took. Among them is Christopher Nolan , who believes the film will have a considerably longer shelf life than its theatrical reception might suggest. Continue reading Christopher Nolan Praises ‘Digger’ & Alejandro González Iñárritu’s Fearless Filmmaking: “People Will Be Talking About This Film Forever” at The Playlist.",
-      "content": "For all its commercial woes and divisive critical reception, Alejandro González Iñárritu’s “ Digger ” continues to find some remarkably high-profile champions within Hollywood. And while the Tom Cruise -led apocalyptic satire may have been a disastrous financial gamble for Warner Bros. , fellow filmmakers seem particularly appreciative of the enormous creative swing Iñárritu took. Among them is Christopher Nolan , who believes the film will have a considerably longer shelf life than its theatrical reception might suggest. Continue reading Christopher Nolan Praises ‘Digger’ & Alejandro González Iñárritu’s Fearless Filmmaking: “People Will Be Talking About This Film Forever” at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/christopher-nolan-digger-alejandro-inarritu-praise-20261130",
-      "published_at": "2026-11-30T14:00:00+00:00",
-      "image_url": "https://www.youtube.com/embed/qzLwolFqmjs",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 101,
-      "extracted_at": "2026-11-30T14:05:16.359206+00:00",
-      "updated_at": "2026-11-30T14:05:16.359206+00:00"
     }
   ]
 }
