@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-29T23:58:52.225Z"
+    "updated_at": "2026-11-30T00:10:51.691Z"
   },
   "articles": [
+    {
+      "id": "82aa8224-1ea9-4709-b7b9-c62e6e3b8892",
+      "title": "I Wondered Why Florence Pugh Got Covered In Clay For Dune: Part Three. Denis Villeneuve Explained",
+      "summary": "What's Princess Irulan's skincare routine?",
+      "content": "Dune ’s Princess Irulan, played by the incomparable Florence Pugh , was introduced as this regal lady often adorned in a gorgeous headpiece in the film franchise's second installment. So, why does her character poster for the upcoming Dune: Part Three have her completely covered in clay ? I've been pondering that since the look went viral (because, of course, it did), but writer/director Denis Villeneuve has finally explained what’s going on with it.\n\nIt sounds like this segment with Princess Irulan sporting clay all over her face could be a pivotal moment in the new film, hence why it was given its own poster. If you’ve yet to see it yet, here’s Florence Pugh covered in clay in Dune: Part Three :\n\nAs soon as the poster was released earlier this year, fans started joking about it, saying things like: “What kind of clay mask are you using, queen?” (Pugh has been seen wearing a face mask or two to get press tour ready !) It seems like it will be an important moment between the princess and Paul early in the film. Villeneuve also said this about it:\n\nIt should be noted that Princess Irulan’s clay mask is something new for the book-to-screen adaptation , considering it's not in the source material of Dune: Messiah . Villeneuve has also clarified that he decided not to name the movie Messiah because of the various differences in the upcoming film.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/wondered-why-florence-pugh-covered-clay-dune-part-three-denis-villeneuve-explained",
+      "published_at": "2026-11-30T00:06:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/rdhYsEuTKiGkPRvNEXDdmU-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 240,
+      "extracted_at": "2026-11-30T00:10:38.107658+00:00",
+      "updated_at": "2026-11-30T00:10:38.107658+00:00"
+    },
     {
       "id": "d85528d4-3495-492b-be8f-c84541d02456",
       "title": "Sakamoto Days Creator Breaks Silence on Manga Finale",
@@ -742,21 +757,6 @@
       "word_count": 334,
       "extracted_at": "2026-11-29T18:36:23.48877+00:00",
       "updated_at": "2026-11-29T18:36:23.48877+00:00"
-    },
-    {
-      "id": "57b411f3-3cba-476d-9d8e-69dec13873f0",
-      "title": "'Sunrise On The Reaping' Glows $420M WW Cume; 'Focker In-Law' $61M WW Start, 'Hexed' Loses Powers With $57M WW - Global Box Office",
-      "summary": "Unlike the U.S., it wasn't a holiday overseas, which means it was a regular weekend, so moviegoing wasn't juiced a la Christmas. Lionsgate's The Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend, meaning $83.5M from the North American 5-day and another $54.5M from 84 territories. The pic's second weekend […]",
-      "content": "Refresh for more… Unlike the U.S., it wasn't a holiday overseas, which means it was a regular weekend, so moviegoing wasn't juiced ala Christmas.\n\nLionsgate's The Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend , meaning $83.5M from the North American 5-day and another $54.5M from 84 territories. The pic's second weekend global hold is -39%. The sixth feature installment in the Suzanne Collins series has an international running cume of $187.5M which in like-for-likes (excluding Russia and China) is pacing -10% behind Mockingjay Part 2, -9% behind Mockingjay Part 1 , -7% behind Catching Fire, however, +86% ahead of The Ballad of Songbirds and Snakes and +92% above Hunger Games. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nAt $419.18M, the Francis Lawrence directed fifth title in franchise has already surpassed the lifetime worldwide and domestic cumes of previous 2023 pic, The Ballad of Songbirds & Snakes ($393.9M WW, $166.3M domestic). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nOlder skewing family property, Universal and Paramount's Focker In-Law , had the edge over Walt Disney Animation's younger skewing title, Hexed , in its global start, $60.5M to $57M.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899",
-      "published_at": "2026-11-29T18:32:09+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/11/Sunrise-Hexed-Focker.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 251,
-      "extracted_at": "2026-11-29T19:50:26.913636+00:00",
-      "updated_at": "2026-11-29T19:50:26.913636+00:00"
     }
   ]
 }
