@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-30T23:03:52.842Z"
+    "updated_at": "2026-11-30T23:05:55.733Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 529,
       "extracted_at": "2026-11-30T23:03:40.651903+00:00",
       "updated_at": "2026-11-30T23:03:40.651903+00:00"
+    },
+    {
+      "id": "64651efe-d528-4486-a695-197693f71fc2",
+      "title": "Brooks Nader’s Sister Took A Shot At Baywatch Star’s Love Life After She Got Real About Sarah Jane Dating Pete Davidson",
+      "summary": "These comments don't exactly scream \"love thy Nader.\"",
+      "content": "Thanks to Love Thy Nader (which is streamable with a Hulu subscription ), the Nader sisters have risen in notoriety. Brooks and Sarah Jane -- as well as siblings Grace Ann and Mary Holland -- have become media personalities, with the Brooks having even parlayed that into a role on the Baywatch reboot . Work aside, Sarah Jane has been romantically linked to actor and comedian Pete Davidson, and Brooks shared some not-so-pleasant thoughts about that. And, after that, Sarah Jane took aim at her sibling’s love life.\n\nBack in August, Sarah Jane Nader and Davidson were spotted hanging out in New York and, at the time, it was reported that the two were just friends. However, by November, reports began to suggest that the two were romantically involved. Neither of them have confirmed or denied that they’re in a relationship, as of this writing. However, E! News recently spoke to Brooks Nader about the supposed pairing, and the starlet didn’t mince words:\n\nMonths prior, the slow-motion running Baywatch star spoke to TMZ on the set of her upcoming TV show and said that she wasn’t aware that her sister had become friendly with Davidson. Ironically, Nader told the outlet that she thought Sarah Jane was into women at the time. Brooks’ latest response is definitely more of a concrete statement on the situation, and Sarah Jane didn’t let it stand.\n\nTMZ recently caught up with Sarah Jane in Beverly Hills as she was walking out of South Beverly Grill with her mother. The interviewer flat-out asked Nader how she and Davidson were doing, but the question was met with silence. However, when Sarah was asked for her response to Brooks’ comments on her reported association with Davidson, she threw shade at her sibling’s own romantic entanglements, saying:\n\nIf the reports are true, Nader would be latest in a long line of famous women Davidson has dated since becoming a celebrity. Davidson’s dating history really runs the gamut from Grammy-winning singer Ariana Grande (to whom Davidson was engaged) to billionaire reality TV star and businesswoman Kim Kardashian (whom Davidson is apparently still friendly with ), the SNL alum has been with some big names. More recently, Davidson dated Elsie Hewitt, who he welcomed a daughter with in December 2025.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/brooks-nader-sister-sarah-jane-criticized-her-love-life-after-pete-davidson-comments",
+      "published_at": "2026-11-30T23:01:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/2mLLGXonokfvCtV3bVETB7-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 379,
+      "extracted_at": "2026-11-30T23:05:39.500604+00:00",
+      "updated_at": "2026-11-30T23:05:39.500604+00:00"
     },
     {
       "id": "34bcf55c-3cb9-4c8f-9ec6-1e1de574b0d1",
@@ -742,21 +757,6 @@
       "word_count": 375,
       "extracted_at": "2026-11-30T20:23:38.050532+00:00",
       "updated_at": "2026-11-30T20:23:38.050532+00:00"
-    },
-    {
-      "id": "36c0e070-eee4-402b-bafc-d33295eeb08e",
-      "title": "'Dune 3' Premiere Delayed Amid L.A. Flood Warnings",
-      "summary": "The project will now unfurl a day later on Wednesday.",
-      "content": "Rollout plans for Dune Part 3, the final chapter in a trilogy focused on a desert planet, are being upended by water, of all things. Warner Bros. has delayed Tuesday's premiere due to flood warnings hitting southern California.\n\nThe National Weather Service has put a flood watch in effect from 1 a.m. to 10 p.m. PT Tuesday, with the service noting that residents should be prepared \"for flooded roadways, travel delays and downed trees.\"\n\nThe event was scheduled for the TCL Chinese Theatre in Hollywood, and will now move to Wednesday. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nDelaying any premiere is a scheduling ordeal, but doubly so with Dune , which boasts a sprawling cast of A-listers who planned on attending, including Timoth&#xE9;e Chalamet, Zendaya, Jason Momoa, Javier Bardem, Florence Pugh and Anya Taylor-Joy. (Robert Pattinson, who Dune filmmaker Denis Villeneuve cast as James Bond, was not planning on attending while he works on The Batman: Part Two in London.) Reps were informed of the delay late Monday morning.\n\nOther members of the cast expected to attend were Isaach De Bankol&#xE9; and Ida Brooke, Nakoa-Wolf Momoa, with producer Mary Parent, composer Hans Zimmer and screenwriter Brian K. Vaughn among those also planning to join the festivities.\n\nDune 3 arrives Dec. 18 in theaters.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-premiere-delayed-amid-l-a-flood-1236765082",
-      "published_at": "2026-11-30T20:20:26+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 228,
-      "extracted_at": "2026-11-30T20:21:33.161066+00:00",
-      "updated_at": "2026-11-30T20:21:33.161066+00:00"
     }
   ]
 }
