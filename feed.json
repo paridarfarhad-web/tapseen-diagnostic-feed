@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-30T19:07:46.069Z"
+    "updated_at": "2026-11-30T19:13:44.183Z"
   },
   "articles": [
+    {
+      "id": "9644eb47-2f23-467e-944b-6206f186d4a5",
+      "title": "Arnold Schwarzenegger (Still) Has A Rivalry With Sly Stallone. He Saw I Play Rocky Anyway",
+      "summary": "Even after five decades, the friendly rivalry is still going strong in Arnie's mind.",
+      "content": "At one point, Arnold Schwarzenegger and Sylvester Stallone absolutely hated each other. Their feud throughout the '80s and '90s was legendary, with both action stars seemingly determined to outdo the other at every opportunity. Thankfully, they've since become good friends, although apparently nobody told the Jingle All The Way star that the competition was supposed to be over. Arnie recently admitted he took time from his busy 2026 movie schedule to watch I Play Rocky , the new biopic about Stallone's early career , and his reaction was pretty great. Naturally, he also found a way to make the conversation about himself.\n\nI absolutely love that. Schwarzenegger apparently can't even compliment a movie about Stallone without finding some way to declare victory. Of course, the comparison is ridiculous, which makes it even funnier.\n\nThe Terminator franchise star also reflected on how far his relationship with Stallone has come since their days as Hollywood's biggest action stars. According to the actor, their competition extended well beyond box office numbers. They constantly compared their physiques, the weapons they used on screen, and even how many people their characters killed. Despite their history, Schwarzenegger made it clear that the two have maintained a close friendship:\n\nThe two action movie leads’ rivalry was once considerably more serious. Schwarzenegger has previously discussed how things became genuinely hostile between them, including their infamous confrontation at the 1977 Golden Globes . Thankfully, that animosity eventually gave way to mutual respect, and the two even shared the screen in Escape Plan and the Expendables franchise.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/arnold-schwarzenegger-still-saw-i-play-rocky-amid-rivalry-sylvester-stallone",
+      "published_at": "2026-11-30T19:08:26+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/vQJzyqZfMHTyzvXr4YzGh-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 257,
+      "extracted_at": "2026-11-30T19:13:29.378137+00:00",
+      "updated_at": "2026-11-30T19:13:29.378137+00:00"
+    },
     {
       "id": "b7bf1154-658c-46c3-b2f9-b8e16cca0c6d",
       "title": "“It's Become Such a Phenomenon”: Verve on the Short Story IP Boom and How It’s Changing Hollywood",
@@ -742,21 +757,6 @@
       "word_count": 508,
       "extracted_at": "2026-11-30T18:45:29.057896+00:00",
       "updated_at": "2026-11-30T18:45:29.057896+00:00"
-    },
-    {
-      "id": "ccdf387d-4a31-40ff-ade9-b62a4ba2413c",
-      "title": "Mike De Luca and Pam Abdy Moving to Netflix",
-      "summary": "The recently ousted Warner Bros. film chiefs will start a new label that will produce around five films a year.",
-      "content": "In the latest round of executive musical chairs, Mike De Luca and Pam Abdy have are heading to Netflix. But rather than take over for ousted Netflix film boss Dan Lin, they will form a new label.\n\nThe duo will report to chief content officer Peter Rice, who himself took over for ousted CCO Bela Bajaria and for now is overseeing Netflix film.\n\nDe Luca and Abdy's hiring is the latest in a whiplash-inducing series of announcements that have followed the Skydance-Warner Bros. merger and the Netflix layoffs that saw top executives let go as part of the company's expansive 1,000-person dismissal. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Movies Pamela Abdy Gets Real About Her \"Pure, Unadulterated Rage\" in WIF Honors Speech: \"What Business Are We Leaving?\" Business Pam Abdy Laments Exits of Top Female Executives in Hollywood: \"It Is Upsetting to See\"\n\nAcross film chief jobs at MGM and then Warner Bros., De Luca and Abdy became known for giving auteur filmmakers a studio home, pushing aggressively for directors like Paul Thomas Anderson to get big budgets and securing competitive packages like Ryan Coogler's Sinners . While this approach hasn't always yielded commercial gains (see: Alejandro I&#xF1;&#xE1;rritu&#x2018;s Digger and Maggie Gyllenhaal's The Bride ), it has engendered loyalty from the top of Hollywood&#x2018;s creative class and their representatives.\n\nAt Netflix, De Luca and Abdy will be in charge of Hollywood's largest and most unwieldy film slate with the biggest content spend. It's a move that would have been unimaginable a few years ago, as Netflix's entire ethos has been streaming above all else, while De Luca and Abdy are known as theater-friendly executives who have relationships with pricey, top-tier filmmakers such as Anderson, who have never entertained streaming.\n\nTheir hiring is seen by the industry as a signal that Netflix is ready to embrace theatrical releases &#x2014; at the very least, for the streamer&#x2018;s biggest bets. During the company&#x2018;s Q3 earnings report, co-CEO Ted Sarandos emphasized that Netflix is still a &#x201C;streaming-first business,&#x201D; but acknowledged that its theatrical business has &#x201C;evolved\" to include several releases getting 45-day-plus theatrical windows. These titles include its Best Picture frontrunner La Bola Negra and next year&#x2018;s Narnia movie from Greta Gerwig.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/mike-de-luca-pam-abdy-netflix-movies-1236736254",
-      "published_at": "2026-11-30T17:17:47+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 385,
-      "extracted_at": "2026-11-30T17:25:30.166048+00:00",
-      "updated_at": "2026-11-30T17:25:30.166048+00:00"
     }
   ]
 }
