@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-11-30T10:03:20.616Z"
+    "updated_at": "2026-11-30T10:13:19.386Z"
   },
   "articles": [
+    {
+      "id": "c3ffac39-82cf-4e9a-a6b9-103ea5b24528",
+      "title": "Sky Hires First YouTube Chief",
+      "summary": "Sky has raided Universal Music Group's Mercury Studios for its first head of YouTube. Dan Borrelli is joining the pay-TV giant to lead global content strategy and creative with a focus on the global platform. He will oversee the development of new genre-led channels, including Sky Arts and Sky Comedy, alongside the growth of existing […]",
+      "content": "Sky has raided Universal Music Group's Mercury Studios for its first head of YouTube .\n\nDan Borrelli is joining the pay-TV giant to lead global content strategy and creative with a focus on the global platform.\n\nHe will oversee the development of new genre-led channels, including Sky Arts and Sky Comedy, alongside the growth of existing channels, as Sky explores new types of content and formats using audience insights from YouTube.\n\nHis appointments comes a big UK players double down in the space, with the BBC and YouTube striking a watershed deal last year. Related Stories News Joe Rogan's The Most Trusted Name In Media For Dudes - Especially Dudes With Daddy Issues News Biggest ITV Shows Like 'Love Island' & 'I'm A Celebrity' To Remain Free-To-Air Once Sky Deal Completes\n\nThe timing is good for Sky, which has seen an uptick in social media and YouTube views following the launch of Saturday Night Live UK, which attracts millions of views for its clips. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBorrelli joins from Mercury Studios, the TV and movie studio of Universal, where he was SVP of Digital Content. The studio made layoffs earlier this year including MD Kelly Sweeney.\n\nJamie Morris, Managing Director, Sky Entertainment Group, said YouTube will \"give us a way to explore new content formats, work with creators and discover emerging talent, helping us understand what audiences love and bringing fresh ideas into the wider Sky entertainment offering,\" as he hailed Borrelli's \"fantastic experience and deep understanding.\"\n\nBorrelli added: &#x201C;I'm thrilled to be joining Sky at such an exciting time. Sky has an incredible portfolio of entertainment brands and content, and I'm looking forward to working with the team to build on that, reach new audiences and explore the creative opportunities that YouTube offers.&#x201D;",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/11/sky-hires-youtube-chief-dan-borrelli-universal-music-1237235167",
+      "published_at": "2026-11-30T10:12:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/09/SNL-UK-Diana-Charles-Ed-Sheeran.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 364,
+      "extracted_at": "2026-11-30T10:13:05.119432+00:00",
+      "updated_at": "2026-11-30T10:13:05.119432+00:00"
+    },
     {
       "id": "6b9e4bb8-709e-4579-991f-8ef3ccb0f6ef",
       "title": "U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup",
@@ -742,21 +757,6 @@
       "word_count": 379,
       "extracted_at": "2026-11-30T00:26:39.122324+00:00",
       "updated_at": "2026-11-30T00:26:39.122324+00:00"
-    },
-    {
-      "id": "447f0675-11aa-47f0-8cce-d3353e8b9a61",
-      "title": "'Grand Theft Auto IV' Soundtrack Debuts at No. 1 … and It's the First Videogame ST Album to Even Reach the Top 20",
-      "summary": "With \"Grand Theft Auto VI\" fever in full gear, it's no great shock that a soundtrack album for the latest iteration of the franchise debuted at No. 1 on the Billboard 200 album chart. What is perhaps surprising is that \"Grand Theft Auto VI: The Album\" is the first videogame soundtrack to even make the […]",
-      "content": "With \" Grand Theft Auto VI \" fever in full gear, it's no great shock that a soundtrack album for the latest iteration of the franchise debuted at No. 1 on the Billboard 200 album chart. What is perhaps surprising is that \" Grand Theft Auto VI: The Album \" is the first videogame soundtrack to even make the top 20, let alone, according to Billboard .\n\nThe soundtrack bowed on top with 165,000 equivalent album units, per Luminate. Full album sales added up to 85,000 copies, accounting for more than half the unit total. Its songs were streamed 80.79 million times in all. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Hollywood Is Obsessed With a Cheeky Slogan Tee\n\nThe album had the best weekly tally for a soundtrack or various-artists compilation since the \"A Star Is Born\" soundtrack came out eight years ago. It's also the first time a soundtrack reached No. 1 since \"KPop Demon Hunters\" did it in October of last year.\n\nThere were several increasingly expansive track lists released during the initial charting week, starting with a 34-song standard edition on digital and physical formats, followed three days later by a digital deluxe edition tagging on an additional 23 tracks for a total of 57, and then an iTunes-exclusive edition that added four more to bring it up to 61 cuts.\n\nAmong the artists represented with new songs in the ever-expanding soundtrack: Morgan Wallen, SZA, Dua Lipa, Travis Scott, Future, Lana Del Rey, Jennie, Zara Larsson, Slayyyter, PinkPantheress, Don Toliver, Tame Impala, Cardi B, Justice, King Gizzard & the Lizard Wizard, Keith Richards, Playboi Carti, Burna Boy, Gunna and Rauw Alejandro.\n\nThe album that debuted at No, 1 last week, Ateez's \"Golden Hour: Part 6,\" is absent from the top 10 in week 2. (Billboard only releases the top 10, initially, so there will be a wait to see how many chart positions it fell.) U2 also dropped out of the top 10 after the band's No. 4 debut. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nOlivia Rodrigo 's perennially chart-topping \"You Look Pretty Sad for a Girl So in Love\" had to settle for being bumped down to No. 1, with 64,000 equivalent album units.\n\nThe other top 10 debut was Tomorrow x Together's \"Perfect Storm,\" in at No. 3 with 63,000 units. Album sales accounted for nearly all of that tally, with 60,000 copies sold. Billboard reported there were more than 25 physical variants available of the album.\n\nThe true Christmas season on the chart kicked off with chart re-entries from holiday albums by Bing Crosby at No. 8 and Michel Bubl&#xE9; at No. 9, with more sure to follow in December.\n\nThe holdovers in the top 10 were Ella Langley's \"Dandelion,\" up two spots to No. 4 with a 17% increase in the wake of her six-trophy CMAs triumph and multiple Grammy nominations; Morgan Wallen at No. 5; Noah Kahan at Nos. 6-7 with \"The Great Divide\" and \"Stick Season\"; and Olivia Dean at No. 10.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/music/news/grand-theft-auto-soundtrack-top-billboard-album-chart-1236960574",
-      "published_at": "2026-11-30T00:21:11+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-3.50.34-PM.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 533,
-      "extracted_at": "2026-11-30T00:22:39.603195+00:00",
-      "updated_at": "2026-11-30T00:22:39.603195+00:00"
     }
   ]
 }

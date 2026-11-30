@@ -1,9 +1,35 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-11-30T10:03:20.617Z
+Last Updated: 2026-11-30T10:13:19.386Z
 Website: https://tapseen.com
 
 ============================================================
-[1] U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup
+[1] Sky Hires First YouTube Chief
+Source: Deadline | Status: expanded | Words: 364
+Published: 2026-11-30T10:12:00+00:00
+URL: https://deadline.com/2026/11/sky-hires-youtube-chief-dan-borrelli-universal-music-1237235167
+------------------------------------------------------------
+SUMMARY:
+Sky has raided Universal Music Group's Mercury Studios for its first head of YouTube. Dan Borrelli is joining the pay-TV giant to lead global content strategy and creative with a focus on the global platform. He will oversee the development of new genre-led channels, including Sky Arts and Sky Comedy, alongside the growth of existing […]
+
+CONTENT / EXTRACTED DETAILS:
+Sky has raided Universal Music Group's Mercury Studios for its first head of YouTube .
+
+Dan Borrelli is joining the pay-TV giant to lead global content strategy and creative with a focus on the global platform.
+
+He will oversee the development of new genre-led channels, including Sky Arts and Sky Comedy, alongside the growth of existing channels, as Sky explores new types of content and formats using audience insights from YouTube.
+
+His appointments comes a big UK players double down in the space, with the BBC and YouTube striking a watershed deal last year. Related Stories News Joe Rogan's The Most Trusted Name In Media For Dudes - Especially Dudes With Daddy Issues News Biggest ITV Shows Like 'Love Island' & 'I'm A Celebrity' To Remain Free-To-Air Once Sky Deal Completes
+
+The timing is good for Sky, which has seen an uptick in social media and YouTube views following the launch of Saturday Night Live UK, which attracts millions of views for its clips. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Borrelli joins from Mercury Studios, the TV and movie studio of Universal, where he was SVP of Digital Content. The studio made layoffs earlier this year including MD Kelly Sweeney.
+
+Jamie Morris, Managing Director, Sky Entertainment Group, said YouTube will "give us a way to explore new content formats, work with creators and discover emerging talent, helping us understand what audiences love and bringing fresh ideas into the wider Sky entertainment offering," as he hailed Borrelli's "fantastic experience and deep understanding."
+
+Borrelli added: &#x201C;I'm thrilled to be joining Sky at such an exciting time. Sky has an incredible portfolio of entertainment brands and content, and I'm looking forward to working with the team to build on that, reach new audiences and explore the creative opportunities that YouTube offers.&#x201D;
+
+============================================================
+[2] U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup
 Source: The Hollywood Reporter | Status: expanded | Words: 458
 Published: 2026-11-30T10:01:38+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706
@@ -19,7 +45,7 @@ Ampere estimates that Fox and NBCUniversal's Telemundo spent nearly $900 million
 However, it&#x2019;s not just the big World Cup, which takes place every four years, that contributed to the sport&#x2019;s growth in the U.S. market. "U.S. spending on rights to major club competitions rose by more than 150 percent between 2018 and 2026," Ampere highlighted. "That includes Major League Soccer (MLS), the National Women's Soccer League (NWSL), Europe&#x2019;s big five domestic leagues and UEFA &#x2019;s (Union of European Football Associations) club competitions." In Europe, soccer rights spending has remained largely flat over that longer period. "Major domestic leagues have struggled to attract new bidders in recent rights cycles, limiting competition for their rights," Ampere noted. " Ligue 1 in France launched its own direct-to-consumer service for domestic fans, illustrating the financial pressures of the challenging media rights market." Despite the increase, the share of U.S. sports media rights spending going to soccer remains "relatively low," rising from 5 percent in 2018 to 6 percent in 2026, according to the research firm. "Spending on the sport more than doubled in the same period, but strong growth across the wider U.S. sports rights market limited the share gain to one percentage point." Next up, Netflix will show the 2027 FIFA Women&#x2019;s World Cup exclusively in the U.S. But it is also an opportunity for European leagues "facing a tougher home market," Ampere emphasized. "Attracting more U.S. viewers could increase the value of their international rights when they next come up for sale." Said Daniel Harraghy, senior research manager at Ampere Analysis: "This summer&#x2019;s Men&#x2019;s World Cup and next year&#x2019;s Women&#x2019;s World Cup give leagues a chance to convert viewers who tune in for major tournaments into fans who follow their competitions week in, week out. That matters particularly for European leagues facing a challenging domestic market. Given the recent growth in the U.S. market, engaging fans beyond the World Cups could strengthen their position when they next negotiate U.S. broadcast deals."
 
 ============================================================
-[2] 5 Seasons of DC TV Shows That Are 10/10, Including the DCU's Secret Weapon
+[3] 5 Seasons of DC TV Shows That Are 10/10, Including the DCU's Secret Weapon
 Source: ComicBook.com | Status: expanded | Words: 1102
 Published: 2026-11-30T09:55:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-seasons-of-dc-tv-shows-that-are-10-10-including-the-dcus-secret-weapon
@@ -59,7 +85,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[3] Spanish Election: Socialist Party Defeat Raises Prospect Of First Far-Right Members Of Government Since Franco
+[4] Spanish Election: Socialist Party Defeat Raises Prospect Of First Far-Right Members Of Government Since Franco
 Source: Deadline | Status: expanded | Words: 662
 Published: 2026-11-30T09:41:19+00:00
 URL: https://deadline.com/2026/11/spain-election-pedro-sanchez-socialist-loses-pp-vox-1237235150
@@ -95,7 +121,7 @@ Launched by S&#xE1;nchez's party in 2021, it handed the production space a &#x20
 Jesse Whittock contributed reporting
 
 ============================================================
-[4] 'Outlander' Star Sam Heughan Joins 'Lord of the Rings: The Hunt for Gollum'
+[5] 'Outlander' Star Sam Heughan Joins 'Lord of the Rings: The Hunt for Gollum'
 Source: Variety | Status: expanded | Words: 269
 Published: 2026-11-30T09:39:53+00:00
 URL: https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719
@@ -117,7 +143,7 @@ Heughan joins a stacked cast including Serkis himself as Gollum; Ian McKellen, w
 "The Hunt for Gollum" is set to hit theaters on Dec. 17, 2027 via Warner Bros.
 
 ============================================================
-[5] Georgia Brown Joins Independent Newspaper As CEO Of Studio Arm
+[6] Georgia Brown Joins Independent Newspaper As CEO Of Studio Arm
 Source: Deadline | Status: expanded | Words: 510
 Published: 2026-11-30T09:18:09+00:00
 URL: https://deadline.com/2026/11/georgia-brown-joins-independent-studio-1237235147
@@ -147,7 +173,7 @@ Independent Studio's revenues grew 31% year-on-year in 2025, the group says, wit
 &#x201C;We are delighted to welcome Georgia, who brings an unparalleled blend of experience in premium television and creator-led audio and video. She has a proven track record of building shows around distinctive voices and turning them into major hits, and her decision to join says a great deal about the opportunity in front of us.
 
 ============================================================
-[6] What Happened to Every Original Avenger After Endgame?
+[7] What Happened to Every Original Avenger After Endgame?
 Source: ComicBook.com | Status: expanded | Words: 1142
 Published: 2026-11-30T09:13:00+00:00
 URL: https://comicbook.com/movies/list/what-happened-to-every-original-avenger-after-endgame
@@ -191,7 +217,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] Sara Ishaq Talks Processing Trauma Of War To Create Yemeni Comedy-Drama ‘The Station’ - Doha
+[8] Sara Ishaq Talks Processing Trauma Of War To Create Yemeni Comedy-Drama ‘The Station’ - Doha
 Source: Deadline | Status: expanded | Words: 2002
 Published: 2026-11-30T09:01:02+00:00
 URL: https://deadline.com/2026/11/sara-ishaq-yemen-trauma-war-comedy-drama-station-doha-1237235112
@@ -291,7 +317,7 @@ With the film now on the festival circuit, having world premiered in Cannes Crit
 &#x201C;Human nature is to put you in a box to try to understand you… the box that exists for Yemen is that it&#x2019;s just violent, poor and ignorant, and that's it,&#x201D; she says. &#x201C;As filmmakers and artists, we're saying, &#x2018;Politicians, you can deal with that stuff. We're going to deal with the culture and highlight the human stories'. It's important to us to change the narrative on Yemen'."
 
 ============================================================
-[8] Controversial "Netflix Tax" On BBC Licence Fee Set To Come Into Force - Report
+[9] Controversial "Netflix Tax" On BBC Licence Fee Set To Come Into Force - Report
 Source: Deadline | Status: expanded | Words: 629
 Published: 2026-11-30T08:54:01+00:00
 URL: https://deadline.com/2026/11/netflix-tax-bbc-licence-fee-model-lisa-nandy-1237235130
@@ -319,7 +345,7 @@ Nandy's decision is expected soon, this side of Christmas. Brittin will speak to
 Deadline has reached out to the UK's Digital, Culture, Media and Sport department and BBC for comment on the "Netflix tax."
 
 ============================================================
-[9] Indonesian and Malaysian Animation Leaders Tackle IP Continuity, Copyright and AI at JAFF Market
+[10] Indonesian and Malaysian Animation Leaders Tackle IP Continuity, Copyright and AI at JAFF Market
 Source: Variety | Status: expanded | Words: 753
 Published: 2026-11-30T08:47:36+00:00
 URL: https://variety.com/2026/film/markets-festivals/indonesian-malaysian-animation-chiefs-tackle-ip-ai-jaff-market-1236960715
@@ -359,7 +385,7 @@ Krissantyo said filmmakers who use AI to create work should declare it so its us
 JAFF Market runs Nov. 28&#x2013;30 at the Jogja Expo Center, alongside the 21st Jogja-Netpac Asian Film Festival , which continues through Dec. 5.
 
 ============================================================
-[10] AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market
+[11] AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market
 Source: Variety | Status: expanded | Words: 395
 Published: 2026-11-30T08:32:31+00:00
 URL: https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711
@@ -391,7 +417,7 @@ The two have launched V+Short x CapCut: AI Story Lab, a story development progra
 JAFF Market runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta, alongside the 21st Jogja-Netpac Asian Film Festival , which continues through Dec. 5.
 
 ============================================================
-[11] 13 Years Later, Jim Carrey's Most Surprising Comic Book Movie Is Such a Weird Point in His Career
+[12] 13 Years Later, Jim Carrey's Most Surprising Comic Book Movie Is Such a Weird Point in His Career
 Source: ComicBook.com | Status: expanded | Words: 740
 Published: 2026-11-30T08:31:00+00:00
 URL: https://comicbook.com/movies/feature/13-years-later-jim-carreys-most-surprising-comic-book-movie-is-such-a-weird-point-in-his-career-2
@@ -421,7 +447,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[12] Indonesian Women Filmmakers Share Their Industry Origin Stories at Jogja-Netpac Asian Film Festival
+[13] Indonesian Women Filmmakers Share Their Industry Origin Stories at Jogja-Netpac Asian Film Festival
 Source: Variety | Status: expanded | Words: 656
 Published: 2026-11-30T08:25:16+00:00
 URL: https://variety.com/2026/film/festivals/indonesian-women-filmmakers-origin-stories-jogja-netpac-1236960708
@@ -467,7 +493,7 @@ The Hong Kong job came through Gozali's uncle, who connected the family with Tur
 The 21st Jogja-Netpac Asian Film Festival runs through Dec. 5 in Yogyakarta.
 
 ============================================================
-[13] 'White Lotus' Stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCLUSIVE)
+[14] 'White Lotus' Stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 368
 Published: 2026-11-30T07:30:00+00:00
 URL: https://variety.com/2026/theater/global/aimee-lou-wood-leslie-bibb-jonny-lee-miller-four-dogs-a-bone-1236959047
@@ -495,7 +521,7 @@ Bibb, who played wealthy country club wife Kate in the series, has starred in &#
 &#x201C;Four Dogs and a Bone&#x201D; is produced by ATG Productions, Sand & Snow Entertainment and Gavin Kalin Productions.
 
 ============================================================
-[14] Muayad Alayan Talks Making Of ‘Conversation With The Sea’: “In Gaza, It's bombs… In Jerusalem, It's Settlers, Police, Taxation &#038; Laws” - Doha
+[15] Muayad Alayan Talks Making Of ‘Conversation With The Sea’: “In Gaza, It's bombs… In Jerusalem, It's Settlers, Police, Taxation &#038; Laws” - Doha
 Source: Deadline | Status: expanded | Words: 1874
 Published: 2026-11-30T06:49:31+00:00
 URL: https://deadline.com/2026/11/muayad-alayan-conversation-sea-gaza-jerusalem-settlers-tax-1237234292
@@ -587,7 +613,7 @@ Some 50 years later, Alayan is continuing the struggle for Palestinians to remai
 "She was there in tears, a veteran of the industry, wondering if she would ever be able to film in Jerusalem again. This is constantly there, like we're buying time.&#x201D;
 
 ============================================================
-[15] Indonesian Family Drama 'Somewhere Between' Explores Faith, Death and Social Injustice at JAFF Market
+[16] Indonesian Family Drama 'Somewhere Between' Explores Faith, Death and Social Injustice at JAFF Market
 Source: Variety | Status: expanded | Words: 533
 Published: 2026-11-30T06:47:26+00:00
 URL: https://variety.com/2026/film/markets-festivals/indonesian-drama-somewhere-between-faith-death-injustice-1236960700
@@ -621,7 +647,7 @@ While working on the script, Tamara is also wrapping a short film and working on
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 28&#x2013;Dec. 5.
 
 ============================================================
-[16] Animated Feature 'Pupus: The Orchid of Merapi' Follows Orphan's Journey to the Forest of Mount Merapi at JAFF Future Project
+[17] Animated Feature 'Pupus: The Orchid of Merapi' Follows Orphan's Journey to the Forest of Mount Merapi at JAFF Future Project
 Source: Variety | Status: expanded | Words: 472
 Published: 2026-11-30T06:40:26+00:00
 URL: https://variety.com/2026/film/markets-festivals/animated-pupus-orchid-merapi-orphan-quest-1236960697
@@ -649,7 +675,7 @@ Fellow producer Dewi Novitasari doesn't want Pupus to remain only a comic, but t
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 28&#x2013;Dec. 5.
 
 ============================================================
-[17] Martial-Law Prison Tale 'The Smuggler' Blends Heist Thrills and Sacrifice at JAFF Market
+[18] Martial-Law Prison Tale 'The Smuggler' Blends Heist Thrills and Sacrifice at JAFF Market
 Source: Variety | Status: expanded | Words: 431
 Published: 2026-11-30T06:34:27+00:00
 URL: https://variety.com/2026/film/markets-festivals/martial-law-prison-tale-smuggler-heist-sacrifice-1236960694
@@ -681,7 +707,7 @@ Halim, meanwhile, is in post-production on his new film "Goreng!," which is expe
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival's 21st edition runs Nov. 28&#x2013;Dec. 5.
 
 ============================================================
-[18] Malaysian Ghost Comedy 'Kisah Bawah Tanah' Gets Animated Feature With Astro Shaw, Komet Productions, Lines Up Indonesia Push
+[19] Malaysian Ghost Comedy 'Kisah Bawah Tanah' Gets Animated Feature With Astro Shaw, Komet Productions, Lines Up Indonesia Push
 Source: Variety | Status: expanded | Words: 680
 Published: 2026-11-30T06:23:01+00:00
 URL: https://variety.com/2026/film/markets-festivals/malaysian-ghost-comedy-kisah-bawah-tanah-animated-feature-1236960690
@@ -715,7 +741,7 @@ The film gives the franchise serious theatrical muscle. Astro Shaw has produced 
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival continues through Dec. 5.
 
 ============================================================
-[19] 'Outlander' Star Sam Heughan Cast In 'The Hunt For Gollum'
+[20] 'Outlander' Star Sam Heughan Cast In 'The Hunt For Gollum'
 Source: Deadline | Status: expanded | Words: 245
 Published: 2026-11-30T06:02:32+00:00
 URL: https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079
@@ -739,7 +765,7 @@ The Hunt for Gollum follows Aragorn&#x2019;s perilous quest to capture Gollum be
 Warner Bros. Pictures will release The Lord of the Rings : The Hunt for Gollum worldwide on December 17, 2027.
 
 ============================================================
-[20] Thai Horror 'Coming Soon' Gets Indonesian Reimagining From Visinema, 'KKN: The Dancing Village' Director Awi Suryadi (EXCLUSIVE)
+[21] Thai Horror 'Coming Soon' Gets Indonesian Reimagining From Visinema, 'KKN: The Dancing Village' Director Awi Suryadi (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 382
 Published: 2026-11-30T06:00:04+00:00
 URL: https://variety.com/2026/film/markets-festivals/thai-horror-coming-soon-indonesian-remake-awi-suryadi-visinema-1236960677
@@ -771,7 +797,7 @@ Sasongko says Visinema needs to make more attempts to break into the internation
 JAFF Market, the industry arm of the Jogja-Netpac Asian Film Festival , runs Nov. 28&#x2013;30 at the Jogja Expo Center in Yogyakarta. The festival continues through Dec. 5.
 
 ============================================================
-[21] Producer Of Indonesian Animated Hit ‘Jumbo’ Reveals Disney-Scale Ambitions - Doha Industry Days
+[22] Producer Of Indonesian Animated Hit ‘Jumbo’ Reveals Disney-Scale Ambitions - Doha Industry Days
 Source: Deadline | Status: expanded | Words: 1054
 Published: 2026-11-30T05:35:59+00:00
 URL: https://deadline.com/2026/11/producer-indonesia-jumbo-disney-ambitions-1237233503
@@ -831,7 +857,7 @@ Picking up on Sasangko's comments, he suggested that IP exploited over multiple 
 The Doha Industry Days spearheaded by the Film Committee at Media City Qatar ran from November 19 to 21, within the framework of the Doha Film Festival running November 19 to 27.
 
 ============================================================
-[22] 'A Girl Unknown' Director Zou Jing on Why Childhood 'Largely Shapes Who We Become'
+[23] 'A Girl Unknown' Director Zou Jing on Why Childhood 'Largely Shapes Who We Become'
 Source: Variety | Status: expanded | Words: 544
 Published: 2026-11-30T05:09:00+00:00
 URL: https://variety.com/2026/film/festivals/a-girl-unknown-director-zou-jing-childhood-cinema-ai-1236960672
@@ -867,7 +893,7 @@ She has no firm plan for her next project, but feels a quiet urge to return to h
 "The early teenage time is so fascinating. You generate thoughts that you never had about the world; everything is so new and fresh, and your radar is the sharpest. Then, our perceptiveness decays by the 30s, 40s, and 50s; your acuteness never comes back. That's exactly why I find cinema fascinating &#x2013; it can take you to relive it, even just for a short period of time," Zou says.
 
 ============================================================
-[23] Wanna Feel Old? See The Boy Meets World Cast Celebrate 30 YEARS Of Friendship In New Video
+[24] Wanna Feel Old? See The Boy Meets World Cast Celebrate 30 YEARS Of Friendship In New Video
 Source: CinemaBlend | Status: expanded | Words: 255
 Published: 2026-11-30T05:04:51+00:00
 URL: https://www.cinemablend.com/television/boy-meets-world-cast-celebrate-30-years-friendship-new-video
@@ -883,7 +909,7 @@ The montage features a voice-over that really tugged at the heartstrings, saying
 Now these three aren’t the only ones to have stayed in touch. We’ve seen multiple reunions, including that William Daniels tribute on Dancing with the Stars when Fishel competed in Season 34. The cast have also reunited with Matthew Lawrence, with the trio appearing individually on his Brotherly Love podcast. In fact, Lawrence has pitched a Jack/Eric spin-off idea that would find the roommates reuniting as this generation’s Odd Couple, and Friedle is “totally down” for it.
 
 ============================================================
-[24] China Box Office: Disney’s 'Hexed' Conjures Top Spot Ahead of DC’s 'Clayface'
+[25] China Box Office: Disney’s 'Hexed' Conjures Top Spot Ahead of DC’s 'Clayface'
 Source: Variety | Status: expanded | Words: 333
 Published: 2026-11-30T04:20:35+00:00
 URL: https://variety.com/2026/film/box-office/china-box-office-hexed-clayface-1236960644
@@ -905,7 +931,7 @@ Constantin Film and Sony Pictures&#x2019; horror reboot "Resident Evil" rounded 
 Mainland China's overall weekend box office reached $17.7 million - marginally better than last week's $16 million - as new Hollywood releases provided a modest lift to the late-fall market. Year-to-date box office revenue stands at $4.83 billion, trailing the same period in 2025 by 32%.
 
 ============================================================
-[25] Aaron Rodgers-Steelers Media Storm Enters Second Week, Shows Little Sign Of Letting Up
+[26] Aaron Rodgers-Steelers Media Storm Enters Second Week, Shows Little Sign Of Letting Up
 Source: Deadline | Status: expanded | Words: 971
 Published: 2026-11-30T03:55:02+00:00
 URL: https://deadline.com/2026/11/aaron-rodgers-mike-mccarthy-steelers-media-storm-1237235011
@@ -957,7 +983,7 @@ Rodgers said the matter was already public before he went on McAfee's show &#x20
 Finally, should anyone care to watch Rodgers' original interview with McAfee, it is below.
 
 ============================================================
-[26] MCU Fan Compiles Every Change Marvel Made To Trailers As Evidence Doomsday Promos Are Lying to Us
+[27] MCU Fan Compiles Every Change Marvel Made To Trailers As Evidence Doomsday Promos Are Lying to Us
 Source: ComicBook.com | Status: expanded | Words: 578
 Published: 2026-11-30T03:48:32+00:00
 URL: https://comicbook.com/movies/news/mcu-fan-compiles-every-change-marvel-made-to-trailers-as-evidence-doomsday-promos-are-lying-to-us
@@ -983,7 +1009,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Former ‘Below Deck’ Star Alleges “Workplace Harassment” Following Firing, Calls Out Bravo &#038; Bunim/Murray In Social Media Post
+[28] Former ‘Below Deck’ Star Alleges “Workplace Harassment” Following Firing, Calls Out Bravo &#038; Bunim/Murray In Social Media Post
 Source: Deadline | Status: expanded | Words: 561
 Published: 2026-11-30T03:44:32+00:00
 URL: https://deadline.com/2026/11/former-below-deck-star-camille-lamb-allegations-harassment-1237235052
@@ -1017,7 +1043,7 @@ She called for the FBI, the Department of Justice and President Donald Trump to 
 Deadline has reached out Bravo and Bunim/Murray for comment.
 
 ============================================================
-[28] Dragon Ball Super's Multiverse Might Have Been a Big Mistake
+[29] Dragon Ball Super's Multiverse Might Have Been a Big Mistake
 Source: ComicBook.com | Status: expanded | Words: 888
 Published: 2026-11-30T03:25:34+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-supers-multiverse-might-have-been-a-big-mistake
@@ -1049,7 +1075,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] Korea Box Office: Mystery Thriller 'White Blast' Holds Top Spot Ahead of Disney's 'Hexed' and 'Tristes Tropiques'
+[30] Korea Box Office: Mystery Thriller 'White Blast' Holds Top Spot Ahead of Disney's 'Hexed' and 'Tristes Tropiques'
 Source: Variety | Status: expanded | Words: 737
 Published: 2026-11-30T03:24:22+00:00
 URL: https://variety.com/2026/film/box-office/korea-box-office-white-blast-hexed-tristes-tropiques-1236960637
@@ -1085,7 +1111,7 @@ Rounding out the top 10, anime re-release "Attack on Titan: The Wings of Freedom
 The overall market collective gross for the weekend was $5.7 million, down from last week's $6 million.
 
 ============================================================
-[30] Han Solo and Wolverine Are the Team-Up We Didn’t Know We Needed in New Star Wars x Marvel Crossover Cover
+[31] Han Solo and Wolverine Are the Team-Up We Didn’t Know We Needed in New Star Wars x Marvel Crossover Cover
 Source: ComicBook.com | Status: expanded | Words: 508
 Published: 2026-11-30T03:24:04+00:00
 URL: https://comicbook.com/comics/news/han-solo-and-wolverine-are-the-team-up-we-didnt-know-we-needed-in-new-star-wars-x-marvel-crossover-cover
@@ -1111,7 +1137,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] New Frieren: Beyond Journey's End Spin-Off Is Everything Fans Need During Hiatus
+[32] New Frieren: Beyond Journey's End Spin-Off Is Everything Fans Need During Hiatus
 Source: ComicBook.com | Status: expanded | Words: 576
 Published: 2026-11-30T03:10:26+00:00
 URL: https://comicbook.com/anime/feature/new-frieren-beyond-journeys-end-spin-off-is-everything-fans-need-during-hiatus
@@ -1137,7 +1163,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] Will 90 Day Fiancé: The Other Way’s Jonathan And Ally Move To The United States? Here’s What We Know
+[33] Will 90 Day Fiancé: The Other Way’s Jonathan And Ally Move To The United States? Here’s What We Know
 Source: CinemaBlend | Status: expanded | Words: 386
 Published: 2026-11-30T03:01:00+00:00
 URL: https://www.cinemablend.com/television/will-90-day-fiance-the-other-way-jonathan-ally-move-united-states-what-we-know
@@ -1161,7 +1187,7 @@ It feels awfully convenient that these videos would pop up not long after Jonath
 There is another possibility here, and it does leave some room for doubt about the K1 visa being approved. Citizens of Singapore can visit the United States without needing a visa of any kind, provided their stay does not exceed 90 days. So, regardless of whether her visa is approved or not, Ally is able to visit the United States and see if she could start a life there with Jonathan and their child.
 
 ============================================================
-[33] ‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’
+[34] ‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’
 Source: Variety | Status: expanded | Words: 1544
 Published: 2026-11-30T03:01:00+00:00
 URL: https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517
@@ -1201,7 +1227,7 @@ As dire a place as the Russells are in by the end of &#x201C;Dinner Is Served,&#
 The Cleveland dinner itself, Spector says, was &#x201C;not a place I&#x2019;d ever taken George before.&#x201D; The same addled frenzy and disregard for tact that make the scene so alarming for the audience are exactly what make it exciting for the performer. &#x201C;This is just a guy who, at this point, does not give a shit about decorum or manners or which fork he's using to eat which dish. He just needs more drugs,&#x201D; Spector says. &#x201C;It was challenging. It was fun. It was like, &#x2018;How weird can we get in the frame of &#x201C;The Gilded Age&#x201D;?&#x2019; I'm curious to see how it all goes over. It was kind of wild to do.&#x201D;
 
 ============================================================
-[34] NHK's Acclaimed Slice-Of-Life Series ‘Hirayasumi’ Goes To ARTE For French &#038; German-Speaking Europe
+[35] NHK's Acclaimed Slice-Of-Life Series ‘Hirayasumi’ Goes To ARTE For French &#038; German-Speaking Europe
 Source: Deadline | Status: expanded | Words: 400
 Published: 2026-11-30T03:00:00+00:00
 URL: https://deadline.com/2026/11/hirayasumi-arte-nhk-shogakukan-1237234197
@@ -1223,7 +1249,7 @@ From there, the series follows their everyday lives &#x2013; Hiroto&#x2019;s sim
 Koji Sakabe, executive producer of the series, commented: &#x201C;In a globally uncertain time, the core of Hiroto, the protagonist &#x2013; his steady sense of what truly matters to him &#x2013; has a universal appeal. His presence, and the way he lives without wavering from his values, feels like something people everywhere can connect with. I&#x2019;m very grateful to ARTE for seeing the value in this series.&#x201D;
 
 ============================================================
-[35] 'The Gilded Age's Carrie Coon Breaks Down "Delicious" President's Dinner Scenes Opposite Christine Baranski: "Bertha Took Her Eye Off The Ball"
+[36] 'The Gilded Age's Carrie Coon Breaks Down "Delicious" President's Dinner Scenes Opposite Christine Baranski: "Bertha Took Her Eye Off The Ball"
 Source: Deadline | Status: expanded | Words: 1102
 Published: 2026-11-30T03:00:00+00:00
 URL: https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799
@@ -1265,7 +1291,7 @@ She continued, "Not that Episode 5 is a complete bottle episode, although we did
 And poor Bertha's stress extended beyond dinner as her husband's laudanum addiction has complicated his usually cordial manner. As tension came to a head at dinner, George did not hold back in his latest encounter with J.D. Rockefeller (Neal Huff), right in front of their guests. That storyline will continue for the rest of the season, leaving Bertha to focus more on her husband's needs above her own ambitions.
 
 ============================================================
-[36] 5 Flash Villains Who Are Scarier Than All His Rogues' Gallery and They Prove It With a Higher Body Count
+[37] 5 Flash Villains Who Are Scarier Than All His Rogues' Gallery and They Prove It With a Higher Body Count
 Source: ComicBook.com | Status: expanded | Words: 1098
 Published: 2026-11-30T02:48:00+00:00
 URL: https://comicbook.com/comics/list/5-flash-villains-who-are-scarier-than-all-his-rogues-gallery-and-they-prove-it-with-a-higher-body-count
@@ -1305,7 +1331,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[37] John Stewart’s Green Lantern Suit From Man of Tomorrow Revealed But It Might Be Bad News for Wonder Woman
+[38] John Stewart’s Green Lantern Suit From Man of Tomorrow Revealed But It Might Be Bad News for Wonder Woman
 Source: ComicBook.com | Status: expanded | Words: 545
 Published: 2026-11-30T02:37:24+00:00
 URL: https://comicbook.com/movies/news/john-stewarts-green-lantern-suit-from-man-of-tomorrow-revealed-but-it-might-be-bad-news-for-wonder-woman
@@ -1333,7 +1359,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] Carnie Wilson Pays Tribute to Beach Boys' Mike Love, Her Cousin, Following His Death
+[39] Carnie Wilson Pays Tribute to Beach Boys' Mike Love, Her Cousin, Following His Death
 Source: The Hollywood Reporter | Status: expanded | Words: 463
 Published: 2026-11-30T02:15:38+00:00
 URL: https://www.hollywoodreporter.com/music/music-news/carnie-wilson-beach-boys-mike-love-tribute-death-1236764642
@@ -1363,7 +1389,7 @@ His longtime friend, John Stamos, also paid tribute t o Love on social media.
 &#x201C;Tonight, I&#x2019;ll cry myself to sleep. I can&#x2019;t remember the last time I did that,&#x201D; the actor wrote Saturday in an Instagram post. &#x201C;I&#x2019;ve spent so much of my life celebrating the joy that he brought. Now I&#x2019;m realizing that the deeper the joy, the deeper the sorrow. It&#x2019;s been a privilege to have loved someone enough to hurt this much. Mike Love Unfinished by me.&#x201D;
 
 ============================================================
-[39] Wait, Marshals Referenced A Kevin Costner Classic While Seemingly Setting Up THAT Yellowstone Return
+[40] Wait, Marshals Referenced A Kevin Costner Classic While Seemingly Setting Up THAT Yellowstone Return
 Source: CinemaBlend | Status: expanded | Words: 360
 Published: 2026-11-30T02:01:00+00:00
 URL: https://www.cinemablend.com/television/marshals-referenced-kevin-costner-field-of-dreams-seemingly-setting-up-jimmy-yellowstone-return
@@ -1385,7 +1411,7 @@ Now, considering she came from Texas and she’s good with horses, I’m fairly 
 Luke Grimes has said that Jimmy is going to be on Marshals to help Kayce out, and showrunner Spencer Hudnut has specified that Jimmy will be at East Camp . Grimes also specifically mentioned the equine therapy while talking about this, so it’s not like this revelation is surprising.
 
 ============================================================
-[40] Before Robert Pattinson's James Bond Reboot, the Movie that Redefined the Franchise Is About to Roll the Dice on a New Streaming Home
+[41] Before Robert Pattinson's James Bond Reboot, the Movie that Redefined the Franchise Is About to Roll the Dice on a New Streaming Home
 Source: ComicBook.com | Status: expanded | Words: 704
 Published: 2026-11-30T02:00:00+00:00
 URL: https://comicbook.com/movies/news/before-robert-pattinsons-james-bond-reboot-the-movie-that-redefined-the-franchise-is-about-to-roll-the-dice-on-a-new-streaming-home
@@ -1409,7 +1435,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] Marvel Plans To Release New Doomsday Content This Week and This Is When You Can Catch It
+[42] Marvel Plans To Release New Doomsday Content This Week and This Is When You Can Catch It
 Source: ComicBook.com | Status: expanded | Words: 615
 Published: 2026-11-30T01:41:17+00:00
 URL: https://comicbook.com/uncategorized/news/marvel-plans-to-release-new-doomsday-content-this-week-and-this-is-when-you-can-catch-it
@@ -1437,7 +1463,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Test Audiences Had A Big Problem With The Last Hunger Games Prequel. Why?
+[43] Test Audiences Had A Big Problem With The Last Hunger Games Prequel. Why?
 Source: CinemaBlend | Status: expanded | Words: 227
 Published: 2026-11-30T01:30:00+00:00
 URL: https://www.cinemablend.com/movies/test-audiences-big-problem-last-hunger-games-prequel-ballad-songbirds-snakes-francis-lawrence-tom-blyth
@@ -1453,7 +1479,7 @@ Odd, isn’t it? Francis Lawrence revealed these details about the 2023 adaptati
 It’s interesting to think about, huh? The Ballad of Songbirds and Snakes follows Snow before he becomes president. He’s a teenager played by Tom Blyth, who many fans noted is quite an attractive actor. Many think that Blyth’s attractiveness may have led some audiences to sympathize with him. Another great point in there is how the movie doesn’t include Snow’s internal monologue as the book does, so all that people are seeing is the “facade” he puts up rather than his grave intentions.
 
 ============================================================
-[43] Lucasfilm Changed One Key Star Wars x Marvel Crossover Scene And It Makes a Lot of Sense
+[44] Lucasfilm Changed One Key Star Wars x Marvel Crossover Scene And It Makes a Lot of Sense
 Source: ComicBook.com | Status: expanded | Words: 515
 Published: 2026-11-30T01:25:52+00:00
 URL: https://comicbook.com/comics/news/lucasfilm-changed-one-key-star-wars-x-marvel-crossover-scene-and-it-makes-a-lot-of-sense
@@ -1479,7 +1505,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] This Massive Heritage Auctions Lot Includes Some of Superboy's Weirdest Silver Age Adventures
+[45] This Massive Heritage Auctions Lot Includes Some of Superboy's Weirdest Silver Age Adventures
 Source: ComicBook.com | Status: expanded | Words: 1226
 Published: 2026-11-30T01:25:00+00:00
 URL: https://comicbook.com/collectibles/news/this-massive-heritage-auctions-lot-includes-some-of-superboys-weirdest-silver-age-adventures
@@ -1509,7 +1535,7 @@ Oh there are so many great pieces from Frank Frazetta! I've always loved Death D
 Also the Buck Rodger’s covers he did for Famous Funnies.
 
 ============================================================
-[45] John Wayne's Name May Be Removed From Orange County Airport; Actor's Son Responds
+[46] John Wayne's Name May Be Removed From Orange County Airport; Actor's Son Responds
 Source: Deadline | Status: expanded | Words: 864
 Published: 2026-11-30T01:04:32+00:00
 URL: https://deadline.com/2026/11/john-wayne-name-removed-from-airport-1237234999
@@ -1553,7 +1579,7 @@ Wagner said if historical figures are judged by today's standards, "nobody is go
 City News Service contributed to this report.
 
 ============================================================
-[46] It Will Be Easy to Binge-Watch Keanu Reeves' $1B Action Fable Franchise for Free in December
+[47] It Will Be Easy to Binge-Watch Keanu Reeves' $1B Action Fable Franchise for Free in December
 Source: ComicBook.com | Status: expanded | Words: 676
 Published: 2026-11-30T01:00:00+00:00
 URL: https://comicbook.com/movies/news/it-will-be-easy-to-binge-watch-keanu-reeves-1b-action-fable-franchise-for-free-in-december
@@ -1577,7 +1603,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[47] 5 Bizarre Spider-Man Mutations That Left Peter Parker Barely Human
+[48] 5 Bizarre Spider-Man Mutations That Left Peter Parker Barely Human
 Source: ComicBook.com | Status: expanded | Words: 1081
 Published: 2026-11-30T00:43:00+00:00
 URL: https://comicbook.com/comics/list/5-bizarre-spider-man-mutations-that-left-peter-parker-barely-human
@@ -1617,7 +1643,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[48] New Doomsday Latverian Witch Details Confirm Big “Surprises” &#038; Changes from the Comics
+[49] New Doomsday Latverian Witch Details Confirm Big “Surprises” &#038; Changes from the Comics
 Source: ComicBook.com | Status: expanded | Words: 606
 Published: 2026-11-30T00:28:07+00:00
 URL: https://comicbook.com/movies/news/new-doomsday-latverian-witch-details-confirm-big-surprises-changes-from-the-comics
@@ -1645,7 +1671,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[49] Candace Cameron Bure Felt ‘Duped’ After Joining ‘The View’ Because She Was Told It Was ‘Steering Away From Politics’: ‘I Came in a Bit Naive’
+[50] Candace Cameron Bure Felt ‘Duped’ After Joining ‘The View’ Because She Was Told It Was ‘Steering Away From Politics’: ‘I Came in a Bit Naive’
 Source: Variety | Status: expanded | Words: 379
 Published: 2026-11-30T00:25:35+00:00
 URL: https://variety.com/2026/tv/news/candace-cameron-bure-the-view-politics-1236960587
@@ -1665,34 +1691,4 @@ Bure was announced as a co-host for Season 19 alongside Pauia Faris in July 2015
 On the same episode, Bure opened up about the &#x201C;substantial&#x201D; residuals she still receives from &#x201C;Full House,&#x201D; the sitcom she starred in as D.J. Tanner for eight seasons from 1987 to 1995. &#x201C;I&#x2019;m always happy when I open that check and deposit it,&#x201D; she said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 McBride then brought up Bure&#x2019;s &#x201C;Full House&#x201D; co-star Jodie Sweetin , who made headlines back in April when the actress revealed on the podcast she&#x2019;d received a &#x201C;one-cent check&#x201D; for the sitcom. &#x201C;She said she doesn&#x2019;t get much now,&#x201D; Bure said. &#x201C;And I was like, &#x2018;Jodie, you gotta check with your agent or you gotta call your bank.&#x2019; &#x2019;Cause I still get residuals.&#x201D;
-
-============================================================
-[50] 'Grand Theft Auto IV' Soundtrack Debuts at No. 1 … and It's the First Videogame ST Album to Even Reach the Top 20
-Source: Variety | Status: expanded | Words: 533
-Published: 2026-11-30T00:21:11+00:00
-URL: https://variety.com/2026/music/news/grand-theft-auto-soundtrack-top-billboard-album-chart-1236960574
-------------------------------------------------------------
-SUMMARY:
-With "Grand Theft Auto VI" fever in full gear, it's no great shock that a soundtrack album for the latest iteration of the franchise debuted at No. 1 on the Billboard 200 album chart. What is perhaps surprising is that "Grand Theft Auto VI: The Album" is the first videogame soundtrack to even make the […]
-
-CONTENT / EXTRACTED DETAILS:
-With " Grand Theft Auto VI " fever in full gear, it's no great shock that a soundtrack album for the latest iteration of the franchise debuted at No. 1 on the Billboard 200 album chart. What is perhaps surprising is that " Grand Theft Auto VI: The Album " is the first videogame soundtrack to even make the top 20, let alone, according to Billboard .
-
-The soundtrack bowed on top with 165,000 equivalent album units, per Luminate. Full album sales added up to 85,000 copies, accounting for more than half the unit total. Its songs were streamed 80.79 million times in all. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; }); Related Stories Hollywood Is Obsessed With a Cheeky Slogan Tee
-
-The album had the best weekly tally for a soundtrack or various-artists compilation since the "A Star Is Born" soundtrack came out eight years ago. It's also the first time a soundtrack reached No. 1 since "KPop Demon Hunters" did it in October of last year.
-
-There were several increasingly expansive track lists released during the initial charting week, starting with a 34-song standard edition on digital and physical formats, followed three days later by a digital deluxe edition tagging on an additional 23 tracks for a total of 57, and then an iTunes-exclusive edition that added four more to bring it up to 61 cuts.
-
-Among the artists represented with new songs in the ever-expanding soundtrack: Morgan Wallen, SZA, Dua Lipa, Travis Scott, Future, Lana Del Rey, Jennie, Zara Larsson, Slayyyter, PinkPantheress, Don Toliver, Tame Impala, Cardi B, Justice, King Gizzard & the Lizard Wizard, Keith Richards, Playboi Carti, Burna Boy, Gunna and Rauw Alejandro.
-
-The album that debuted at No, 1 last week, Ateez's "Golden Hour: Part 6," is absent from the top 10 in week 2. (Billboard only releases the top 10, initially, so there will be a wait to see how many chart positions it fell.) U2 also dropped out of the top 10 after the band's No. 4 debut. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-Olivia Rodrigo 's perennially chart-topping "You Look Pretty Sad for a Girl So in Love" had to settle for being bumped down to No. 1, with 64,000 equivalent album units.
-
-The other top 10 debut was Tomorrow x Together's "Perfect Storm," in at No. 3 with 63,000 units. Album sales accounted for nearly all of that tally, with 60,000 copies sold. Billboard reported there were more than 25 physical variants available of the album.
-
-The true Christmas season on the chart kicked off with chart re-entries from holiday albums by Bing Crosby at No. 8 and Michel Bubl&#xE9; at No. 9, with more sure to follow in December.
-
-The holdovers in the top 10 were Ella Langley's "Dandelion," up two spots to No. 4 with a 17% increase in the wake of her six-trophy CMAs triumph and multiple Grammy nominations; Morgan Wallen at No. 5; Noah Kahan at Nos. 6-7 with "The Great Divide" and "Stick Season"; and Olivia Dean at No. 10.
 
