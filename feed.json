@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-01T18:56:54.641Z"
+    "updated_at": "2026-12-01T18:58:50.591Z"
   },
   "articles": [
+    {
+      "id": "d18b46a9-9749-4e4b-895f-9d0f1c822972",
+      "title": "Broadway Sees Highest-Grossing, Best-Attended Thanksgiving Week Ever",
+      "summary": "'Hamilton' had the highest gross in the industry last week, as 'MJ' and 'A Few Good Men' broke records.",
+      "content": "Broadway had its best-attended and highest-grossing Thanksgiving week in history.\n\nHamilton led the industry with $3.96 million as average ticket price also increased to $371, followed by The Lion King with $2.8 million. Both jumped up close to $1 million from the prior week. Other Desert Cities brought in $2.5 million (though that tally was down from the prior week), followed by Harry Potter and the Cursed Child with $2.45 million.\n\nMJ broke its box office record at the Neil Simon Theatre for the eighth time, bringing in $2.3 million. And A Few Good Men broke the record for highest weekly gross for a play at the Vivian Beaumont Theatre, bringing in close to $1.6 million. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Lifestyle Rosamund Pike On Starring in Spiky Stage Drama 'Inter Alia': \"I Like to Do Things That Are Provocative\" Business IATSE Reaches Tentative Agreement for Broadway Stagehands\n\nTwo Strangers (Carry a Cake Across Manhattan) played its final performance on Broadway on Nov. 29, with grosses jumping back to their highest levels since the beginning of 2026. The musical brought in $767,534 and played to 86 percent capacity. And while its Broadway run is over, the two-hander announced it will move Off-Broadway in spring 2027.\n\nSchmigadoon! also had a particularly well-selling week, bringing in $1.2 million, more than $350,000 from the prior week, and close to its highest tally ever, brought in during the week of July 20.\n\nOverall, industry grosses hit $49 million, up 21 percent from the prior week and up 1.4 percent from this week last season. Ticket prices for most shows saw an increase, with overall average ticket price up $26.47 from the prior week, however, interestingly, prices were $7.12 lower than the same week last year.\n\nAttendance reached 315,899, up 0.74 percent from the prior week and up 6 percent from last season. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThis period leads into what is typically the highest-grossing weeks for Broadway productions, anchored by crowds coming in for Christmas and New Year's Eve. Nine productions performed last week as part of the Thanksgiving Day Parade, however it remains to be seen if their medley, rather than individual performances, has an impact on ticket buying behavior.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/lifestyle/arts/broadway-highest-grossing-best-attended-thanksgiving-week-1236766076",
+      "published_at": "2026-12-01T18:57:59+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 403,
+      "extracted_at": "2026-12-01T18:58:36.198543+00:00",
+      "updated_at": "2026-12-01T18:58:36.198543+00:00"
+    },
     {
       "id": "0bd91f81-b131-4166-b3aa-8b99694f2ede",
       "title": "Everything We Know About ‘The Pitt’ Season 3 So Far",
@@ -742,21 +757,6 @@
       "word_count": 404,
       "extracted_at": "2026-12-01T17:00:35.161993+00:00",
       "updated_at": "2026-12-01T17:00:35.161993+00:00"
-    },
-    {
-      "id": "4673d5e3-b042-4bc4-a483-730eaf2e8a84",
-      "title": "Michael Caine, Beloved Actor and The Dark Knight Trilogy Star, Dies at 93",
-      "summary": "Image Courtesy of Warner Bros. Pictures Sir Michael Caine, the iconic UK actor best known to comic book fans for his role as Alfred in Christopher Nolan's The Dark Knight trilogy, has passed away. News of Caine's death comes from a family statement (via Deadline), which confirms he died today, Tuesday, December 12. It reads: “It is with great sadness we […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Sir Michael Caine, the iconic UK actor best known to comic book fans for his role as Alfred in Christopher Nolan's The Dark Knight trilogy, has passed away. He was 93.\n\nNews of Caine's death comes from a family statement (via Deadline ), which confirms he died today, Tuesday, December 12. It reads: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.”\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/michael-caine-beloved-actor-and-the-dark-knight-trilogy-star-dies-at-93",
-      "published_at": "2026-12-01T16:56:05+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 156,
-      "extracted_at": "2026-12-01T17:02:28.011198+00:00",
-      "updated_at": "2026-12-01T17:02:28.011198+00:00"
     }
   ]
 }
