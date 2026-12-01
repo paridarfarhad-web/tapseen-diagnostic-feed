@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-01T17:12:43.896Z"
+    "updated_at": "2026-12-01T17:14:44.156Z"
   },
   "articles": [
+    {
+      "id": "87a63d92-3367-4866-b5ae-26220ae29157",
+      "title": "Michael Caine Dies at 93",
+      "summary": "Michael Caine, one of England’s most prolific imports to Hollywood and the star of films including “Alfie,” “California Suite,” “Hannah and Her Sisters” and “The Cider House Rules,” winning Oscars for the last two, has died. He was 93 year old, his family confirmed in a statement. Deadline was first to report the news. Caine […]",
+      "content": "Michael Caine , one of England&#x2019;s most prolific imports to Hollywood and the star of films including &#x201C;Alfie,&#x201D; &#x201C;California Suite,&#x201D; &#x201C;Hannah and Her Sisters&#x201D; and &#x201C;The Cider House Rules,&#x201D; winning Oscars for the last two, has died. He was 93 year old, his family confirmed in a statement. Deadline was first to report the news.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103",
+      "published_at": "2026-12-01T17:12:43+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-53072718.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 55,
+      "extracted_at": "2026-12-01T17:14:30.082787+00:00",
+      "updated_at": "2026-12-01T17:14:30.082787+00:00"
+    },
     {
       "id": "609714eb-3b51-448f-ba27-a0c3dcd7feb7",
       "title": "'Just Look Up' and 'Who Is Still Alive' Directors on Using Their Cameras to Spotlight Advocates and Victims of Humanitarian Crises",
@@ -742,21 +757,6 @@
       "word_count": 117,
       "extracted_at": "2026-12-01T15:56:25.735303+00:00",
       "updated_at": "2026-12-01T15:56:25.735303+00:00"
-    },
-    {
-      "id": "c5aaf50c-e8b9-407d-89b6-0ee248983e6a",
-      "title": "Huw Edwards Doc Wouldn’t Have Been Greenlit at BBC, Chief Content Officer Says",
-      "summary": "BBC chief content officer Kate Phillips commented on the scandal surrounding the Huw Edwards documentary Tuesday at Content London. Asked if she would have commissioned the controversial Channel 4 show about the BBC news anchor convicted of making indecent images of children, she bluntly stated, “Absolutely not.” She added, “I don’t think I really need […]",
-      "content": "BBC chief content officer Kate Phillips commented on the scandal surrounding the Huw Edwards documentary Tuesday at Content London.\n\nAsked if she would have commissioned the controversial Channel 4 show about the BBC news anchor convicted of making indecent images of children, she bluntly stated, &#x201C;Absolutely not.&#x201D; She added, &#x201C;I don&#x2019;t think I need to say why not as it&#x2019;s very clear. But no, we would never do that on the BBC.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nEarlier in the day, Channel 4 board member Alex Burford resigned over the planned broadcast of the documentary.\n\nIn 2024, Edwards was given a six-month suspended prison sentence and put on the sex offenders register for seven years.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/global/bbc-chief-content-officer-huw-edwards-documentary-1236961984",
-      "published_at": "2026-12-01T15:54:51+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2172375259.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 131,
-      "extracted_at": "2026-12-01T16:30:32.542408+00:00",
-      "updated_at": "2026-12-01T16:30:32.542408+00:00"
     }
   ]
 }
