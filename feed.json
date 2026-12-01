@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-01T13:36:32.592Z"
+    "updated_at": "2026-12-01T13:50:37.415Z"
   },
   "articles": [
+    {
+      "id": "699d3341-76e3-483b-9e36-0c8d408771ad",
+      "title": "Channel 4 Board Member Resigns Over Huw Edwards Doc",
+      "summary": "A Channel 4 board member has resigned hours before the broadcaster plans to air a controversial Huw Edwards documentary. According to BBC News, Alex Burford — a music industry exec — has quit the board over Channel 4's insistence on broadcasting the documentary, which features an interview with convicted sex offender Edwards and has drawn […]",
+      "content": "A Channel 4 board member has resigned hours before the broadcaster plans to air a controversial Huw Edwards documentary.\n\nAccording to BBC News , Alex Burford &#x2014; a music industry exec &#x2014; has quit the board over Channel 4's insistence on broadcasting the documentary, which features an interview with convicted sex offender Edwards and has drawn heavy backlash from the U.K. government and advocacy groups for sexual abuse survivors. Related Stories How to Watch 'Yellowjackets’ Season 4 Online: The Hit Thriller Returns for Its Final Season\n\nIn a statement to Variety , a Channel 4 spokesperson said the broadcaster was \"disappointed\" about Burford's decision to resign as a non-executive director, though they claimed he \"has not seen the program.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThey added, \"Nonetheless we respect Alex's decision, and we would like to take this opportunity to thank him of his service to Channel 4 and wish him all the best for the future.\"\n\nThe statement continued: \"While it may be deeply uncomfortable viewing, Channel 4's 'Huw Edwards &#x2013; Guilty' is an important program in the public interest, precisely because it confronts a once powerful and trusted public figure with serious criminal behavior that he has never publicly answered questions about, while testing in detail the account Edwards now gives. As a public service broadcaster our remit is not to shy away from what is uncomfortable, but specifically to stimulate debate about our society.\"",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/global/huw-edwards-doc-channel-4-board-member-resigns-1236961828",
+      "published_at": "2026-12-01T13:49:55+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/huw.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 253,
+      "extracted_at": "2026-12-01T13:50:21.955002+00:00",
+      "updated_at": "2026-12-01T13:50:21.955002+00:00"
+    },
     {
       "id": "6663cf96-1655-41bf-a66e-639840432fac",
       "title": "Channel 4 Board Member Quits Over Huw Edwards Documentary",
@@ -742,21 +757,6 @@
       "word_count": 583,
       "extracted_at": "2026-12-01T07:34:03.209189+00:00",
       "updated_at": "2026-12-01T07:34:03.209189+00:00"
-    },
-    {
-      "id": "b13387dd-f153-4753-b550-61c78183eaa9",
-      "title": "Jimmy Kimmel Celebrates ABC Winning \"Bigly\" In FCC Lawsuit, Torches Brendan Carr: \"Your Boss Is An Idiot, And I’m Going To Keep Pointing That Out\"",
-      "summary": "In his return from a Thanksgiving break Monday night, Jimmy Kimmel took a victory lap after a federal judge on Wednesday sided with Kimmel's network ABC in its First Amendment lawsuit against the FCC, issuing a preliminary injunction to halt the commission's early review of ABC's broadcast licenses after agreeing with the network that the […]",
-      "content": "In his return from a Thanksgiving break Monday night, Jimmy Kimmel took a victory lap after a federal judge on Wednesday sided with Kimmel's network ABC in its lawsuit against the FCC , issuing a preliminary injunction to block the commission from demanding an early review of ABC's broadcast licenses after agreeing with the network that the Trump Administration had been retaliating against it.\n\nKimmel spent a major chunk of his Jimmy Kimmel Live! monologue on the legal win, which caps a seven-month process that started one day after President Donald Trump called for ABC to fire Kimmel when the FCC launched an early broadcast license review procedure, triggering ABC's lawsuit. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Knicks To Snub Trump With No White House Visit; Team Owners Call Foul, Kinda News Trump Posts That He's \"Working On Legislation To Bring Back Film & TV To United States\"\n\nLeading the effort for the FCC has been its chairman Brendan Carr who was Kimmel's main target on Monday, with the talk show host calling him \"Brendan Carr-leone\" among many humorous monikers. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"This rabid little rodent made the rounds this weekend on TV to lick his wounds; his FCC has vowed to continue this crusade despite the legal setback, saying the government 'looks forward to prevailing in full on this matter',\" Kimmel said. \"What matter? There&#x2019;s no matter! Your boss is an idiot, and I&#x2019;m going to keep pointing that out. That's the matter! The judge agreed with us. Bigly!\"\n\nCarr's boss, is, of course, Trump, who took center stage when Kimmel took issue with a claim made by Carr that some broadcast networks have ignored their obligation to operate in the public's interest.\n\n\"As far as the public interest goes, I happen to agree with Brendan Carr,\" Kimmel said. \"I believe the public has interest in the fact that a historically unpopular 34-time convicted felon is raking in billions of dollars, selling influence, emitting flatulence, ignoring the Constitution, violating our rights, protecting pedophiles, illegally rounding up our neighbors, and playing grabass with enemy dictators he desperately would like to be just like.\"\n\nNoting that he has the public interested by getting 10 million people to watch his monologue every night, Kimmel said, \"I would like the President to start operating in the public interest for a change instead of ordering his goon to go after everyone that gets under his black, blue and orange skin.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nKimmel went on to threaten Carr with legal action, too, calling on the FCC Chairman to change his name by December 10 because violates the \"public and his private interest\" of a show producer's 13-year-old son who happens to also be named Brendan Carr.\n\n\"If you refuse, I will be filing a lawsuit on behalf of young, innocent, good Brendan Carr against bald, bad adult Brendan Carr for bedouching his name,\" Kimmel said.\n\nEarlier in the monologue, Kimmel spoke of the string of natural disasters hitting Los Angeles lately, including the strong earthquake on Saturday and the current massive storm.\n\n\"The good news is, we survived the earthquake. The bad news, there&#x2019;s a flash flood warning in effect,\" he said. \"God is gonna get us somehow this week.\"\n\nYou can watch the monologue below:",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/11/jimmy-kimmel-reaction-abc-win-fcc-lawsuit-brendan-carr-1237236636",
-      "published_at": "2026-12-01T06:44:45+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/11/JimmyKimmelCarr.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 629,
-      "extracted_at": "2026-12-01T08:16:04.545693+00:00",
-      "updated_at": "2026-12-01T08:16:04.545693+00:00"
     }
   ]
 }
