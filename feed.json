@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-01T20:44:56.652Z"
+    "updated_at": "2026-12-01T20:48:51.208Z"
   },
   "articles": [
+    {
+      "id": "b0cdb34c-1779-4a5d-bf21-1f7b2b94af58",
+      "title": "Brittany Snow Recalls \"Challenging\" Sex Scene With Actor Who \"Didn't Believe in Deodorant\"",
+      "summary": "\"The wardrobe department had to get involved,\" the 'Hunting Wives' actress told Andy Cohen when asked about a shocking experience of on-set behavior.",
+      "content": "Brittany Snow is opening up about one of the most shocking instances of on-set behavior she witnessed while working as an actress, telling Andy Cohen that she once worked with an actor who didn't believe in using deodorant.\n\nDuring a Monday appearance on Watch What Happens Live with Andy Cohen , Snow and her Hunting Wives co-star Malin Akerman took part in the show's \"Clubhouse of Horrors\" segment. Andy Cohen asked the women to name an instance where on-set behavior left them \"shocked to the core,\" and the Pitch Perfect actress had a quick answer. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV 'The Hunting Wives' Creator Reveals Where Netflix Hit Jumps After a Wild Season 2: \"Two Titans Facing Off\" TV 'The Hunting Wives' Are Playing With Fire in Spicy Season 2 Trailer\n\n&#x201C;There was a man that I did a sex scene with in a movie that did not believe in deodorant,\" Snow said. \"Didn&#x2019;t believe in it, and he was very nervous about our sex scene.\"\n\nThe Beast in Me actress did not name the actor who declined to use deodorant, continuing, \"So that was really challenging. The wardrobe department had to get involved.\"\n\n&#x201C;Deodorant, it&#x2019;s a thing, guys,&#x201D; Snow said, with Akerman adding, &#x201C;Deodorant&#x2019;s a good thing. It&#x2019;s a great thing.&#x201D; Cohen quipped, &#x201C;Thoughtless men!&#x201D;\n\n&#x201C;Women don&#x2019;t do that. We&#x2019;re very considerate. That&#x2019;s why it&#x2019;s better,&#x201D; Snow added, as Akerman said, \"We all smell like flowers.\"\n\nSeason two of The Hunting Wives arrived on Netflix Nov. 26, and has already earned an early season three renewal . Snow stars as Sophie O&#x2019;Neil while Akerman portrays Margo Banks, with the second season logline reading, \"At the start of season two, Sophie and Margo are on the outs. But soon enough, old secrets and new foes force them back together. As they play their dangerous games, the question arises. Are they the hunters or the hunted?\"",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/brittany-snow-sex-scene-actor-deodorant-didnt-believe-1236766194",
+      "published_at": "2026-12-01T20:47:20+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 334,
+      "extracted_at": "2026-12-01T20:48:38.729729+00:00",
+      "updated_at": "2026-12-01T20:48:38.729729+00:00"
+    },
     {
       "id": "4981fc9e-153f-43e6-a99d-2dace97feab7",
       "title": "Nick Robinson Circling Apple Rom-Com 'In The Olympic Village' Reuniting Marc Webb With '(500) Days Of Summer' Scribes",
@@ -742,21 +757,6 @@
       "word_count": 429,
       "extracted_at": "2026-12-01T19:08:36.958273+00:00",
       "updated_at": "2026-12-01T19:08:36.958273+00:00"
-    },
-    {
-      "id": "bc990656-f230-4669-8bff-699ea80a50c8",
-      "title": "David Fincher Reveals Two Sequences From Quentin Tarantino’s Abandoned ‘The Movie Critic’ Were Reworked Into ‘Cliff Booth’",
-      "summary": "Waste not, want not, right? Quentin Tarantino may have infamously abandoned “ The Movie Critic ” just months before it was supposed to shoot, but some of the material he wrote for his would-be tenth and final film found a second life. In a new interview with Letterboxd, director David Fincher revealed that two sequences were reworked for “The Further Mis-Adventures Of Cliff Booth,” including the movie-centric monologue delivered by Elizabeth Debicki and a figure-eight racing sequence that Brad Pitt was particularly eager to salvage. Continue reading David Fincher Reveals Two Sequences From Quentin Tarantino’s Abandoned ‘The Movie Critic’ Were Reworked Into ‘Cliff Booth’ at The Playlist.",
-      "content": "Waste not, want not, right? Quentin Tarantino may have infamously abandoned “ The Movie Critic ” just months before it was supposed to shoot, but some of the material he wrote for his would-be tenth and final film found a second life. In a new interview with Letterboxd, director David Fincher revealed that two sequences were reworked for “The Further Mis-Adventures Of Cliff Booth,” including the movie-centric monologue delivered by Elizabeth Debicki and a figure-eight racing sequence that Brad Pitt was particularly eager to salvage. Continue reading David Fincher Reveals Two Sequences From Quentin Tarantino’s Abandoned ‘The Movie Critic’ Were Reworked Into ‘Cliff Booth’ at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/david-fincher-quentin-tarantino-the-movie-critic-cliff-booth-recycled-sequences-20261201",
-      "published_at": "2026-12-01T18:32:22+00:00",
-      "image_url": "https://www.youtube.com/embed/fJH-wfSXnWg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 107,
-      "extracted_at": "2026-12-01T18:32:34.869355+00:00",
-      "updated_at": "2026-12-01T18:32:34.869355+00:00"
     }
   ]
 }
