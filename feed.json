@@ -5,13 +5,28 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-01T20:36:52.431Z"
+    "updated_at": "2026-12-01T20:40:56.102Z"
   },
   "articles": [
     {
+      "id": "0a152eec-24b9-4bfa-a197-2cad310c6607",
+      "title": "ESPN Execs Stiff-Arm Questions About Joe Buck And Troy Aikman At Disney Super Bowl Briefing",
+      "summary": "ESPN executives stiff-armed questions about one of the football season's hottest topics at a press briefing Tuesday, declining to discuss the behind-the-scenes conflict roiling their Monday Night Football booth. During a brief media session at the end of the two-and-a-half-hour Disney Super Bowl preview event, ESPN Chairman Jimmy Pitaro offered brief remarks about play-by-play man […]",
+      "content": "ESPN executives stiff-armed questions about one of the football season's hottest topics at a press briefing Tuesday, declining to discuss the behind-the-scenes conflict roiling their Monday Night Football booth.\n\nDuring a brief media session at the end of the two-and-a-half-hour Disney Super Bowl preview event, ESPN Chairman Jimmy Pitaro offered brief remarks about play-by-play man Joe Buck and analyst Troy Aikman. They are slated to call Super Bowl LXI on ABC, ESPN and other Disney platforms on February 14. After Buck got a multi-year contract extension, Aikman was reportedly never engaged by ESPN brass, who appear to be willing to let his contract expire next February. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Key Takeaways From Bob Iger Book: Disney CEO's Insecurities, Yacht Obsession, Marvel Clashes & More News New Book Alleges Former Disney Chief Bob Iger Impregnated Employee Leading To \"Traumatic Termination Procedure\"\n\nOrdinarily, a press event on a Tuesday 10 weeks out from the big game would heavily feature the main announcers. Buck and Aikman, who called Monday night's game in Tampa, FL, did not participate, leaving Get Up host Mike Greenberg, NFL studio host Chris Berman and Good Morning America host (and ESPN alum) Robin Roberts as the only on-air personalities. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"I don't have anything new to add,\" Pitaro said, noting he has addressed the situation in recent weeks at a couple of industry conferences. \"They are both professionals and have been great on air all season. They have delivered for ESPN. They've delivered for the fans. They've delivered for the league and we expect that to continue through the Super Bowl. And our entire team understands. I said this a couple times on stage today, that we understand the privilege of having a Super Bowl and the mission, which is to deliver the best Super Bowl production possible.\"\n\nDuring an open Q&A period with the media, Pitaro and programming chief Burke Magnus were asked multiple follow-up questions about the NFL booth but the execs opted to kill the clock.\n\n\"We never talk about contract discussions or negotiations &#x2013; not just in relation to Joe and Troy. It's in relation to any talent that we have,\" Pitaro said. \"We just don't do it until we're ready to do it. And we've been pretty consistent here that we are gonna speak to this and address it after the season. Our focus is on the Super Bowl right now.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nAsked if he had advised Buck and Aikman to avoid discussing contracts or their relationship during telecasts, Pitaro said, \"I'm not going to disclose what I've talked to Joe and Troy about, but yes, I've talked to both of them.\" Tensions flared between the two during one MNF broadcast this season, according to press reports, with crew members witnessing Aikman challenge Buck about his decision to negotiate solo after a quarter-century as a member of a two-man booth.\n\nMagnus was asked if he would do anything differently if he were granted a do-over. \"I'm not going to answer that,\" the exec replied. \"Jimmy said everything there is to say about this topic.\"\n\nReports of friction between Buck and Aikman surfaced early in the season, bringing to an abrupt end the four-plus-year period when the pair were considered the top NFL on-air tandem. After 20 years together at Fox, they moved to ESPN in 2022, helping the company land an improved schedule of weekly games. Money, as is often the case, drove a wedge between the booth partners, with Buck getting a raise and signing a contract extension earlier this year. Aikman, meanwhile, was reportedly never approached by network execs about a new deal and his contract is expected to run out next February.\n\nDespite the acrimony, Aikman recently dispelled rumors that he might bail out on ESPN before the Super Bowl, confirming in his weekly Dallas radio appearance that he will be in the booth with Buck.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/espn-joe-buck-troy-aikman-disney-super-bowl-1237236936",
+      "published_at": "2026-12-01T20:40:16+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1678284207.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 737,
+      "extracted_at": "2026-12-01T20:40:39.096343+00:00",
+      "updated_at": "2026-12-01T20:40:39.096343+00:00"
+    },
+    {
       "id": "3dbc69f2-50a1-4f77-a1b0-f132b9a6ff54",
-      "title": "Paramount+ Developing Legal Series 'Probably Not Guilty' From Leila Gerstein",
-      "summary": "EXCLUSIVE: Leila Gerstein has sold a new comedic, legal, action-adventure pitch to Paramount+, sources tell Deadline. Reps for the streamer declined to comment. This is the second TV pitch sale for Gerstein in recent weeks; as you may recall, she just set up a romantic dramedy at Netflix that she’ll write and EP. She’ll also […]",
+      "title": "Paramount+ Buys Light Hour-Long Legal Pitch 'Probably Not Guilty' From Leila Gerstein",
+      "summary": "EXCLUSIVE: Leila Gerstein has sold a comedic, legal, action-adventure pitch to Paramount+, sources tell Deadline. Reps for the streamer declined to comment. This is the second TV pitch sale for Gerstein in recent weeks; as you may recall, she just set up a romantic dramedy at Netflix that she'll write and EP. She'll also write […]",
       "content": "EXCLUSIVE: Leila Gerstein has sold a new comedic, legal, action-adventure pitch to Paramount+ , sources tell Deadline.\n\nReps for the streamer declined to comment. This is the second TV pitch sale for Gerstein in recent weeks; as you may recall, she just set up a romantic dramedy at Netflix that she&#x2019;ll write and EP.\n\nShe&#x2019;ll also write and exec produce the new show, Probably Not Guilty , which revolves around a pampered idealistic lawyer, who now only practices in a strictly volunteer capacity &#x2014; between hosting dinner parties, caring for her rescue alpacas and taking mindful archery classes. The lawyer finds her perfect life in chaos when her fianc&#xE9; is accused of embezzling from his tech company, and worse, insists the only person he trusts to represent him is his former law school roommate, who also happens to be her ex-boyfriend -&#x2014;an irascible cynic who runs a law practice out of a diner in rural Northern California. The threesome then launches an increasingly dangerous investigation into the conspiracy, while simultaneously representing the quirky clients that keep the tiny diner law firm afloat. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News HBO Max Set To Imminently Unveil First Nordic Scripted Show In Years News Black Friday Streaming Deals Offered By Disney+, HBO Max, Paramount+, Peacock & More\n\nThe project was set up with Paramount Television Studios as its studio. That preceded the announcement that PTS would fold into Warner Bros. Television Studios in early 2027. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nGerstein has previously developed and created multiple shows including Hart of Dixie , which ran for four seasons on The CW and is currently experiencing a major spike in new viewers on Pluto. She also created and ran Saint X , based on the book of the same name, for Hulu.\n\nThe writer got her start working on The O.C. and Gossip Girl , and has since worked on series such as The Handmaid&#x2019;s Tale , for which she won an Emmy and a Golden Globe, Mrs. America and Looking for Alaska . She is repped by Kaplan/Perrone Entertainment, WME and Yorn Levine.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/leila-gerstein-sells-probably-not-guilty-pitch-paramount-1237237588",
@@ -20,8 +35,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 414,
-      "extracted_at": "2026-12-01T20:36:38.660109+00:00",
-      "updated_at": "2026-12-01T20:36:38.660109+00:00"
+      "extracted_at": "2026-12-01T20:38:37.776711+00:00",
+      "updated_at": "2026-12-01T20:38:37.776711+00:00"
     },
     {
       "id": "beed2ca9-3242-48e8-80c8-a199e06f13db",
@@ -742,21 +757,6 @@
       "word_count": 973,
       "extracted_at": "2026-12-01T18:32:33.855729+00:00",
       "updated_at": "2026-12-01T18:32:33.855729+00:00"
-    },
-    {
-      "id": "ce2a821a-a760-483a-9a60-521a8a4e6f38",
-      "title": "Timothèe Chalamet Thinks He Can Top Zendaya’s C-3PO Look From Dune (And I Actually Want To See It)",
-      "summary": "I think he's on to something...",
-      "content": "Zendaya ’s catalog of looks is iconic. That’s been the case for years, and she’s certainly proven that over and over again as she’s released projects on the 2026 movie schedule . Now, as we inch closer to the release of Dune: Part Three , we’re waiting to see what kind of outfits she and Law Roach have curated for this sci-fi film. Really, who wouldn’t be anticipating them, considering I’m sure we all remember that C-3PO-like suit she wore to the Dune: Part Two premiere? Actually, speaking of that, her co-star and fellow celebrity fashion icon, Timothèe Chalamet, has an idea for how they could top that metal look.\n\nConsidering the importance of the sandworms to Dune and, you know, those viral popcorn buckets inspired by the sandworms , Chalamet's pitch made me laugh. However, then I started to think about it, and I do think they could pull something off like this.\n\nWell, that love clearly does help her raise her own bar press tour after press tour, whether she’s trying to or not.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/timothee-chalamet-top-zendaya-c3po-look-dune-i-actually-want-see-sandworm",
-      "published_at": "2026-12-01T18:29:30+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/uxtemSqMLEx7aiN8b4yx2b-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 176,
-      "extracted_at": "2026-12-01T18:32:32.394803+00:00",
-      "updated_at": "2026-12-01T18:32:32.394803+00:00"
     }
   ]
 }
