@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-01T16:04:43.961Z"
+    "updated_at": "2026-12-01T16:08:42.061Z"
   },
   "articles": [
+    {
+      "id": "a0158afa-55e2-4cb7-8bea-fcb059034423",
+      "title": "I Watched 'GTA VI's' Version of Fox News So You Don't Have To",
+      "summary": "Weazel TV, a parody of conservative media that's been in the game's universe since 1998, has greatly expanded its programming for its new offering.",
+      "content": "Grand Theft Auto loves its guns, trucks and anything-goes South Florida setting. And though iterations prior to GTA VI didn't exactly reserve its grandest treatment for women, whom until now were not playable characters, the Rockstar Games franchise has never pushed a right-wing agenda &#x2014; it's parodied it.\n\nFor as long as Grand Theft Auto has had talk-radio stations, it's had sendups of the Rush Limbaughs and Alex Joneses. Where GTA VI really sends its message, however, is on Jason's (or is it Brian's?) TV set.\n\nWeazel, a parody of conservative media, has technically existed in the GTA universe since 1998, two years after Fox News launched. A decade later, Grand Theft Auto IV (2008) expanded Weazel News from its audio-only format to TV, though only as a commercial; Weazel's spin was also available as an in-game browsable website. Real-life technology advances for Grand Theft Auto V and Grand Theft Auto Online only ramped up the madness, but like pretty much everything else we now see as possible from a video game, GTA VI took things to a whole 'nother level.\n\nI've spent hours on Jason's (Brian's?) couch watching the news-heavy Weazel channel &#x2014; too many to be honest. (At this rate, Lucia may never get out of prison.) So far I've been pushed to vote Yes on Prop. 72 (legalize anti-aircraft weapons for citizens), seen Nein Beer ads (the brewski opposite Budweiser in World War II), and consumed a commercial for Sprunk Energy Drink, which uses the hashtag #staywoke. There have been bumpers for Weazel's non-news series like Senile Isle , a dementia-based dating competition, I Need a Bitch , a prison-based, err, dating competition, and Whose Dick's Whose? , in which one attempts to guess, well, you get it.\n\nJerry Turner anchors Weazel News, which reports on everything from drug busts to sightings of a Bigfoot-esque swamp creature dubbed \"Mr. Mangrove.\" Oh, and sometimes he comments on an interviewee's breast size.\n\nBut Weazel TV is not just 30-second spots intertwined with important enterprise reporting. It seamlessly weaves in actual scripted series. I've consumed entire episodes of The Johnsons &#x2014; a show mixing the animation style of The Simpsons (except everyone's a penis) with the raunch of South Park &#x2014; the farm-based police procedural Barnyard Blue , which yearns for the old days when police brutality was a basic law-enforcement tactic and the cops' authority was never questioned, and a superhero show literally titled Rightwing .\n\nThe title hero of Rightwing is kind of like a man-hawk who must use his \"toxic masculinity\" to save humanity from adversarial supervillains, like one devious female whose particular brand of evil is to \"empower\" other women to question the patriarchy.\n\nMan do I need a break from this manosphere. Time to get off my (virtual) ass, crack open a cold Patriot Beer (say \"nein\" to Nein), and feed my pet corn snake Delores.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/digital/i-watched-gta-vi-fox-news-1236761247",
+      "published_at": "2026-12-01T16:07:41+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 481,
+      "extracted_at": "2026-12-01T16:08:27.580026+00:00",
+      "updated_at": "2026-12-01T16:08:27.580026+00:00"
+    },
     {
       "id": "c8721666-191b-4f44-9a7a-a56a783f4cf7",
       "title": "Star Wars: Ahsoka Creator Breaks Silence on Replacing Ray Stevenson in Season 2",
@@ -655,18 +670,18 @@
     },
     {
       "id": "0c65af48-7ddf-4239-a5b1-924f61862bba",
-      "title": "'Voltron': Henry Cavill Stars In First Trailer For Amazon's Live Action Sci-Fi Movie, Release Date Revealed",
+      "title": "'Voltron' Trailer: Henry Cavill Stars In First Look At Amazon's Live Action Sci-Fi Movie; Release Date Revealed",
       "summary": "Amazon MGM has revealed the first trailer and release date for its live-action Voltron movie, which debuts May 5 exclusively online. No theatrical for this one. Rawson Marshall Thurber directs the film, which takes place generations after the goings on of the original 1980s animated TV series, and introduces a new team of Lion pilots […]",
       "content": "Amazon MGM has revealed the first trailer and release date for its live-action Voltron movie, which debuts May 5 exclusively online. No theatrical for this one.\n\nRawson Marshall Thurber directs the film, which takes place generations after the goings on of the original 1980s animated TV series, and introduces a new team of Lion pilots tasked with defending the universe from the evil Zarkon III.\n\nHenry Cavill plays the king of Altea, Sterling K Brown plays the villainous Zarkon III, and Rita Ora stars as the witch Haggar. The new generation of pilots is played by Daniel Quinn-Toye, Alba Baptista, John Harlan Kim, Tharanya Tharan, and Samson Kayo. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThurber co-wrote the screenplay with Ellen Shanman and produces alongside Todd Lieberman, David Hoberman, and Bob Koplar. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n&#x201C;I fell in love with Voltron when I was 9 years old,&#x201D; Thurber told IGN this week. &#x201C;Our film is based on the original series,&#x201D; Thurber noted, distancing it from Netflix&#x2019;s more recent animated revival, Voltron: Legendary Defender .\n\nThurber previously shared a video message with fans of the franchise during 2024 VoltCon, saying, &#x201C;I want to make sure that we stay true to the heart and the spirit of Voltron. In this film, we&#x2019;re going to be introducing an entirely new generation of pilots. We&#x2019;ve reimagined Voltron for the live-action world, but we&#x2019;re going to stay true to &#x2026; those iconic elements that you love, that I love. And I&#x2019;m so excited to share it with you.&#x201D;",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/voltron-henry-cavill-first-trailer-release-date-may-5-1237236923",
       "published_at": "2026-12-01T15:07:33+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2024/10/Henry-Cavill-Voltron.jpg",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Voltron.avif",
       "language": "en",
       "content_status": "expanded",
       "word_count": 315,
-      "extracted_at": "2026-12-01T15:08:22.834342+00:00",
-      "updated_at": "2026-12-01T15:08:22.834342+00:00"
+      "extracted_at": "2026-12-01T16:06:26.010347+00:00",
+      "updated_at": "2026-12-01T16:06:26.010347+00:00"
     },
     {
       "id": "4a730659-3b68-4bf1-a2ee-94015a666dea",
@@ -742,21 +757,6 @@
       "word_count": 597,
       "extracted_at": "2026-12-01T15:04:23.141255+00:00",
       "updated_at": "2026-12-01T15:04:23.141255+00:00"
-    },
-    {
-      "id": "fbe7bf44-5c36-413f-96f8-8b829b358433",
-      "title": "Timothèe Chalamet Details Thanksgiving Woes With Kylie Jenner (And Giving Thanks To The Knicks)",
-      "summary": "He's a family man and a sports fan!",
-      "content": "Thanksgiving has come and gone and, like the general public, various celebrities celebrated the holidays in their own ways. For instance, Brad Pitt spent it with family and girlfriend Ines de Ramon, while Henry Cavill served up a Texas-esque meal for his loved ones. Timothée Chalamet is now one of the latest stars to shed light on how they spent Turkey Day and, due to unforeseen circumstances, he had to make some last-minute changes. He spoke about how girlfriend Kylie Jenner fit into those plans and how he gave thanks for his Knicks.\n\nThe mere thought of having to brave that kind of traffic is just daunting to me on any day. However, dealing with that on a major holiday can be a whole other level of frustrating. So how did the Marty Supreme star’s sister feel about him not being present at dinner? Well, he explained that:\n\nFortunately, for Timothée Chalamet, he later told the host that he also didn’t make anyone unhappy by spending Thanksgiving with Jenner and her family. Interestingly, Chalamet’s comments also confirm the fact that the Kardashian/Jenner family, which may be where Kylie’s sister, Kim, shared her family Instagram photos from. With that, though, Kim’s bikini pics may not have been recent.\n\nDuring the 2025-2026 regular and postseasons, Chalamet was a consistent presence at Knicks games, and he subsequently soaked in the festivities after the team hoisted the Larry O'Brien Championship Trophy in June. As shown on Kimmel, he was even in the locker room after the big win and got champagne sprayed in his eyes . Chalamet has had to recover from the “wear and tear” of being a Knicks fan but, based on his Thanksgiving remarks, it was satisfying for him to give thanks (even if he was with his lady and not his family).",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/timothee-chalamet-talks-thanksgiving-woes-kylie-jenner-giving-thanks-knicks",
-      "published_at": "2026-12-01T15:01:26+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/zPiQgda3Nv5HWnCQwC8mdd-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 302,
-      "extracted_at": "2026-12-01T15:06:22.51061+00:00",
-      "updated_at": "2026-12-01T15:06:22.51061+00:00"
     }
   ]
 }
