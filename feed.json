@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T17:39:59.857Z"
+    "updated_at": "2026-12-02T17:45:54.419Z"
   },
   "articles": [
+    {
+      "id": "2212b8c9-dcf6-4691-9641-e461b5164589",
+      "title": "Twitch CEO Dan Clancy to Exit Livestream Platform",
+      "summary": "Clancy has been CEO of the popular Amazon-owned livestream platform since 2023, and before that was its president.",
+      "content": "Dan Clancy, the CEO of the livestreaming platform Twitch , is exiting the company.\n\nClancy announced his departure to staff Wednesday.\n\n\"I know for many of you this will come as a big surprise. Writing this blog post is a bit surreal for me. I have had lots of different roles in my career, but being the CEO of Twitch has easily been the one that has meant the most,\" Clancy wrote.\n\n\"You may be asking why I am moving on and what is next for me,\" he added. \"When I took on the role of CEO, there was a lot of work we needed to do to put Twitch on a healthy path, so that it could be a sustainable business for many years to come. I feel very good about the progress we have made over the last four years. Twitch is in a very different place today, and the impact of livestreaming on culture is greater than it has ever been. I remain incredibly bullish about the future of Twitch. And, I have a great deal of confidence in the Twitch team and their commitment to making Twitch better for all of you.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Business France Is the Test Ground for Netflix and Amazon Deals With Broadcasters. It's Been a Mixed Bag TV How Amin Joseph Brought \"Humanity\" to Sonny Liston in 'The Greatest'\n\nClancy said that he will stick around until his successor is in place.\n\nA computer scientist by trade, Clancy has been CEO of the video platform since 2023, and before that was its president.\n\nTwitch has quietly become one of the most influential video platforms in the world. While it was founded by and for gamers, it now has streamers across all sorts of genres, from Kai Cenat to Hasan Piker, reacting to sports, political news, and everything worth discussing.\n\nClancy himself is known to occasionally stream, and in his note he said he expects to do more of it: blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\n\"While I am moving on from my role as CEO, I don&#x2019;t plan to step away from the Twitch community,\" he wrote. \"One of the things I am looking forward to is having a bit more time to stream myself. Over the years, I&#x2019;ve had all sorts of ideas for streams that I&#x2019;ve never quite gotten around to. I look forward to experiencing more of Twitch as a streamer, and spending time with the communities I&#x2019;ve gotten to know. Hopefully, some of you will stop by my stream from time to time.\"",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561",
+      "published_at": "2026-12-02T17:43:56+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 462,
+      "extracted_at": "2026-12-02T17:45:41.26799+00:00",
+      "updated_at": "2026-12-02T17:45:41.26799+00:00"
+    },
     {
       "id": "23c850d4-b311-4810-ad0f-be12a5db9272",
       "title": "A Million Brits Sign Petition Railing Against Plans To Force Netflix Subscribers To Fund BBC",
@@ -742,21 +757,6 @@
       "word_count": 235,
       "extracted_at": "2026-12-02T16:11:36.738315+00:00",
       "updated_at": "2026-12-02T16:11:36.738315+00:00"
-    },
-    {
-      "id": "996b6843-002c-4b42-83e6-6602bd0fe1a5",
-      "title": "'The One Piece' Trailer: Anime Series Exploring The East Blue Saga Debuts On Netflix This February",
-      "summary": "On top of bringing the beloved manga series \" The One Piece \" to live action, Netflix is also going to adapt the first chapter in the East Blue saga with an anime series coming to the streaming service in the new year. They've dropped a trailer for the upcoming animated series and revealed that it will be arriving on February 4, 2027. READ MORE: December TV Preview: ‘Pride And Prejudice,’ ‘Only Murders In The Building,’ ‘Bad Monkey’ & More Must-Watch Shows This will introduce newcomers to Monkey D. Continue reading 'The One Piece' Trailer: Anime Series Exploring The East Blue Saga Debuts On Netflix This February at The Playlist.",
-      "content": "On top of bringing the beloved manga series \" The One Piece \" to live action, Netflix is also going to adapt the first chapter in the East Blue saga with an anime series coming to the streaming service in the new year. They've dropped a trailer for the upcoming animated series and revealed that it will be arriving on February 4, 2027. READ MORE: December TV Preview: ‘Pride And Prejudice,’ ‘Only Murders In The Building,’ ‘Bad Monkey’ & More Must-Watch Shows This will introduce newcomers to Monkey D. Continue reading 'The One Piece' Trailer: Anime Series Exploring The East Blue Saga Debuts On Netflix This February at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/the-one-piece-trailer-anime-the-east-blue-saga-netflix-20261202",
-      "published_at": "2026-12-02T16:05:56+00:00",
-      "image_url": "https://www.youtube.com/embed/Dh8wBxUv3Is",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 110,
-      "extracted_at": "2026-12-02T16:07:36.933651+00:00",
-      "updated_at": "2026-12-02T16:07:36.933651+00:00"
     }
   ]
 }
