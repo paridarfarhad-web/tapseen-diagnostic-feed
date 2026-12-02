@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T04:43:11.619Z"
+    "updated_at": "2026-12-02T05:05:17.604Z"
   },
   "articles": [
+    {
+      "id": "bb1c4f80-3d34-41bb-9998-f9fb3ec2035a",
+      "title": "Jenny McCarthy Says She Punched a Hollywood Exec Who ‘Pushed’ Her Into a Hotel Room: I ‘Broke His Nose’ and ‘Blood Just Came Spraying Out’",
+      "summary": "Jenny McCarthy recently revealed she once punched a Hollywood executive after he was “coming at” her in the early days of her career. “I came to L.A. in the early ’90s when casting couch was still full throttle. I have my own stories,” said McCarthy on an episode of her show, “The Jenny McCarthy Wahlberg […]",
+      "content": "Jenny McCarthy recently revealed she once punched a Hollywood executive after he was “coming at” her in the early days of her career. “I came to L.A. in the early ’90s when casting couch was still full throttle. I have my own stories,” said McCarthy on an episode of her show, “The Jenny McCarthy Wahlberg […]",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/news/jenny-mccarthy-punched-hollywood-exec-nose-1236962930",
+      "published_at": "2026-12-02T05:04:35+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2268002504.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 56,
+      "extracted_at": "2026-12-02T05:05:00.029374+00:00",
+      "updated_at": "2026-12-02T05:05:00.029374+00:00"
+    },
     {
       "id": "f314c4f0-bcfc-4132-8842-922c72fd3821",
       "title": "'South Park' Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped",
@@ -742,21 +757,6 @@
       "word_count": 2511,
       "extracted_at": "2026-12-01T23:42:46.212184+00:00",
       "updated_at": "2026-12-01T23:42:46.212184+00:00"
-    },
-    {
-      "id": "1db77611-0a5c-42af-ac2a-1ffa18daab62",
-      "title": "Avengers: Doomsday Confirms Sienna Spiro's Cover Song for the Film, And You Heard the Original in the MCU Already",
-      "summary": "Marvel Studios Marvel Studios may be going a little overboard with its marketing campaign for Avengers: Doomsday, because apparently even the soundtrack for the film is leaning into themes of the multiverse. It's been confirmed that music artist Sienna Spiro has a song that will be on the Doomsday soundtrack; however, the song is a cover of […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Marvel Studios may be going a little overboard with its marketing campaign for Avengers: Doomsday , because apparently even the soundtrack for the film is leaning into themes of the multiverse. It's been confirmed that music artist Sienna Spiro has a song that will be on the Doomsday soundtrack; however, the song is a cover of a different song that was previously used in a different Marvel movie.\n\nSo now Avengers: Doomsday is even using variant songs to tell its story of variant worlds going to war? That's next-level meta.\n\nMarvel Studios has confirmed that Sienna Spiro (\"Die on This Hill\", \"Maybe\") will be doing a cover of Skeeter Davis' song \"The End of the World\" for the Avengers: Doomsday soundtrack. Marvel Studios' official post gives us a small preview of the cover song, which already sounds like it's going to be a worthy rendition, one that sounds hauntingly fitting for the plot of Avengers: Doomsday . The Marvel multiverse is collapsing, and while the heroes of the Avengers, X-Men, and Fantastic Four each look to save their world from calamity, Doctor Doom (Robert Downey Jr.) will be stepping in to create his own world from the ashes of existence.\n\n\"The End of the World\" by Skeeter Davis was first used in the teaser trailer for Marvel's Eternals , which first premiered online in May of 2021. The original version of the song was recorded in 1962, making Spiro's cover a much-needed modern update. And, to be fair, Spiro's version is being used in much better fashion than Eternals used it; that first teaser was ominous and vague when it opened to that needle drop, before shifting into a more hopeful portrait of the Eternals as god-like protectors of humanity. In retrospect, it is funny that the ominous portion of the trailer is focused on Richard Madden's Ikaris, who does turn out to be an agent of the Celestials, willing to wipe out Earth. Foreshadowing in plain sight- well done, Marvel!\n\nAs stated, the concept of the world (or worlds ) ending is much more at home in Avengers: Doomsday . The final trailer showed us how the mass incursions between different Earths come down to the Avengers and X-Men worlds literally colliding, a sight that the heroes can clearly see in a sky that has more than one Earth floating in it.\n\nThe connection between the needle drops in Avengers: Doomsday and Eternals is just one fun way that the fifth Avengers film is pulling together both the lore and the viewing experiences of so many other Marvel movies.\n\nAvengers: Doomsday will be released on December 18th.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/avengers-doomsday-confirms-sienna-spiros-cover-song-for-the-film-and-you-heard-the-original-in-the-mcu-already",
-      "published_at": "2026-12-01T23:39:03+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 496,
-      "extracted_at": "2026-12-01T23:40:46.080054+00:00",
-      "updated_at": "2026-12-01T23:40:46.080054+00:00"
     }
   ]
 }
