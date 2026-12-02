@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T18:44:02.464Z"
+    "updated_at": "2026-12-02T18:48:04.411Z"
   },
   "articles": [
+    {
+      "id": "ceeeee43-ff47-41ad-9f9e-340d07f8251d",
+      "title": "Bears-Lions Scores Best Thanksgiving Day NFL Audience On CBS; Eagles-Cowboys &#038; Chiefs-Bills Also Set Records",
+      "summary": "Thanksgiving day was one for the record books with some of the most-watched professional football games ever. CBS led the pack with an average 50.2 million viewers tuned in to see the Chicago Bears defeat the Detroit Lions, per Nielsen. The telecast peaked with 66 million viewers in the last moments of the game, marking […]",
+      "content": "Thanksgiving day was one for the record books with some of the most-watched professional football games ever.\n\nCBS led the pack with an average 50.2 million viewers tuned in to see the Chicago Bears defeat the Detroit Lions, per Nielsen. The telecast peaked with 66 million viewers in the last moments of the game, marking the highest peak for a regular-season game in NFL history.\n\nThis year's matchup also saw 34% audience growth over Thanksgiving Day 2024, when both of those same teams met in the early window. That's a big showing for the early afternoon window, up 5% from last year's comparable Packers-Lions matchup. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories Acquisitions More Buyers Board 'Baywatch' Ahead Of Fox Premiere News 'The Hunting Wives' Season 2 Debuts To 4.2 Million Views Over Thanksgiving Weekend\n\nIn fact, it's the NFL's first early Thanksgiving game ever to reach more than 50 million viewers. CBS is the only network to have surpassed that milestone for a regular-season game (and still holds the record for most-watched regular-season game for last year's Thanksgiving Chiefs-Cowboys). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nSpeaking of those teams, both also played on Thanksgiving but couldn't quite muster the same audiences. The NFC East showdown between the Eagles and the Cowboys drew nearly 49 million viewers to Fox , which was still the network's most-watched NFL regular-season game on record, peaking at 52.6 million viewers.\n\nNBC had the Chiefs-Bills showdown, which averaged 39.1 million viewers across NBC, Peacock, and Telemundo. Peaking at 43.6 million viewers in the second quarter, the game handed the network the most-watched primetime NFL regular-season game since 1990.\n\nNetflix also joined the fray for the first time on Thanksgiving eve. The Packers-Rams game averaged 16.5 million viewers in the U.S., per Nielsen, peaking at 19.9 million.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/bears-lions-thanksgiving-nfl-viewership-eagles-cowboys-chiefs-1237238656",
+      "published_at": "2026-12-02T18:46:52+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Thanksgiving-Day-NFL-Ratings.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 362,
+      "extracted_at": "2026-12-02T18:47:45.752884+00:00",
+      "updated_at": "2026-12-02T18:47:45.752884+00:00"
+    },
     {
       "id": "52b927a1-6c7a-4ec2-b38c-acb49bc26a82",
       "title": "‘You Can See Everything’ Composer Ari Balouzian Worked Alone on Scoring Elizabeth Holmes Doc for Years",
@@ -742,21 +757,6 @@
       "word_count": 422,
       "extracted_at": "2026-12-02T17:03:42.133316+00:00",
       "updated_at": "2026-12-02T17:03:42.133316+00:00"
-    },
-    {
-      "id": "54369b8a-07f1-4025-b89d-c0e384994a10",
-      "title": "Michael Caine Essentials: Remembering A Legend Of British Cinema",
-      "summary": "Few actors have embodied as many seemingly contradictory qualities as Michael Caine , the legendary British actor who passed away on December 1 at the age of 93. Dashing, effortlessly cool, and armed with an unmistakable Cockney accent, Caine brought a distinctly working-class swagger, rakish charm, and wickedly dry wit to British cinema in the ’60s. He could be the epitome of sophistication and old-world elegance or a ruthlessly nasty bastard, a charming rogue or a cold-blooded professional. Continue reading Michael Caine Essentials: Remembering A Legend Of British Cinema at The Playlist.",
-      "content": "Few actors have embodied as many seemingly contradictory qualities as Michael Caine , the legendary British actor who passed away on December 1 at the age of 93. Dashing, effortlessly cool, and armed with an unmistakable Cockney accent, Caine brought a distinctly working-class swagger, rakish charm, and wickedly dry wit to British cinema in the ’60s. He could be the epitome of sophistication and old-world elegance or a ruthlessly nasty bastard, a charming rogue or a cold-blooded professional. Continue reading Michael Caine Essentials: Remembering A Legend Of British Cinema at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/michael-caine-essential-films-20261202",
-      "published_at": "2026-12-02T17:02:06+00:00",
-      "image_url": "https://www.youtube.com/embed/VfHhjuQsVFg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 92,
-      "extracted_at": "2026-12-02T17:03:39.904168+00:00",
-      "updated_at": "2026-12-02T17:03:39.904168+00:00"
     }
   ]
 }
