@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T22:22:09.601Z"
+    "updated_at": "2026-12-02T22:24:09.595Z"
   },
   "articles": [
+    {
+      "id": "411367f6-42d5-4e18-96c4-aaf4ac531b6f",
+      "title": "Druski Has A Message For Fans Yelling At Him In Public After His Viral ‘Full Price’ Sketch From SNL",
+      "summary": "It's the (full) price of fame.",
+      "content": "Druski was an unexpected pick to host Saturday Night Live , but the gamble paid off. It seems like more future SNL hosts could come from Instagram and TikTok, as his episode ended up being one of the highest-viewed episodes in two years. He's grateful for the love, but he does wish less people would stop shouting quotes from his most viral sketch.\n\nI've seen hundreds of memes of people working the \"He wanna pay full price\" line into various scenarios, so I can only imagine what Druski is going through. He's meeting so many people a day, and probably just hearing it enough it would literally drive him crazy.\n\nHe may feel better about it if people offered up some variety. Unfortunately, his dressing as Elizabeth Holmes didn't hit quite as well. It is funny to think about, though, considering Druski has videos that go viral all the time. You'd think he'd be used to people shouting lines at him by now!",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/druski-message-fans-yelling-at-him-in-public-viral-full-price-sketch-snl",
+      "published_at": "2026-12-02T22:21:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/mrsKaYDu9TsvgEjmHAD5gf-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 163,
+      "extracted_at": "2026-12-02T22:23:53.505034+00:00",
+      "updated_at": "2026-12-02T22:23:53.505034+00:00"
+    },
     {
       "id": "17fecbb2-9660-4cb7-8f27-34dbaa838034",
       "title": "Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR's Women in Entertainment Event",
@@ -160,7 +175,7 @@
     },
     {
       "id": "5cc9aba2-5f1a-4c6f-a9aa-1cbf3cc31490",
-      "title": "'Behemoth!' Writer-Director Tony Gilroy Among LA Chamber Orchestra's 2027 Gala Honorees",
+      "title": "'Behemoth!' Writer-Director Tony Gilroy Among L.A. Chamber Orchestra's 2027 Gala Honorees",
       "summary": "As Tony Gilroy's symphonic, cinematic achievement Behemoth! hits theaters this weekend, the Los Angeles Chamber Orchestra (LACO) has plans to honor the writer-director On Wednesday, LACO announced Gilroy as the recipient of its Hollywood Ally Award during the orchestra's annual Gala Celebration, which will take place May 8, 2027 at Skirball Cultural Center, in support […]",
       "content": "As Tony Gilroy 's symphonic, cinematic achievement Behemoth! hits theaters this weekend, the Los Angeles Chamber Orchestra (LACO) has plans to honor the writer-director\n\nOn Wednesday, LACO announced Gilroy as the recipient of its Hollywood Ally Award during the orchestra's annual Gala Celebration, which will take place May 8, 2027 at Skirball Cultural Center, in support of LACO's artistic and education initiatives.\n\n\"I've been fascinated by musicians in studios from the moment I realized that's where it was all coming from,\" said Gilroy. \"It's been a lifetime thrill making Behemoth! We spent last year collaborating with the finest recording musicians in Hollywood. LACO has a great tradition of bringing those hidden talents out of the shadows and into the concert hall. I'm honored to be honored.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nGilroy is honored with the award for championing orchestral music in film with Behemoth! , premiering Dec. 4 in theaters, and starring Pedro Pascal as a renowned cellist who returns home to Los Angeles. The film has been hailed as a celebration of the people who make music for movies. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBen Cadwallader, LACO executive director, said, \"What Tony has accomplished with Behemoth! is personal for us. Since LACO's founding in 1968, the chamber orchestra has been made up of many of Hollywood's top studio players, and with this film, Tony shone a spotlight on the musicians who labor invisibly in the studios to bring our movies to life. So many of our musicians played on the soundtrack, and some even have speaking roles. He and Susan have been loyal supporters of LACO for years, and I can't think of anyone more deserving of our Hollywood Ally award.\"\n\nFounded in 1968 by Hollywood film and TV studio musicians, members of LACO perform on the film's score, including Andrew Brady, Jackie Brand, Rob Brophy, Tamara Hatwan, Benjamin Smolen, Tereza Stanislav and Josefina Vergara. Brady, Brand and Smolen also make brief onscreen appearances.\n\nThe 2027 LACO Gala will also honor philanthropist Carol Henry and the Henry family with the Heartstrings Award, recognizing their impact on culture and community, as well as their support and leadership as LACO's longest-standing contributors.",
       "source": "Deadline",
@@ -170,8 +185,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 424,
-      "extracted_at": "2026-12-02T22:01:53.1068+00:00",
-      "updated_at": "2026-12-02T22:01:53.1068+00:00"
+      "extracted_at": "2026-12-02T22:23:54.379503+00:00",
+      "updated_at": "2026-12-02T22:23:54.379503+00:00"
     },
     {
       "id": "5d2ff4bc-779b-47c3-9875-9a9b4a4e9046",
@@ -742,21 +757,6 @@
       "word_count": 313,
       "extracted_at": "2026-12-02T20:01:49.355067+00:00",
       "updated_at": "2026-12-02T20:01:49.355067+00:00"
-    },
-    {
-      "id": "acedbdef-79f1-442b-8c8a-0322aff489b7",
-      "title": "How Drake Turned Grievance Into Pop-Culture Currency (Again) With 'Janice STFU'",
-      "summary": "When Drake apologized to the Janices of the world, he didn’t settle for a social media post. Instead, the Canadian rapper threw invitation-only parties in five North American cities, complete with lavish meals, cash prizes and one very specific entry requirement: a government-issued ID proving the invitee’s name was Janice. The unconventional peace offering was […]",
-      "content": "When Drake apologized to the Janices of the world, he didn&#x2019;t settle for a social media post. Instead, the Canadian rapper threw invitation-only parties in five North American cities, complete with lavish meals, cash prizes and one very specific entry requirement: a government-issued ID proving the invitee&#x2019;s name was Janice.\n\nThe unconventional peace offering was inspired by &#x201C;Janice STFU,&#x201D; the breakout hit from his ninth studio album, &#x201C;Iceman\" and the No. 8 song on the Hitmakers Top 25. A brooding takedown of detractors and online gossip, the track found fertile ground on TikTok, where its yearning refrain &#x2014; &#x201C;Reach me, baby / Call my phone and say you need me, baby&#x201D; &#x2014; became a viral favorite. That snippet has since soundtracked more than 400,000 TikTok videos. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Trump Rages That ‘60 Minutes’ Current Leadership Is 'Even Worse Than Their Predecessors,' Claims Newsmagazine's Iran Whistleblower Report Lacked Context\n\nPart of the song&#x2019;s appeal lies in its chorus, which interpolates Swedish indie-pop singer Lykke Li&#x2019;s 2011 hit &#x201C;I Follow Rivers.&#x201D; It&#x2019;s a musical reunion of sorts: Drake sampled Li&#x2019;s &#x201C;Little Bit&#x201D; on his breakthrough 2009 mixtape &#x201C;So Far Gone.&#x201D; Nearly two decades later, that shared musical DNA helped give &#x201C;Janice STFU&#x201D; a familiar yet contemporary sound.\n\nThe journey of &#x201C;Janice&#x201D; began well before its official release. An early iteration, titled &#x201C;That&#x2019;s Just How I Feel,&#x201D; surfaced during Drake&#x2019;s &#x201C;Iceman&#x201D; livestream series in September 2025, months before emerging in finished form. The preview circulated online, building anticipation for a track that would become one of the project&#x2019;s defining moments.\n\n&#x201C;Janice STFU&#x201D; debuted atop the Billboard Hot 100, becoming Drake&#x2019;s 14th chart-topper and breaking his tie with Michael Jackson for the most by a solo male artist. It held the summit for a second week, his first multiweek No. 1 since 2018&#x2019;s &#x201C;In My Feelings.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nWith hundreds of millions of Spotify streams and months of TikTok domination, &#x201C;Janice STFU&#x201D; has proven its staying power. Its success speaks to Drake&#x2019;s ability to turn personal grievances into pop-cultural currency, pairing sharp-tongued bravado with the melodic vulnerability that defines his biggest hits.\n\nSongwriters: Aubrey Graham, Bradley Baker, Michael Mul&#xE9;, Isaac Deboni, Rog&#xE9;t Chahayed, Octavian Lanoire, Bj&#xF6;rn Yttling, Lykke Li Zachrisson, Rick Nowels\n\nProducers: B4U, FnZ, Rog&#xE9;t Chahayed, O Lil Angel\n\nPublishers: Sandra Gale (GMR) adm. by Universal Music Works, B4U / OTEK/WARNER CHAPPELL (ASCAP), Otek South (ASCAP) and WC Music Corp. (ASCAP), MJM 87 Publishing/These Are Pulse Songs (BMI). Administered Worldwide by Concord Music Publishing, MJM 87 Publishing/These Are Pulse Songs (BMI). Administered Worldwide by Concord Music Publishing,wellhellothere music (BMI) administered by Kobalt, Mykah Publishing North (BMI), EMI Music Publishing Scandinavia AB (STIM), R Rated Music (GMR), Universal Music Works (GMR)\n\n&#x2022; B4U, producer &#x2022; FnZ, producer &#x2022; Rog&#xE9;t Chahayed, producer &#x2022; O Lil Angel, producer &#x2022; Noel Cadastre, mixer and executive producer &#x2022; Zach Nahome, songwriter",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/music/news/how-drake-turned-grievance-into-pop-culture-currency-janice-stfu-1236958287",
-      "published_at": "2026-12-02T20:00:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/11/Drake-Hitmakers.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 513,
-      "extracted_at": "2026-12-02T20:01:49.393164+00:00",
-      "updated_at": "2026-12-02T20:01:49.393164+00:00"
     }
   ]
 }
