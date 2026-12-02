@@ -1,9 +1,183 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-02T16:55:52.702Z
+Last Updated: 2026-12-02T16:59:56.654Z
 Website: https://tapseen.com
 
 ============================================================
-[1] 'Avengers: Doomsday': Marvel Pretty Much Confirms Deadpool, Wolverine, Doctor Strange &#038; Wong Will Be Showing Up In Multiverse Event Pic
+[1] Cover Story: ‘Artificial’ Director Luca Guadagnino And His Cast Discuss AI, The Rise Of Silicon Valley Tech &#038; An American "Crisis"
+Source: Deadline | Status: expanded | Words: 8035
+Published: 2026-12-02T16:58:00+00:00
+URL: https://deadline.com/2026/12/artificial-oscars-luca-guadagnino-yura-borisov-andrew-garfield-1237233518
+------------------------------------------------------------
+SUMMARY:
+“In a deep sense,” Sam Altman told Time magazine in 2023, “AI is the technology that the world, that people, have always wanted.” This is very much the kind of thing that Altman — co-founder and CEO of OpenAI, the company behind ChatGPT — would say, as we see in Luca Guadagnino’s funny and frightening […]
+
+CONTENT / EXTRACTED DETAILS:
+&#x201C;In a deep sense,&#x201D; Sam Altman told Time magazine in 2023, &#x201C;AI is the technology that the world, that people, have always wanted.&#x201D; This is very much the kind of thing that Altman &#x2014; co-founder and CEO of OpenAI, the company behind ChatGPT &#x2014; would say, as we see in Luca Guadagnino &#x2019;s funny and frightening new release Artificial . It&#x2019;s a film about the fight for proprietorship of artificial intelligence, which, after several financial &#x201C;AI winters&#x201D; in the &#x2019;70s, &#x2019;80s and &#x2019;90s has developed in leaps and bounds to such an extent that AI has become one of the most lucrative markets in the world economy. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+It is also the most mysterious. Recently, in the week before AI company Anthropic raised $81 billion in the largest initial public offering in history, there were outages that hit air travel, online banking, Microsoft and Apple. All were described as unrelated, but the fragility of so many cyber-security systems is causing a lot of worry. It&#x2019;s all very well to imagine AI as finding a cure for cancer and funding a utopian paradise for us all as it works on our behalf, but not everyone wants it to fight cancer, not everyone wants equality. In fact, the opposite may well be true. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News Surprises Galore As Awards-Giving Season Begins; Plus, Personal Memories Of Michael Caine - Notes On The Season Below The Line 2026-27 Awards Season Calendar: Oscars, Emmys, Grammys, Tonys, Guilds & More
+
+Guadagnino has a view on this. &#x201C;Do you think,&#x201D; he says, &#x201C;that if AI gives the opportunity to better the profit of these companies and the world, they will decide to make a universal income for everybody because we&#x2019;ll now not need to work any longer? Or will they want to become like the Weyland-Yutani Corporation in Alien ?&#x201D;
+
+Artificial is the prolific director&#x2019;s fourth film to be set in America, and it follows hot on the heels of 2025&#x2019;s After the Hunt , about a sex scandal that engulfs a philosophy professor at Yale University. The new film is a much bigger moral maze and addresses perhaps the most pressing issue of the moment, but at the heart of it there are just two individuals, locked in an almost Biblical battle for the world&#x2019;s soul. Russian immigrant Ilya Sutskever ( Yura Borisov ) is a dreamer, driven by science and a desire to take the human mind to a new stage of evolution. Andrew Garfield&#x2019;s depiction of Altman, meanwhile, is as a schemer, but this Lucifer character is not about to be thrown out of paradise any time soon. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Though set in San Francisco, Artificial was largely filmed in the north of Guadagnino&#x2019;s native Italy, appropriately enough in an area that used to house workers for the idealistic Olivetti company, famous for its typewriters, calculators and budget computers. Nevertheless, the film captures the very American essence of the tech revolution, with its skate-to-work ethos and the emphasis on play in the workplace.
+
+The director has long felt an affinity with American culture. &#x201C;Growing up,&#x201D; he recalls, &#x201C;American cinema influenced me very, very much. When you&#x2019;re young, you don&#x2019;t understand the implications &#x2014; the geopolitical implications &#x2014; of what a great country like America means in terms of the leadership of the world, in shaping our societies. But as you grow up, you start to realize it&#x2019;s so crucial. I&#x2019;ve been very much drawn to this part of the world, given the fact that American cinema influenced me so much, in terms of the inspiration I got from the canon of Hollywood. At the same time, we are all living the consequences, positive and negative, of the American century &#x2014; the 20th century.&#x201D;
+
+In that respect, Artificial deals with what the director calls &#x201C;the crisis&#x201D; of the American century. &#x201C;It&#x2019;s interesting to explore,&#x201D; he says, &#x201C;because America&#x2019;s power is being challenged by internal and external forces. We know that China is now challenging very much the place of America as the leader of the world in terms of economics, for instance. This story in particular is a story that cannot be anything other than American. It started in a place, Silicon Valley, that is currently the frontier of America, in a city, San Francisco, that has been the frontier of the American utopia since the beginning of 20th century.
+
+&#x201C;And so, for me to get there,&#x201D; he adds, &#x201C;and to try to explore this change that this technology built and created by these minds who all gather in this place, was too juicy an opportunity to miss.&#x201D;
+
+Guadagnino was particularly intrigued by one of the two main players. &#x201C;I was fascinated by Sam Altman,&#x201D; he says. &#x201C;There&#x2019;s a lot about him that, for me, was paradoxical, so I was asking myself, &#x2018;What is it about him that interests you?&#x2019; Sometimes you are drawn to something without knowing exactly why. Of course, Silicon Valley culture has been driven by straight kids&#x2019; energy for a long time. But then there was a change, in which this tech-bro culture could be led by young men who maybe were not straight, like Peter Thiel or Sam Altman, or like Tim Cook, who&#x2019;s not a young man, but represents a company like Apple that is so instrumental in shaping youth with its products.
+
+&#x201C;So,&#x201D; he continues, &#x201C;I wanted to understand: What&#x2019;s the contradiction there? What happened to the energy of a technological world that was so driven by testosterone and the kind of pressure that comes from the youthfulness that wants to break everything and eventually does so by being disruptive in the world? How is that possible now that they are basically led by a group of men who aren&#x2019;t necessarily driven by that energy? And what I understood is, it has a lot to do with leadership and the ability to understand how to take advantage of the situation whenever the situation changes. It&#x2019;s about charisma, in a way. But how do you use your charisma, and for what reasons?&#x201D;
+
+Before we get to the characters at the heart of the drama, it&#x2019;s worth noting a key figure among the supporting cast. Played by Mark Rylance, Geoffrey Hinton, now 78, is portrayed as a gentle AI elder who offers both a calming presence and proof that this epochal technology was once in more responsible hands.
+
+&#x201C;I like to think that, maybe because of my age, I identify with Geoffrey Hinton,&#x201D; says Guadagnino, who turned 55 in August. &#x201C;And why? Geoffrey Hinton was a young man of the &#x2019;60s, and all these other kids are young men of the 2000s and 2010s and 2020s. The difference is that he wanted to change the world for the better. They want to change the world for their gain, whereas, Hinton represents the utopia of a place like San Francisco not being betrayed. And his voice is so important even today because he&#x2019;s a testament of how you can see things going in a direction that is the wrong direction and be aware of it. So, for me, it was so important for the audience to understand that there is a possibility that, whatever science is bringing to the world, you can get an ethical response to it instead of having a narcissistic one. Call it personal gain, or personal power gain. Hinton shows us that that&#x2019;s not necessarily the choice you have to make.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid2' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+Guadagnino&#x2019;s impression of Hinton is largely that &#x2014; an impression. &#x201C;No, I haven&#x2019;t spoken to him,&#x201D; he says. &#x201C;I haven&#x2019;t spoken to any of the people that I&#x2019;ve portrayed. I think it&#x2019;s interesting and important to not talk to any of these people, because it&#x2019;s very important to be able to &#x2014; putting a hand on your heart &#x2014; try to make the thing the most correct and accurate as possible, but not to be too close, because the conflict of interests would somehow invalidate the task of the movie.&#x201D;
+
+That said, Artificial is definitely rooted in reality, and Guadagnino admits that certain sub rosa methods were used to ensure the film&#x2019;s authenticity. &#x201C;We had a whole library of images and text, interviews, videos,&#x201D; he enthuses. &#x201C;It was incredible. The way we managed to get that together in such a fast fashion was incredible, and it&#x2019;s a testament to the quality of the people that I made this movie with. Great research, great consultants. A lot of, let&#x2019;s say, moles helped us a lot where the details couldn&#x2019;t be known if they had not been there when certain things happened. We were really, really obsessed with accuracy, to the degree that we wanted to know the playlist of every one of these people.&#x201D; (Guadagnino doesn&#x2019;t quite recall the specifics, but both Altman and Sutskever &#x201C;have different tastes, but they both like their mellow songs&#x201D;.)
+
+After casting, music was high on Guadagnino's priorities, and he has nothing but praise for the composer of the film&#x2019;s soundtrack, British musician Damon Albarn of The Gorillaz and Blur fame. &#x201C;I was listening to Plastic Beach , the Gorillaz album from 2010,&#x201D; he recalls. &#x201C;It&#x2019;s a great album about the environment, and he understands the shift we&#x2019;re living through, which you can see in Artificial . I always work from the script with composers. I talk a lot with them. We talk, we talk, we talk, and we talk&#x2026; We talk a lot about the temperature we are trying to get, and then they do it. Me and my editor, Marco Costa, we never edit a movie with temp music.&#x201D;
+
+&#x201D;I went to see Damon in his house in the countryside,&#x201D; he continues, &#x201C;where he has a recording studio. I remember him bringing in all these folkloric instruments that he collects from all over the world. The sound that you hear in the movie, it&#x2019;s a primordial sound for a story that shows the future.&#x201D;
+
+Albarn&#x2019;s music adds an extra dimension to a film that has the full-throttle momentum of fiction while sticking to the facts as much as possible. &#x201C;I must be honest,&#x201D; says Guadagnino, &#x201C;many of the details were not so well-known to the public, but because we did very deep and extensive research, we got to know those things and we got to &#x2014; let&#x2019;s say &#x2014; connect the dots in a way that showed us a way to [get a handle on] these people, this world, and what these people were doing to our world. Obviously, the world is changing even as we speak, but because this is about a moment where everything was first discovered, created and established, this movie is an opportunity to put everything in the context of what really happened.&#x201D;
+
+The first character we meet in Artificial is Ilya Sutskever, the Soviet-born Israeli Canadian computer scientist. He&#x2019;s played by Borisov, the Russian actor who was nominated for a Best Supporting Actor Oscar for his part in Sean Baker&#x2019;s Anora (2024), a role that couldn&#x2019;t be more different. There, he played a thug with a heart of gold; here, he is a science prodigy whose work with Geoffrey Hinton will lead to the launch of ChatGPT. Borisov shares a birthday with Sutskever (Dec. 8), but that&#x2019;s about all.
+
+Guadagnino had seen him in Baker&#x2019;s film, in the Finnish arthouse hit Compartment No. 6 (2021), and then caught up with some of his native Russian movies. &#x201C;He&#x2019;s a genius,&#x201D; he says. &#x201C;He&#x2019;s such an incredible actor. He brings with his eyes a kind of feverish innocence. I love the idea that the fabric of his way of acting is a bit different from the other Anglo-Saxon actors. And I think that was very important because if you have a time to review some of the real Ilya Sutskever&#x2019;s interviews, you can see that he&#x2019;s someone who understands America very well. He&#x2019;s basically a naturalized American, but yet you can see that he has a way of being that comes from far away. And so, it was no-brainer.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid3' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+As a kid, Borisov wanted to be an architect, maybe, or a designer of some sort, but didn&#x2019;t have the focus to pass the necessary exams. &#x201C;When we started, I knew nothing about this industry and about Ilya,&#x201D; he recalls. &#x201C;And when I dived into this universe, it was so deep and so interesting. And step by step, I realized I had a responsibility to tell this story about Ilya because I really love and respect him, and his dreams, and his vision.&#x201D;
+
+Fortunately, the actor was not intimidated by Sutskever&#x2019;s intelligence. &#x201C;I&#x2019;m not as good as him in math and tech, and I&#x2019;m not as smart as him, of course,&#x201D; he says. &#x201C;But I watched his interviews, and I looked at his social media, and I found his drawings, and I discovered that he has a feeling for nature, and a sense of a connection with the universe.
+
+&#x201C;I feel very [in tune] with him, but at the same time, I had to learn a lot about this stuff just to say my lines, because it&#x2019;s impossible to play this part without understanding what everyone is talking about and what steps they took to achieve this technology. I had to learn all this stuff about gradient descent and chain rules and functions and everything. But I did, finally. I&#x2019;m not on the same level, of course. I&#x2019;m like a one-year-old child compared with him, but it was very interesting for me to dive into.&#x201D;
+
+Once he had found his way into the character, Borisov had to tap into the character&#x2019;s innate sense of isolation. In contrast to Altman, Sutskever has an almost pathological inability to lie, which becomes more and more inconvenient as AI&#x2019;s dangers become known, especially when it seems to start acting of its own volition.
+
+&#x201C;I tried to change my way of life during that period,&#x201D; he says. &#x201C;I spent a lot of time alone watching videos, to combine things that were interesting to me, but at the same time matched the kind of life I imagine he lives, because, of course, I wasn&#x2019;t playing the real Ilya &#x2014; it&#x2019;s a character inspired by him. So, I tried to be alone as much as possible between takes and between workdays. I also learned to play piano, because Luca wanted me to play piano in a couple of scenes. I had to do a lot to prepare for just a few small moment, because it&#x2019;s a really huge deal to combine playing music with acting.&#x201D;
+
+Like Guadagnino, Borisov had no interest in meeting the real Sutskever, or at least he didn&#x2019;t back then. However, he does admit to being nervous that the two would cross paths, especially during a walking tour of San Francisco in the days before shooting. &#x201C;It was my day off, and I was walking around in a particular neighborhood. I knew that Ilya lives there, and it was big dilemma for me. I tried to prepare a list of questions, just in case we met. But finally, I realized that I didn&#x2019;t know if it was actually possible for him to give me any answers that could help me. I was like, &#x2018;If I meet him, it&#x2019;s destiny, and I have to ask him something.&#x201D; He laughs. &#x201C;It was an interesting day!&#x201D;
+
+If they ever do meet, there&#x2019;s a good chance he might ask him about The Golden Key , a fantasy novel by Alexei Tolstoy. The book is actually a retelling of a much more famous I.P.: Carlo Collodi&#x2019;s 19 th -century fairytale The Adventures of Pinocchio , the story of a wooden puppet that longs to be a real human boy. The parallels are already obvious, as the film teases in the first 20 minutes, but Borisov also sees echoes of Pinocchio&#x2019;s father-creator Papa Carlo in the mix. &#x201C;Papa Carlo takes care of his son, and he wants the best future and the best life for him,&#x201D; says the actor. &#x201C;And I feel that Ilya wants the same for his invention. And it&#x2019;s very relatable for me, because I have daughters, and I really want the best for them, too.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid4' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+Looking back on it all now, Borisov thinks that Artificial is important simply because it makes the impossible look easy. &#x201C;It&#x2019;s very, very interesting because I absolutely didn&#x2019;t know how they achieved this. And I think for most people, it could be really interesting just to see how these really young dreamers achieved this fantastic technology. Before &#x2014; like, 20 years ago &#x2014; we only had fantasy films about the future, with robots and so on. But finally, we got there, and in a very routine way. We&#x2019;re already in the future. We&#x2019;re already there, and we&#x2019;re already much further into it than we were when we did the movie a year ago.&#x201D;
+
+Andrew Garfield&#x2019;s Altman seems to drift into the film almost as an afterthought, but don&#x2019;t be fooled; Garfield&#x2019;s performance is a superb piece of misdirection that sees him, much as Altman did in real life, slowly morphing from supporting artist to leading man. Guadagnino first saw Garfield in Robert Redford&#x2019;s Afghan war drama Lions for Lambs nearly 20 years ago and finally got to hire him for After the Hunt . &#x201C;We&#x2019;re very close, me and Andrew, and we are very close because we share the same commitment to being very, very into the things we&#x2019;re making. We like precision in what we do, but we also like playfulness in what we do. We are both Leos, so there is a lot in common there.&#x201D;
+
+Garfield didn&#x2019;t hesitate when Luca came to him with Artificial . &#x201C;I loved working with him as a director,&#x201D; he recalls, &#x201C;and it felt really exciting to jump into something so incredibly different. I&#x2019;d been so fascinated by this person, Sam Altman, and I&#x2019;d been so fascinated by what it takes to be in that kind of position of responsibility &#x2014; the kind of psychology these tech leaders have, the ambition, the drive, and the ability to make decisions that are going to affect huge amounts of people around the world.
+
+&#x201C;Of course, the technology itself is fascinating, but I think what Luca is really interested in is people and how we are as human beings. These are people we associate with technology rather than with humanity, so I thought that was a really interesting bridge to cross.&#x201D;
+
+Another reason Garfield was interested is that, for once, he was deliberately being cast against type. &#x201C;It&#x2019;s funny,&#x201D; he says. &#x201C;I usually play the character that Yura plays. In my filmography, I can think of a lot of innocent, pure creatures, like Desmond Doss in Hacksaw Ridge , or Spider-Man , to a degree, or Eduardo Saverin in The Social Network , so it was very interesting having to relate to a character that I feel I&#x2019;m often typecast as. I found it very, very easy to love him and to feel protective over him. Partly because Yura is such an incredibly gifted actor, but also he&#x2019;s a very, very pure spirit.&#x201D;
+
+This affection is palpable from the start and makes the surprising trajectory of Ilya and Sam&#x2019;s friendship all the more emotional. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid5' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+&#x201C;At the beginning,&#x201D; says Garfield, &#x201C;there is, from my perspective as Sam, a very genuine sense of, &#x2018;Oh, this is my partner in life. We&#x2019;re going to start the revolution together.&#x2019; Like two college kids in a dorm room, dreaming of how they&#x2019;re going to make the world better for everybody. And, yeah, sure, it&#x2019;s a kind of arrogant, egotistical perspective: &#x2018;Well, it&#x2019;s got to be us . We&#x2019;re the ones that care the most, we&#x2019;re the ones that have the vision, and we&#x2019;re the ones that are the most courageous.&#x2019; It&#x2019;s a very idealistic viewpoint, and I think we all can relate to that.&#x201D;
+
+As will be obvious by now, Garfield did not feel the need to seek out the real Altman but he had plenty of material at his fingertips. &#x201C;Oh, my god, there&#x2019;s so much to see,&#x201D; he says. &#x201C;There&#x2019;s so much to look at. There are countless interviews and videos, and it&#x2019;s amazing playing a character who changes so much over the course of the span of our story. You see videos of him when he was in his 20s &#x2014; which is when he was doing his app Loopt, and then Y Combinator &#x2014; and his physicality is so much more expressive then, he&#x2019;s much more of a livewire. He&#x2019;s less contained physically. There is a kind of freedom in him that slowly starts to get reduced as he grows up and as he becomes the face of this major tech revolution. He becomes a slightly more homogenized, image-conscious, accessible, an almost opaque blank slate.&#x201D;
+
+&#x201C;We had access to lots of people that have come across him and worked with him, or personally have known him,&#x201D; Garfield continues. &#x201C;Obviously those sources have to be protected. But it was this amazing stew that I was able to start putting all these ingredients into and let it work on my imagination, and my connection to what I perceive as his drives, his needs and his wounds, his wants and his loves, and his way of seeing the world. There&#x2019;s so much to go off of to create an approximation of my soul meeting his soul, in a way.&#x201D;
+
+The gradual change in Altman&#x2019;s motivation reflects Garfield&#x2019;s initial impression of him. &#x201C;I remember seeing him testifying in front of Congress for the first time,&#x201D; he says, &#x201C;before the movie was even an idea. And I remember thinking, &#x2018;Oh my god, he doesn&#x2019;t want power, he wants to protect people. This is incredible.&#x2019; He was talking about regulation. He was talking about the dangers of this technology. He was saying he doesn&#x2019;t hold any financial stake in OpenAI.
+
+&#x201C;This was a person who was altruistic, and who was trying to hold powerful people accountable, including himself. I found that to be quite disarming and exciting and inspiring. And then the story played out more and more, and I began to realize: &#x2018;Wait a minute&#x2026; I might have only been seeing what he wanted me and the rest of the world to see.&#x2019;
+
+&#x201C;This is just my interpretation, but all these things come together when you try to create a whole human being in all of their light and in all of their darkness.&#x201D;
+
+Despite the doom and gloom surrounding AI, Garfield prefers the wait-and-see approach, but with an emphasis on vigilance. &#x201C;I think there&#x2019;s definitely an awareness around the potential negative effects that the technology is going to have on individuals,&#x201D; he says, &#x201C;on economies, and on jobs, you name it, and I feel like Sam &#x2014; in the way I played him, anyway &#x2014; feels very aware of those things. But there&#x2019;s also a sense that the technology is already here, it&#x2019;s inevitable. We need to safeguard people as much as humanly possible rather than fighting this technology and trying to put it back in the box, because that won&#x2019;t work.
+
+&#x201C;I think there&#x2019;s a mostly confident self-assessment going on within the character, who&#x2019;s going, &#x2018;Well, if it&#x2019;s not me, it&#x2019;s going to be someone who doesn&#x2019;t have humanity&#x2019;s best interests as much at heart as I do.&#x2019; In the sense of how I played it, that&#x2019;s how I felt that I could justify some of his actions.&#x201D;
+
+Having made the film, Garfield feels that only his attitudes to the main players have changed. &#x201C;I feel like my relationship to the technology has only shifted in terms of seeing it as a tool that obviously has very good practical implications and applications,&#x201D; he says. &#x201C;I have a friend who couldn&#x2019;t afford a lawyer to transfer on a house, so he used Claude, and it really saved him a lot of money and it helped him with a bunch of stuff that would&#x2019;ve taken him months to figure out. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid6' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+&#x201C;That feels positive to me, as a very, very small example. But then you also have the tragedy of mathematicians feeling that their god-given innate giftedness is now becoming obsolete because of the acceleration of the math-solving abilities of this technology. So, yeah, as an actor, as an artist, I feel very, very passionate about what it is to have a soul, and the value of the human soul in art, in creativity. But I&#x2019;d be lying if I said I had any more information than anyone else. I think that&#x2019;s for all of us to decide.&#x201D;
+
+Intermediating in the bromance between Altman and Sutskever is Ermira &#x201C;Mira&#x201D; Murati, a young Albanian American business executive who left Tesla to work for OpenAI between 2022 and 2024. &#x201C;Mira Murati is an important person in the history of OpenAI,&#x201D; says Guadagnino, &#x201C;because she&#x2019;s such a brain . She&#x2019;s got such a wonderful mind, and an ambitious one. For us, she was elusive to get to know, so we had to dig into as many details as we could grasp from what we knew from the news.&#x201D;
+
+&#x201C;It&#x2019;s interesting because she&#x2019;s very composed,&#x201D; he adds, &#x201C;she&#x2019;s very well-dressed, and she&#x2019;s very beautiful in this environment of post-teenagers &#x2014; scruffy kids living in this corporate world where things are meant to be playful by design. There are a lot of games in the offices of these companies, a lot of canteens. They want people not to stay in the offices, but to work all the time, even if they&#x2019;re having fun. But then you see Mira Murati, and she&#x2019;s so much in control, so composed. That&#x2019;s a very complicated character.&#x201D;
+
+Murati is played by Monica Barbaro, who impressed Guadagnino with her role as Joan Baez in the Bob Dylan biopic A Complete Unknown . &#x201C;My agent set up a meeting with Luca, and I was just stoked,&#x201D; she says. &#x201C;I said yes before even looking at the material because I wanted to work with him so badly. I&#x2019;m a huge fan of his filmmaking. Then I read the script, and I read about Mira, and I watched some of her interviews. I found her to be super-fascinating and felt like the AI conversation was a really relevant one.&#x201D;
+
+Once again, Guadagnino&#x2019;s research team helped fill in a lot of the blanks, while a dialogue coach helped her finesse Murati&#x2019;s accent. &#x201C;I watched as many videos as I could find on her,&#x201D; she recalls, &#x201C;and our amazing production team developed some really thorough research packets. We had some incredible consultants who were able to tell us as much as they knew &#x2014; or as much as they could &#x2014; about what happened behind closed doors around the conflicts that the film centers around. And from there it was just a deep dive of research into her childhood. She was born and raised in Albania in the &#x2019;90s, a very specific time, and the value of education was super-high. I mean, her superpower is her brain.&#x201D;
+
+Like Borisov, Barbaro had the challenge of not only playing a genius but sounding like one too, getting to grips with the scientific concepts at the heart the AI story. &#x201C;I tried to understand it best I could,&#x201D; she says. &#x201C;Of course, whenever you&#x2019;re talking about something in a movie, you have a responsibility to have an understanding of that information, even if it&#x2019;s just a cursory one. That was quite challenging, but really important. And we couldn&#x2019;t exaggerate anything that happened because we were beholden [to the script] &#x2014; it&#x2019;s very important to toe a legal line of accuracy and not slander. So, it was very well researched, and then we spent a lot of time making sure the words were meaningful &#x2014; there&#x2019;s jargon and then there&#x2019;s how people speak, so we had to make sure that we were representing these moments with a lot of clarity for both the audience and for the sake of the truth.&#x201D;
+
+Like some of the others, Barbaro momentarily thought of seeking out her character but quickly decided against the idea. &#x201C;I considered it,&#x201D; she says, &#x201C;but I felt like I would probably like her and feel beholden to her, and my job in this film was to portray a person within the truth of the story that is being told through Luca&#x2019;s lens. I felt like inviting her into that process could be disruptive potentially to what we wanted to do with this movie. It&#x2019;s a complicated situation, I think, when actors speak with the person they&#x2019;re portraying. You&#x2019;re not always sure what you&#x2019;re receiving from them is the honest truth. It&#x2019;s a very strange thing, I imagine, to be played in a movie. I can&#x2019;t possibly relate or imagine what that would feel like, but I feel empathetic to it. I&#x2019;d be happy to meet her in the future. I&#x2019;m very curious about her and I&#x2019;d love to know her most hopeful vision for AI in the future. But it didn&#x2019;t feel right with the timing of this movie.&#x201D;
+
+When Guadagnino first floated the project to her, Barbaro was still coming off the analog world of Greenwich Village in the &#x2019;60s. &#x201C;My main interaction with AI had to do with the strikes [of 2023]. Otherwise, throughout so much of that time, I had my head really deeply in the folk scene of the &#x2019;60s, so I was trying to be off my phone as much as possible in general. So, I had never used it by the time I got this script. I knew it was infiltrating every industry. But I didn&#x2019;t really know anything about it. If I hadn&#x2019;t been in this movie, I&#x2019;d be an eager audience member, hoping to gain some understanding for where this technology came from, why and how, and who&#x2019;s responsible for it.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid7' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+Barbaro confirms that Guadagnino sees life through movies, and not in ways you might expect. &#x201C;He loves to bring up great films,&#x201D; she says. &#x201C;He&#x2019;s a true cinephile, and he has wonderful references. Like, there&#x2019;s a scene in San Francisco towards the end of the movie, where Mira and Ilya are speaking and looking out at Alcatraz. Luca mentioned Invasion of the Body Snatchers , which is such a perfect reference because of the cult-like wide eyes, the idea of bodysnatching as adopting new tech into your life blindly. That was really beneficial.&#x201D;
+
+So, is Artificial a warning from history, or just a recap of the story so far? &#x201C;Well, I think the film is both, and I think that&#x2019;s the beautiful thing about it. I really tip my hat to Luca on this because he really was authenticity-forward with his storytelling. He wanted everything to be exact and to match the circumstances as they transpired. And in doing so we allow audiences to decide if it&#x2019;s horrifying, comedic, to be trusted or not.
+
+&#x201C;I don&#x2019;t think it&#x2019;s a film entirely full of doomsday rhetoric,&#x201D; she continues. &#x201C;It&#x2019;s not often that a large group of people gathers to create something and dedicates their lives to create something if they don&#x2019;t think they&#x2019;re creating it for the betterment of humanity in some capacity. Even with weapons, I think people convince themselves they&#x2019;re doing the right thing. And with AI, there actually are a lot of positive implications in the technology itself, positive potentialities. But, of course, it&#x2019;s deeply complicated, and some people are always going to use any new invention for less than desirable means.&#x201D;
+
+Although he is prolific simply in terms of the number of films he has actually completed, Luca Guadagnino has left a surprising amount of unrealized projects in their wake. Cooper Hoffman auditioned for one of them. &#x201C;I forget what it was,&#x201D; he says, &#x201C;but it didn&#x2019;t end up happening, and I was really quite sad that I wasn&#x2019;t going to get to work with him. But then I got wind that something else was coming; I got sent a script and, luckily enough, I got an offer. That made my heart feel warm, to think that someone like that would just trust me enough to play a part and play a real person. That felt like a remarkable amount of trust, and it also felt slightly scary at the same time.&#x201D;
+
+Hoffman was sent the script and told to read for Greg Brockman, co-founder and president of OpenAI. &#x201C;I was like, &#x2018;Oh my god, he&#x2019;s a 32-year-old with a buzz haircut and black hair, and I&#x2019;m 23 and I look like this .&#x2019;&#x201D; He gestures to his face. &#x201C;I was like, &#x2018;I don&#x2019;t see it.&#x2019; But when we did the camera test, I shaved my head, dyed my hair black, and I was like, &#x2018;Actually, I do look like this guy a little bit.&#x2019; But, no, I did not know who he was.&#x201D;
+
+Like his late father, Philip Seymour Hoffman, the actor exudes a wisdom that makes him seem much older than his age and more experienced than he actually is. &#x201C;This is my second real-life character&#x201D; he notes. &#x201C;The only other person that I played that was a real person was a guy named Dick Ebersol, a producer for SNL , who I played on Saturday Night . But I don&#x2019;t love biopics. I don&#x2019;t love them, especially the ones about famous celebrities. I get a little twitchy about it. I get a little like, &#x2018;Can&#x2019;t we just let these people live their lives?&#x2019; It feels like wringing out a rag sometimes to me. But I do love movies about this kind of stuff. I love The Social Network , I love Spotlight . Movies about people who made something happen .&#x201D;
+
+Perhaps because of that, Hoffman did not want to meet the real Greg Brockman. &#x201C;I was not tempted,&#x201D; he says. &#x201C;I&#x2019;m still not tempted. If I ever met him, I&#x2019;d say hi, probably. But I don&#x2019;t know really what I would ask him. It&#x2019;s hard. I&#x2019;m still figuring out how I do all this, if I&#x2019;m being honest, especially playing real people. I have no teaching, no way to understand how to do that as properly as some other actors do. And I also think that when you meet someone… They know you&#x2019;re about to play them. It&#x2019;s too corrupt of an interaction to get any sort of real sense of who a person is on a day-to-day basis.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid8' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+Two things helped Hoffman get into character, and one of them was a line in the movie where Garfield, as Altman, says that Brockman is &#x201C;like a bull in a china shop, the most American guy you&#x2019;ll ever meet&#x201D;. But the actor also identified that a key part of Brockman&#x2019;s emotional makeup is &#x201C;truly wanting to be a part of something&#x201D;
+
+&#x201C;You know what?&#x201D; he says. &#x201C;If I&#x2019;m being honest &#x2014; and maybe this speaks too much about me as a person &#x2014; but I have that feeling a lot. I want to be a part of things, I want to be cool and I want to be people&#x2019;s favorite. That&#x2019;s something that&#x2019;s not far from me. I just have a bit more nuance, I think, in handling it.&#x201D;
+
+Nevertheless, Hoffman, like many young people his age, does not buy into the new tech-bro star system. &#x201C;You hear these people talk,&#x201D; he says, &#x201C;and there&#x2019;s almost no… I say this word a lot, but I really do mean it, there&#x2019;s no empathy . There&#x2019;s no feeling of wanting to understand human beings and what human beings need. Humans create their own problems and then have to solve them. That&#x2019;s literally what we&#x2019;ve done here, and we&#x2019;ve just created something that none of us knows what it is, and we&#x2019;re going to have to f*cking come up with some new sh*t to make sure it&#x2019;s safe. I find it to be so exhausting .&#x201D;
+
+Unsurprisingly perhaps, Hoffman is not very enthused about the new AI dawn. &#x201C;I don&#x2019;t know, he sighs, &#x201C;I&#x2019;m someone who doesn&#x2019;t get excited about new things. It&#x2019;s never been my thing. I like when things work, and I don&#x2019;t need it to be much better than that. I have a little radio in my kitchen, and I love my radio. I come in, I make my breakfast and my coffee, and I listen to the radio. It&#x2019;s just a simple thing. I don&#x2019;t understand AI. I don&#x2019;t really understand it, and I don&#x2019;t think anyone does, and that&#x2019;s the scary bit about it.&#x201D;
+
+So, what would he like people to take away from Artificial ? &#x201C;To wake up, to smell the flowers a little bit,&#x201D; he says. &#x201C;I think it&#x2019;s a warning call, like, &#x2018;Hey, it&#x2019;s here and it&#x2019;s not going away.&#x2019; And hopefully we&#x2019;ll create some regulations. The midterms just happened, the blue tsunami, which is very exciting for America, and hopefully we&#x2019;ll have enough people in charge that we can trust to make some real moves.
+
+&#x201C;I&#x2019;m hoping for it.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid9' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+There is, of course, one name in Artificial that stands out more than the others: Tech billionaire Elon Musk, the richest man on the planet, who briefly went into business with OpenAI but pulled out when his hopes of merging the company with Tesla were rejected. Musk is played by comic actor Ike Barinholtz as no laughing matter; he portrays Musk as a kind of Voldemort-slash-Gollum figure, whose desire to get his hands on AI suggests he might actually be the worst-case scenario that everyone is so afraid of.
+
+Like the others, Barinholtz found out about the project through his agents, who told him upfront who he would be playing. &#x201C;The first thing I heard was &#x2018;Elon Musk&#x2019; and I was like, &#x2018;Hmm&#x2026;&#x2019;&#x201D; he recalls. &#x201C;Then they&#x2019;re like, &#x2018;For Luca Guadagnino,&#x2019; and I was like, &#x2018;Ooooh!&#x2019; Luca&#x2019;s someone I&#x2019;ve been a huge fan of for a very long time. He was definitely on the list of directors I was hoping to work with one day. I met with him, and we talked, and any concerns I had, he assuaged them in his persuasive, charming Italian way.&#x201D;
+
+At that point, Barinholtz hadn&#x2019;t yet read the script, and so didn&#x2019;t really know the extent of what the movie was about. &#x201C;Anytime you&#x2019;re playing a real person, you have to really, I think, be respectful and do your due diligence,&#x201D; he explains. &#x201C;And then, when you&#x2019;re playing a real person who is definitely the most powerful man in the world, who is not afraid to, let&#x2019;s say, speak his mind, it gives you a little extra consideration. But Luca really was incredible at breaking down what he was looking for.&#x201D;
+
+Like most of us, Barinholtz heard the name and his mind immediately went to the Mike Myers version of Elon Musk, as performed on SNL . &#x201C;The script really clarified a lot for me,&#x201D; he says, &#x201C;because I realized, OK, this is not the Elon that we were seeing at the height of Donald Trump&#x2019;s reelection, with the D.O.G.E. and the chainsaws, a very extreme character. This was the older [circa 2015] version of Elon who was, in some circles, very beloved, almost worshipped. And so, then I was like, &#x2018;OK, well, you&#x2019;re not playing him now , you&#x2019;re playing him then .&#x2019; But then after rereading the script, I was like, &#x2018;Oh, this is him behind closed doors. This is a version of Elon we&#x2019;ve never really seen before.&#x2019;&#x201D;
+
+The actor adds that he learned a lot about this aspect of Musk from Guadagnino&#x2019;s moles. &#x201C;They were like, &#x2018;Oh, yeah, he has a very cultivated media image, where he presented himself for a long time as this almost reluctant genius who just wants to save the world.&#x2019; But behind closed doors, he was an animal in the room. He wants what he wants, and he has no problem walking in and getting in someone&#x2019;s face. He&#x2019;s a big guy&#x201D; &#x2014; both men are around 6-foot-2 &#x2014; &#x201C;and you can use that physicality.&#x201D;
+
+He is quick, however, to point out that Artificial is not about Elon Musk. &#x201C;It&#x2019;s about this core group of people that are younger than him, idealistic but maybe in a different way. And the thing I tried to tap into was him wanting to be a part of it, wanting to do the thing he does, which is that when he comes into something, he takes it over. I wanted to play the real, human frustration of that. He was already the most powerful man in the world, probably, at that point. He&#x2019;s used to getting his way, and this is a group of people &#x2014; or one person in particular &#x2014; who&#x2019;s just not going to let him have his way.&#x201D;
+
+Interestingly, Barinholtz is not on X, and was about to get off Twitter anyway when Musk bought it in 2022. &#x201C;There used to be a sweet spot, where there were genuinely hilarious people on Twitter,&#x201D; he says, &#x201C;and the comedy guy in me would always try to post funny things. But when something happens &#x2014; say, Donald Trump is giving a press conference with the Prime Minister of Japan and his pants slowly fall down &#x2014; you&#x2019;re like, &#x2018;I have the perfect joke for this.&#x2019; So, you get online, you make it &#x2014; and then you see the same joke from 30 different people. I can&#x2019;t remember who, but someone tweeted like, &#x2018;Whenever anything happens, everyone on here has a race to see who can suck on a turd the fastest,&#x2019; and it&#x2019;s true. So, I was already weaning myself off of Twitter and then once Elon took over and it became X, I was like, &#x201C;Yeah, I like my social media barons to not be so overtly political, even though they all are and they&#x2019;re all pretty much leaning the same way.&#x2019;&#x201D;
+
+That said, he&#x2019;s not looking for validation from Musk, and is ready to take the rough with the smooth. &#x201C;He might like it,&#x201D; he shrugs. &#x201C;He might say, &#x2018;Oh, I like the big guy playing me.&#x2019; He also might never see it and just torment us with his silence, so I don&#x2019;t know. Once I agreed to do this, I said, &#x2018;Listen, I&#x2019;ll take whatever it comes with, and if the worst happens, hopefully I&#x2019;ll get put in the penal colony that&#x2019;s not too far from my friends and family.&#x2019;&#x201D;
+
+Has any of Elon Musk rubbed off on him? &#x201C;Yes, I&#x2019;m having 15 more children,&#x201D; he deadpans. &#x201C;No, I don&#x2019;t think so. He&#x2019;s so in his own world. Maybe if I watch the Alex Gibney doc, I&#x2019;ll be able to find new things in there, but I&#x2019;m not one of those actors where stuff stays with me a whole lot. I do wash it off when I come home, but who knows? If I start buying rocket companies, that&#x2019;s a sure sign that something has clicked.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid10' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+Barinholtz has yet to see the mammoth Gibney film, and so can&#x2019;t say for sure how much help it might have been, in terms of preparing for the part. &#x201C;I can&#x2019;t wait to watch it though. I&#x2019;m down. Give me the extended cut. Whatever Gibney does. As long as he doesn&#x2019;t make a documentary about me &#x2014; oh my god, I don&#x2019;t need that hassle.&#x201D; How about Nathan Fielder? &#x201C;Oh, please, that would be my dream!&#x201D;
+
+As regards the future of AI, Barinholtz sees it as something of a devil&#x2019;s wager; either good will come of it, but at a cost, or it could come with no upside whatsoever. He does believe, though, that some in the field are acting in good faith. &#x201C;If there was a thing that could tell you how to attack cancer cells much faster and cheaper, then that is an undeniable good. But until it starts really making some more progress and presenting us with evidence of that, it&#x2019;s just going to be, &#x2018;Look at this AI video of Donald Trump doing the Macarena with Sydney Sweeney.&#x2019;
+
+&#x201C;So much money has been pumped into it, the time has come to show us: What are the real advancements this is going to usher in and what are the backstops we&#x2019;re creating to make sure it doesn&#x2019;t destroy the world.&#x201D;
+
+In a bizarre twist of fate, Guadagnino&#x2019;s film became part of its own cloak-and-dagger story of trust and betrayal when the film was suddenly dropped by Amazon MGM Studios &#x2014; actually dropped, not just secretly released like a new Beyonc&#xE9; record &#x2014; just days after the company signed a $50-billion deal with Sam Altman and OpenAI, potentially leaving it without a distributor.
+
+Which is where Neon&#x2019;s Tom Quinn comes in. &#x201C;This summer,&#x201D; he recalls, &#x201C;I received a late-breaking, end-of-day call from CAA asking me if I could drop everything and come see a new movie at their offices the following day at 6 a.m. I asked, &#x2018;What film could possibly live up to its potential at 6 a.m.?&#x2019; They answered: &#x2018;The new Luca Guadagnino.&#x2019; Without hesitation &#x2014; knowing I&#x2019;d travel anywhere, anytime, to see a new Luca Guadagnino film, and this coming with the added promise of reuniting with the man for the first time since I Am Love [2009] &#x2014; I said, &#x2018;Of course I'll be there, just please bring coffee.&#x2019;
+
+&#x201C;We all know how the story goes from there, but, yes, the movie more than lived up to the hype.&#x201D;
+
+Guadagnino thought of adding &#x201C;a cheeky chyron&#x201D; at the end, but since the film&#x2019;s world premiere in October, he&#x2019;s been happy just to let the film speak for itself. &#x201C;The thing that struck me very much is how the audience reacts to the humor of the movie, and to the characters and their paradoxes. You could feel the humor hitting them in a way that made them giggly and cheerful, and then suddenly they&#x2019;re feeling punched in the stomach.&#x201D;
+
+&#x201C;I believe in the power of dialogue,&#x201D; he says, &#x201C;and this movie is a dialogue. As a filmmaker, I&#x2019;m opposed to the idea of judging my characters, and these characters are real people. I hope that if they decide to watch the movie, they will understand, somehow, the honesty of our approach. I want us to talk about it. So, let&#x2019;s talk.&#x201D;
+
+Artificial will be released by Neon in select U.S. theaters on December 25, 2026, before expanding nationwide on January 8, 2027.
+
+MUSIC: "Descent to Basement", composed by Damon Albarn, from the Artificial soundtrack.
+
+SHOOT: Photographer/ creative director: Lenne Chai. Production Designer: Katrina Songco. Lighting: Julian Ross. Digital Tech: Dante Velasquez Jr. First Assistant: Scarlett Fulbright. Second Assistant: Lanee Bird. Video Director: Benjamin Bloom. Senior Video Producer: Jade Collins. Video Producer / Editor: Stevie Szerlip. Video Producer: Francis Ray Rettinger. Design Director: Fah Sakharet. Designer: Paige Petersen.
+
+============================================================
+[2] 'Avengers: Doomsday': Marvel Pretty Much Confirms Deadpool, Wolverine, Doctor Strange &#038; Wong Will Be Showing Up In Multiverse Event Pic
 Source: The Playlist | Status: summary_only | Words: 99
 Published: 2026-12-02T16:54:31+00:00
 URL: https://theplaylist.net/avengers-doomsday-deadpool-wolverine-doctor-strange-wong-20261202
@@ -15,7 +189,7 @@ CONTENT / EXTRACTED DETAILS:
 Press and early screenings of " Avengers: Doomsday " are coming in hot very soon, but it looks like Marvel Studios is looking to reveal a slew of other established MCU actors showing up in the big event pic. The recent big ones are going to be Ryan Reynolds (Deadpool), Hugh Jackman (Wolverine), Benedict Cumberbatch (Doctor Strange), and Benedict Wong (Wong), all four having been no strangers to the Multiverse in their previous outings. Continue reading 'Avengers: Doomsday': Marvel Pretty Much Confirms Deadpool, Wolverine, Doctor Strange & Wong Will Be Showing Up In Multiverse Event Pic at The Playlist.
 
 ============================================================
-[2] Marvel's Iron Man Game Gets First Teaser Ahead of Full Trailer Reveal
+[3] Marvel's Iron Man Game Gets First Teaser Ahead of Full Trailer Reveal
 Source: ComicBook.com | Status: expanded | Words: 280
 Published: 2026-12-02T16:42:47+00:00
 URL: https://comicbook.com/gaming/news/marvel-iron-man-video-game-trailer-teaser
@@ -39,7 +213,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[3] Dragon Ball Super Remake Reveals Holiday Hiatus With New Schedule Update
+[4] Dragon Ball Super Remake Reveals Holiday Hiatus With New Schedule Update
 Source: ComicBook.com | Status: expanded | Words: 595
 Published: 2026-12-02T16:39:38+00:00
 URL: https://comicbook.com/anime/news/dragon-ball-super-remake-reveals-holiday-hiatus-with-new-schedule-update
@@ -65,7 +239,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] 'The Man With the Bag' Review: Schwarzenegger Is Santa in a Flat Christmas Comedy
+[5] 'The Man With the Bag' Review: Schwarzenegger Is Santa in a Flat Christmas Comedy
 Source: Variety | Status: expanded | Words: 974
 Published: 2026-12-02T16:37:03+00:00
 URL: https://variety.com/2026/film/reviews/the-man-with-the-bag-review-1236963174
@@ -93,7 +267,7 @@ As the disgruntled elf, Awkwafina is easily the film&#x2019;s MVP, although she 
 Building to both a children&#x2019;s pageant in which Emma is cast as the star and a protracted holiday stage show featuring Jane Krakowski as, you guessed it, a self-absorbed diva, Rice&#x2019;s script feels like a clearinghouse for Christmas movie tropes. Unfortunately, each one just lands flatly on screen, with nothing particularly interesting to tie them together. Though Schwarzenegger as Santa remains an inspired idea, it&#x2019;s the only one that &#x201C;The Man With the Bag&#x201D; has &#x2014; like a giant package with nothing inside.
 
 ============================================================
-[5] Slayyyter Announces Massive 2027 ‘Wor$t Man in the World’ Arena Tour Dates
+[6] Slayyyter Announces Massive 2027 ‘Wor$t Man in the World’ Arena Tour Dates
 Source: Variety | Status: expanded | Words: 708
 Published: 2026-12-02T16:35:51+00:00
 URL: https://variety.com/2026/music/news/slayyyter-2027-worst-man-in-the-world-arena-tour-dates-1236963222
@@ -229,7 +403,7 @@ ADDITIONAL SLAYYYTER 2026-27 LIVE DATES
 *With support from The Dare; **with support from Pretty Sick & Sextile; ^festival date
 
 ============================================================
-[6] Inside The Huw Edwards Scandal: How Documentary On Disgraced BBC Presenter Became A Channel 4 Nightmare
+[7] Inside The Huw Edwards Scandal: How Documentary On Disgraced BBC Presenter Became A Channel 4 Nightmare
 Source: Deadline | Status: expanded | Words: 1355
 Published: 2026-12-02T16:34:27+00:00
 URL: https://deadline.com/2026/12/inside-huw-edwards-scandal-channel-4-1237238195
@@ -279,7 +453,7 @@ Another frequent Channel 4 supplier warned of a "chilling effect," particularly 
 A former Warner Bros. executive, Dogra has proved herself to be commercially savvy in her first few months, striking an eye-catching content deal with Disney+ and securing Skydance's ad sales. This has not stopped her doubters from pointing to her lack of editorial experience at a public service broadcaster. Thanks to Huw Edwards, she is learning things the hard way.
 
 ============================================================
-[7] Taylor Swift Had A 7-Word Response When Asked How She’ll Follow Up The Eras Tour
+[8] Taylor Swift Had A 7-Word Response When Asked How She’ll Follow Up The Eras Tour
 Source: CinemaBlend | Status: expanded | Words: 229
 Published: 2026-12-02T16:34:05+00:00
 URL: https://www.cinemablend.com/streaming-news/taylor-swift-7-word-response-how-follow-up-eras-tour
@@ -297,7 +471,7 @@ Swift went on to say that she didn’t see the friendship bracelets coming, and 
 So, she’s not ruling out a return to smaller venues, and that tells me that maybe someday she’ll try and do some shows in one. While the Ticketmaster war would be terrible over something like that, it’d be amazing to see. Plus, if anything, a statement like this shows that Swift is still actively thinking about performing live.
 
 ============================================================
-[8] 'The Chosen' Reveals Brutal 'Crucifixion' Trailer for Big-Screen Season 6 Finale
+[9] 'The Chosen' Reveals Brutal 'Crucifixion' Trailer for Big-Screen Season 6 Finale
 Source: The Hollywood Reporter | Status: expanded | Words: 248
 Published: 2026-12-02T16:32:45+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/the-chosen-crucifixion-trailer-1236767485
@@ -319,7 +493,7 @@ The official description: "This was always the plan: by sundown, Jesus will be d
 The Chosen: Crucifixion will be released only in theaters on March 12, two weeks before Easter. The series also stars Shahar Isaac, Paras Patel, Elizabeth Tabish, Noah James, and Erick Avari. The film is an Amazon MGM Studios Presentation with Come And See Presents, A 5&2 Studios Production, Produced In Association With Out Of Order Studios.
 
 ============================================================
-[9] 'The Body' Renewed For Season 2 At Netflix
+[10] 'The Body' Renewed For Season 2 At Netflix
 Source: Deadline | Status: expanded | Words: 399
 Published: 2026-12-02T16:30:00+00:00
 URL: https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970
@@ -347,7 +521,7 @@ The eight-episode series stars Kristina Bogic, Sara Boustany, Sofia Wylie, Geena
 Executive producers are Peter Chernin and Amy Israel for North Road Television Studios, Riley Keough and Sacha Ben Harroche for Felix Culpa.
 
 ============================================================
-[10] 'The Body' Renewed for Season 2 at Netflix
+[11] 'The Body' Renewed for Season 2 at Netflix
 Source: The Hollywood Reporter | Status: expanded | Words: 469
 Published: 2026-12-02T16:30:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/the-body-renewed-season-2-netflix-1236767372
@@ -375,7 +549,7 @@ The first season of The Body starred Kristina Bogic (as Anya Butler), Geena Mesz
 The Y2K-set series launched on Nov. 11 and has been on Netflix's top 10 English-language TV shows since. It has more than 20 million views over its three weeks of availability. The Body , which is "Certified Fresh" on Rotten Tomatoes , is arguably an even bigger hit on social media and across music-streaming apps.
 
 ============================================================
-[11] 'The Body' Renewed for Season 2 at Netflix
+[12] 'The Body' Renewed for Season 2 at Netflix
 Source: Variety | Status: expanded | Words: 397
 Published: 2026-12-02T16:30:00+00:00
 URL: https://variety.com/2026/tv/news/the-body-renewed-season-2-netflix-1236963168
@@ -399,7 +573,7 @@ The ensemble cast of the series includes: Kristina Bogic, Geena Meszaros, Sara B
 Shephard created the series and serves as executive producer in addition to being co-showrunner. Gammell is also an executive producer and co-showrunner. Peter Chernin and Amy Israel executive produce for North Road Television Studios along with Riley Keough and Sacha Ben Harroche for Felix Culpa.
 
 ============================================================
-[12] Spider-Man: Brand New Day's Doomsday Scene Leaks, And Spoils 2 Avengers Character's Return
+[13] Spider-Man: Brand New Day's Doomsday Scene Leaks, And Spoils 2 Avengers Character's Return
 Source: ComicBook.com | Status: expanded | Words: 594
 Published: 2026-12-02T16:29:40+00:00
 URL: https://comicbook.com/movies/news/spider-man-brand-new-days-doomsday-scene-leaks-and-spoils-2-avengers-characters-return
@@ -425,7 +599,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] Nigerian Thriller '77: The Festac Conspiracy' Gets Release Boost As Canex Creations Pledges Support
+[14] Nigerian Thriller ‘77: The Festac Conspiracy' Gets Release Boost As Canex Creations Pledges Support
 Source: Deadline | Status: expanded | Words: 627
 Published: 2026-12-02T16:27:15+00:00
 URL: https://deadline.com/2026/12/r-canex-creations-support-77-festac-conspiracy-1237238271
@@ -463,7 +637,7 @@ The film, which was given a work in progress private screening in Cannes in 2025
 Intellectual property investment and holding company CCInc is a subsidiary of the Fund for Export Development in Africa (FEDA), which in turn is the development investment arm of the Cairo-based African Export&#x2013;Import Bank, also known as Afreximbank . It was launched in 2024 as part of Afreximbank&#x2019;s wider push to get behind Africa&#x2019;s creative industries.
 
 ============================================================
-[14] Marvel 1943: Rise of Hydra Star Fires Back at Concerning Gameplay Report
+[15] Marvel 1943: Rise of Hydra Star Fires Back at Concerning Gameplay Report
 Source: ComicBook.com | Status: expanded | Words: 535
 Published: 2026-12-02T16:22:46+00:00
 URL: https://comicbook.com/gaming/news/marvel-1943-rise-of-hydra-gameplay-report-khary-payton-response
@@ -489,7 +663,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] 2027 Independent Spirit Awards Nominations: ‘Your Mother Your Mother Your Mother’ Leads With 7 Nods, ‘Queen At Sea’ &#038; ‘Josephine’ Follow
+[16] 2027 Independent Spirit Awards Nominations: ‘Your Mother Your Mother Your Mother’ Leads With 7 Nods, ‘Queen At Sea’ &#038; ‘Josephine’ Follow
 Source: The Playlist | Status: summary_only | Words: 98
 Published: 2026-12-02T16:17:57+00:00
 URL: https://theplaylist.net/2027-independent-spirit-awards-nominations-your-mother-your-mother-your-mother-leads-with-7-nods-queen-at-sea-josephine-follow-20261202
@@ -501,7 +675,7 @@ CONTENT / EXTRACTED DETAILS:
 The 42nd Film Independent Spirit Awards nominations have been revealed, and the big winner? “Your Mother Your Mother Your Mother.” The Bassam Tariq drama earned seven nominations, including Best Feature, Best Director (Tariq), Best Lead Performance ( Mahershala Ali ), Supporting Performance ( John Cho ), and Breakthrough Performance ( Adia ). “Queen at Sea” took five nominations, including Best Feature and Lead Performance ( Juliette Binoche ), while “Atonement” earned four. Continue reading 2027 Independent Spirit Awards Nominations: ‘Your Mother Your Mother Your Mother’ Leads With 7 Nods, ‘Queen At Sea’ & ‘Josephine’ Follow at The Playlist.
 
 ============================================================
-[16] Spirit Awards Nominations: 'Club Kid', 'The Invite', 'Josephine', 'Queen At Sea' &#038; 'Your Mother Your Mother Your Mother' In Best Feature Race
+[17] Spirit Awards Nominations: 'Club Kid', 'The Invite', 'Josephine', 'Queen At Sea' &#038; 'Your Mother Your Mother Your Mother' In Best Feature Race
 Source: Deadline | Status: expanded | Words: 506
 Published: 2026-12-02T16:15:22+00:00
 URL: https://deadline.com/2026/12/spirit-awards-nominations-2027-list-1237238317
@@ -549,7 +723,7 @@ BEST BREAKTHROUGH PERFORMANCE IN A NEW SCRIPTED SERIES
 BEST ENSEMBLE CAST IN A NEW SCRIPTED SERIES
 
 ============================================================
-[17] 2027 Spirit Awards Nominations: 'Your Mother Your Mother Your Mother' Leads Film Nods With Seven
+[18] 2027 Spirit Awards Nominations: 'Your Mother Your Mother Your Mother' Leads Film Nods With Seven
 Source: The Hollywood Reporter | Status: expanded | Words: 1475
 Published: 2026-12-02T16:15:11+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/2027-independent-spirit-awards-nominations-nominees-list-1236767473
@@ -757,7 +931,7 @@ BEST ENSEMBLE CAST IN A NEW SCRIPTED SERIES
 A Different World Ensemble Cast: Darryl M. Bell, Jasmine Guy, Jordan Aaron Hall, Kadeem Hardison, Renee Harrison, Vincent Jamal Hooper, Alijah Kai, Maleah Joi Moon, Norm Nixon Jr., Kennedi Reece, Elijah J. Roberts, Cree Summer, Chibuikem Uche, Cornell Young IV blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid7' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
 
 ============================================================
-[18] 5 Cult Sci-Fi Shows That Were Too Weird For Mainstream Audiences, Including 1 That Was Way Ahead Of Its Time
+[19] 5 Cult Sci-Fi Shows That Were Too Weird For Mainstream Audiences, Including 1 That Was Way Ahead Of Its Time
 Source: ComicBook.com | Status: expanded | Words: 1199
 Published: 2026-12-02T16:14:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-cult-sci-fi-shows-that-were-too-weird-for-mainstream-audiences-including-1-that-was-way-ahead-of-its-time
@@ -795,7 +969,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[19] The North Road Company, Hiro Murai's Chum Films Developing Take On Annie Neugebauer Novella 'The Extra' For New Line
+[20] The North Road Company, Hiro Murai's Chum Films Developing Take On Annie Neugebauer Novella 'The Extra' For New Line
 Source: Deadline | Status: expanded | Words: 447
 Published: 2026-12-02T16:12:35+00:00
 URL: https://deadline.com/2026/12/the-extra-annie-neugebauer-new-line-movie-1237238362
@@ -817,7 +991,7 @@ Recently winning multiple Emmys for his work as director-EP of the breakout Appl
 Neugebauer is a novelist, nationally award-winning poet and two-time Bram Stoker Award-nominated short story author. Her other works include You Have to Let Them Bleed , Once the Darkness Comes and a forthcoming novella through Union Square (Hachette), in addition to The Outsiders Sequence ( The Extra , The Other and The Spare ). She is repped by Untitled and Writers House.
 
 ============================================================
-[20] Amazon MGM's Orion Pictures Developing Reimagining Of '70s Blaxploitation Film 'Coffy'
+[21] Amazon MGM's Orion Pictures Developing Reimagining Of '70s Blaxploitation Film 'Coffy'
 Source: Deadline | Status: expanded | Words: 599
 Published: 2026-12-02T16:10:00+00:00
 URL: https://deadline.com/2026/12/coffy-remake-amazon-mgm-in-works-1237238296
@@ -845,7 +1019,7 @@ With a mandate to amplify underrepresented voices and narratives, Orion Pictures
 The InSneider &#x2019;s Jeff Sneider was first to the news of the new Coffy .
 
 ============================================================
-[21] Voltron Live-Action Movie Confirms Surprise Connection to the 1980s Classic
+[22] Voltron Live-Action Movie Confirms Surprise Connection to the 1980s Classic
 Source: ComicBook.com | Status: expanded | Words: 623
 Published: 2026-12-02T16:09:03+00:00
 URL: https://comicbook.com/anime/news/voltron-live-action-movie-confirms-surprise-connection-to-the-1980s-classic
@@ -871,7 +1045,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] We Lost Three Icons In Michael Caine, Patrick Stewart, And Dolly Parton. They All Worked Together In One Movie I Didn’t Expect
+[23] We Lost Three Icons In Michael Caine, Patrick Stewart, And Dolly Parton. They All Worked Together In One Movie I Didn’t Expect
 Source: CinemaBlend | Status: expanded | Words: 235
 Published: 2026-12-02T16:06:47+00:00
 URL: https://www.cinemablend.com/movies/michael-caine-patrick-stewart-dolly-parton-all-worked-together-gnomeo-and-juliet
@@ -891,7 +1065,7 @@ Gnomeo & Juliet is an interesting movie in that it's technically a Walt Disney P
 For those looking to check it out, they'll have to rent it on Amazon or elsewhere. Reviews for the feature were middling, and in case you were wondering, no, the movie doesn't end with the teen lovers killing themselves.
 
 ============================================================
-[23] 'The One Piece' Trailer: Anime Series Exploring The East Blue Saga Debuts On Netflix This February
+[24] 'The One Piece' Trailer: Anime Series Exploring The East Blue Saga Debuts On Netflix This February
 Source: The Playlist | Status: summary_only | Words: 110
 Published: 2026-12-02T16:05:56+00:00
 URL: https://theplaylist.net/the-one-piece-trailer-anime-the-east-blue-saga-netflix-20261202
@@ -903,7 +1077,7 @@ CONTENT / EXTRACTED DETAILS:
 On top of bringing the beloved manga series " The One Piece " to live action, Netflix is also going to adapt the first chapter in the East Blue saga with an anime series coming to the streaming service in the new year. They've dropped a trailer for the upcoming animated series and revealed that it will be arriving on February 4, 2027. READ MORE: December TV Preview: ‘Pride And Prejudice,’ ‘Only Murders In The Building,’ ‘Bad Monkey’ & More Must-Watch Shows This will introduce newcomers to Monkey D. Continue reading 'The One Piece' Trailer: Anime Series Exploring The East Blue Saga Debuts On Netflix This February at The Playlist.
 
 ============================================================
-[24] I Legitimately Want Daniel Radcliffe As Voldemort. Let's Be Serious For A Second
+[25] I Legitimately Want Daniel Radcliffe As Voldemort. Let's Be Serious For A Second
 Source: CinemaBlend | Status: expanded | Words: 264
 Published: 2026-12-02T16:05:00+00:00
 URL: https://www.cinemablend.com/streaming-news/legitimately-want-daniel-radcliffe-voldemort-lets-be-serious-harry-potter
@@ -921,7 +1095,7 @@ If Daniel Radcliffe did sign on to play Voldemort for Harry Potter and the Philo
 Let's also acknowledge the incredibly rare opportunity that would be presented in this hypothetical. The lead actor of a successful franchise now gets to return and play the main villain? Much like I'd expect Mark Hamill to jump at the chance to play Darth Vader in a Star Wars reboot, I find it hard to believe that Daniel Radcliffe wouldn't at least consider it.
 
 ============================================================
-[25] 'Angry Birds' Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)
+[26] 'Angry Birds' Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)
 Source: Variety | Status: expanded | Words: 441
 Published: 2026-12-02T16:03:04+00:00
 URL: https://variety.com/2026/gaming/news/gaming-news-roundup-november-30-1236962075
@@ -953,7 +1127,7 @@ Delays to Steam&#x2019;s game submission and approval process have resulted in s
 The Next Fest Q&A originally scheduled for developers on Dec. 8 has been postponed.
 
 ============================================================
-[26] Atlanta Film Critics Circle Honors The Odyssey, Obsession, &#038; Project Hail Mary for 2026 Awards
+[27] Atlanta Film Critics Circle Honors The Odyssey, Obsession, &#038; Project Hail Mary for 2026 Awards
 Source: ComicBook.com | Status: expanded | Words: 564
 Published: 2026-12-02T16:02:02+00:00
 URL: https://comicbook.com/movies/news/atlanta-film-critics-circle-honors-the-odyssey-obsession-project-hail-mary-for-2026-awards
@@ -1011,7 +1185,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Leading Ex-Civil Servant To Probe Israeli-Palestinian Conflict Coverage At BBC
+[28] Leading Ex-Civil Servant To Probe Israeli-Palestinian Conflict Coverage At BBC
 Source: Deadline | Status: expanded | Words: 574
 Published: 2026-12-02T16:01:41+00:00
 URL: https://deadline.com/2026/12/bbc-review-israel-palestine-conflict-coverage-1237238338
@@ -1041,7 +1215,7 @@ Separately, the UK government&#x2019;s antisemitism tsar has said he is investig
 The BBC's coverage of the conflict has been under a microscope, with high-profile examples like the Gaza: How to Survive a Warzone controversy, which led to its own separate review .
 
 ============================================================
-[28] Skydance Streaming Division Sets Communications Team, Multiple Execs Exiting in Reorg
+[29] Skydance Streaming Division Sets Communications Team, Multiple Execs Exiting in Reorg
 Source: Variety | Status: expanded | Words: 377
 Published: 2026-12-02T16:01:21+00:00
 URL: https://variety.com/2026/tv/news/skydance-dtc-streaming-comms-team-execs-exiting-1236963162
@@ -1063,7 +1237,7 @@ The Skydance's DTC comms team's U.S.-based leaders are: Raina Falcon, who will o
 Regional leaders on the team, who oversee communications for HBO Max, Paramount+ and Pluto (where available) and international TV networks, are: Barbi Gomez, head of communications for Latin America; Carmen Marino, lead for LatAm corporate communications (reporting to Gomez); Selina Govan, head of communications for Asia Pacific, Middle East and North Africa; and Megan MacLeod, head of communications for Europe and Sub-Saharan Africa.
 
 ============================================================
-[29] ‘Women Laughing’ Premieres On New Yorker Website, Oscar-Contending Documentary About Famed Magazine’s Brilliant Female Cartoonists
+[30] ‘Women Laughing’ Premieres On New Yorker Website, Oscar-Contending Documentary About Famed Magazine’s Brilliant Female Cartoonists
 Source: Deadline | Status: expanded | Words: 635
 Published: 2026-12-02T16:00:00+00:00
 URL: https://deadline.com/2026/12/women-laughing-new-yorker-women-cartoonists-documentary-1237238152
@@ -1091,7 +1265,7 @@ Women Laughing is produced by Judith Mizrachy, Liza Donnelly, and Nathalie Seave
 Women Laughing is part of the award-winning New Yorker Documentary series, which &#x201C;showcases innovative short films from around the world. Made by both emerging and renowned filmmakers, the series offers uncommon perspectives on issues that matter now.&#x201D;
 
 ============================================================
-[30] How Slovakia's Oscar Hopeful 'Flood' Speaks to Displaced Communities Everywhere
+[31] How Slovakia's Oscar Hopeful 'Flood' Speaks to Displaced Communities Everywhere
 Source: The Hollywood Reporter | Status: expanded | Words: 1014
 Published: 2026-12-02T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/flood-martin-gonda-interview-slovakia-oscar-entry-rusyn-1236762845
@@ -1127,7 +1301,7 @@ The director hopes the Oscar campaign for Flood will shine a spotlight on the Ru
 What began as a modest contribution to Slovak memory has grown, in Gonda's mind, into something larger for the Rusyn community. "It's an East Slavic minority historically based in the Carpathian region for centuries, but without their own nation-state," says Gonda. "So historically, their culture, identity, customs, and language were opposed or suppressed or just overlooked. So, this Oscar campaign for Flood as the candidate of Slovakia for the Oscars allows Rusyns to see their language and their culture on the big screen and feel seen. That is what I value most about this experience."
 
 ============================================================
-[31] 'Ballard' Sets Season 2 Release Date, Drops First-Look Photos (EXCLUSIVE)
+[32] 'Ballard' Sets Season 2 Release Date, Drops First-Look Photos (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 402
 Published: 2026-12-02T16:00:00+00:00
 URL: https://variety.com/2026/tv/news/ballard-season-2-release-date-first-look-photos-1236963152
@@ -1151,7 +1325,7 @@ Along with Q, Season 2 stars Courtney Taylor, John Carroll Lynch, Rebecca Field,
 Alaimo and Sherwood are both executive producers on the series, as are Connelly, Henrik Bastin, Jasmine Russ, and Trish Hofmann. The series is produced by Amazon MGM Studios, Fabel Entertainment, and Hieronymus Pictures.
 
 ============================================================
-[32] Matt Damon, Inde Navarrette, Amanda Seyfried and Sylvester Stallone Make Knockout Lineup for Actors on Actors Season 25
+[33] Matt Damon, Inde Navarrette, Amanda Seyfried and Sylvester Stallone Make Knockout Lineup for Actors on Actors Season 25
 Source: Variety | Status: expanded | Words: 669
 Published: 2026-12-02T16:00:00+00:00
 URL: https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909
@@ -1175,7 +1349,7 @@ Since CNN and Variety first teamed up on Actors on Actors last December, the ser
 Actors on Actors is one of the highest-reaching CNN Original projects among All Access subscribers in 2026.
 
 ============================================================
-[33] Whether Murderously Sexy or an Affable Geezer, Michael Caine Was Always Irreducibly Himself
+[34] Whether Murderously Sexy or an Affable Geezer, Michael Caine Was Always Irreducibly Himself
 Source: The Hollywood Reporter | Status: expanded | Words: 1464
 Published: 2026-12-02T15:59:34+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-reviews/michael-caine-critic-appreciation-1236767244
@@ -1211,7 +1385,7 @@ In the tsunami of reverence for Caine following his death, it might be easy to f
 But when he was in form, he was unbeatable, able to project every passing flicker of feeling in just a glance, in the way he lit a match or stressed a stray syllable. His lack of snobbery meant that that immaculate skill could be found as easily in an Oscar-winning performance (like his turn in Woody Allen 's Hannah and Her Sisters ) or in The Muppet Christmas Carol , where he embodied one of cinema's very best Scrooges, albeit one sharing the bill with a frog and a pig. That was Michael Caine.
 
 ============================================================
-[34] 'Survivor 51' Star Carter Krull on Going Home With an Idol, That Betrayal and Sticking to the Plan
+[35] 'Survivor 51' Star Carter Krull on Going Home With an Idol, That Betrayal and Sticking to the Plan
 Source: The Hollywood Reporter | Status: expanded | Words: 1572
 Published: 2026-12-02T15:50:51+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/survivor-51-carter-krull-exit-interview-1236764632
@@ -1261,7 +1435,7 @@ I can't share who, but we were sitting at Tribal Council and Jeff was talking an
 Survivor airs new episodes Wednesday at 8 p.m. on CBS , streaming on Paramount+.
 
 ============================================================
-[35] Italian Comedian Francesco De Carlo Sets New Special 'Live In Brooklyn' With 800 Pound Gorilla
+[36] Italian Comedian Francesco De Carlo Sets New Special 'Live In Brooklyn' With 800 Pound Gorilla
 Source: Deadline | Status: expanded | Words: 454
 Published: 2026-12-02T15:49:32+00:00
 URL: https://deadline.com/2026/12/francesco-de-carlo-special-where-to-watch-1237238345
@@ -1281,7 +1455,7 @@ Touring internationally in English, De Carlo has worked in a total of 17 countri
 De Carlo put out the Netflix special Cose Di Questo Mondo in 2019 and has hosted shows for major networks including Rai, Sky and Comedy Central. He is repped by WME and Brillstein Entertainment Partners.
 
 ============================================================
-[36] That Time Rosamund Pike Was Asked To Take Off Her Underwear On The Red Carpet
+[37] That Time Rosamund Pike Was Asked To Take Off Her Underwear On The Red Carpet
 Source: CinemaBlend | Status: expanded | Words: 265
 Published: 2026-12-02T15:43:01+00:00
 URL: https://www.cinemablend.com/movies/that-time-rosamund-pike-asked-take-off-her-underwear-red-carpet-die-another-day
@@ -1301,7 +1475,7 @@ It's nice that Pike can have a laugh about the situation nowadays, but one can o
 I can't blame her for those feelings of terror. One can only imagine all the worst-case scenarios that were going through her head back in 2002. Luckily she managed to get through Die Another Day 's press tour without any costume malfunctions.
 
 ============================================================
-[37] Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?
+[38] Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?
 Source: The Hollywood Reporter | Status: expanded | Words: 1646
 Published: 2026-12-02T15:37:19+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229
@@ -1315,7 +1489,7 @@ He&#x2019;s never even had a movie in theaters, and already Gossip Goblin is one
 ES: I&#x2019;ll let Arthur Miller speak here. There are big artists and little artists and the difference between them is a fierce moral sensibility which is unquenchable. And I think Zack has that. This movie, I hope you don&#x2019;t mind me saying, does feel a little elliptical. You almost seem to revel in making it abstruse. ES: I do feel like we&#x2019;re jumping into the deep end. We&#x2019;re not laying out the stepping stones; we&#x2019;re not making it easy; we&#x2019;re not trying to ease you into the medium. People will say &#x2019;the first AI film should be a buddy comedy because audiences will be able to connect to that.&#x2019; But we&#x2019;re trying to tell a story with a vision. There is at least a grammar of sci-fi dystopia films, and perhaps some Biblical epics too. GG: Any specific reference would be purely incidental though. We are trying to create our own visuals. I like to believe there&#x2019;s a visual coherence. Which is not easy to do, by the way, in these very small bursts [of AI generation]. I hope when you see it feels cohesive and thought-out. Something where you haven&#x2019;t seen a set like this since Terry Gilliam. It was &#x2018;let&#x2019;s put everything in it, and make it claustrophobic and sticky and a stark landscape.' It&#x2019;s 'Time Bandits meets Jodorowsky&#x2019;s Dune.' It's like 'the world is a cluttered shithole.' That's what we were going for.
 
 ============================================================
-[38] Netflix's One Piece Remake Anime Confirms Release Date With New Trailer - Watch Now
+[39] Netflix's One Piece Remake Anime Confirms Release Date With New Trailer - Watch Now
 Source: ComicBook.com | Status: expanded | Words: 593
 Published: 2026-12-02T15:36:17+00:00
 URL: https://comicbook.com/anime/news/netflixs-one-piece-remake-anime-confirms-release-date-with-new-trailer-watch-now
@@ -1341,7 +1515,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] ‘Zoma’: AI Courtroom Drama Starring Leonie Benesch To Open 2027 Berlin Film Festival
+[40] ‘Zoma’: AI Courtroom Drama Starring Leonie Benesch To Open 2027 Berlin Film Festival
 Source: The Playlist | Status: summary_only | Words: 122
 Published: 2026-12-02T15:36:15+00:00
 URL: https://theplaylist.net/zoma-leonie-benesch-berlin-film-festival-opening-night-20261202
@@ -1353,7 +1527,7 @@ CONTENT / EXTRACTED DETAILS:
 The Berlinale is tackling artificial intelligence on opening night. The 77th Berlin International Film Festiva l has announced that German filmmaker Alireza Golafshan’s “ Zoma ,” a courtroom drama starring Leonie Benesch (“The Teachers’ Lounge,” “September 5”) and Barbara Sukowa (“Hannah Arendt”), will open the festival on February 10, 2027. READ MORE: 88 Must-See Movies This Fall: ‘Dune: Part Three,’ ‘Digger,’ ‘Avengers: Doomsday,’ ‘The Adventures Of Cliff Booth’ & More Co-written by Golafshan and Oscar-nominated “September 5” screenwriter Moritz Binder , the film follows a young lawyer (Benesch) representing a mother (Sukowa) whose son died by suicide after undergoing therapy with an AI app. Continue reading ‘Zoma’: AI Courtroom Drama Starring Leonie Benesch To Open 2027 Berlin Film Festival at The Playlist.
 
 ============================================================
-[40] Avengers: Doomsday &#038; Secret Wars Won’t Fix Marvel's Biggest Timeline Problem (And It's Okay)
+[41] Avengers: Doomsday &#038; Secret Wars Won’t Fix Marvel's Biggest Timeline Problem (And It's Okay)
 Source: ComicBook.com | Status: expanded | Words: 876
 Published: 2026-12-02T15:35:00+00:00
 URL: https://comicbook.com/movies/feature/avengers-doomsday-secret-wars-wont-fix-marvels-biggest-timeline-problem-and-its-okay
@@ -1389,7 +1563,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] Sunny Side Of The Doc Strasbourg-Based Replacement Documentary Meeting Unveiled
+[42] Sunny Side Of The Doc Strasbourg-Based Replacement Documentary Meeting Unveiled
 Source: Deadline | Status: expanded | Words: 609
 Published: 2026-12-02T15:30:37+00:00
 URL: https://deadline.com/2026/12/sunny-side-doc-strasbourg-based-replacement-unveiled-1237238316
@@ -1429,7 +1603,7 @@ Committed to representing and defending the interests of the audiovisual industr
 New Side of the Doc is operated by the Association for the Promotion of Documentary, established in October 2026 by the following professional organisations: SATEV, SEDPA, SPECT, SPI and USPA, with the support of the Centre national du cin&#xE9;ma et de l'image anim&#xE9;e (CNC), the Grand Est Region, Strasbourg Eurometropolis and the City of Strasbourg, Unifrance, Scam and Procirep.
 
 ============================================================
-[42] 'The Ms. Pat Show' Reveals Season 6 Premiere Date, First-Look Photos &#038; Guest Stars Including Billy Porter, Tia Mowry &#038; Bert Kreischer
+[43] 'The Ms. Pat Show' Reveals Season 6 Premiere Date, First-Look Photos &#038; Guest Stars Including Billy Porter, Tia Mowry &#038; Bert Kreischer
 Source: Deadline | Status: expanded | Words: 594
 Published: 2026-12-02T15:30:00+00:00
 URL: https://deadline.com/2026/12/the-ms-pat-show-season-6-premiere-date-photos-guest-stars-1237237844
@@ -1455,7 +1629,7 @@ The Ms. Pat Show is created by Patricia &#x201C;Ms. Pat&#x201D; Williams-Lee and
 Additional photos from Season 6 can be found below.
 
 ============================================================
-[43] How to Watch the 2027 Spirit Awards Nominations Announcement
+[44] How to Watch the 2027 Spirit Awards Nominations Announcement
 Source: The Hollywood Reporter | Status: expanded | Words: 358
 Published: 2026-12-02T15:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/how-to-watch-2027-spirit-awards-nominations-announcement-1236766253
@@ -1487,7 +1661,7 @@ This year&#x2019;s ceremony will introduce the best International first feature 
 Last year's big winner was Train Dreams, which won three awards, including best feature . Adolescence was tops in the TV categories, winning four trophies, including best new scripted series.
 
 ============================================================
-[44] 'One Piece' Netflix Anime Remake Sets Release Date; Unveils Trailer
+[45] 'One Piece' Netflix Anime Remake Sets Release Date; Unveils Trailer
 Source: Deadline | Status: expanded | Words: 411
 Published: 2026-12-02T15:30:00+00:00
 URL: https://deadline.com/2026/12/one-piece-anime-remake-netflix-release-date-1236881460
@@ -1513,7 +1687,7 @@ The original manga is by Eiichiro Oda ( Weekly Shonen Jump , Shueisha). Masashi 
 As we previously reported, Season 3 of One Piece, titled One Piece: The Battle Of Alibasta, will debut in 2027.
 
 ============================================================
-[45] Rockstar Founder Details New Open-World Game That Sounds a Lot Like Grand Theft Auto
+[46] Rockstar Founder Details New Open-World Game That Sounds a Lot Like Grand Theft Auto
 Source: ComicBook.com | Status: expanded | Words: 610
 Published: 2026-12-02T15:29:27+00:00
 URL: https://comicbook.com/gaming/news/rockstar-founder-details-new-open-world-game-that-sounds-a-lot-like-grand-theft-auto
@@ -1539,7 +1713,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] ‘Wife &#038; Dog’ Trailer: Benedict Cumberbatch, Rosamund Pike &#038; Anthony Hopkins In Guy Ritchie’s Latest
+[47] ‘Wife &#038; Dog’ Trailer: Benedict Cumberbatch, Rosamund Pike &#038; Anthony Hopkins In Guy Ritchie’s Latest
 Source: Deadline | Status: expanded | Words: 261
 Published: 2026-12-02T15:28:30+00:00
 URL: https://deadline.com/2026/12/wife-dog-trailer-guy-ritchies-benedict-cumberbatch-1237238326
@@ -1561,7 +1735,7 @@ Black Bear launched sales on the title at Cannes in 2024, and the film marks the
 Black Bear will release the film in UK cinemas on February 19.
 
 ============================================================
-[47] 'Werwulf': Robert Eggers Says Overuse Of CG Can Feel Like A "Cartoon In A Live-Action Movie," With In-Camera Effects "Audience Can Believe It More"
+[48] 'Werwulf': Robert Eggers Says Overuse Of CG Can Feel Like A "Cartoon In A Live-Action Movie," With In-Camera Effects "Audience Can Believe It More"
 Source: The Playlist | Status: summary_only | Words: 123
 Published: 2026-12-02T15:26:18+00:00
 URL: https://theplaylist.net/werwulf-robert-eggers-on-overuse-of-cg-in-ai-age-20261202
@@ -1573,7 +1747,7 @@ CONTENT / EXTRACTED DETAILS:
 This holiday season, horror fans are going to be fed with Robert Eggers ’ " Werewolf ," his take on the English werewolf lore after tackling a remake of " Nosferatu " and putting his spin on the beloved vampire tale. One of the big selling points of the upcoming flick starring Aaron Taylor-Johnson , Lily-Rose Depp , and Willem Dafoe is the filmmaker’s use of extensive practical sets and visual effects, something that Eggers seems to be increasingly proud of with the overuse of computer-generated imagery and the growing use of generative AI. Continue reading 'Werwulf': Robert Eggers Says Overuse Of CG Can Feel Like A "Cartoon In A Live-Action Movie," With In-Camera Effects "Audience Can Believe It More" at The Playlist.
 
 ============================================================
-[48] British Actors Union Equity Votes Yes On New Deal With Pact
+[49] British Actors Union Equity Votes Yes On New Deal With Pact
 Source: Deadline | Status: expanded | Words: 705
 Published: 2026-12-02T15:26:11+00:00
 URL: https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287
@@ -1603,7 +1777,7 @@ Equity General Secretary Paul Fleming added: "Equity members have shaped this gr
 &#x201C;We look forward to working with PACT and producers to roll out and enforce these new provisions to ensure the UK film and television industry becomes a better place to work.&#x201D;
 
 ============================================================
-[49] The Oldest Bond ‘Girl’ Does Kind Of Make The Case For Switching To Bond ‘Woman’
+[50] The Oldest Bond ‘Girl’ Does Kind Of Make The Case For Switching To Bond ‘Woman’
 Source: CinemaBlend | Status: expanded | Words: 1338
 Published: 2026-12-02T15:22:27+00:00
 URL: https://www.cinemablend.com/movies/oldest-bond-girl-does-kind-make-case-switching-bond-woman-monica-bellucci
@@ -1649,52 +1823,4 @@ Please logout and then login again, you will then be prompted to enter your disp
 Movies Alexandra Daddario Would Be Great As A Bond Girl. She Weighed In On Those Rumors &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies I’m Glad People Are Out There Asking Rumored Bond Girls How They'd Feel About Joining Robert Pattinson &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies Could Kim Kardashian Really Become The Next Bond Girl? An Insider Drops Claims &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies An A+ Actress Wants To Take Over James Bond’s M From Judi Dench (And We Know She Can Rock The Same Haircut) &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies I'm Pumped Some Of Those Bond Rumors Proved True, But What Does That Mean For 007's Age? &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies The Plot Thickens, As 007’s Writer Gets Asked About Casting James Bond &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Latest in Movies Movies The Internet Can't Get Over The Dune Ladies Dressing Up While Jason Momoa Is Double Fisting Beers &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies I Just Found Out Pedro Pascal Almost Had A Stage Name Out Of Concerns For Being Latino In Hollywood &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies A Disclosure Day Clip Has Sparked A Massive Argument About Whether Steven Spielberg Still Has It &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies Sandra Bullock, Mike Myers And More Share Tributes To Michael Caine After His Death &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies The Muppets Have Posted A Tribute To Michael Caine After His Passing, And I’m In My Feelings &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies Oscar-Winning Actor Michael Caine Has Died At 93 &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Latest in News Television Candace Cameron Bure Says She Wasn’t The Only Host ‘Duped’ By The View &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies The Internet Can't Get Over The Dune Ladies Dressing Up While Jason Momoa Is Double Fisting Beers &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Streaming News I Was Floored By That Rebecca Yarros Name Drop In Clashing Through The Snow. Now Fourth Wing’s Author Has Reacted &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Television Abbott Elementary’s Quinta Brunson Reveals A Big Challenge With Filming At Disneyland, And I’m Anxious Just Hearing About It &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies A Disclosure Day Clip Has Sparked A Massive Argument About Whether Steven Spielberg Still Has It &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE Movies Sandra Bullock, Mike Myers And More Share Tributes To Michael Caine After His Death &nbsp; &nbsp; SPONSORED SPONSORED_HEADLINE LATEST ARTICLES 1 The Internet Can't Get Over The Dune Ladies Dressing Up While Jason Momoa Is Double Fisting Beers 2 David Harbour’s Three-Word Description Of Avengers: Doomsday Is Stressing Me Out 3 Internet Users Are Naming TV Shows That Are Long In The Tooth, And I Actually Disagree With Two Of These 4 I Just Found Out Pedro Pascal Almost Had A Stage Name Out Of Concerns For Being Latino In Hollywood 5 Wait, Did CIA Just Introduce A New Big Bad? What Tom Ellis Had To Say //Block Requirejs Cinemablend is part of Future US Inc, an international media group and leading digital publisher. Visit our corporate site .
 
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
-
-============================================================
-[50] A Dark Knight for All Seasons: Why Batman Animation Has Been Flourishing
-Source: The Hollywood Reporter | Status: expanded | Words: 1581
-Published: 2026-12-02T15:15:00+00:00
-URL: https://www.hollywoodreporter.com/business/business-news/batman-animation-plans-dc-comics-1236759797
-------------------------------------------------------------
-SUMMARY:
-Recent releases have targeted viewers ranging from nostalgic seniors to preschoolers. Executives and creatives say the ability to tailor the Caped Crusader to different audiences is a big reason why.
-
-CONTENT / EXTRACTED DETAILS:
-Batman battling Spanish conquistadors in the time of the Aztecs. Batman duking it out with yakuza from a parallel universe. Batman fighting a wizened rogues&#x2019; gallery with his eight-year-old son. You can find it all on home video, HBO Max and Amazon Prime Video thanks to the thriving universe of Dark Knight animation.
-
-Even in an era when content budgets are tight and DVDs and Blu-rays aren&#x2019;t the goldmine they once were, Warner Bros. Animation and DC Studios have recently been pumping out one to several animated series and streaming or direct-to-video films featuring the smokebomb-slinging vigilante a year. In 2022, for instance, there was the release of Batman and Superman: Battle of the Super-Sons and the first season of Batwheels . The next year saw Batman: The Doom That Came to Gotham and Merry Little Batman . After Batwheels season two and the first season of Batman: Caped Crusader debuted in 2024, in 2025 Aztec Batman: Clash of Empires , Batman Ninja vs. Yakuza League , the third season of Batwheels and the first season of Bat-Fam came out. You get the idea, and that&#x2019;s not to mention other Batman-universe content, like Justice League stories, Cartoon Network&#x2019;s Teen Titans Go! and seasons of the HBO Max series Harley Quinn .
-
-And, even though the future of DC Studios&#x2019; content strategy is murky after co-heads James Gunn and Peter Safran stepped down in the wake of Paramount Skydance&#x2019;s acquisition of Warner Bros. Discovery, more Dark Knight animation is coming. So far in 2026 Amazon Prime Video released the second season of Caped Crusader and HBO Max unveiled the first part of its adaptation of the Batman: Knightfall comic storyline. The next two installments of Knightfall are on the docket (on Dec. 15 and sometime in 2027, respectively), while a series adaptation of the hit comic Absolute Batman remains in development and DC&#x2019;s first anime series, Joker: Laugh Riot , is in early production.
-
-It&#x2019;s been an exciting time to be a fan of the World&#x2019;s Greatest Detective, to be sure, but what is the business rationale behind it all? Executives and creatives involved with recent projects pointed to the character&#x2019;s appeal to multiple different audiences, and his Clayface-like ability to shapeshift and fit varied stories and tones as key reasons why. That focus on multiple audiences has led to a slight increase in Batman-oriented projects in the past six years as the clock ticks down on the initial version of the character entering the public domain in 2035.
-
-An obvious driving force in this recent Dark Knight deluge is that Batman is incredibly valuable and popular IP. But he isn&#x2019;t just an iconic character with widespread name recognition whose comic books can fly off shelves and movies can rake in billions. As a superhero without powers, he&#x2019;s considered a relatively relatable character who can appeal both to diehard comic fans and general audiences. The animated projects have mined this accessibility by portraying him as an overprotective dad ( Merry Little Batman ), a consummate loner ( Batman: The Caped Crusader ) and a burnt-out professional ( Knightfall ).
-
-&#x201C;The fact that he can get tired, he can fail, and he can make bad decisions, it resonates,&#x201D; said Jim Krieg, a Knightfall producer, of Batman&#x2019;s arc in the trilogy. &#x201C;And if he can come back from that, spoiler alert, then maybe we can too.&#x201D;
-
-Though Batman&#x2019;s a broadly popular figure, there&#x2019;s also the matter of trying to satisfy many different audiences that are interested &#x2014; or could be interested &#x2014; in the character. Through varied animated projects, Batman can speak to different demographics, from senior viewers nostalgic who were fans of the campy &#x2019;60s Adam West Batman series and movie to three-year-olds who never heard of a Batarang but can&#x2019;t resist a talking car .
-
-Batman: The Animated Series , the Emmy-winning &#x2019;90s program from creators Bruce Timm and Eric Radomski, was a watershed moment for Batman animation. Its dark interpretation of Gotham, released in the wake of Tim Burton&#x2019;s live-action blockbuster Batman (1989), hit both with kids and teens, so much so that Fox briefly put it on primetime. &#x201C; Batman: The Animated Series is important because it broke with the really family-friendly, child-oriented Batman that the Adam West-style animation or the Super Friends -style animation were obviously pursuing&#x201D; in previous versions of Batman animated projects, said Joe Sutliff Sanders, a University of Cambridge associate professor who penned a 2021 book on the series.
-
-In the decades that followed, animated Batman projects took on new creative risks and targeted varied demographics. The Cartoon Network series Batman: The Brave and the Bold (2008-2011) portrayed a more lighthearted Batman, while the two-part direct-to-video film Batman: The Dark Knight Returns (2012 and 2013) brought Frank Miller&#x2019;s pitch-black eponymous graphic novel to the screen. &#x201C;Every generation has a different Batman that's their Batman,&#x201D; said Peter Girardi, evp of alternative programming at Warner Bros. Animation. His is Adam West, while some of his colleagues in the office prefer Michael Keaton from the Tim Burton movies or fell for the character through Batman: The Animated Series .
-
-Today, Girardi added, &#x201C;We are trying to hit all these different demos and introduce Batman in a lot of different ways to a lot of different audiences and also be able to tell these different kinds of stories as people age.&#x201D;
-
-Warner Bros. Animation and DC Studios have certainly been endeavoring to introduce the vigilante to a new generation with kid-skewing fare like Batwheels and Bat-Fam . But, as Girardi noted, a major part of the recent Batman animation strategy has involved catering to adult fans, some of whom continue to collect DVDs and Blu-rays of the animated films. That would explain all the animated adaptations of hit trade paperbacks and comics storylines over the years, many of which tackle mature subjects: Take Batman: The Long Halloween (adapted into a two-part film in 2021), Batman: The Killing Joke (2016), Batman: Hush (2019) or Batman: The Dark Knight Returns .
-
-Nostalgia, naturally, also plays a role. Young fans of Batman: The Animated Series in the &#x2019;90s are now adults with disposable income. The Knightfall story arc that inspired Warner Bros. Animation and DC Studios&#x2019; three-part adaptation was first published in 1993 and 1994 and &#x201C;fans who were of a certain age when this came out as a comic are now adult connoisseurs of this material,&#x201D; said producer Krieg.
-
-Of course, it helps that animation can be produced far more cheaply than live-action. 2022&#x2019;s The Batman live-action film had a $200 million budget, while 2012&#x2019;s The Dark Knight Rises , was made for a reported $250-300 million. Warner Bros. Animation declined to offer budget specifics on their animated projects, but Krieg said, &#x201C;I will tell you, the budgets are lower. So it gives us the opportunity to not have to make a Batman that appeals to every single person. It can be a very niche Batman.&#x201D;
-
-The performance of Batman animated projects between 2022 and 2025 varied on streaming platforms, according to data provided to THR by data and analytics firm Luminate. (Luminate is part of Penske Media Corporation, THR &#x2019;s parent company.) On TV, Prime Video&#x2019;s first season of The Caped Crusader was the biggest winner in total minutes watched over the course of 12 weeks (more than 507 million) followed by the third season of the HBO Max series Harley Quinn (more than 256 million minutes). In film, Batman: The Doom That Came to Gotham (more than 107 million minutes over six weeks) came out on top. Those aren&#x2019;t exactly Love Island -level numbers, but they aren&#x2019;t too shabby, either.
-
-Luminate didn&#x2019;t provide numbers for projects released in 2026, but Warner Bros. Home Entertainment noted that part 1 of Knightfall was its best-performing DC animated movie from the past four years and in its first week it reached the no. 2 slot on Apple TV&#x2019;s top movies chart, outperforming Toy Story 5 (which at that point had been available for a week on home video).
-
-Diverging performances aside, Batman&#x2019;s exclusivity as a character isn&#x2019;t forever, noted Sutliff Sanders. The initial iteration of the character will enter the public domain in 2035. That makes the next nine years a precious time for DC Studios to monetize the Bat before anyone can use the character without permission. &#x201C;They need to wring every dime out of that property they can,&#x201D; Sutliff Sanders said.
-
-Sam Register, the longtime former head of Warner Bros. Animation, spoke for this story before he departed the company in August. He said that while there had recently been no official quota for how many Batman projects are produced each year, &#x201C;We work closely with DC Studios to be, like, let's try to keep a cadence going with their strategy of how animation affects everything else that they're doing.&#x201D;
-
-Of course, everything is on the table now as Marvel veteran Jeremy Latcham takes over DC Studios, with his own set of priorities and new corporate mandates from Skydance. But it&#x2019;s safe to assume, considering Batman&#x2019;s enduring popularity, that the character will continue to be high-priority for the division (on the live-action front, after all, The Batman: Part II is slated to arrive in early 2028), as well as potentially for Warner Bros. Animation.
-
-&#x201C;We&#x2019;re always thinking about Batman,&#x201D; Girardi said in an interview before the departures of Gunn and Safran were announced. &#x201C;In one way, shape or form, we always have something somewhere in the different demos here in development.&#x201D;
 
