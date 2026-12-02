@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T13:41:51.250Z"
+    "updated_at": "2026-12-02T13:57:43.113Z"
   },
   "articles": [
     {
@@ -204,21 +204,6 @@
       "updated_at": "2026-12-02T13:01:28.611688+00:00"
     },
     {
-      "id": "4ccf2328-fc6c-499b-9c13-7cdd4ba2759f",
-      "title": "Joe Rogan Continues to Top Spotify's Podcast List",
-      "summary": "'This Past Weekend w/ Theo Von' and 'Crime Junkie' came in at second and third.",
-      "content": "Joe Rogan topped Spotify &#x2019;s podcast charts for the seventh year in a row.\n\nRogan retained his top position at the company, where he has a multi-year licensing and ad-sales deal, even while he saw his popularity dip slightly at Apple Podcasts , where he came in third this year, and on YouTube, where he fell to second, displaced by left-leaning The MeidasTouch Podcast , which rose from last year&#x2019;s fifth-place ranking. Last year, Rogan was top on all podcast platforms. He previously had an exclusive distribution deal with Spotify from 2020 to 2024. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Music Spotify Wrapped 2026: Bad Bunny Dominates Once Again in a Throwback-Heavy Year Business Ashley Flowers' 'Crime Junkie' Tops Apple's 2026 Podcast Charts, Unseating Joe Rogan\n\nRogan had the top podcast globally and in the U.S. on Spotify in 2026. Otherwise, the chart lineup in the U.S. looks fairly similar to last year, with Good Hang With Amy Poehler rising up to fifth, after debuting with Spotify&#x2019;s The Ringer last year and coming in at 10th that year, and Call Her Daddy and The Mel Robbins Podcast dropping a few slots.\n\nThe Daily, which was the only podcast last year without a major video component, did not make the top 10 this year after appearing at number eight last year and ranking second on Apple&#x2019;s 2026 charts.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/joe-rogan-tops-spotify-podcast-list-1236766799",
-      "published_at": "2026-12-02T13:00:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 244,
-      "extracted_at": "2026-12-02T13:01:28.639511+00:00",
-      "updated_at": "2026-12-02T13:01:28.639511+00:00"
-    },
-    {
       "id": "b2e68fd7-0657-4784-a8e4-a8a94048c1e1",
       "title": "Laika to Open Stop-Motion Animation Studio at U.K.'s National Film and TV School (EXCLUSIVE)",
       "summary": "Laika, the U.S. animation studio behind the recently released \"Wildwood\" alongside beloved films such as \"Coraline\" and \"Kubo and the Two Strings,\" has teamed with the U.K.'s National Film and Television School on a new partnership that will see the opening of a dedicated stop-motion studio within the college. The new facility, to be named […]",
@@ -262,6 +247,21 @@
       "word_count": 1169,
       "extracted_at": "2026-12-02T13:01:29.487016+00:00",
       "updated_at": "2026-12-02T13:01:29.487016+00:00"
+    },
+    {
+      "id": "4ccf2328-fc6c-499b-9c13-7cdd4ba2759f",
+      "title": "Joe Rogan Tops Spotify's Podcast List for Seventh Year In a Row",
+      "summary": "'This Past Weekend w/ Theo Von' and 'Crime Junkie' came in at second and third.",
+      "content": "Joe Rogan topped Spotify &#x2019;s podcast charts for the seventh year in a row.\n\nRogan retained his top position at the company, where he has a multi-year licensing and ad-sales deal, even while he saw his popularity dip slightly at Apple Podcasts , where he came in third this year, and on YouTube, where he fell to second, displaced by left-leaning The MeidasTouch Podcast , which rose from last year&#x2019;s fifth-place ranking. Last year, Rogan was top on all podcast platforms. He previously had an exclusive distribution deal with Spotify from 2020 to 2024. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Music Spotify Wrapped 2026: Bad Bunny Dominates Once Again in a Throwback-Heavy Year Business Ashley Flowers' 'Crime Junkie' Tops Apple's 2026 Podcast Charts, Unseating Joe Rogan\n\nRogan had the top podcast globally and in the U.S. on Spotify in 2026. Otherwise, the chart lineup in the U.S. looks fairly similar to last year, with Good Hang With Amy Poehler rising up to fifth, after debuting with Spotify&#x2019;s The Ringer last year and coming in at 10th that year, and Call Her Daddy and The Mel Robbins Podcast dropping a few slots.\n\nThe Daily, which was the only podcast last year without a major video component, did not make the top 10 this year after appearing at number eight last year and ranking second on Apple&#x2019;s 2026 charts.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/joe-rogan-tops-spotify-podcast-list-1236766799",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 244,
+      "extracted_at": "2026-12-02T13:45:30.494707+00:00",
+      "updated_at": "2026-12-02T13:45:30.494707+00:00"
     },
     {
       "id": "63e7a2ff-6a6f-4e80-8cdb-77fa976ece50",
