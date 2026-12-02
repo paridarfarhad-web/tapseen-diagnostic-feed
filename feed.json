@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T01:07:06.358Z"
+    "updated_at": "2026-12-02T01:15:02.917Z"
   },
   "articles": [
+    {
+      "id": "38ca676d-f0d2-4efb-a8f8-a26e8ccfd87c",
+      "title": "Versant Chairman David Novak Resigns For Health Reasons",
+      "summary": "Versant Media chairman David Novak has stepped down due to personal health reasons, the company said Tuesday as it appointed current directors Gerald Hassell and Rebecca Campbell as, respectively, chairman of the board and member of the Compensation and Culture Committee, replacing Novak. Novak notified the company of his exit Nov. 30, effective immediately. In […]",
+      "content": "Versant Media chairman David Novak has stepped down due to personal health reasons, the company said Tuesday as it appointed current directors Gerald Hassell and Rebecca Campbell as, respectively, chairman of the board and member of the Compensation and Culture Committee, replacing Novak.\n\nNovak notified the company of his exit Nov. 30, effective immediately. In an SEC filing, Versant said the departure wasn&#x2019;t &#x201C;the result of any disagreement with the Company on any matter relating to its operations, policies or practices,&#x201D; and designated him as a Director Emeritus for one year. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nIt also formally reduced the size of the board to nine from ten members. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nNovak is the former CEO of Yum! Brands and founder and CEO of digital development platform David Novak Leadership. He became chairman of the Versant board when it was spun out from Comcast into a standalone public company.\n\nHassell was chairman and chief executive of The Bank of New York Mellon Corporation and formerly a director of Comcast.\n\nNovak&#x2019;s outstanding unvested restricted stock units fully vested as of his resignation from the Board.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/versant-chairman-david-novak-resigns-health-reasons-1237237883",
+      "published_at": "2026-12-02T01:12:51+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2025/03/Comcast-NBCU-LA-building-David-Novak.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 250,
+      "extracted_at": "2026-12-02T01:14:49.855109+00:00",
+      "updated_at": "2026-12-02T01:14:49.855109+00:00"
+    },
     {
       "id": "4adae6ed-907e-4c89-a740-265399b0693c",
       "title": "I Just Found Out Pedro Pascal Almost Had A Stage Name Out Of Concerns For Being Latino In Hollywood",
@@ -742,21 +757,6 @@
       "word_count": 480,
       "extracted_at": "2026-12-01T22:10:42.361386+00:00",
       "updated_at": "2026-12-01T22:10:42.361386+00:00"
-    },
-    {
-      "id": "0cfa7237-a997-4f40-9ef0-5685e34be716",
-      "title": "Versant Chairman David Novak Exits Board for Health Reasons, Gerald Hassell Named New Chair",
-      "summary": "Novak, the former CEO of Yum! Brands, will become director emeritus.",
-      "content": "David Novak, the chairman of Versant , has resigned due to personal health reasons, the company says.\n\nAccording to an SEC filing, Novak informed the board of his plan to resign on Monday. In connection with his resignation, Versant's board will shrink from 10 people to nine, and Gerald Hassell will become the new chairman.\n\nNovak, the former CEO of Yum! Brands (the company that owns KFC, Taco Bell and other food brands), was named Versant's chairman ahead of the spin last year. He had been a longtime board member for Comcast. He will become a director emeritus of the company, and Versant says all his outstanding stock will immediately vest. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nHassell, the former CEO of Bank of New York Mellon, has also ben with Versant since the spin and will step in as chairman. Another director Rebecca Campbell, will take Novak's place on the board's Compensation and Culture Committee.\n\nVersant, of course, is comprised of former NBCUniversal brands like CNBC, MS NOW, USA, E!, Golf Channel, and Fandango.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/versant-chairman-david-novak-resigns-health-reasons-1236766501",
-      "published_at": "2026-12-01T22:08:44+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 190,
-      "extracted_at": "2026-12-01T22:10:42.781289+00:00",
-      "updated_at": "2026-12-01T22:10:42.781289+00:00"
     }
   ]
 }
