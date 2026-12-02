@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T21:54:10.412Z"
+    "updated_at": "2026-12-02T21:58:06.840Z"
   },
   "articles": [
     {
@@ -37,6 +37,21 @@
       "word_count": 695,
       "extracted_at": "2026-12-02T21:47:52.108662+00:00",
       "updated_at": "2026-12-02T21:47:52.108662+00:00"
+    },
+    {
+      "id": "5e1b8ec4-23cc-4fba-b1a4-0e2606bcb614",
+      "title": "Classic Sega Game Confirmed to Get New Remake to Kick Off 2027",
+      "summary": "A remake of a classic Sega game has now been confirmed to be released in the first weeks of 2027. Back when Sega was still in the console business, it published numerous games on its platforms that went on to be hugely popular. While some of these franchises have stood the test of time (Sonic […]",
+      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google A remake of a classic Sega game has now been confirmed to be released in the first weeks of 2027. Back when Sega was still in the console business, it published numerous games on its platforms that went on to be hugely popular. While some of these franchises have stood the test of time (Sonic the Hedgehog, Crazy Taxi, Phantasy Star, etc.), others haven't been seen in years or even decades. Now, one of these properties that has been left untouched for quite some time will be returning with a new remake in just a little over a month.\n\nAnnounced today by Forever Entertainment, the publisher revealed that it will be releasing Panzer Dragoon Zwei: Remake on January 21st. Originally released in 1996 on Sega Saturn consoles, Panzer Dragoon 2 Zwei was the second entry in the hugely popular rail shooter series. Like its predecessor, Zwei ended up garnering quite a bit of acclaim from critics and fans alike at the time, which has led to it being looked back upon quite fondly.\n\nDespite this, Panzer Dragoon 2 Zwei has been incredibly difficult to revisit over the years, as the game remains locked to the Sega Saturn. This new remake won't only make Zwei much more widely available than ever before, but it will also bring about a number of new improvements to visuals and performance while keeping the original gameplay intact.\n\n\" Panzer Dragoon Zwei: Remake is a refreshed edition of the second entry in the legendary rail shooter series, taking you into a unique world where ancient ruins, imperial power, and mysterious creatures shape the fate of an entire continent,\" says the game's description. \"Step into the role of Jean Jacque Lundi, a young rider who, together with his extraordinary companion - a dragon named Lagi - embarks on a dangerous journey filled with battles, discoveries, and the secrets of ancient civilizations.\"\n\nUpon its release, Panzer Dragoon Zwei: Remake will be the second game in the series to have received a remake. The original Panzer Dragoon received this treatment for itself all the way back in 2020, where it was largely met with a positive response from longtime fans. This means that the only traditional Panzer Dragoon game in the rail shooter genre that has yet to be remade is 2003's Panzer Dragoon Orta , which came to Xbox platforms. Whether or not Orta might next get a remake of its own isn't yet known, but it's certainly possible if this new iteration of Zwei ends up being successful.\n\nHow do you feel about Panzer Dragoon 2 officially getting a release date for its upcoming remake? And if you played the original game on Sega Saturn, are you planning to check out this new version? Be sure to let me know for yourself down in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
+      "source": "ComicBook.com",
+      "source_url": "https://comicbook.com/gaming/news/sega-saturn-games-remake-classic-2027",
+      "published_at": "2026-12-02T21:45:00+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 527,
+      "extracted_at": "2026-12-02T21:57:52.914295+00:00",
+      "updated_at": "2026-12-02T21:57:52.914295+00:00"
     },
     {
       "id": "25a6d0c1-536f-40ac-a6b7-87a552d9130e",
@@ -742,21 +757,6 @@
       "word_count": 1820,
       "extracted_at": "2026-12-02T19:31:46.916595+00:00",
       "updated_at": "2026-12-02T19:31:46.916595+00:00"
-    },
-    {
-      "id": "90f3e27f-6b14-4086-9718-06f7827a948a",
-      "title": "‘Project Hail Mary’ Named Best Film Of 2026 By National Board Of Review, Also Honored For Director &#038; Screenplay",
-      "summary": "Project Hail Mary launched into awards season as the National Board of Review Best Film selection for 2026. Helmers Phil Lord and Christopher Miller took Best Director, and Drew Goddard Best Adapted Screenplay for the Amazon MGM Studios sci-fi adventure. Others singled out Wednesday by the group of film enthusiasts, filmmakers, professionals and academics include […]",
-      "content": "Project Hail Mary launched into awards season as the National Board of Review Best Film selection for 2026. Helmers Phil Lord and Christopher Miller took Best Director, and Drew Goddard Best Adapted Screenplay for the Amazon MGM Studios sci-fi adventure.\n\nOthers singled out Wednesday by the group of film enthusiasts, filmmakers, professionals and academics include John Malkovich as Best Actor for Wild Horse Nine , the NBR's other multiple winner. Steve Buscemi won Best Supporting Actor and Martin McDonagh Best Original Screenplay.\n\nSandra H&#xFC;ller was named Best Actress for Rose. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News Surprises Galore As Awards-Giving Season Begins; Plus, Personal Memories Of Michael Caine - Notes On The Season News Gotham Film Awards: 'The Invite' Takes Best Picture; John Malkovich, Julianne Moore, Penelope Cruz, Tom Courtenay Nab Acting Prizes - Full List\n\nMinotaur is the group's Best International Film, Once Upon A Time In Harlem its Best Documentary. See full list below.\n\nWeighing in on the top prize, NBR President Annie Schulhof called Project Hail Mary is \"a remarkable film, and a miracle of modern cinema - epic yet intimate, a wonderful story told on a grand scale but also a beautiful, emotional two-hander. Who knew Ryan Gosling and an alien rock would create one of the most compelling onscreen relationships of the year? Phil Lord and Christopher Miller have crafted an extremely unique and special movie, one that is fun, enthralling, and full of hope and heart, which audiences have deeply responded to.\"\n\nThe organization awarded Naza the NBR Freedom of Expression Award. It recognized Sam Wasson with the William K. Everson Award for Film History for Frank Capra: A Life. The 2026 NBR winners will be celebrated at the organization&#x2019;s annual ceremony set for January 12, 2027 at Cipriani 42nd Street in New York City, hosted by Willie Geist.\n\nIt's been a crammed awards week. The Gotham Film Awards anointed The Invite as Best Feature at its Monday gala. The New York Film Critics Circle Tuesday bestowed its top prize on You Can See Everything . Spirit Award nominations unspooled earlier today.\n\nHere&#x2019;s this year&#x2019;s NBR winners list:\n\nBest Director : Phil Lord and Christopher Miller, Project Hail Mary blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nBest Actor : John Malkovich, Wild Horse Nine\n\nBest Actress : Sandra H&#xFC;ller, Rose\n\nBest Supporting Actor : Steve Buscemi, Wild Horse Nine\n\nBest Supporting Actress : Scarlett Johansson, Paper Tiger\n\nBest Directorial Debut : Jordan Firstman, Club Kid\n\nBreakthrough Performance : Anthony Ippolito, I Play Rocky\n\nBest Original Screenplay : Martin McDonagh, Wild Horse Nine\n\nBest Adapted Screenplay : Drew Goddard, Project Hail Mary\n\nBest Animated Feature : Wildwood\n\nBest International Film : Minotaur\n\nBest Documentary : Once Upon a Time in Harlem\n\nOutstanding Achievement in Cinematography : Hoyte van Hoytema, The Odyssey\n\nOutstanding Achievement in Stunt Artistry : The Furious\n\nNBR Freedom of Expression Award : Naza\n\nWilliam K. Everson Award for Film History : Sam Wasson, Frank Capra: A Life\n\nTop Films (in alphabetical order) :\n\nThe Further Mis-Adventures of Cliff Booth\n\nTop 5 International Films (in alphabetical order) :\n\nTop 5 Documentaries (in alphabetical order) :\n\nTop 10 Independent Films (in alphabetical order) :\n\nThe Only Living Pickpocket in New York\n\nTeenage Sex and Death at Camp Miasma\n\nYour Mother Your Mother Your Mother",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806",
-      "published_at": "2026-12-02T19:30:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/03/MCDPRHA_MG008.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 634,
-      "extracted_at": "2026-12-02T20:11:47.680504+00:00",
-      "updated_at": "2026-12-02T20:11:47.680504+00:00"
     }
   ]
 }
