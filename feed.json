@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-02T10:08:16.181Z"
+    "updated_at": "2026-12-02T10:09:41.284Z"
   },
   "articles": [
+    {
+      "id": "6c5a8f36-66af-41d2-a60f-ac40d8f20eab",
+      "title": "Mark Milsome Foundation Launches Anonymous Service To Gather Data On Crew Experiences",
+      "summary": "The Mark Milsome Foundation (MMF), which emerged after the tragic death of the camera operator, has launched an anonymous service to gather data on film and TV crew’s experiences regarding sexual harassment, bullying, racism, discrimination, intimidation and health and safety. The foundation will share the data with the anonymous whistleblowing body, the Creative Industries Independent […]",
+      "content": "The Mark Milsome Foundation (MMF), which emerged after the tragic death of the camera operator, has launched an anonymous service to gather data on film and TV crew&#x2019;s experiences regarding sexual harassment, bullying, racism, discrimination, intimidation and health and safety.\n\nThe foundation will share the data with the anonymous whistleblowing body, the Creative Industries Independent Standards Authority (CIISA), which has been in the news of late amid the Russell Brand and David Walliams scandals.\n\nMMF has also launched its Take 5 Campaign, asking crew across the production landscape to consider and highlight fundamental principles that should be prioritized on every show to ensure the safety and wellbeing of cast and crew. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Brydie O'Connor's Doc 'Barbara Forever' To Stream On Mubi News Guardian Sets December 7 Free Release Date For Gaza Documentary 'NAZA'\n\nMMF chair Abbi Collins said: \"The film and TV industry should be a safe, respectful and inclusive place for all but sadly, we recognise that this isn&#x2019;t always the reality. Whether crew have experienced or witnessed unwanted attention or sexual harassment, bullying, racism, discrimination, intimidation or had concerns about their physical safety or that of fellow crew members during the preparation or execution of a stunt, action or complex sequence, we want to hear about it.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nEarlier this year, MMF was one of a &#x201C;broad coalition&#x201D; of 15 influential industry figures and bodies that signed an open letter to the UK culture secretary urging government support helping prevent injury on film, TV and theater sets.\n\nThe foundation was launched by Andra Milsome, whose husband Mark Milsome died on the set of Netflix-BBC drama Black Earth Rising in 2017.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/mark-milsome-foundation-launches-anonymous-service-1237238162",
+      "published_at": "2026-12-02T10:08:49+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2020/10/Mark-Milsome-3.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 345,
+      "extracted_at": "2026-12-02T10:09:20.979801+00:00",
+      "updated_at": "2026-12-02T10:09:20.979801+00:00"
+    },
     {
       "id": "8edeadf1-3213-4a9b-8339-0d939b189394",
       "title": "Brydie O’Connor’s Doc ‘Barbara Forever’ To Stream On Mubi",
@@ -742,21 +757,6 @@
       "word_count": 458,
       "extracted_at": "2026-12-02T01:30:52.543884+00:00",
       "updated_at": "2026-12-02T01:30:52.543884+00:00"
-    },
-    {
-      "id": "2c5ff22a-396a-44b2-b6d3-74895f390894",
-      "title": "‘The Gilded Age’ Taps New Season 5 Co-Showrunner",
-      "summary": "Davita Scarlett will step in to lead the show with creator Julian Fellowes in its upcoming season, while former co-showrunner Sonja Warfield will stay on as an executive producer.",
-      "content": "Heading into its fifth season, The Gilded Age is getting a creative leadership shake-up.\n\nDavita Scarlett, a writer and executive producer on the period drama&#x2019;s fourth season, will step in as co-showrunner with creator Julian Fellowes , The Hollywood Reporter has confirmed. Previous co-showrunner Sonja Warfield, who led the series with Fellowes in seasons three and four, will remain on the project as an executive producer. Deadline was the first to report the news.\n\nScarlett is a veteran writer-producer, most recently working as an executive producer and writer on the Robert and Michelle King-created programs The Good Fight and Evil . Prior to that, she worked on BET+&#x2019;s Leimert Park , Apple TV&#x2019;s Truth Be Told and OWN&#x2019;s Queen Sugar . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Movies Josh Allen on 'The Buffalo Miracle,' and What a Miracle It Would Be to Bring Buffalo a Super Bowl TV Archie Renaux on 'War's Resident -- and Misunderstood -- Bad Boy\n\nOn the fourth season of The Gilded Age , Scarlett became the first person beyond Fellowes and Warfield to receive a writing credit on the show by co-penning the second episode with Fellowes.\n\n&#x201C;It was an honor to join The Gilded Age creative team for Season 4 and a dream come true to continue on with Season 5 as co-showrunner,&#x201C; Scarlett said in a statement. &#x201C;It&#x2019;s such a privilege to work alongside Julian Fellowes to craft these delicious, explosive stories, and I&#x2019;m so grateful to Casey Bloys, Francesca Orsi, Clint LaVigne, and Cela Sutton for welcoming me into the HBO family. I'm truly delighted to expand my relationship with HBO and Universal Television, and I can&#x2019;t wait to collaborate more with the brilliant artists that make up our cast and crew.\"\n\nWarfield, meanwhile, has been with the show since the beginning. Starting out as a writer and co-executive producer on season one, Warfield was elevated to co-showrunner in season three. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\n\"Running these past two seasons of The Gilded Age with Julian has been a dream,&#x201D; Warfield said in her own statement. &#x201C;I love the cast, crew, and these characters deeply. Having worked alongside Davita for season four, I know that she and Julian will be a terrific duo and I can&#x2019;t wait to see what they have in store. While I felt this was the right time for me to move on from the role to explore other projects, I&#x2019;ll remain close to 61st Street continuing my role as Executive Producer.&#x201D;\n\nMeanwhile, The Gilded Age continues to augment its viewership. The first three episodes of season four averaged 5.9 million cross-platform viewers in the U.S., up 20 percent from season three, and not long after the show&#x2019;s fourth-season premiere on Nov. 1, HBO renewed the program for a fifth season.\n\nThe show, which finally hit screens in 2022 after a decade-long journey first at NBC and then at HBO, follows the lives of wealthy socialites and robber barons in late 19th-century New York City. Carrie Coon, Christine Baranski, Cynthia Nixon, Morgan Spector, Louisa Jacobson and Den&#xE9;e Benton star.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/the-gilded-age-new-season-5-co-showrunner-1236766786",
-      "published_at": "2026-12-02T01:24:46+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 545,
-      "extracted_at": "2026-12-02T01:26:49.942724+00:00",
-      "updated_at": "2026-12-02T01:26:49.942724+00:00"
     }
   ]
 }
