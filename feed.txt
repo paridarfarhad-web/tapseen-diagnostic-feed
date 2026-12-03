@@ -1,9 +1,33 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-03T13:04:48.244Z
+Last Updated: 2026-12-03T13:08:50.483Z
 Website: https://tapseen.com
 
 ============================================================
-[1] 'Harry Potter' Crew Reportedly Hung Transgender Pride Flag In Warner Production Office
+[1] 'Starstruck' Exec Gregor Sharp Exiting BBC After 15 Years
+Source: Deadline | Status: expanded | Words: 383
+Published: 2026-12-03T13:06:48+00:00
+URL: https://deadline.com/2026/12/gregor-sharp-leaving-bbc-two-doors-down-starstruck-1237239424
+------------------------------------------------------------
+SUMMARY:
+EXCLUSIVE: Gregor Sharp, the BBC commissioning editor who worked on hits including Starstruck, Mrs Brown's Boys, This Country and Inside No. 9, is exiting after 15 years. Sharp is leaving the corporation to focus on his writing. Along with his commissioning and producing work, he is the co-creator and writer of Two Doors Down and […]
+
+CONTENT / EXTRACTED DETAILS:
+EXCLUSIVE: Gregor Sharp , the BBC commissioning editor who worked on hits including Starstruck , Mrs Brown's Boys , This Country and Inside No. 9, is exiting after 15 years.
+
+Sharp is leaving the corporation to focus on his writing. Along with his commissioning and producing work, he is the co-creator and writer of Two Doors Down and will be penning the new one. We understand the BBC, which is in the midst of cuts, has no plans to replace Sharp.
+
+Sharp joined the BBC comedy commissioning team around 15 years ago and has since worked across and EP'd a number of the BBC's biggest comedy triumphs. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News BBC Studios Turning "Seminal" 'EastEnders' & 'Silent Witness' Storylines Into Microdramas News BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called "Netflix Tax"
+
+Chris Sussman, the BBC's new comedy chief, said: "Gregor has looked after an array of award-winning series during his time at the BBC, including This Country, Getting On, Famalam, The Trip, Inside No 9, Ladhood and Such Brave Girls , as well as shepherding successful mainstream titles such as M rs Brown&#x2019;s Boys , Not Going Out and Here We Go . Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+&#x201C;He is known in the industry for his sharp notes and dry wit and is a hugely popular member of the team who will be greatly missed by us all. He will be leaving us in the New Year to focus on his writing, with a brand-new series of Two Doors Down coming down the line, and we wish him every success.&#x201D;
+
+Sharp co-created Two Doors Down with his former writing partner Simon Carlyle, who died in 2023 . The show paused after Carlyle's death but Sharp has penned a new one, which will come out next year.
+
+Former Netflix commissioner Sussman became BBC Director of Comedy earlier this year, replacing Jon Petrie.
+
+============================================================
+[2] 'Harry Potter' Crew Reportedly Hung Transgender Pride Flag In Warner Production Office
 Source: Deadline | Status: expanded | Words: 349
 Published: 2026-12-03T13:02:47+00:00
 URL: https://deadline.com/2026/12/harry-potter-crew-transgender-pride-flag-production-office-1237239418
@@ -31,7 +55,7 @@ Casey Bloys, the HBO boss who was recently appointed chief content officer of Sk
 The first two episodes of the Harry Potter series premiere on Christmas Day. The show stars Dominic McLaughlin, Alastair Stout, and Arabella Stanton as Harry Potter, Ron Weasley, and Hermione Granger.
 
 ============================================================
-[2] 'November 1963' Review: John Travolta in a JFK Assassination Thriller That's Both Sensationalistic and Soporific
+[3] 'November 1963' Review: John Travolta in a JFK Assassination Thriller That's Both Sensationalistic and Soporific
 Source: The Hollywood Reporter | Status: expanded | Words: 731
 Published: 2026-12-03T13:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-reviews/november-1963-review-john-travolta-jfk-assassination-1236767609
@@ -59,7 +83,7 @@ Then, of course, there&#x2019;s the matter of what to do after Oswald was appreh
 Plenty of good movies have revolved around conspiracy theories, but this isn&#x2019;t one of them, its gangster tropes nearly devolving into parody despite Travolta&#x2019;s effectively restrained lead performance. The premise is credible enough considering the massive doubts and inconsistencies regarding the Warren Commission&#x2019;s official report, but November 1963 , lacking the anarchic juice and energy of Stone&#x2019;s take on the subject, mostly proves a slog. Which is the exact opposite of what a film purporting to tell the inside story of the JFK assassination should be.
 
 ============================================================
-[3] 'November 1963' Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It
+[4] 'November 1963' Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It
 Source: Variety | Status: expanded | Words: 1270
 Published: 2026-12-03T13:00:00+00:00
 URL: https://variety.com/2026/film/reviews/november-1963-review-john-travolta-1236963268
@@ -87,7 +111,7 @@ According to the movie, the way this happened is that the mobsters felt double-c
 The best performance in the movie is by Robert Carlyle, who plays the always fascinating figure of Jack Ruby. He&#x2019;s not as good as Danny Aiello was in "Ruby" (1992), but Carlyle makes the corrupt, ailing strip-club owner a figure of vivid desperation, even if the film basically works by reverse-engineering itself back from the moment when Ruby killed Oswald to explain how and why that happened. Travolta, in a mustache and full hair and a shirt with an overly big collar, bites into the chance to portray a cutthroat gangster, and he&#x2019;s fine, but the script doesn&#x2019;t give him enough different notes to play. The director is Roland Joff&#xE9;, who had a moment of prestige back in the '80s, when he made "The Killing Fields" and "The Mission." Maybe he thought a JFK conspiracy movie would have topical currency in our own conspiracy-soaked age. And maybe a better one would. But "November 1963" reminds you that conspiracy theory doesn&#x2019;t just take you down rabbit holes. It takes you into the muck of the untenable.
 
 ============================================================
-[4] 5 Comic Book Movies That Were Masterfully Written, Including One Nobody Talks About
+[5] 5 Comic Book Movies That Were Masterfully Written, Including One Nobody Talks About
 Source: ComicBook.com | Status: expanded | Words: 1405
 Published: 2026-12-03T12:36:00+00:00
 URL: https://comicbook.com/movies/list/5-comic-book-movies-that-were-masterfully-written-including-one-nobody-talks-about
@@ -125,7 +149,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[5] Film Shoots On New York City Streets Are Soaring. That's By Design
+[6] Film Shoots On New York City Streets Are Soaring. That's By Design
 Source: The Hollywood Reporter | Status: expanded | Words: 2071
 Published: 2026-12-03T12:34:32+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/film-shoots-new-york-city-streets-1236767433
@@ -207,7 +231,7 @@ Yeah, we're seeing everything from Miami Vice shooting in our city streets to A 
 This interview has been edited and condensed for clarity.
 
 ============================================================
-[6] Stanley Tucci Eyeing Role in 'MobLand' Season 3
+[7] Stanley Tucci Eyeing Role in 'MobLand' Season 3
 Source: Variety | Status: expanded | Words: 366
 Published: 2026-12-03T12:25:27+00:00
 URL: https://variety.com/2026/tv/global/stanley-tucci-mobland-season-3-1236964107
@@ -237,7 +261,7 @@ The ploy clearly worked, as &#x201C;MobLand&#x201D; has gone on to become one of
 Reps for Tucci and Paramount+ did not respond by press time.
 
 ============================================================
-[7] 'EastEnders,' 'Silent Witness' Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry
+[8] 'EastEnders,' 'Silent Witness' Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry
 Source: The Hollywood Reporter | Status: expanded | Words: 399
 Published: 2026-12-03T12:13:41+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/eastenders-silent-witness-stories-vertical-drama-versions-1236768552
@@ -261,7 +285,7 @@ The Silent Witness adaptations will build on an initiative first developed by Po
 The vertical content news was unveiled on the final day of Content London 2026 during a BBC Studios panel session , which also featured news of a new partnership with the creatives behind 12 12 12 and The Night Manager , as well as comments on such flagship hits as Blue Planet III and Bluey .
 
 ============================================================
-[8] 'Night Manager' Creator &#038; 'Hanna' Producer Launch Indie Backed By BBC Studios
+[9] 'Night Manager' Creator &#038; 'Hanna' Producer Launch Indie Backed By BBC Studios
 Source: Deadline | Status: expanded | Words: 344
 Published: 2026-12-03T12:12:40+00:00
 URL: https://deadline.com/2026/12/night-manager-david-farr-electric-showroom-bbc-studios-1237239410
@@ -283,7 +307,7 @@ Farr adapted John le Carr&#xE9;'s The Night Manager for the BBC and created an o
 Farr and Coan said: "As a producing/writing partnership we have long been looking for a suitable home to make work together. We are more than happy to have found that home with Jamie Hall, Zai Bennett and BBC Studios. As storytellers we have always strived to make high-quality genre television that entertains, thrills and asks questions of the world we live in. The creation of Electric Showroom Productions will allow us to pursue this with renewed energy and passion."
 
 ============================================================
-[9] AI-Enabled Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch
+[10] AI-Enabled Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch
 Source: Deadline | Status: expanded | Words: 860
 Published: 2026-12-03T12:12:06+00:00
 URL: https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402
@@ -321,7 +345,7 @@ The Screenburn founders said their backgrounds in film and TV mean their AI-enab
 &#x201C;AI labs are inevitably going to do a plug-in function at some point, and then the money just churns away,&#x201D; Viken said. &#x201C;It's better that it&#x2019;s a company made by two writers and that it's distributed to the creative economy rather than just everything being in the hands of five frontier labs.&#x201D;
 
 ============================================================
-[10] AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie 'As Deep As The Grave'
+[11] AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie 'As Deep As The Grave'
 Source: Deadline | Status: expanded | Words: 428
 Published: 2026-12-03T12:09:37+00:00
 URL: https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398
@@ -353,7 +377,7 @@ Director and writer Coerte Voorhees said he was editing down a four-and-a-half-h
 "It's a first &#x200C;step in what is going to be a future that we're all going to have to contend with as actors," said producer John Voorhees. "We continue to lose people that we love, and their &#x200C;legacy and their image still stays with us for many years afterward."
 
 ============================================================
-[11] Fueling The Boom: NYC Backs Indie Filmmakers With $3 Million Fund
+[12] Fueling The Boom: NYC Backs Indie Filmmakers With $3 Million Fund
 Source: Deadline | Status: expanded | Words: 794
 Published: 2026-12-03T12:00:00+00:00
 URL: https://deadline.com/2026/12/nyc-indie-filmmaker-fund-permitting-production-boom-1237239073
@@ -385,7 +409,7 @@ Espinal, who started the job in February, said &#x201C;Being the film capital of
 MOME sits under Su&#x2019;s office of Economic Justice, newly created under Mamdani&#x2019;s administration. &#x201C;Building the strongest economy in New York means supporting the industries that power our city's growth and the workers who make them possible,&#x201D; she said. &#x201C;Making it easier to film here was one of the first things we worked on.&#x201D;
 
 ============================================================
-[12] ‘12 12 12’ Producer, 'The Night Manager' Creator Launch Electric Showroom, Partner With BBC Studios
+[13] ‘12 12 12’ Producer, 'The Night Manager' Creator Launch Electric Showroom, Partner With BBC Studios
 Source: The Hollywood Reporter | Status: expanded | Words: 625
 Published: 2026-12-03T12:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/12-12-12-producer-the-night-manager-writer-bbc-studios-deal-1236768515
@@ -411,7 +435,7 @@ The news was unveiled during a BBC Studios focus panel at Content London. During
 Kate Ward , managing director, unscripted productions at BBC Studios, touted such flagship programming as Blue Planet III . "Factual is a huge part of our business, a massively important part of the unscripted portfolio,: she said. "I really believe our ambition in that genre is limitless. It can perform absolutely as big as any format or any scripted series, and I think Blue Planet shows that it is specialism, it is scale, it is four quadrants, really bringing people together, families across the nation." With 28-day audience numbers coming out on Monday, Ward shared: "We're expecting 10 million &#x2013; that are The Traitors numbers."
 
 ============================================================
-[13] BBC Studios Turning "Seminal" 'EastEnders' &#038; 'Silent Witness' Storylines Into Microdramas
+[14] BBC Studios Turning "Seminal" 'EastEnders' &#038; 'Silent Witness' Storylines Into Microdramas
 Source: Deadline | Status: expanded | Words: 386
 Published: 2026-12-03T11:59:31+00:00
 URL: https://deadline.com/2026/12/bbc-microdrama-eastenders-silent-witness-storylines-1237239397
@@ -439,7 +463,7 @@ RoseBerry is pairing with Pocket Screen Studios, the digital-first label led by 
 "Pocket Screen Studios will open up new possibilities for storytelling - extending the worlds of our much loved shows, reshaping stories for digital audiences and creating original digital-first IP," said Karger.
 
 ============================================================
-[14] Avengers: Doomsday's Final Trailer Confirms a Major Steve Rogers Theory
+[15] Avengers: Doomsday's Final Trailer Confirms a Major Steve Rogers Theory
 Source: ComicBook.com | Status: expanded | Words: 835
 Published: 2026-12-03T11:55:00+00:00
 URL: https://comicbook.com/movies/feature/avengers-doomsdays-final-trailer-confirms-a-major-steve-rogers-theory
@@ -467,7 +491,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] Robert Pattinson Says His 'Dune 3' Villain's Voice Is 'Lawrence of Arabia' Mixed With 'Mrs. Doubtfire'
+[16] Robert Pattinson Says His 'Dune 3' Villain's Voice Is 'Lawrence of Arabia' Mixed With 'Mrs. Doubtfire'
 Source: Variety | Status: expanded | Words: 453
 Published: 2026-12-03T11:44:37+00:00
 URL: https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086
@@ -495,7 +519,7 @@ And though the Esquire interview took place before Pattinson was announced as th
 Read Pattinson's full Esquire U.K. interview here .
 
 ============================================================
-[16] Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’
+[17] Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’
 Source: Variety | Status: expanded | Words: 852
 Published: 2026-12-03T11:39:52+00:00
 URL: https://variety.com/2026/film/festivals/mira-sorvino-romy-and-michele-sequel-1236963383
@@ -537,7 +561,7 @@ Sorvino previously produced the Cannes-acclaimed "Lisa Picard Is Famous," direct
 "We're trying to find more things we can work on together," says Backus, who also began as an actor and now runs the unscripted sports outfit Road Heaters. "It's harder and harder to find projects and get them greenlit, so producing is an active part of what we do now. You have to find material that fits your personality, touches your soul and that you want to make."
 
 ============================================================
-[17] What the Political "Chill" in Trump Era and the 'You Can See Everything' "Shot in the Arm" Mean for Docs: Propagate Co-CEO Speaks Out
+[18] What the Political "Chill" in Trump Era and the 'You Can See Everything' "Shot in the Arm" Mean for Docs: Propagate Co-CEO Speaks Out
 Source: The Hollywood Reporter | Status: expanded | Words: 505
 Published: 2026-12-03T11:17:24+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/what-trump-politics-you-can-see-everything-mean-for-docs-1236768499
@@ -561,7 +585,7 @@ That said, compared to other regions, he Owens argued that the U.S. market feels
 Of course, the latest big sign of life in the docs space is A24's record-breaking and buzz-creating You Can See Everything from directors Nathan Fielder and Lance Oppenheim. "The Elizabeth Holmes documentary was a huge shot in the arm to the U.S. theatrical distribution market," Owens highlighted. "I think we're seeing not just the streamers, but theatrical distributors and some of the cablers really trying to double down and going in and looking for those next hot-button issues with great storytellers behind them. So I think it's coming back."
 
 ============================================================
-[18] Elf: 5 Things That Still Don’t Make Sense About Will Ferrell's Christmas Classic After 23 Years
+[19] Elf: 5 Things That Still Don’t Make Sense About Will Ferrell's Christmas Classic After 23 Years
 Source: ComicBook.com | Status: expanded | Words: 1260
 Published: 2026-12-03T11:15:00+00:00
 URL: https://comicbook.com/movies/list/elf-5-things-that-still-dont-make-sense-about-will-ferrells-christmas-classic-after-23-years
@@ -601,7 +625,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[19] Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind &#038; Steven Ogg Cast In 'Letting Go', Filming Underway
+[20] Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind &#038; Steven Ogg Cast In 'Letting Go', Filming Underway
 Source: Deadline | Status: expanded | Words: 306
 Published: 2026-12-03T11:14:33+00:00
 URL: https://deadline.com/2026/12/jack-champion-percy-hynes-white-cast-letting-go-canada-1237239392
@@ -623,7 +647,7 @@ The production describes the film as a " family story with elements of the super
 Filming is underway in Saint John, New Brunswick, Canada.
 
 ============================================================
-[20] Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’
+[21] Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’
 Source: Variety | Status: expanded | Words: 463
 Published: 2026-12-03T10:46:19+00:00
 URL: https://variety.com/2026/film/global/vin-diesel-michael-caine-tribute-death-1236964069
@@ -661,7 +685,7 @@ The world knows you called me your son&#x2026; I know, that you treated me like 
 I will always be here&#x2026; For Shakira and your family&#x2026;
 
 ============================================================
-[21] 5 Marvel Animation Couples That I Didn't Understand, But Still Rooted For
+[22] 5 Marvel Animation Couples That I Didn't Understand, But Still Rooted For
 Source: ComicBook.com | Status: expanded | Words: 1136
 Published: 2026-12-03T10:33:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-marvel-animation-couples-that-i-didnt-understand-but-still-rooted-for
@@ -699,7 +723,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief
+[23] Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief
 Source: Deadline | Status: expanded | Words: 407
 Published: 2026-12-03T10:15:31+00:00
 URL: https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361
@@ -723,7 +747,7 @@ His departure is not connected to the 1,000-person layoff round, which has seen 
 Dudeck joined earlier this year and has a new team in place with three U.S. comms leads in Naomi Bulochnikov-Paul, Katie Martin Kelly and Kelly Pakula following the exit of Emily Feingold to Disney . Earlier this year, she hired Fl&#xE1;via V&#xED;gio to oversee Latin America and Joy Albert on APAC.
 
 ============================================================
-[23] YMU Signs Karen Loderick-Peace, 'Real Housewives' Star Behind Wildly Viral Comment
+[24] YMU Signs Karen Loderick-Peace, 'Real Housewives' Star Behind Wildly Viral Comment
 Source: Deadline | Status: expanded | Words: 360
 Published: 2026-12-03T10:04:48+00:00
 URL: https://deadline.com/2026/12/ymu-signs-karen-loderick-peace-housewives-star-1237239376
@@ -747,7 +771,7 @@ The exchange went wildly viral and has spawned numerous newspaper columns and me
 With her star shining right now, the signing is coup for London-based YMU. "Karen has that rare quality that makes someone truly compelling," said YMU CEO Mary Bekhait. "She is charismatic, funny, stylish and entirely herself. We see enormous potential in Karen and are excited to bring the breadth of YMU&#x2019;s expertise and global network to building an enduring brand with her."
 
 ============================================================
-[24] Phil Dunster To Make Royal Shakespeare Company Debut In 'Richard II' This Spring
+[25] Phil Dunster To Make Royal Shakespeare Company Debut In 'Richard II' This Spring
 Source: Deadline | Status: expanded | Words: 358
 Published: 2026-12-03T10:00:00+00:00
 URL: https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591
@@ -771,7 +795,7 @@ Upcoming, Dunster will star in Universal Pictures&#x2019; live-action How to Tra
 Director Raggett returns to the RSC following his critically acclaimed productions of Macbeth and Edward II .
 
 ============================================================
-[25] 'Ted Lasso' Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company's 'Richard II'
+[26] 'Ted Lasso' Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company's 'Richard II'
 Source: Variety | Status: expanded | Words: 465
 Published: 2026-12-03T10:00:00+00:00
 URL: https://variety.com/2026/theater/news/ted-lasso-phil-dunster-elizabeth-debicki-richard-ii-rsc-1236963750
@@ -797,7 +821,7 @@ Her stage work includes "My Master Builder" opposite Ewan McGregor at the West E
 Raggett returns to the RSC after his stagings of "Macbeth" and "Edward II." His creative team includes set designer Leslie Travers, costume designer Alex Mullins, lighting designer Matt Daw, sound designer Tingying Dong, fight director Alex Payne, dramaturg Rebecca Latham and casting director Christopher Worrall.
 
 ============================================================
-[26] Godzilla Minus Zero's Black-and-White Rerelease Confirmed, But the Best Version Is Region Locked
+[27] Godzilla Minus Zero's Black-and-White Rerelease Confirmed, But the Best Version Is Region Locked
 Source: ComicBook.com | Status: expanded | Words: 585
 Published: 2026-12-03T09:55:00+00:00
 URL: https://comicbook.com/movies/news/godzilla-minus-zeros-black-and-white-rerelease-confirmed-but-the-best-version-is-region-locked
@@ -821,7 +845,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] This Cancelled Superhero Show Was Too Good to End After Two Seasons
+[28] This Cancelled Superhero Show Was Too Good to End After Two Seasons
 Source: ComicBook.com | Status: expanded | Words: 837
 Published: 2026-12-03T09:53:00+00:00
 URL: https://comicbook.com/tv-shows/feature/this-cancelled-superhero-show-was-too-good-to-end-after-two-seasons
@@ -849,7 +873,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] 'Kill the Pope,' Spy Thriller Inspired by John Paul II Assassination Attempt, Pre-Sells to HBO in Select Markets
+[29] 'Kill the Pope,' Spy Thriller Inspired by John Paul II Assassination Attempt, Pre-Sells to HBO in Select Markets
 Source: The Hollywood Reporter | Status: expanded | Words: 627
 Published: 2026-12-03T09:27:08+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/kill-the-pope-john-paul-ii-spy-thriller-series-hbo-pre-sale-1236768485
@@ -871,7 +895,7 @@ The eight-episode story is designed to reach "a complete conclusion, with scope 
 Said series creator &#xD6;rnek: &#x201C;I watched the news of the shooting with my father when I was nine, and the questions it raised have stayed with me ever since. This series grows out of that fascination. I wanted to explore the human choices inside a global confrontation: what happens when duty, belief and love pull people in different directions, and how far someone will go to protect a secret, or expose one."
 
 ============================================================
-[29] Before Iron Man &#038; Doom, Robert Downey Jr.'s Trippy Sci-Fi Thriller Was Ahead of Its Time
+[30] Before Iron Man &#038; Doom, Robert Downey Jr.'s Trippy Sci-Fi Thriller Was Ahead of Its Time
 Source: ComicBook.com | Status: expanded | Words: 758
 Published: 2026-12-03T09:12:00+00:00
 URL: https://comicbook.com/movies/feature/before-iron-man-doom-robert-downey-jr-s-trippy-sci-fi-thriller-was-ahead-of-its-time
@@ -899,7 +923,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called "Netflix Tax"
+[31] BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called "Netflix Tax"
 Source: Deadline | Status: expanded | Words: 552
 Published: 2026-12-03T09:02:20+00:00
 URL: https://deadline.com/2026/12/bbc-licence-fee-slashed-netflix-tax-1237239354
@@ -935,7 +959,7 @@ Andy Burnham said earlier this week that he was "not going to be the prime minis
 The BBC and the Department for Digital, Culture, Media and Sport have been approached for comment.
 
 ============================================================
-[31] 5 Great Michael Caine Roles That Aren't Alfred or Another Christopher Nolan Character
+[32] 5 Great Michael Caine Roles That Aren't Alfred or Another Christopher Nolan Character
 Source: ComicBook.com | Status: expanded | Words: 1105
 Published: 2026-12-03T08:32:00+00:00
 URL: https://comicbook.com/movies/list/5-great-michael-caine-roles-that-arent-alfred-or-another-christopher-nolan-character
@@ -975,7 +999,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] 'Pride and Prejudice' Review: Emma Corrin and Jack Lowden Never Spark in Netflix's Fine but Forgettable Austen Adaptation
+[33] 'Pride and Prejudice' Review: Emma Corrin and Jack Lowden Never Spark in Netflix's Fine but Forgettable Austen Adaptation
 Source: The Hollywood Reporter | Status: expanded | Words: 1518
 Published: 2026-12-03T08:01:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-reviews/pride-and-prejudice-review-netflix-emma-corrin-jack-lowden-1236768163
@@ -1033,7 +1057,7 @@ One needn't modernize the text as aggressively as something like Apple TV's The 
 The possibility of giving new life to classics is exactly why it's always okay to keep adapting and re-adapting them. (See BritBox's The Other Bennet Sister .) But giving the same old life to classics? So much here is old-fashioned and, finally, stodgy. I didn't mind watching Netflix's Pride and Prejudice , but it's already vanished from my Austenian memory.
 
 ============================================================
-[33] ‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat
+[34] ‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat
 Source: Variety | Status: expanded | Words: 1160
 Published: 2026-12-03T08:01:00+00:00
 URL: https://variety.com/2026/tv/reviews/pride-and-prejudice-review-netflix-jane-austen-1236963500
@@ -1061,7 +1085,7 @@ The laughter and joy of this Bennet household may read slightly out of step with
 All six episodes of &#x201C;Pride and Prejudice&#x201D; are now streaming on Netflix.
 
 ============================================================
-[34] 'The Violinist' Director Ervin Han on Why a Multi-Country Co-Production Was 'the Only Way' to Make a Singapore Animated Feature
+[35] 'The Violinist' Director Ervin Han on Why a Multi-Country Co-Production Was 'the Only Way' to Make a Singapore Animated Feature
 Source: Variety | Status: expanded | Words: 922
 Published: 2026-12-03T07:22:09+00:00
 URL: https://variety.com/2026/film/awards/violinist-director-coproduction-only-way-1236963963
@@ -1107,7 +1131,7 @@ Han said co-productions within Asia could serve as a foundation for producers, w
 "The most important thing really is still to find the right creative partners. You know, if you haven't got a good fit in that department, then nothing's going to work," he said.
 
 ============================================================
-[35] 'Shark Tank India' Names Sahil Khattar Host of Season 6 (EXCLUSIVE)
+[36] 'Shark Tank India' Names Sahil Khattar Host of Season 6 (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 444
 Published: 2026-12-03T06:30:00+00:00
 URL: https://variety.com/2026/tv/news/shark-tank-india-season-6-sahil-khattar-host-1236963710
@@ -1135,7 +1159,7 @@ L'Or&#xE9;al Paris partnered with the show on a registration window open only to
 No premiere date has been announced. The previous four seasons each ran from January to March.
 
 ============================================================
-[36] 'Dune 3' First Reactions: Denis Villeneuve Delivers 'Show-Stopping Spectacle'; Timothée Chalamet and Zendaya are 'Oscar-Worthy' While Robert Pattinson 'Steals the Show'
+[37] 'Dune 3' First Reactions: Denis Villeneuve Delivers 'Show-Stopping Spectacle'; Timothée Chalamet and Zendaya are 'Oscar-Worthy' While Robert Pattinson 'Steals the Show'
 Source: Variety | Status: expanded | Words: 674
 Published: 2026-12-03T06:03:13+00:00
 URL: https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067
@@ -1167,7 +1191,7 @@ The director added: &#x201C;When you adapt, you kill. It is not the book. It is 
 "Dune: Part Three" opens in theaters nationwide Dec. 18 from Warner Bros. and Legendary. Check out more first reactions to the movie in the posts below.
 
 ============================================================
-[37] Emmay Entertainment Teams With AI Company Dashverse On Film &#038; TV Slate; First Fruit Is Sci-Fi Project 'Ascendance'
+[38] Emmay Entertainment Teams With AI Company Dashverse On Film &#038; TV Slate; First Fruit Is Sci-Fi Project 'Ascendance'
 Source: Deadline | Status: expanded | Words: 684
 Published: 2026-12-03T06:00:00+00:00
 URL: https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037
@@ -1203,7 +1227,7 @@ Emmay's productions include Akshay Kumar and Nimrat Kaur-starrer Airlift , Nikkh
 Founded in 2023, tech biz Dashverse has focused on developing its AI filmmaking agent, with investment from the likes of Peak XV Partners. It had a microdrama app, DashReels, but discontinued this in October in favor of seeking more investment on its AI video production software.
 
 ============================================================
-[38] Zendaya's Best Press Tour Looks, From 'Dune' to 'Challengers' to 'The Odyssey'
+[39] Zendaya's Best Press Tour Looks, From 'Dune' to 'Challengers' to 'The Odyssey'
 Source: The Hollywood Reporter | Status: expanded | Words: 1870
 Published: 2026-12-03T05:39:07+00:00
 URL: https://www.hollywoodreporter.com/lists/zendaya-best-press-tour-looks
@@ -1285,7 +1309,7 @@ At the world premiere held in London, Zendaya stunned in a couture Schiaparelli 
 Zendaya has stayed booked and busy this year, with the Dune: Part Three press tour up next. And it's safe to say I'm already sat at the dinner table, waiting for which stunning looks she's going to feed everyone with next.
 
 ============================================================
-[39] 'Dune: Part Three': First Reactions From the Premiere
+[40] 'Dune: Part Three': First Reactions From the Premiere
 Source: The Hollywood Reporter | Status: expanded | Words: 783
 Published: 2026-12-03T05:31:31+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321
@@ -1321,7 +1345,7 @@ Denis Villeneuve’s #DunePartThree is a phenomenal piece of filmmaking. It bril
 DUNE: PART THREE is a stellar finale to a remarkable trilogy. It&#39;s bolder, darker and more emotionally resonant than before. Every element is on point. It&#39;s bound to be divisive (and has a series first f-bomb) but I was captivated from start to finish. #DuneMovie #DunePartThree pic.twitter.com/Yp0rY4xyHH
 
 ============================================================
-[40] 'Cold War' Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series 'We Will Be Fine'
+[41] 'Cold War' Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series 'We Will Be Fine'
 Source: Variety | Status: expanded | Words: 370
 Published: 2026-12-03T05:03:49+00:00
 URL: https://variety.com/2026/tv/markets-festivals/cold-war-director-longman-leung-sci-fi-series-we-will-be-fine-1236963944
@@ -1347,7 +1371,7 @@ Seah founded Refinery in Singapore, and over 17 years the company has built a sl
 "Commissioning budgets are being cut, and that makes producing for global audiences harder," Seah said. "This project lets us develop a hybrid workflow that keeps people in the driver's seat, using AI to reduce friction and lower production costs."
 
 ============================================================
-[41] 'Doraemon' Creator's 'Esper Mami' Gets New Anime From NHK and Madhouse
+[42] 'Doraemon' Creator's 'Esper Mami' Gets New Anime From NHK and Madhouse
 Source: Variety | Status: expanded | Words: 424
 Published: 2026-12-03T05:00:00+00:00
 URL: https://variety.com/2026/tv/markets-festivals/doraemon-creator-esper-mami-new-anime-nhk-madhouse-1236963876
@@ -1375,7 +1399,7 @@ He died in 1996. "Doraemon" has been translated into 16 languages in 19 countrie
 NHK Enterprises will now take the anniversary series to international buyers.
 
 ============================================================
-[42] 7 Years After Cancellation, A 10/10 Cult Comedy Show Became a $579M Blockbuster Franchise
+[43] 7 Years After Cancellation, A 10/10 Cult Comedy Show Became a $579M Blockbuster Franchise
 Source: ComicBook.com | Status: expanded | Words: 994
 Published: 2026-12-03T04:27:04+00:00
 URL: https://comicbook.com/movies/feature/7-years-after-cancellation-a-10-10-cult-comedy-show-became-a-579m-blockbuster-franchise
@@ -1411,7 +1435,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before 'Dune' and James Bond
+[44] Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before 'Dune' and James Bond
 Source: The Hollywood Reporter | Status: expanded | Words: 570
 Published: 2026-12-03T03:52:28+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601
@@ -1439,7 +1463,7 @@ Pattinson's casting was announced in mid-November , putting an end to years of s
 In his own statement, Pattinson &#x2014; who was not in attendance at the Dune: Part Three premiere as he continues to work on the Batman sequel in London &#x2014; said, "James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honor of a lifetime. I&#x2019;m deeply grateful to Denis, Amy [Pascal], David [Heyman], Tanya [Lapointe] and everyone at Amazon MGM Studios for their belief in me. To say this role is a dream come true is an understatement. I couldn&#x2019;t be more excited about this partnership and the work ahead with this fantastic team."
 
 ============================================================
-[44] One Piece Finally Reveals Nika's True Goal &#038; It Changes Everything Fans Know About Him
+[45] One Piece Finally Reveals Nika's True Goal &#038; It Changes Everything Fans Know About Him
 Source: ComicBook.com | Status: expanded | Words: 567
 Published: 2026-12-03T03:44:00+00:00
 URL: https://comicbook.com/anime/feature/one-piece-finally-reveals-nikas-true-goal-it-changes-everything-fans-know-about-him
@@ -1465,7 +1489,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[45] How Disney Brought Holiday Magic (and Some 'Dancing With the Stars') to New York City
+[46] How Disney Brought Holiday Magic (and Some 'Dancing With the Stars') to New York City
 Source: The Hollywood Reporter | Status: expanded | Words: 746
 Published: 2026-12-03T03:41:51+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/lifestyle-news/disney-holiday-magic-new-york-amber-glenn-pentatonix-1236767993
@@ -1501,7 +1525,7 @@ And for Disney, it was a moment that connected what they do on the screen with w
 "Disney doesn't ever do anything small. It's always grand, big, and epic, and it's magical every single time," said Mitch Grassi from Pentatonix. "And that's like what we always strive for in the music we make."
 
 ============================================================
-[46] Dragon Ball Super's Lost Potential Makes Its Hiatus Even More Tragic
+[47] Dragon Ball Super's Lost Potential Makes Its Hiatus Even More Tragic
 Source: ComicBook.com | Status: expanded | Words: 545
 Published: 2026-12-03T03:18:15+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-supers-lost-potential-makes-its-hiatus-even-more-tragic
@@ -1527,7 +1551,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[47] ‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye
+[48] ‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye
 Source: Variety | Status: expanded | Words: 296
 Published: 2026-12-03T03:04:43+00:00
 URL: https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet
@@ -1551,7 +1575,7 @@ Check out photos from the “Dune: Part 3” premiere below.
 Director Denis Villeneuve at the world premiere of "Dune: Part Three."
 
 ============================================================
-[48] Game Informer Fans Slam GameStop For Auctioning Off The Magazine’s 14,000 Item Physical Media Vault: “This Belongs in a Museum
+[49] Game Informer Fans Slam GameStop For Auctioning Off The Magazine’s 14,000 Item Physical Media Vault: “This Belongs in a Museum
 Source: ComicBook.com | Status: expanded | Words: 546
 Published: 2026-12-03T02:57:56+00:00
 URL: https://comicbook.com/collectibles/news/game-informer-fans-slam-gamestop-for-auctioning-off-the-magazines-14000-item-physical-media-vault-this-belongs-in-a-museum
@@ -1577,7 +1601,7 @@ GameStop shuttered Game Informer in 2024 and laid off the publication’s staff.
 What do you think? Let us know your thoughts in the comments.
 
 ============================================================
-[49] Jimmy Olsen Has a New Superhero Identity, and It's Exactly the Kind of Insane Adventure He Deserves
+[50] Jimmy Olsen Has a New Superhero Identity, and It's Exactly the Kind of Insane Adventure He Deserves
 Source: ComicBook.com | Status: expanded | Words: 953
 Published: 2026-12-03T02:43:00+00:00
 URL: https://comicbook.com/comics/feature/jimmy-olsen-has-a-new-superhero-identity-and-its-exactly-the-kind-of-insane-adventure-he-deserves
@@ -1607,60 +1631,4 @@ What's your favorite superheroic form for Jimmy? Let us know in the comments bel
 Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
 
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[50] 'Scrubs': Zach Braff &#038; Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites &#038; Who May Do Encore
-Source: Deadline | Status: expanded | Words: 1395
-Published: 2026-12-03T02:07:32+00:00
-URL: https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115
-------------------------------------------------------------
-SUMMARY:
-SPOILER ALERT: The story includes details about Episode 209 of ABC's Scrubs revival, "My Worthless Peon." For its 200th episode, Scrubs brought back a dozen popular recurring cast members from the original series to pay tribute to beloved alum Sam Lloyd, who died in 2020 at the age of 56. The OG characters returned to […]
-
-CONTENT / EXTRACTED DETAILS:
-SPOILER ALERT: The story includes details about Episode 209 of ABC's Scrubs revival, "My Worthless Peon."
-
-For its 200th episode, Scrubs brought back a dozen popular recurring cast members from the original series to pay tribute to beloved alum Sam Lloyd , who died in 2020 at the age of 56 . The OG characters returned to Sacred Heart for a memorial honoring the hospital's chronically depressed former attorney Ted Buckland, played by Lloyd.
-
-J.D. ( Zach Braff ) found out that Ted had died after perennial hypochondriac patient Harvey Corman (recurring OG cast member Richard Kind), who came to Sacred Heart convinced that he had a new serious illness, asked about Ted. (Being litigious, Harvey had frequently dealt with Ted in the past.) blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News Zach Braff Previews 'Scrubs' 200th Episode: Here's Every Alum Who Is Returning For Touching Sam Lloyd Tribute News 'Scrubs' Star Sarah Chalke On J.D. & Elliot's Big Reveal & Surprise Twist, Sean & Charlie's Quick Exit, Ollie's Arrival & What Comes Next
-
-The discovery prompted J.D. to organize a memorial for Ted, who also was a member of Sacred Heart's Worthless Peons a cappella group. It saw a big turnout, with many former staffers and other fan favorite characters in attendance, including Geoff Stevenson (Seymour Beardface), Frank Encarnacao (Walter Mickhead), Manley Henry (Snoop Dogg Attending), Michael Hobert (Lonnie), Kate Micucci (Stephanie Gooch), Aloma Wright (Shirley Richards), Martin Kleba (Randall Winston), and the surviving members of the Worthless Peons a cappella group, George Miserlis (Crispin), Paul F. Perry (Randall) and Philip McNiven (Roy). (The Worthless Peons was the show version of Lloyd, Miserlis, Perry and McNiven's real-life barbershop quartet, The Blanks.)
-
-In the preview of the episode , star/executive producer Braff credited showrunner Aseem Batra with figuring out a way to do a Sam Lloyd tribute without Ken Jenkins whose Dr. Kelso worked most closely with Ted. (Jenkins' advanced age, 86, has prevented him from appearing on the revival.) Kind's Harvey from the original series proved to be the key.
-
-"That idea came about from the idea of what it is to be a worthless peon, which was the name of Ted's band, and to me, it just clicked in because we wanted to get Richard Kind; I'm like, that's the perfect combination because no one says worthless peon more than that character," Batra said. "It was really about how people get forgotten, and it lined up very well, I think, with Sam Lloyd and the feeling of some people just seem to be less significant than others. They're not in their own world, and we shouldn't let them slip through the cracks. So it was really that feeling that brought all those little folks back in who filled out the Scrubs world so well. They are considered small parts, but without them, we wouldn't have our specificity, so they're all so important to us." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
-
-Despite the large turnout, Batra had more faves in mind to join stars Braff (J.D.), Sarah Chalke (Elliot) and Donald Faison (Turk) and the revival's recurring OG players Neil Flynn (Janitor), Phil Lewis (Hooch), Robert Maschio (The Todd) and Judy Reyes (Carla) who all made the 200th episode — but not John C. McGinley, whose Dr. Cox was notably missing.
-
-"We would have loved to bring back more, the actor who played Dr. Zeltzer (Bob Clendenin), we wanted to bring him in, but we were like, we are so jam packed that we're just going to have to roll people out over another season," Batra said. "And of course we would have loved to get John C. McGinley, but he is very successful man, and also working on Rooster, so we couldn't get him for this."
-
-Kastl, who had been on Batra's wish list for this season, made it, reprising his role as former inept intern-turned-pathologist Doug Murphy.
-
-Just like Kastl, who switched careers after Scrubs to become an attorney, Doug also left the medical profession, with the reunion revealing that he now is a successful businessman who owns a chain of mortuaries.
-
-"I think we just thought it was funny that he came back as a successful wealthy guy after being such a horrible doctor, and he really leaned into his skill with cadavers by going all in on mortuaries," Braff said.
-
-With so many guest stars, "we barely could even get lines in; we really wanted The Blanks to be able to sing the song at the end, so we had to truncate everything, and it was more of just we're going to fill this in with the visuals of them reconnecting, and little moments," Batra said. "We knew that it would hit home hard enough just to see some of our old friends. Yes, it leaves the audience wanting more, but we have a way to do more. It just we need the opportunity with Season 3 to be able to give people a little bit more."
-
-One of the guest appearances, that of Kleba, already led to him been brought back in the Season 2 finale, which airs next Wednesday, Dec. 9. He likely won't be alone.
-
-"Seeing Shirley with Dubois, we're like, okay, that could start something for another season, maybe she comes back as a temp nurse," Batra said. "So we have ideas on how to see everybody just a little bit more."
-
-The song that closed out the memorial was The Beatles' "In My Live," performed by the Worthless Peons aka The Blanks.
-
-"It was a song that meant a lot to Sam," Batra said, noting that the producers left it to Lloyd's longtime friends from The Blanks to make the song choice.
-
-J.D. does an emotional voiceover in the song, as we see the quartet of core original characters, J.D., Elliot, Turk and Carla, tearing up.
-
-"It was just highlighting the fact that these people who work in this hospital, they go through so much together," he said of J.D.'s monologue. "They go through the life and death of so many of the patients they care for, but also each other. When they work in the hospital for so many years, they're able to be there for one another through the ups and the downs, and also the deaths."
-
-Braff spoke about filming the scene.
-
-"I think that this was very meta because we all had tears in our eyes because we were talking about something very real, the loss of a man and a co-worker that we loved," he said. "That last shot was very real. Those guys were really singing The Beatles song off camera, and the camera was pushing in, and there was a funny but beautiful portrait of Sam, and I think we all just had a very real, genuine moment there that was not so much acting as really just responding to thinking about Sam Lloyd." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid2' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
-
-The episode ended with another performance of The Blanks, this time in their original four-man formation including Lloyd. It was a cell phone video of them singing the Scrubs theme song on a plane years ago.
-
-"So that was flying to Las Vegas," Braff said. "[ Scrubs creator] Bill [Lawrence] and the company had chartered a big plane so we could bring the whole crew and the whole cast to Vegas to shoot. We did the whole Blue Man Group thing in Vegas, and then we ended up having our wrap party there as well. And during the flight, they popped champagne and we were all toasting each other. Everyone was like, "Sing, sing!," and The Blanks, Sam's band, sang the theme song with the a cappela group. Obviously, it's very old footage, and it was shaky. But, even though it was like that, we thought it was the sweetest way to do a little memoriam moment for Sam in the tag."
-
-A professionally recorded version of The Blanks' theme song performance was used for what was considered the original series' epilogue at the end of the Season 8 finale.
 
