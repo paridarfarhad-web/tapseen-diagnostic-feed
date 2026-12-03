@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-03T16:04:56.966Z"
+    "updated_at": "2026-12-03T16:06:57.418Z"
   },
   "articles": [
+    {
+      "id": "2eb99c90-67e6-4acf-9cab-95196b1956b4",
+      "title": "Hallmark Expands Christmas Franchise To The Stage With New Musical From Jonathan Bennett",
+      "summary": "Hallmark is expanding its popular and longstanding Christmas franchise to the stage, with what it calls a \"Broadway-style musical\" created by and starring Jonathan Bennett expected to debut next November in Tampa, Florida, ahead of a 2028 tour. The Hallmark musical, Merry Christmas, Mr. Lane! (working title) is being designed as a family-friendly entertainment that […]",
+      "content": "Hallmark is expanding its popular and longstanding Christmas franchise to the stage, with what it calls a \" Broadway -style musical\" created by and starring Jonathan Bennett expected to debut next November in Tampa, Florida, ahead of a 2028 tour.\n\nThe Hallmark musical, Merry Christmas, Mr. Lane! (working title) is being designed as a family-friendly entertainment that will feature Bennett - a longtime favorite of the Hallmark movie franchise who also starred in Broadway's Spamalot in 2024 - along with other to-be-announced cast members.\n\nThe creative team behind the project includes a number of Broadway veterans, including lead producer Kevin Duda, whose Broadway producing credits include Cats: The Jellicle Ball, Shucked and the upcoming 2027 Broadway premiere of 10 Things I Hate About You , as well as Hallmark Experiences, including Hallmark Christmas Cruise, Hallmark Christmas Experience, and Hallmark Stars Live. Duda also holds performing credits from Beautiful - The Carole King Musical and The Book of Mormon . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nAlso on board are book writer Sara Wordsworth, who co-created the 2016 Broadway musical In Transit, and composer Mark Vogel, whose TV and film credits include the themes songs to Full House and the upcoming musical comedyfilm Saturday the Movie Musical starring Disney&#x2019;s Drew Seeley. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBrett Boles, known for his songwriting videos under the name The M Tea and the recipient of the 2012 New World Stages development prize, will write the lyrics.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/hallmark-jonathan-bennett-christmas-musical-1237239536",
+      "published_at": "2026-12-03T16:06:27+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Musical-Jonathan-Bennett-Photo-1-Credit-Wes-and-Alex.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 304,
+      "extracted_at": "2026-12-03T16:06:43.945092+00:00",
+      "updated_at": "2026-12-03T16:06:43.945092+00:00"
+    },
+    {
+      "id": "cbd61974-ae89-45ab-bb80-91a1711c7073",
+      "title": "EA's Long-Awaited 'Iron Man' Video Game to Finally Be Released Next Year",
+      "summary": "'Marvel’s Iron Man,' from Electronic Arts and Motive Studio, has been in the works for years, and now has a release window.",
+      "content": "A long anticipated Iron Man video game is finally, almost, ready to see the light of day.\n\nMarvel &#x2019;s Iron Man , from Electronic Arts and Motive Studio, will be released in 2027, the companies said Thursday. The project was first announced in 2022, though details have been sparse since then.\n\nThat said, The Hollywood Reporter saw a live demo of the game over the summer, including many of its key features and storytelling moments. Iron Man will be able to forge and customize weapons and flight suits, and fly through a realistic version of the city of Chicago, among other locales.\n\nThe first trailer for the game dropped Thursday (you can wtach it below), with a full reveal scheduled for Jan. 20 in a livestream on YouTube and Disney+.\n\nMarvel's Iron Man is probably the most-anticipated Marvel video game since Marvel's Avengers in 2020, given its long development cycle, its ambitions in gameplay, and the importance of the Iron Man character to its universe. Having EA involved, the largest video game company in the world, didn't hurt either.\n\nAs the recent release of GTA 6 showed, high-octane and hotly-anticipated video games can break through the clutter of a crowded cultural landscape. EA and Marvel are surely betting that Iron Man can do the same here.\n\n&#x201C;At Motive Studio, our goal from the start was to create the ultimate Iron Man experience fans have always dreamed of,&#x201D; said Olivier Proulx, executive producer, Motive Studio. &#x201C;We wanted to be sure we stayed true to Tony Stark&#x2019;s DNA and really highlight the things that make Iron Man unlike any other Super Hero in our gameplay. From our innovative four-quadrant combat system, which allows players to fight as they soar through the skies the way only Iron Man can, to building and customizing armors unlocking Tony&#x2019;s inventor genius, and being a Global Avenger bound to no single location but serving to protect the entire world, we can&#x2019;t wait to share more with fans next year in Iron Man Direct.&#x201D;\n\n&#x201C;Iron Man is central to modern Marvel storytelling, and at Marvel Games we&#x2019;ve long aspired to make the definitive Iron Man game: one that spotlights the flawed, human heart of Tony Stark while delivering the full power fantasy of the Armored Avenger,&#x201D; added Haluk Mentes, GM of Marvel Games. &#x201C;We&#x2019;re thrilled to collaborate with Motive and EA, who have tapped into the arc reactor of Iron Man&#x2019;s legacy to build an all-original adventure we can&#x2019;t wait for players to experience.&#x201D;",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/digital/marvel-iron-man-video-game-2027-release-date-1236768292",
+      "published_at": "2026-12-03T16:05:49+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 416,
+      "extracted_at": "2026-12-03T16:06:44.315603+00:00",
+      "updated_at": "2026-12-03T16:06:44.315603+00:00"
+    },
     {
       "id": "4b7a2ea5-94b6-4914-ad44-30c5f820bcd4",
       "title": "'Dune 3' Forecasts and 'Baywatch' Escapism: What Mattered as Hollywood Hit Content London's Stage",
@@ -22,6 +52,21 @@
       "word_count": 2348,
       "extracted_at": "2026-12-03T16:04:43.798905+00:00",
       "updated_at": "2026-12-03T16:04:43.798905+00:00"
+    },
+    {
+      "id": "e977c7fc-c534-4c77-82dc-acbdae6c4b44",
+      "title": "I Had No Idea Mark Harmon Had A Radically Different Plan For Gibbs’ NCIS Exit",
+      "summary": "I never would've thought this was his plan.",
+      "content": "Mark Harmon 's NCIS exit was a landmark event for the series, even if he returned to television via the Origins spinoff not long after. He was able to do that because his radical plan for Gibbs' exit was shot down, and I'm sure the actor is thankful producers didn't listen to him.\n\nI can totally understand the reasoning of the NCIS team, even before it was revealed that Gibbs would have a present-day adventure on Origins . He's the face of the franchise with a staggering number of appearances , and there was no way of knowing how fans would respond to his death. Killing off Gibbs could've been a nightmare that would take some effort to undo compared to just letting him retire.\n\nGo back and look at past episodes of NCIS with a Paramount+ subscription , and you can see it. The show was often hinting at Gibbs leaving the show , but I always thought this was because Harmon was unsure if he wanted to continue after each season. This latest comment makes it sound as though they had the end road planned and were just setting the stage on the way to the character's final arc.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/mark-harmon-had-radically-different-plan-gibbs-ncis-exit",
+      "published_at": "2026-12-03T16:01:28+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/WBEH8nZL5Cd4kRrFscZFuY-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 201,
+      "extracted_at": "2026-12-03T16:06:41.613159+00:00",
+      "updated_at": "2026-12-03T16:06:41.613159+00:00"
     },
     {
       "id": "c8d2636b-7a91-4188-b08c-44524f1fca92",
@@ -712,51 +757,6 @@
       "word_count": 2601,
       "extracted_at": "2026-12-03T14:30:41.708662+00:00",
       "updated_at": "2026-12-03T14:30:41.708662+00:00"
-    },
-    {
-      "id": "1d1190b5-b932-4d32-9c0b-309db1f88442",
-      "title": "CBS' Saturday Educational Lineup From Hearst Media Production Group Adds New Series “TradeMasters”",
-      "summary": "CBS’ Saturday morning educational/informational programming block “CBS Wknd,” produced and distributed by Hearst Media Production Group, has added the new series “TradeMasters” to its lineup. The series, hosted by professional contractor/carpenter/renovator Dave Marrs (“Fixer to Fabulous”), debuts on Saturday, Jan. 2. It will also stream on Pluto TV and at CBS.com. HMPG produces the show […]",
-      "content": "CBS&#x2019; Saturday morning educational/informational programming block &#x201C; CBS Wknd ,&#x201D; produced and distributed by Hearst Media Production Group , has added the new series &#x201C; TradeMasters &#x201D; to its lineup. The series, hosted by professional contractor/carpenter/renovator Dave Marrs (&#x201C;Fixer to Fabulous&#x201D;), debuts on Saturday, Jan. 2. It will also stream on Pluto TV and at CBS.com.\n\nHMPG produces the show with series sponsor Daikin Comfort Technologies North America, Inc. and Epic Entertainment and Media Group. Here&#x2019;s the logline: &#x201C;In &#x2018;TradeMasters,&#x2019; Marrs travels the country introducing viewers to a wide range of skilled trades and the unexpected careers they can offer. Stories feature trainees in exhilarating fields including commercial diving and underwater welding at The Ocean Corporation in Houston; high-performance motor sports at the University of Northwestern Ohio; and crane operation and rigging in Houston. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Stanley Tucci Eyeing Role in 'MobLand' Season 3 AEW Revolution 2027 to Take Place at LA's SoFi Stadium on April 10\n\n&#x201C;Viewers will also see the International Lineman&#x2019;s Rodeo in Kansas City, Kansas, where electrical line-workers from around the world compete to demonstrate the skill, teamwork and precision required to keep the power grid running. Along the way, Marrs tries his hand at welding underwater, taking the controls of a crane and driving a race car, among other endeavors.&#x201D;\n\nMarc Bellanger, the vice president of marketing communication for Daikin Comfort Technologies North America, will appear in the weekly &#x201C;Beyond the Trade&#x201D; segment about skills, values and career possibilities behind various trades.\n\n&#x201C;We know audiences are interested in the skilled trades as families consider the options to a successful future for their children,&#x201D; said HMPG prexy Bryan Curb in a statement. &#x201C;&#x2018;TradeMasters&#x2019; brings that conversation to life through dynamic stories about the people and possibilities behind these careers, engaging viewers while advancing HMPG&#x2019;s mission to inspire the next generation.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nHMPG produces FCC educational/informational compliant programming blocks for ABC, CBS, NBC, The CW, Telemundo, independent stations and several Weigel Broadcasting multicast networks. The company currently produces more than 30 original series, and has a library of 85 series.\n\nHere's the &#x201C;CBS Wknd&#x201D; Saturday morning lineup, as of Saturday, Jan. 2 (local listings may vary):\n\n9 a.m. ET &#x201C;Lucky Dog: Down Under&#x201D; (Season 2) 9:30 a.m. ET &#x201C;Dr. Chris Pet Vet&#x201D; (repeats) 10 a.m. ET &#x201C;TradeMasters&#x201D; (new series) 10:30 a.m. ET &#x201C;The Visioneers With Zay Harding&#x201D; (Season 3) 11 a.m. ET &#x201C;Lucky Dog&#x201D; (rebroadcasts) 11:30 p.m. ET &#x201C;The Open Road With Dr. Chris&#x201D; (repeats)",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/cbs-saturday-educational-lineup-trademasters-1236963767",
-      "published_at": "2026-12-03T14:30:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Dave-Marrs-e1796254470571.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 449,
-      "extracted_at": "2026-12-03T14:30:42.703093+00:00",
-      "updated_at": "2026-12-03T14:30:42.703093+00:00"
-    },
-    {
-      "id": "f1b3ab84-f703-4bbf-af66-04cf44dc7c81",
-      "title": "Milo Quifes Thought He Was Auditioning To Be An Extra, Instead 'La Bola Negra' Changed Everything [Interview]",
-      "summary": "Milo Quifes may not truly understand how much \"La Bola Negra \" has changed his life. He gets fame, somewhat. He had a popular TikTok presence and even wrote a book before Los Javis' decades-spanning epic ever came his way. But after landing the role of Carlos, the now 25-year-old has found himself posing on the Cannes Film Festival red carpet, attending the Academy Museum Gala, and trekking from one red carpet event to another from coast to coast and back and forth across the Atlantic. Continue reading Milo Quifes Thought He Was Auditioning To Be An Extra, Instead 'La Bola Negra' Changed Everything [Interview] at The Playlist.",
-      "content": "Milo Quifes may not truly understand how much \"La Bola Negra \" has changed his life. He gets fame, somewhat. He had a popular TikTok presence and even wrote a book before Los Javis' decades-spanning epic ever came his way. But after landing the role of Carlos, the now 25-year-old has found himself posing on the Cannes Film Festival red carpet, attending the Academy Museum Gala, and trekking from one red carpet event to another from coast to coast and back and forth across the Atlantic. Continue reading Milo Quifes Thought He Was Auditioning To Be An Extra, Instead 'La Bola Negra' Changed Everything [Interview] at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/milo-quifes-thought-he-was-auditioning-to-be-an-extra-instead-la-bola-negra-changed-everything-interview-20261203",
-      "published_at": "2026-12-03T14:30:00+00:00",
-      "image_url": "https://www.youtube.com/embed/_EL1j9E4UWo",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 108,
-      "extracted_at": "2026-12-03T14:36:38.130121+00:00",
-      "updated_at": "2026-12-03T14:36:38.130121+00:00"
-    },
-    {
-      "id": "30a5adb7-5851-4d4b-917f-dd09fd752ab4",
-      "title": "Billy Crystal Extends '860' Broadway Run For Final Time",
-      "summary": "860, the Broadway solo show written by and starring Billy Crystal about the loss of his family home in the Palisades fires has gotten a second - and final - extension. The new closing date is Sunday, February 28, 2027, two weeks after the first extension date of February 14. The production opened to excellent […]",
-      "content": "860 , the Broadway solo show written by and starring Billy Crystal about the loss of his family home in the Palisades fires has gotten a second - and final - extension. The new closing date is Sunday, February 28, 2027, two weeks after the first extension date of February 14.\n\nThe production opened to excellent reviews on October 21 and was initially set to close January 3. Producers attribute the extensions to popular demand.\n\nThe performance schedule for the final two extension weeks will be Wednesday through Sunday, with Wednesday matinees at 2PM, Thursday and Friday evening performances at 7PM, Saturday performances at 3PM and 8PM, and Sunday matinees at 3PM. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nWritten by Crystal and directed by Scott Ellis, 860 is produced by Janice Crystal, James L. Nederlander, Larry Magid, and Face Productions. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nWeekly grosses for the production have routinely been in excess of $1 million, most recently $1,688,736 for the week ending November 29. Paid attendance for that week was at 94% of the Imperial Theatre's capacity.\n\nIn the show, Crystal reflects on his family and his career in the wake of the home's destruction &#x2013; \"the memories and moments that mattered the most, and how the power of laughter can overcome the most difficult of times.\"",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/billy-crystal-860-broadway-closing-date-2-1237239454",
-      "published_at": "2026-12-03T14:22:15+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/10/1-Billy-Crystal-in-860-Photo-by-Avery-Brunkus.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 281,
-      "extracted_at": "2026-12-03T14:22:36.870105+00:00",
-      "updated_at": "2026-12-03T14:22:36.870105+00:00"
     }
   ]
 }
