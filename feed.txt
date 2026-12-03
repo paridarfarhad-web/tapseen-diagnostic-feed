@@ -1,9 +1,47 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-03T12:10:49.191Z
+Last Updated: 2026-12-03T12:12:44.468Z
 Website: https://tapseen.com
 
 ============================================================
-[1] AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie 'As Deep As The Grave'
+[1] AI-Enabled Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch
+Source: Deadline | Status: expanded | Words: 860
+Published: 2026-12-03T12:12:06+00:00
+URL: https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402
+------------------------------------------------------------
+SUMMARY:
+Over 600 writers and five microdrama studios have started using the Screenburn screenwriting software during a beta test, and its founders expect full-fledged studios and prodcos to sign up as they open the gates and launch widely. Founders Katharina Gellein Viken and Charles Kriel claimed that while there is resistance to AI-enabled screenwriting tools, the […]
+
+CONTENT / EXTRACTED DETAILS:
+Over 600 writers and five microdrama studios have started using the Screenburn screenwriting software during a beta test, and its founders expect full-fledged studios and prodcos to sign up as they open the gates and launch widely.
+
+Founders Katharina Gellein Viken and Charles Kriel claimed that while there is resistance to AI -enabled screenwriting tools, the industry is open to using them, although individuals, studios and producers might not always want to talk about it. One well-known streaming showrunner and an established UK prodco are using Screenburn software, they said, but cannot be named. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News Instagram Tightens Restrictions On AI-Generated Video, Images And Audio News Apple Announces Agreements With CNN, BBC, AP And Other News Publishers For Use Of Content In Siri AI
+
+Screenburn is a suite of writing tools. It takes writers through a series of questions about character, story and intended format and then, based on the answers, lays out a story arc. What it can also do, and what is likely to grab attention &#x2014; and in some quarters cause consternation &#x2014; is to allow users to activate an AI auto-drafting tool that will create a script. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+&#x201C;There will always be somebody who dislikes it for the very fact that you can plug in AI,&#x201D; said Viken. &#x201C;That's why we made it optional. At any stage in Screenburn, you have to say yes to the AI reading any part of your script. If you hate it, you can take a step back and use it manually.&#x201D;
+
+Viken said work put into the system will never be used to train AI models and many writers will not use the AI to auto-draft. One group that will, however, embrace that functionality is microdrama producers.
+
+&#x201C;Vertical producers are the ones who need a draft tomorrow, not in six weeks or six months and in that case, the AI will help you handle all of those development questions and then get you a draft,&#x201D; Viken said. &#x201C;Unlike any other company who makes this claim, our drafts actually make sense; they hold characters and they're a completely sensible first draft for any producer or writer.&#x201D;
+
+As well as adapting written work for different formats and platforms, Screenburn has a retention engine that scores where their script is likely to keep or lose eyeballs. &#x201C;Netflix doesn't commission second seasons unless the audience watches all the way to the end,&#x201D; said Kriel. &#x201C;And for microdramas, if somebody churns, they don't get a chance to monetize.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+As it moves from beta to launch, Viken told Deadline about the goals for the next twelve months.
+
+&#x201C;I hope a lot of writers will be using it for free across the globe to learn new formats and help them get their content out as fast as they need to be existing in this economy. I'm hoping that we've had large-scale adoption by the smaller studios that will help them adapt. And I hope that at least one of the majors has taken it in-house to use it for [story] development.&#x201D;
+
+The Screenburn exec added that startups like hers need to take the brickbats from those opposed to the use of AI, even though, privately, she said there is enthusiasm at a corporate level.
+
+&#x201C;I've spoken to a lot of the big production companies and the bigger studios, and they are concerned with PR blowback. It's not that they're not interested in the AI tools and it's not that they're not trying them already,&#x201D; she said. &#x201C;They just can't have the headline, that their studio uses AI. But there's going to gradually be a mass shift.&#x201D;
+
+Kriel said that where there is resistance it comes from individual writers and creatives. &#x201C;That's completely understandable,&#x201D; he said. &#x201C;But I think if you've developed a technical skill, you need to keep up with tech. In terms of the industry, I don't see a lot of pushback. What I see is that studios are developing production pipelines that go from development all the way through to delivery. There's been an enormous amount of work on AI-assisted workflows, but there's been very little on [story] development other than on storyboarding tools.&#x201D;
+
+The Screenburn founders said their backgrounds in film and TV mean their AI-enabled product comes from within the industry rather than a big tech firm.
+
+&#x201C;AI labs are inevitably going to do a plug-in function at some point, and then the money just churns away,&#x201D; Viken said. &#x201C;It's better that it&#x2019;s a company made by two writers and that it's distributed to the creative economy rather than just everything being in the hands of five frontier labs.&#x201D;
+
+============================================================
+[2] AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie 'As Deep As The Grave'
 Source: Deadline | Status: expanded | Words: 428
 Published: 2026-12-03T12:09:37+00:00
 URL: https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398
@@ -35,7 +73,7 @@ Director and writer Coerte Voorhees said he was editing down a four-and-a-half-h
 "It's a first &#x200C;step in what is going to be a future that we're all going to have to contend with as actors," said producer John Voorhees. "We continue to lose people that we love, and their &#x200C;legacy and their image still stays with us for many years afterward."
 
 ============================================================
-[2] Fueling The Boom: NYC Backs Indie Filmmakers With $3 Million Fund
+[3] Fueling The Boom: NYC Backs Indie Filmmakers With $3 Million Fund
 Source: Deadline | Status: expanded | Words: 794
 Published: 2026-12-03T12:00:00+00:00
 URL: https://deadline.com/2026/12/nyc-indie-filmmaker-fund-permitting-production-boom-1237239073
@@ -67,7 +105,7 @@ Espinal, who started the job in February, said &#x201C;Being the film capital of
 MOME sits under Su&#x2019;s office of Economic Justice, newly created under Mamdani&#x2019;s administration. &#x201C;Building the strongest economy in New York means supporting the industries that power our city's growth and the workers who make them possible,&#x201D; she said. &#x201C;Making it easier to film here was one of the first things we worked on.&#x201D;
 
 ============================================================
-[3] ‘12 12 12’ Producer, 'The Night Manager' Creator Launch Electric Showroom, Partner With BBC Studios
+[4] ‘12 12 12’ Producer, 'The Night Manager' Creator Launch Electric Showroom, Partner With BBC Studios
 Source: The Hollywood Reporter | Status: expanded | Words: 625
 Published: 2026-12-03T12:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/12-12-12-producer-the-night-manager-writer-bbc-studios-deal-1236768515
@@ -93,7 +131,7 @@ The news was unveiled during a BBC Studios focus panel at Content London. During
 Kate Ward , managing director, unscripted productions at BBC Studios, touted such flagship programming as Blue Planet III . "Factual is a huge part of our business, a massively important part of the unscripted portfolio,: she said. "I really believe our ambition in that genre is limitless. It can perform absolutely as big as any format or any scripted series, and I think Blue Planet shows that it is specialism, it is scale, it is four quadrants, really bringing people together, families across the nation." With 28-day audience numbers coming out on Monday, Ward shared: "We're expecting 10 million &#x2013; that are The Traitors numbers."
 
 ============================================================
-[4] BBC Studios Turning "Seminal" 'EastEnders' &#038; 'Silent Witness' Storylines Into Microdramas
+[5] BBC Studios Turning "Seminal" 'EastEnders' &#038; 'Silent Witness' Storylines Into Microdramas
 Source: Deadline | Status: expanded | Words: 386
 Published: 2026-12-03T11:59:31+00:00
 URL: https://deadline.com/2026/12/bbc-microdrama-eastenders-silent-witness-storylines-1237239397
@@ -121,7 +159,7 @@ RoseBerry is pairing with Pocket Screen Studios, the digital-first label led by 
 "Pocket Screen Studios will open up new possibilities for storytelling - extending the worlds of our much loved shows, reshaping stories for digital audiences and creating original digital-first IP," said Karger.
 
 ============================================================
-[5] Avengers: Doomsday's Final Trailer Confirms a Major Steve Rogers Theory
+[6] Avengers: Doomsday's Final Trailer Confirms a Major Steve Rogers Theory
 Source: ComicBook.com | Status: expanded | Words: 835
 Published: 2026-12-03T11:55:00+00:00
 URL: https://comicbook.com/movies/feature/avengers-doomsdays-final-trailer-confirms-a-major-steve-rogers-theory
@@ -149,7 +187,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] Robert Pattinson Says His 'Dune 3' Villain's Voice Is 'Lawrence of Arabia' Mixed With 'Mrs. Doubtfire'
+[7] Robert Pattinson Says His 'Dune 3' Villain's Voice Is 'Lawrence of Arabia' Mixed With 'Mrs. Doubtfire'
 Source: Variety | Status: expanded | Words: 453
 Published: 2026-12-03T11:44:37+00:00
 URL: https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086
@@ -177,7 +215,7 @@ And though the Esquire interview took place before Pattinson was announced as th
 Read Pattinson's full Esquire U.K. interview here .
 
 ============================================================
-[7] Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’
+[8] Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’
 Source: Variety | Status: expanded | Words: 852
 Published: 2026-12-03T11:39:52+00:00
 URL: https://variety.com/2026/film/festivals/mira-sorvino-romy-and-michele-sequel-1236963383
@@ -219,7 +257,7 @@ Sorvino previously produced the Cannes-acclaimed "Lisa Picard Is Famous," direct
 "We're trying to find more things we can work on together," says Backus, who also began as an actor and now runs the unscripted sports outfit Road Heaters. "It's harder and harder to find projects and get them greenlit, so producing is an active part of what we do now. You have to find material that fits your personality, touches your soul and that you want to make."
 
 ============================================================
-[8] What the Political "Chill" in Trump Era and the 'You Can See Everything' "Shot in the Arm" Mean for Docs: Propagate Co-CEO Speaks Out
+[9] What the Political "Chill" in Trump Era and the 'You Can See Everything' "Shot in the Arm" Mean for Docs: Propagate Co-CEO Speaks Out
 Source: The Hollywood Reporter | Status: expanded | Words: 505
 Published: 2026-12-03T11:17:24+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/what-trump-politics-you-can-see-everything-mean-for-docs-1236768499
@@ -243,7 +281,7 @@ That said, compared to other regions, he Owens argued that the U.S. market feels
 Of course, the latest big sign of life in the docs space is A24's record-breaking and buzz-creating You Can See Everything from directors Nathan Fielder and Lance Oppenheim. "The Elizabeth Holmes documentary was a huge shot in the arm to the U.S. theatrical distribution market," Owens highlighted. "I think we're seeing not just the streamers, but theatrical distributors and some of the cablers really trying to double down and going in and looking for those next hot-button issues with great storytellers behind them. So I think it's coming back."
 
 ============================================================
-[9] Elf: 5 Things That Still Don’t Make Sense About Will Ferrell's Christmas Classic After 23 Years
+[10] Elf: 5 Things That Still Don’t Make Sense About Will Ferrell's Christmas Classic After 23 Years
 Source: ComicBook.com | Status: expanded | Words: 1260
 Published: 2026-12-03T11:15:00+00:00
 URL: https://comicbook.com/movies/list/elf-5-things-that-still-dont-make-sense-about-will-ferrells-christmas-classic-after-23-years
@@ -283,7 +321,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind &#038; Steven Ogg Cast In 'Letting Go', Filming Underway
+[11] Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind &#038; Steven Ogg Cast In 'Letting Go', Filming Underway
 Source: Deadline | Status: expanded | Words: 306
 Published: 2026-12-03T11:14:33+00:00
 URL: https://deadline.com/2026/12/jack-champion-percy-hynes-white-cast-letting-go-canada-1237239392
@@ -305,7 +343,7 @@ The production describes the film as a " family story with elements of the super
 Filming is underway in Saint John, New Brunswick, Canada.
 
 ============================================================
-[11] Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’
+[12] Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’
 Source: Variety | Status: expanded | Words: 463
 Published: 2026-12-03T10:46:19+00:00
 URL: https://variety.com/2026/film/global/vin-diesel-michael-caine-tribute-death-1236964069
@@ -343,7 +381,7 @@ The world knows you called me your son&#x2026; I know, that you treated me like 
 I will always be here&#x2026; For Shakira and your family&#x2026;
 
 ============================================================
-[12] 5 Marvel Animation Couples That I Didn't Understand, But Still Rooted For
+[13] 5 Marvel Animation Couples That I Didn't Understand, But Still Rooted For
 Source: ComicBook.com | Status: expanded | Words: 1136
 Published: 2026-12-03T10:33:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-marvel-animation-couples-that-i-didnt-understand-but-still-rooted-for
@@ -381,7 +419,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief
+[14] Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief
 Source: Deadline | Status: expanded | Words: 407
 Published: 2026-12-03T10:15:31+00:00
 URL: https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361
@@ -405,7 +443,7 @@ His departure is not connected to the 1,000-person layoff round, which has seen 
 Dudeck joined earlier this year and has a new team in place with three U.S. comms leads in Naomi Bulochnikov-Paul, Katie Martin Kelly and Kelly Pakula following the exit of Emily Feingold to Disney . Earlier this year, she hired Fl&#xE1;via V&#xED;gio to oversee Latin America and Joy Albert on APAC.
 
 ============================================================
-[14] YMU Signs Karen Loderick-Peace, 'Real Housewives' Star Behind Wildly Viral Comment
+[15] YMU Signs Karen Loderick-Peace, 'Real Housewives' Star Behind Wildly Viral Comment
 Source: Deadline | Status: expanded | Words: 360
 Published: 2026-12-03T10:04:48+00:00
 URL: https://deadline.com/2026/12/ymu-signs-karen-loderick-peace-housewives-star-1237239376
@@ -429,7 +467,7 @@ The exchange went wildly viral and has spawned numerous newspaper columns and me
 With her star shining right now, the signing is coup for London-based YMU. "Karen has that rare quality that makes someone truly compelling," said YMU CEO Mary Bekhait. "She is charismatic, funny, stylish and entirely herself. We see enormous potential in Karen and are excited to bring the breadth of YMU&#x2019;s expertise and global network to building an enduring brand with her."
 
 ============================================================
-[15] Phil Dunster To Make Royal Shakespeare Company Debut In 'Richard II' This Spring
+[16] Phil Dunster To Make Royal Shakespeare Company Debut In 'Richard II' This Spring
 Source: Deadline | Status: expanded | Words: 358
 Published: 2026-12-03T10:00:00+00:00
 URL: https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591
@@ -453,7 +491,7 @@ Upcoming, Dunster will star in Universal Pictures&#x2019; live-action How to Tra
 Director Raggett returns to the RSC following his critically acclaimed productions of Macbeth and Edward II .
 
 ============================================================
-[16] 'Ted Lasso' Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company's 'Richard II'
+[17] 'Ted Lasso' Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company's 'Richard II'
 Source: Variety | Status: expanded | Words: 465
 Published: 2026-12-03T10:00:00+00:00
 URL: https://variety.com/2026/theater/news/ted-lasso-phil-dunster-elizabeth-debicki-richard-ii-rsc-1236963750
@@ -479,7 +517,7 @@ Her stage work includes "My Master Builder" opposite Ewan McGregor at the West E
 Raggett returns to the RSC after his stagings of "Macbeth" and "Edward II." His creative team includes set designer Leslie Travers, costume designer Alex Mullins, lighting designer Matt Daw, sound designer Tingying Dong, fight director Alex Payne, dramaturg Rebecca Latham and casting director Christopher Worrall.
 
 ============================================================
-[17] Godzilla Minus Zero's Black-and-White Rerelease Confirmed, But the Best Version Is Region Locked
+[18] Godzilla Minus Zero's Black-and-White Rerelease Confirmed, But the Best Version Is Region Locked
 Source: ComicBook.com | Status: expanded | Words: 585
 Published: 2026-12-03T09:55:00+00:00
 URL: https://comicbook.com/movies/news/godzilla-minus-zeros-black-and-white-rerelease-confirmed-but-the-best-version-is-region-locked
@@ -503,7 +541,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] This Cancelled Superhero Show Was Too Good to End After Two Seasons
+[19] This Cancelled Superhero Show Was Too Good to End After Two Seasons
 Source: ComicBook.com | Status: expanded | Words: 837
 Published: 2026-12-03T09:53:00+00:00
 URL: https://comicbook.com/tv-shows/feature/this-cancelled-superhero-show-was-too-good-to-end-after-two-seasons
@@ -531,7 +569,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[19] 'Kill the Pope,' Spy Thriller Inspired by John Paul II Assassination Attempt, Pre-Sells to HBO in Select Markets
+[20] 'Kill the Pope,' Spy Thriller Inspired by John Paul II Assassination Attempt, Pre-Sells to HBO in Select Markets
 Source: The Hollywood Reporter | Status: expanded | Words: 627
 Published: 2026-12-03T09:27:08+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/kill-the-pope-john-paul-ii-spy-thriller-series-hbo-pre-sale-1236768485
@@ -553,7 +591,7 @@ The eight-episode story is designed to reach "a complete conclusion, with scope 
 Said series creator &#xD6;rnek: &#x201C;I watched the news of the shooting with my father when I was nine, and the questions it raised have stayed with me ever since. This series grows out of that fascination. I wanted to explore the human choices inside a global confrontation: what happens when duty, belief and love pull people in different directions, and how far someone will go to protect a secret, or expose one."
 
 ============================================================
-[20] Before Iron Man &#038; Doom, Robert Downey Jr.'s Trippy Sci-Fi Thriller Was Ahead of Its Time
+[21] Before Iron Man &#038; Doom, Robert Downey Jr.'s Trippy Sci-Fi Thriller Was Ahead of Its Time
 Source: ComicBook.com | Status: expanded | Words: 758
 Published: 2026-12-03T09:12:00+00:00
 URL: https://comicbook.com/movies/feature/before-iron-man-doom-robert-downey-jr-s-trippy-sci-fi-thriller-was-ahead-of-its-time
@@ -581,7 +619,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called "Netflix Tax"
+[22] BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called "Netflix Tax"
 Source: Deadline | Status: expanded | Words: 552
 Published: 2026-12-03T09:02:20+00:00
 URL: https://deadline.com/2026/12/bbc-licence-fee-slashed-netflix-tax-1237239354
@@ -617,7 +655,7 @@ Andy Burnham said earlier this week that he was "not going to be the prime minis
 The BBC and the Department for Digital, Culture, Media and Sport have been approached for comment.
 
 ============================================================
-[22] 5 Great Michael Caine Roles That Aren't Alfred or Another Christopher Nolan Character
+[23] 5 Great Michael Caine Roles That Aren't Alfred or Another Christopher Nolan Character
 Source: ComicBook.com | Status: expanded | Words: 1105
 Published: 2026-12-03T08:32:00+00:00
 URL: https://comicbook.com/movies/list/5-great-michael-caine-roles-that-arent-alfred-or-another-christopher-nolan-character
@@ -657,7 +695,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] 'Pride and Prejudice' Review: Emma Corrin and Jack Lowden Never Spark in Netflix's Fine but Forgettable Austen Adaptation
+[24] 'Pride and Prejudice' Review: Emma Corrin and Jack Lowden Never Spark in Netflix's Fine but Forgettable Austen Adaptation
 Source: The Hollywood Reporter | Status: expanded | Words: 1518
 Published: 2026-12-03T08:01:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-reviews/pride-and-prejudice-review-netflix-emma-corrin-jack-lowden-1236768163
@@ -715,7 +753,7 @@ One needn't modernize the text as aggressively as something like Apple TV's The 
 The possibility of giving new life to classics is exactly why it's always okay to keep adapting and re-adapting them. (See BritBox's The Other Bennet Sister .) But giving the same old life to classics? So much here is old-fashioned and, finally, stodgy. I didn't mind watching Netflix's Pride and Prejudice , but it's already vanished from my Austenian memory.
 
 ============================================================
-[24] ‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat
+[25] ‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat
 Source: Variety | Status: expanded | Words: 1160
 Published: 2026-12-03T08:01:00+00:00
 URL: https://variety.com/2026/tv/reviews/pride-and-prejudice-review-netflix-jane-austen-1236963500
@@ -743,7 +781,7 @@ The laughter and joy of this Bennet household may read slightly out of step with
 All six episodes of &#x201C;Pride and Prejudice&#x201D; are now streaming on Netflix.
 
 ============================================================
-[25] 'The Violinist' Director Ervin Han on Why a Multi-Country Co-Production Was 'the Only Way' to Make a Singapore Animated Feature
+[26] 'The Violinist' Director Ervin Han on Why a Multi-Country Co-Production Was 'the Only Way' to Make a Singapore Animated Feature
 Source: Variety | Status: expanded | Words: 922
 Published: 2026-12-03T07:22:09+00:00
 URL: https://variety.com/2026/film/awards/violinist-director-coproduction-only-way-1236963963
@@ -789,7 +827,7 @@ Han said co-productions within Asia could serve as a foundation for producers, w
 "The most important thing really is still to find the right creative partners. You know, if you haven't got a good fit in that department, then nothing's going to work," he said.
 
 ============================================================
-[26] 'Shark Tank India' Names Sahil Khattar Host of Season 6 (EXCLUSIVE)
+[27] 'Shark Tank India' Names Sahil Khattar Host of Season 6 (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 444
 Published: 2026-12-03T06:30:00+00:00
 URL: https://variety.com/2026/tv/news/shark-tank-india-season-6-sahil-khattar-host-1236963710
@@ -817,7 +855,7 @@ L'Or&#xE9;al Paris partnered with the show on a registration window open only to
 No premiere date has been announced. The previous four seasons each ran from January to March.
 
 ============================================================
-[27] 'Dune 3' First Reactions: Denis Villeneuve Delivers 'Show-Stopping Spectacle'; Timothée Chalamet and Zendaya are 'Oscar-Worthy' While Robert Pattinson 'Steals the Show'
+[28] 'Dune 3' First Reactions: Denis Villeneuve Delivers 'Show-Stopping Spectacle'; Timothée Chalamet and Zendaya are 'Oscar-Worthy' While Robert Pattinson 'Steals the Show'
 Source: Variety | Status: expanded | Words: 674
 Published: 2026-12-03T06:03:13+00:00
 URL: https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067
@@ -849,7 +887,7 @@ The director added: &#x201C;When you adapt, you kill. It is not the book. It is 
 "Dune: Part Three" opens in theaters nationwide Dec. 18 from Warner Bros. and Legendary. Check out more first reactions to the movie in the posts below.
 
 ============================================================
-[28] Emmay Entertainment Teams With AI Company Dashverse On Film &#038; TV Slate; First Fruit Is Sci-Fi Project 'Ascendance'
+[29] Emmay Entertainment Teams With AI Company Dashverse On Film &#038; TV Slate; First Fruit Is Sci-Fi Project 'Ascendance'
 Source: Deadline | Status: expanded | Words: 684
 Published: 2026-12-03T06:00:00+00:00
 URL: https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037
@@ -885,7 +923,7 @@ Emmay's productions include Akshay Kumar and Nimrat Kaur-starrer Airlift , Nikkh
 Founded in 2023, tech biz Dashverse has focused on developing its AI filmmaking agent, with investment from the likes of Peak XV Partners. It had a microdrama app, DashReels, but discontinued this in October in favor of seeking more investment on its AI video production software.
 
 ============================================================
-[29] Zendaya's Best Press Tour Looks, From 'Dune' to 'Challengers' to 'The Odyssey'
+[30] Zendaya's Best Press Tour Looks, From 'Dune' to 'Challengers' to 'The Odyssey'
 Source: The Hollywood Reporter | Status: expanded | Words: 1870
 Published: 2026-12-03T05:39:07+00:00
 URL: https://www.hollywoodreporter.com/lists/zendaya-best-press-tour-looks
@@ -967,7 +1005,7 @@ At the world premiere held in London, Zendaya stunned in a couture Schiaparelli 
 Zendaya has stayed booked and busy this year, with the Dune: Part Three press tour up next. And it's safe to say I'm already sat at the dinner table, waiting for which stunning looks she's going to feed everyone with next.
 
 ============================================================
-[30] 'Dune: Part Three': First Reactions From the Premiere
+[31] 'Dune: Part Three': First Reactions From the Premiere
 Source: The Hollywood Reporter | Status: expanded | Words: 783
 Published: 2026-12-03T05:31:31+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321
@@ -1003,7 +1041,7 @@ Denis Villeneuve’s #DunePartThree is a phenomenal piece of filmmaking. It bril
 DUNE: PART THREE is a stellar finale to a remarkable trilogy. It&#39;s bolder, darker and more emotionally resonant than before. Every element is on point. It&#39;s bound to be divisive (and has a series first f-bomb) but I was captivated from start to finish. #DuneMovie #DunePartThree pic.twitter.com/Yp0rY4xyHH
 
 ============================================================
-[31] 'Cold War' Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series 'We Will Be Fine'
+[32] 'Cold War' Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series 'We Will Be Fine'
 Source: Variety | Status: expanded | Words: 370
 Published: 2026-12-03T05:03:49+00:00
 URL: https://variety.com/2026/tv/markets-festivals/cold-war-director-longman-leung-sci-fi-series-we-will-be-fine-1236963944
@@ -1029,7 +1067,7 @@ Seah founded Refinery in Singapore, and over 17 years the company has built a sl
 "Commissioning budgets are being cut, and that makes producing for global audiences harder," Seah said. "This project lets us develop a hybrid workflow that keeps people in the driver's seat, using AI to reduce friction and lower production costs."
 
 ============================================================
-[32] 'Doraemon' Creator's 'Esper Mami' Gets New Anime From NHK and Madhouse
+[33] 'Doraemon' Creator's 'Esper Mami' Gets New Anime From NHK and Madhouse
 Source: Variety | Status: expanded | Words: 424
 Published: 2026-12-03T05:00:00+00:00
 URL: https://variety.com/2026/tv/markets-festivals/doraemon-creator-esper-mami-new-anime-nhk-madhouse-1236963876
@@ -1057,7 +1095,7 @@ He died in 1996. "Doraemon" has been translated into 16 languages in 19 countrie
 NHK Enterprises will now take the anniversary series to international buyers.
 
 ============================================================
-[33] 7 Years After Cancellation, A 10/10 Cult Comedy Show Became a $579M Blockbuster Franchise
+[34] 7 Years After Cancellation, A 10/10 Cult Comedy Show Became a $579M Blockbuster Franchise
 Source: ComicBook.com | Status: expanded | Words: 994
 Published: 2026-12-03T04:27:04+00:00
 URL: https://comicbook.com/movies/feature/7-years-after-cancellation-a-10-10-cult-comedy-show-became-a-579m-blockbuster-franchise
@@ -1093,7 +1131,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[34] Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before 'Dune' and James Bond
+[35] Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before 'Dune' and James Bond
 Source: The Hollywood Reporter | Status: expanded | Words: 570
 Published: 2026-12-03T03:52:28+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601
@@ -1121,7 +1159,7 @@ Pattinson's casting was announced in mid-November , putting an end to years of s
 In his own statement, Pattinson &#x2014; who was not in attendance at the Dune: Part Three premiere as he continues to work on the Batman sequel in London &#x2014; said, "James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honor of a lifetime. I&#x2019;m deeply grateful to Denis, Amy [Pascal], David [Heyman], Tanya [Lapointe] and everyone at Amazon MGM Studios for their belief in me. To say this role is a dream come true is an understatement. I couldn&#x2019;t be more excited about this partnership and the work ahead with this fantastic team."
 
 ============================================================
-[35] One Piece Finally Reveals Nika's True Goal &#038; It Changes Everything Fans Know About Him
+[36] One Piece Finally Reveals Nika's True Goal &#038; It Changes Everything Fans Know About Him
 Source: ComicBook.com | Status: expanded | Words: 567
 Published: 2026-12-03T03:44:00+00:00
 URL: https://comicbook.com/anime/feature/one-piece-finally-reveals-nikas-true-goal-it-changes-everything-fans-know-about-him
@@ -1147,7 +1185,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] How Disney Brought Holiday Magic (and Some 'Dancing With the Stars') to New York City
+[37] How Disney Brought Holiday Magic (and Some 'Dancing With the Stars') to New York City
 Source: The Hollywood Reporter | Status: expanded | Words: 746
 Published: 2026-12-03T03:41:51+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/lifestyle-news/disney-holiday-magic-new-york-amber-glenn-pentatonix-1236767993
@@ -1183,7 +1221,7 @@ And for Disney, it was a moment that connected what they do on the screen with w
 "Disney doesn't ever do anything small. It's always grand, big, and epic, and it's magical every single time," said Mitch Grassi from Pentatonix. "And that's like what we always strive for in the music we make."
 
 ============================================================
-[37] Dragon Ball Super's Lost Potential Makes Its Hiatus Even More Tragic
+[38] Dragon Ball Super's Lost Potential Makes Its Hiatus Even More Tragic
 Source: ComicBook.com | Status: expanded | Words: 545
 Published: 2026-12-03T03:18:15+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-supers-lost-potential-makes-its-hiatus-even-more-tragic
@@ -1209,7 +1247,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] ‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye
+[39] ‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye
 Source: Variety | Status: expanded | Words: 296
 Published: 2026-12-03T03:04:43+00:00
 URL: https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet
@@ -1233,7 +1271,7 @@ Check out photos from the “Dune: Part 3” premiere below.
 Director Denis Villeneuve at the world premiere of "Dune: Part Three."
 
 ============================================================
-[39] Game Informer Fans Slam GameStop For Auctioning Off The Magazine’s 14,000 Item Physical Media Vault: “This Belongs in a Museum
+[40] Game Informer Fans Slam GameStop For Auctioning Off The Magazine’s 14,000 Item Physical Media Vault: “This Belongs in a Museum
 Source: ComicBook.com | Status: expanded | Words: 546
 Published: 2026-12-03T02:57:56+00:00
 URL: https://comicbook.com/collectibles/news/game-informer-fans-slam-gamestop-for-auctioning-off-the-magazines-14000-item-physical-media-vault-this-belongs-in-a-museum
@@ -1259,7 +1297,7 @@ GameStop shuttered Game Informer in 2024 and laid off the publication’s staff.
 What do you think? Let us know your thoughts in the comments.
 
 ============================================================
-[40] Jimmy Olsen Has a New Superhero Identity, and It's Exactly the Kind of Insane Adventure He Deserves
+[41] Jimmy Olsen Has a New Superhero Identity, and It's Exactly the Kind of Insane Adventure He Deserves
 Source: ComicBook.com | Status: expanded | Words: 953
 Published: 2026-12-03T02:43:00+00:00
 URL: https://comicbook.com/comics/feature/jimmy-olsen-has-a-new-superhero-identity-and-its-exactly-the-kind-of-insane-adventure-he-deserves
@@ -1291,7 +1329,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] 'Scrubs': Zach Braff &#038; Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites &#038; Who May Do Encore
+[42] 'Scrubs': Zach Braff &#038; Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites &#038; Who May Do Encore
 Source: Deadline | Status: expanded | Words: 1395
 Published: 2026-12-03T02:07:32+00:00
 URL: https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115
@@ -1347,7 +1385,7 @@ The episode ended with another performance of The Blanks, this time in their ori
 A professionally recorded version of The Blanks' theme song performance was used for what was considered the original series' epilogue at the end of the Season 8 finale.
 
 ============================================================
-[42] What's Coming to Tubi in December 2026
+[43] What's Coming to Tubi in December 2026
 Source: Variety | Status: expanded | Words: 516
 Published: 2026-12-03T02:03:00+00:00
 URL: https://variety.com/2026/film/news/new-tubi-movies-tv-shows-1236046975
@@ -1525,7 +1563,7 @@ A wide range of family friendly hits are also headed to the streamer this Decemb
 &#x201C;Found You&#x201D; &#x2014; Tubi Original
 
 ============================================================
-[43] Chuck Lorre Calls Tech Takeover of Hollywood "A Little Unnerving"
+[44] Chuck Lorre Calls Tech Takeover of Hollywood "A Little Unnerving"
 Source: The Hollywood Reporter | Status: expanded | Words: 538
 Published: 2026-12-03T02:00:40+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/chuck-lorre-interview-charlie-sheen-graham-bensinger-1236768234
@@ -1549,7 +1587,7 @@ The In Depth conversation also found Lorre opening up on everything from Charlie
 "You know, I love to read. I love to read novels. I go on spurts of nonfiction. I enjoy watching other people's work. I'm much more eager to watch a drama than a comedy, just because I don't do that. I'm always staggered by some of the things that are happening on television and film," he said.
 
 ============================================================
-[44] 'Abbott Elementary' At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth
+[45] 'Abbott Elementary' At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth
 Source: Deadline | Status: expanded | Words: 1625
 Published: 2026-12-03T02:00:00+00:00
 URL: https://deadline.com/2026/12/abbott-elementary-behind-the-scenes-100th-episode-disneyland-1237238767
@@ -1609,7 +1647,7 @@ The process began well before those nearly 100-degree production days in early O
 In sincerity, she continues: "As a girl who was such a fan of TGI Friday era and these sitcoms, getting to go to Disney, it being our 100th, the story of this episode, it just really, really hit me, and all in one moment I was like, 'Wow, we are here. We are doing this. We did this.' It's very special, and it also it isn't easy to achieve. I'm very proud of all the people who've been involved with making Abbott . Not just cast, not just crew, not just writers, but I'm even proud of the executives. You won't hear me say that too often, but there are people who have been here with us from the jump who believed in the show and getting us here. So, I'm really, really proud of all of us."
 
 ============================================================
-[45] Chi McBride Tributes: Bryan Fuller, Harlan Coben, Bow Wow &#038; More Remember "Comedic Genius"
+[46] Chi McBride Tributes: Bryan Fuller, Harlan Coben, Bow Wow &#038; More Remember "Comedic Genius"
 Source: Deadline | Status: expanded | Words: 331
 Published: 2026-12-03T01:58:45+00:00
 URL: https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867
@@ -1631,7 +1669,7 @@ Fuller added, "So many wonderful memories of Chi. I remember him laughing uncont
 On Wednesday, McBride's son told TMZ that his father recently died unexpectedly in Los Angeles. No cause of death was immediately disclosed.
 
 ============================================================
-[46] Oscar Contender ‘André Is An Idiot’ Documents One-Of-A-Kind Individual Who Responded To Cancer In Funniest Way
+[47] Oscar Contender ‘André Is An Idiot’ Documents One-Of-A-Kind Individual Who Responded To Cancer In Funniest Way
 Source: Deadline | Status: expanded | Words: 1115
 Published: 2026-12-03T01:53:00+00:00
 URL: https://deadline.com/2026/12/andre-is-an-idiot-director-tony-benna-interview-1237239114
@@ -1677,7 +1715,7 @@ The film may inspire people to rethink how they behave in such circumstances. Th
 Benna continues, &#x201C;I didn't set out to save lives&#x2026; I like to joke that it's really a film about my friend Andr&#xE9;; he just happened to have cancer when we were making it. And so it's a character piece. It's the human side of a story.&#x201D;
 
 ============================================================
-[47] 'Behemoth!' Filmmaker Tony Gilroy to Be Honored by Los Angeles Chamber Orchestra
+[48] 'Behemoth!' Filmmaker Tony Gilroy to Be Honored by Los Angeles Chamber Orchestra
 Source: The Hollywood Reporter | Status: expanded | Words: 644
 Published: 2026-12-03T01:31:07+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/behemoth-filmmaker-tony-gilroy-los-angeles-chamber-orchestra-1236768191
@@ -1705,7 +1743,7 @@ As for the Henry family, they've spent four decades helping shape LACO's artisti
 Anne Grausam is chairing the gala with help from honorary chair Spring Aspers. Those serving as members on the gala committee include Clare Baren, Cathy Barna, Anna Butturini, Adrienne Forst, Pat Gage, Diane Henderson, Barbara Herman, Cassandra Johnson, Jim Mulally and Amy Rabwin. Proceeds benefit LACO's artistic and educational initiatives. More intel and tickets can be found here .
 
 ============================================================
-[48] Brendan Fraser's Action Adventure Classic Is Wrapping Up Its Netflix Run in Less Than a Month As a Long Awaited Sequel Is Finally Filming
+[49] Brendan Fraser's Action Adventure Classic Is Wrapping Up Its Netflix Run in Less Than a Month As a Long Awaited Sequel Is Finally Filming
 Source: ComicBook.com | Status: expanded | Words: 693
 Published: 2026-12-03T01:30:00+00:00
 URL: https://comicbook.com/movies/news/brendan-frasers-action-adventure-classic-is-wrapping-up-its-netflix-run-in-less-than-a-month-as-a-long-awaited-sequel-is-finally-filming
@@ -1729,7 +1767,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[49] 'Scrubs' Hits 200 Episodes With a Touching Tribute to a Former Colleague
+[50] 'Scrubs' Hits 200 Episodes With a Touching Tribute to a Former Colleague
 Source: The Hollywood Reporter | Status: expanded | Words: 1007
 Published: 2026-12-03T01:30:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/scrubs-200th-episode-zach-braff-sam-lloyd-1236767677
@@ -1763,20 +1801,4 @@ The show's writers had initially conceived a tribute to Ted early in the revival
 It also gave Braff and his castmates another chance to remember and share stories about Lloyd.
 
 "Donald [Faison] and I were talking about this on our podcast [the Scrubs companion show Fake Doctors, Real Friends ] &#x2014; it was the first time he and I had ever seen a character actor who's nothing like their character. &#x2026; He would just turn on that ultra-nerdy, awkward, bizarre character, and when we'd call cut, he was just like nothing like that. He was a jock. He was amazing at basketball. He's an amazing guitar player. He was a singer. Donald and I were just like, we had never seen an actor like that who so specifically plays a character but is nothing like the character. We loved him. He was the funniest guy, the kindest man, and you know you will you will never find a person who has a negative thing to say about Sam Lloyd."
-
-============================================================
-[50] Harry Connick Jr. Is (Out Of Context) Still Getting Grief From Will & Grace Fans Over Leo Cheating
-Source: CinemaBlend | Status: expanded | Words: 229
-Published: 2026-12-03T01:21:00+00:00
-URL: https://www.cinemablend.com/television/harry-connick-jr-still-getting-grief-will-and-grace-fans-leo-cheating
-------------------------------------------------------------
-SUMMARY:
-Everybody loves Grace... and everybody hates Leo.
-
-CONTENT / EXTRACTED DETAILS:
-While many sitcoms fans thrived on the drama of Friends ' Ross and Rachel, others looked to a different NBC sitcom for messy relationships. In Will & Grace , the titular lady’s love life wasn’t always ideal, but when she met Dr. Leo Markus, everything seemed to be looking up for the red-head. However, the couple would part ways after a “rough” storyline. In fact, Harry Connick Jr. is (out of context) still getting grief from W&G fans over his character cheating on Grace.
-
-He’s referring to his wife, Jill Goodacre, who he had a real-life meet-cute with in 1990 during a chance encounter at a hotel. He later wrote a song for her called “Jill” in 1991, and then they were married in 1994. They’ve been together ever since and share three daughters. However, when people approach him, it’s not about his storybook romance; it’s about his ill-fated sitcom marriage to Grace Adler.
-
-Everybody loves Grace, and nobody wants to see her get hurt. So the entertainer does understand why people feel this way, but the "rough story" has stayed with him. However, that doesn’t mean the fan hate doesn’t get out of hand sometimes. In fact, when he hosted his own talk show, Harry , Debra Messing (aka Grace) stopped by and used a mock PSA to ask fans to stop blaming the actor for Leo’s infidelity.
 
