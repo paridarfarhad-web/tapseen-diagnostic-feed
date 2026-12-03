@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-03T01:20:14.718Z"
+    "updated_at": "2026-12-03T01:26:15.122Z"
   },
   "articles": [
+    {
+      "id": "d22e9cc6-c41b-48fc-87da-09cfb7f44d83",
+      "title": "Harry Connick Jr. Is (Out Of Context) Still Getting Grief From Will & Grace Fans Over Leo Cheating",
+      "summary": "Everybody loves Grace... and everybody hates Leo.",
+      "content": "While many sitcoms fans thrived on the drama of Friends ' Ross and Rachel, others looked to a different NBC sitcom for messy relationships. In Will & Grace , the titular lady’s love life wasn’t always ideal, but when she met Dr. Leo Markus, everything seemed to be looking up for the red-head. However, the couple would part ways after a “rough” storyline. In fact, Harry Connick Jr. is (out of context) still getting grief from W&G fans over his character cheating on Grace.\n\nHe’s referring to his wife, Jill Goodacre, who he had a real-life meet-cute with in 1990 during a chance encounter at a hotel. He later wrote a song for her called “Jill” in 1991, and then they were married in 1994. They’ve been together ever since and share three daughters. However, when people approach him, it’s not about his storybook romance; it’s about his ill-fated sitcom marriage to Grace Adler.\n\nEverybody loves Grace, and nobody wants to see her get hurt. So the entertainer does understand why people feel this way, but the \"rough story\" has stayed with him. However, that doesn’t mean the fan hate doesn’t get out of hand sometimes. In fact, when he hosted his own talk show, Harry , Debra Messing (aka Grace) stopped by and used a mock PSA to ask fans to stop blaming the actor for Leo’s infidelity.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/harry-connick-jr-still-getting-grief-will-and-grace-fans-leo-cheating",
+      "published_at": "2026-12-03T01:21:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dBzMwT5FWrJGSZ6Q8SY8VK-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 229,
+      "extracted_at": "2026-12-03T01:26:01.950145+00:00",
+      "updated_at": "2026-12-03T01:26:01.950145+00:00"
+    },
     {
       "id": "3989bd6b-6282-4120-80eb-f08e7702a67f",
       "title": "Elle Fanning and Gus Wenner Are Engaged",
@@ -742,21 +757,6 @@
       "word_count": 494,
       "extracted_at": "2026-12-02T22:01:53.453707+00:00",
       "updated_at": "2026-12-02T22:01:53.453707+00:00"
-    },
-    {
-      "id": "9aa9921b-0d9e-46bf-9f3b-1b236a5a64fb",
-      "title": "Alicia Keys and Swizz Beatz Announce Collaborative Album 'Lovers Rose'",
-      "summary": "Alicia Keys and Swizz Beatz have announced that they're teaming up for a joint album \"Lovers Rose,\" releasing on February 5, 2027. The married couple revealed the collaborative project in a post on social media in which the famed producer opens a car door for Keys, who gets out and leans on his shoulder. \"Alicia […]",
-      "content": "Alicia Keys and Swizz Beatz have announced that they're teaming up for a joint album \"Lovers Rose,\" releasing on February 5, 2027.\n\nThe married couple revealed the collaborative project in a post on social media in which the famed producer opens a car door for Keys, who gets out and leans on his shoulder. \" Alicia Keys X Swizz Beatz = Lovers Rose&#x1F339; Our Joint Album &#x2728;Out Feb 5th 2027,\" wrote Keys in the caption. \"We&#x2019;ll see you at the opening ceremony!!! &#x1F49C;&#x1F49C;\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nKeys is, of course, referring to her performance live as part of the Super Bowl LXI opening ceremony, taking place on February 14. It was announced yesterday that the singer-songwriter will perform inside Los Angeles' SoFi Stadium shortly after 6 p.m. ET to kick off the pregame ahead of the 6:30 p.m. ET kickoff.\n\n&#x201C;There's no stage in the world like the Super Bowl, and I'm so grateful to be opening the show,&#x201D; said Keys in a statement. \"I started out as a little girl at a piano in Hell's Kitchen and it&#x2019;s not lost on me that now I get to stand at the cross sections of the entire globe on one of the biggest nights in sports and music. Whoever decided to put the Super Bowl on Valentine's Day knew exactly what they were doing. Swizz and I are releasing Lovers Rose, our first album together, just days before, so it feels especially meaningful to take the stage and celebrate the power of love and music to bring us all together. Wherever you're watching, in every corner of the world, we want you to feel like you're right there with us.\"\n\n\"Lovers Rose\" marks the first full-length collaboration between Beatz and Keys, who married in July 2010. Vogue Italia revealed last month that the project will feature seven tracks and incorporate R&B, Chicano soul and Latin music.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/music/news/alicia-keys-swizz-beatz-collaborative-album-lovers-rose-1236963651",
-      "published_at": "2026-12-02T21:58:37+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/img-30330e66-173a-4d39-a3cb-99b272d7482e-e1796248580104.jpeg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 333,
-      "extracted_at": "2026-12-02T21:59:53.499362+00:00",
-      "updated_at": "2026-12-02T21:59:53.499362+00:00"
     }
   ]
 }
