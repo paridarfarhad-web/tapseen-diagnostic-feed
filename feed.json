@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-03T14:46:53.899Z"
+    "updated_at": "2026-12-03T14:50:50.630Z"
   },
   "articles": [
+    {
+      "id": "da8f4b9f-2d89-401b-9a40-a538ffa12bfd",
+      "title": "Idris Elba Admits What It Was Like To Constantly Be Rumored And Fancast As James Bond",
+      "summary": "Elba's name has been floated around for years.",
+      "content": "Generations of moviegoers have grown up watching the James Bond movies , and it's arguably one of the most popular film franchises of all time. The movies (which are streaming with an Amazon Prime subscription ) have starred a wide variety of actors as 007 , with Robert Pattinson recently being cast for Denis Villeneuve's developing 26th film. However, for years before that, fans campaigned online for Idris Elba to take on the mantle, and the actor recently shared his perspective on the discourse.\n\nThis really makes sense. There are few characters more beloved than James Bond, so the idea that so many fans wanted to see Idris Elba make history as the first Black 007 is obviously a testament to his talent and star power. Alas, that fan casting never actually came to fruition.\n\nPoints were made. Despite how flattering it was that moviegoers wanted to see him take up James Bond's martini and pistol, the discourse comes with some awkwardness. Elba has no doubt been answering questions about this for years, despite seemingly not being in the actual running to play the role. So maybe it's for the best that Pattinson has officially been cast, seemingly ending the rumors about whether or not the Thor actor was going to replace Daniel Craig .",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/idris-elba-what-it-was-like-constantly-rumored-fancast-james-bond",
+      "published_at": "2026-12-03T14:45:50+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/83vWJ6zWcTU5roxnUHpvjZ-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 215,
+      "extracted_at": "2026-12-03T14:50:37.546708+00:00",
+      "updated_at": "2026-12-03T14:50:37.546708+00:00"
+    },
     {
       "id": "42024964-64a3-4ccf-89e0-778393164812",
       "title": "David Jonsson And Paul Dano To Star In Psychological Horror Pic 'I Am The River'; Jonsson To Also Produce",
@@ -742,21 +757,6 @@
       "word_count": 625,
       "extracted_at": "2026-12-03T12:08:30.571907+00:00",
       "updated_at": "2026-12-03T12:08:30.571907+00:00"
-    },
-    {
-      "id": "3b937457-dc05-4578-a51f-8cfd70f60005",
-      "title": "BBC Studios Turning \"Seminal\" 'EastEnders' &#038; 'Silent Witness' Storylines Into Microdramas",
-      "summary": "\"You’re not my microdrama! Yes I am!\" \"Seminal\" storylines from BBC classics EastEnders and Silent Witness will be remade into vertical videos via BBC Studios’ nascent digital-first label Pocket Screen Studios and RoseBerry Media, which has already done the same with Neighbours and Margot Robbie. The pair will turn a selection of existing storylines from […]",
-      "content": "\"You&#x2019;re not my microdrama ! Yes I am!\"\n\n\"Seminal\" storylines from BBC classics EastEnders and Silent Witness will be remade into vertical videos via BBC Studios ' new digital-first label Pocket Screen Studios and RoseBerry Media, which has already done the same with Neighbours and Margot Robbie.\n\nThe pair will turn a selection of existing storylines from Silent Witness and EastEnders into fast-paced vertical drama series, designed specifically for smartphone viewing.\n\nBBC Studios scripted boss Jamie Hall made the announcement at Content London and said the storylines will be \"seminal,\" flagging the example of Dirty Den's famous divorce paper serve to Angie Watts at Christmas 1986, one of the UK's most-watched TV moments of all time. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called \"Netflix Tax\" News A Million Brits Sign Petition Railing Against Plans To Force Netflix Subscribers To Fund BBC\n\n\"There is a whole audience who haven't seen those episodes,\" said Hall.\n\nRedSnapper, RoseBerry&#x2019;s proprietary technology, will support the adaption of the shows into vertical formats by helping editors find relevant scenes and edit points in the archive and reframe footage for mobile screens, BBC Studios said.\n\nLaunched by a group of top Israeli execs including Shtisel producer Guy Hameiri, RoseBerry has already repurposed some BBC and Channel 4 shows for its platform Epis and is also behind the Neighbours microdramas that feature the likes of Barbie star Robbie.\n\nRoseBerry is pairing with Pocket Screen Studios, the digital-first label led by Katy Karger that Deadline revealed earlier this year. The Silent Witness adaptations build on an initiative first developed by Pocket Screen and CliffEdge, another new BBC Studios label that now makes Silent Witness.\n\n\"Pocket Screen Studios will open up new possibilities for storytelling - extending the worlds of our much loved shows, reshaping stories for digital audiences and creating original digital-first IP,\" said Karger.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/bbc-microdrama-eastenders-silent-witness-storylines-1237239397",
-      "published_at": "2026-12-03T11:59:31+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/553786.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 386,
-      "extracted_at": "2026-12-03T12:02:30.502571+00:00",
-      "updated_at": "2026-12-03T12:02:30.502571+00:00"
     }
   ]
 }
