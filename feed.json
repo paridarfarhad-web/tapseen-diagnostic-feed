@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-03T22:21:17.864Z"
+    "updated_at": "2026-12-03T22:25:15.849Z"
   },
   "articles": [
+    {
+      "id": "47e613a0-f1e8-4287-a0a0-60103ff852b9",
+      "title": "Troy Aikman to Exit ESPN at Season's End, Breaking Up With Joe Buck",
+      "summary": "Troy Aikman will leave ESPN at the end of the current NFL season, according to a person familiar with the matter, sundering his 25-season-long partnership with Joe Buck and leaving the Disney sports-media giant on the hunt — once again -for talent to fill at least some part of its football booth. The fate of […]",
+      "content": "Troy Aikman will leave ESPN at the end of the current NFL season, according to a person familiar with the matter, sundering his 25-season-long partnership with Joe Buck and leaving the Disney sports-media giant on the hunt — once again -for talent to fill at least some part of its football booth.\n\nThe fate of the fabled football duo has been the subject of speculation for weeks after a revelation that Buck had renewed his contract with ESPN, slated to end after its 2027 Super Bowl telecast, and that Aikman had not. Aikman has made comments on several programs in recent weeks that put a spotlight on his growing discontent with the situation. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nESPN declined to comment on the matter, and agents for Aikman and Buck at CAA could not be reached for immediate comment. Bloomberg previously reported Aikman's decision to exit ESPN in 2027.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/troy-aikman-espn-exit-joe-buck-breakup-nfl-1236964994",
+      "published_at": "2026-12-03T22:23:05+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2022/03/Troy-Aikman-Joe-Buck-ESPN.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 166,
+      "extracted_at": "2026-12-03T22:25:01.61024+00:00",
+      "updated_at": "2026-12-03T22:25:01.61024+00:00"
+    },
     {
       "id": "52462cce-dcef-4e17-9225-89624112b107",
       "title": "Critics Choice Awards Predictions: ‘The Odyssey’ Poised to Break ‘Barbie’s’ All-Time Nominations Record",
@@ -281,17 +296,17 @@
     {
       "id": "8d3327b8-f059-41ce-b46d-05483b1eafad",
       "title": "Twitch Hires Former Google Exec Stephen Gillett as New CEO",
-      "summary": "Twitch has named Stephen Gillett its new CEO following Wednesday's announcement that Dan Clancy is stepping down as head of the popular livestreaming platform. Gillett, most recently the chairman and CEO of Google's Verily, will start in his new role \"early next year,\" Twitch says. Per a blog post shared by the Amazon-owned platform Thursday, […]",
+      "summary": "Twitch has named Stephen Gillett its new CEO following Wednesday's announcement that Dan Clancy is stepping down as head of the popular livestreaming platform. Gillett, most recently the chairman and CEO of Verily, a health-tech company that had been a subsidiary of Google, will start in his new role \"early next year,\" Twitch says. Per […]",
       "content": "Twitch has named Stephen Gillett its new CEO following Wednesday's announcement that Dan Clancy is stepping down as head of the popular livestreaming platform.\n\nPer a blog post shared by the Amazon-owned platform Thursday, \"Stephen has spent his career building and growing technology businesses and, as a longtime gamer himself, knows firsthand how meaningful the communities we build online can be. We&#x2019;ll let Stephen tell you a little more about himself, what brought him to Twitch, and what he&#x2019;s looking forward to as he gets to know our community.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nClancy was elevated to Twitch CEO in 2023 after the departure of longtime chief Emmett Shear. He announced his plans to leave the company in a blog post Wednesday.\n\n&#x201C;After seven years at Twitch, including nearly four as CEO, I am moving on from my role as CEO of Twitch. I know for many of you this will come as a big surprise,&#x201D; Clancy wrote. &#x201C;Writing this blog post is a bit surreal for me. I have had lots of different roles in my career, but being the CEO of Twitch has easily been the one that has meant the most.&#x201D;",
       "source": "Variety",
       "source_url": "https://variety.com/2026/digital/news/twitch-new-ceo-stephen-gillett-1236964896",
       "published_at": "2026-12-03T21:37:08+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2021/04/Twitch-Offline-Conduct-Policy.jpg",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/Stephen-Gillett-Twitch.jpg",
       "language": "en",
       "content_status": "expanded",
       "word_count": 211,
-      "extracted_at": "2026-12-03T21:54:58.158421+00:00",
-      "updated_at": "2026-12-03T21:54:58.158421+00:00"
+      "extracted_at": "2026-12-03T22:25:01.629078+00:00",
+      "updated_at": "2026-12-03T22:25:01.629078+00:00"
     },
     {
       "id": "0ca19b34-7330-4913-bd0a-0df5099aa909",
@@ -742,21 +757,6 @@
       "word_count": 561,
       "extracted_at": "2026-12-03T20:08:57.551285+00:00",
       "updated_at": "2026-12-03T20:08:57.551285+00:00"
-    },
-    {
-      "id": "003d09f1-2efd-41c7-8434-7ad59c56010d",
-      "title": "National Lampoon Sets One-Night, Live Anniversary Arena Show With Bill Murray, Chevy Chase and Rip Micheals (EXCLUSIVE)",
-      "summary": "National Lampoon is hosting a one-night-only, live arena show featuring stars including Chevy Chase and Bill Murray to celebrate more than 50 years of the comedy brand. Organized by Kate Simmons, daughter of National Lampoon co-founder Matty Simmons, the event will take place Jan. 2 at UBS Arena in Belmont Park, New York. Hosted by […]",
-      "content": "National Lampoon is hosting a one-night-only, live arena show featuring stars including Chevy Chase and Bill Murray to celebrate more than 50 years of the comedy brand.\n\nOrganized by Kate Simmons, daughter of National Lampoon co-founder Matty Simmons, the event will take place Jan. 2 at UBS Arena in Belmont Park, New York.\n\nHosted by Chase and comedian Rip Micheals, the event will include stand-up, musical performances and special appearances, along with tributes and achievement awards honoring select legends whose work helped shape National Lampoon&#x2019;s legacy. Murray and his Blood Brothers band are set to perform. Randy Quaid and Justina Valentine will also appear, with additional alumni and performers to be announced. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories ‘Place to Be’ and ‘Frank and Percy’ to Open and Close Palm Springs International Film Festival Hollywood Hates AI. Will Oscar Voters Reward Andrew Garfield for Playing Sam Altman?\n\nDoors will open at 7 p.m. and the show begins at 8 p.m\n\nTickets went on sale today (Thursday, Dec. 3) at this link.\n\nPer National Lampoon, \"The anniversary show reflects a legacy that has moved across generations and formats&#x2014;from National Lampoon&#x2019;s early radio and stage work featuring Emmy Award-winning and Golden Globes&#xAE;-nominated actor Chevy Chase, Emmy Award-nominated actor John Belushi, Oscar&#xAE;-nominated and Emmy Award-winning actor Bill Murray, Emmy Award-winning actress Gilda Radner, and BAFTA-winning filmmaker Harold Ramis to later Lampoon-branded films featuring performers including Oscar&#xAE;-nominated actor Samuel L. Jackson, Emmy Award-nominated actor Denis Leary, Grammy&#xAE; Award-nominated comedian Chelsea Handler, and Emmy Award-winning producer and Golden Globe&#xAE;-nominated actor Ryan Reynolds. These names reflect the brand&#x2019;s history; more event performers will be announced.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe partnership brings together National Lampoon Presents, Micheals and Eugene Parker&#x2019;s 5120 Entertainment. Micheals is creative producer on the show and collaborating with National Lampoon on future projects, including \"Hollywood Hustle,\" starring Alec Baldwin and Nick Cannon; a separate vertical comedy series featuring Na&#x2019;im Lynn with Kevin Hart; and Rip Micheals&#x2019; \"In the Crowd Work,\" a no-stage special performed entirely among the audience, planned to premiere Jan. 26.\n\n&#x201C;National Lampoon has always stood for comedy that takes risks and brings people together,\" Simmons said. \"As we honor the people and work that came before us, we&#x2019;re also looking ahead and finding new ways to carry that spirit forward. I grew up with this legacy, and helping carry it forward has been my lifelong mission,&#x201D; Simmons said.\n\nSimmons adds: \"I&#x2019;m excited to be working with Rip Micheals on this event and future National Lampoon projects.\"",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/national-lampoon-live-show-chevy-chase-bill-murray-1236964650",
-      "published_at": "2026-12-03T20:07:03+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/National-Lampoon.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 451,
-      "extracted_at": "2026-12-03T20:08:57.586667+00:00",
-      "updated_at": "2026-12-03T20:08:57.586667+00:00"
     }
   ]
 }
