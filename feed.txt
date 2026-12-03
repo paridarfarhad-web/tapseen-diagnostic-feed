@@ -1,9 +1,87 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-03T13:16:50.752Z
+Last Updated: 2026-12-03T13:30:48.992Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Picturehouse Create 2027 To Be Livestreamed To Cinemas Across The UK
+[1] Creator Economy Audiences Are Enormously Undervalued Compared to Linear TV: Comscore Analysis
+Source: Variety | Status: expanded | Words: 1088
+Published: 2026-12-03T13:30:00+00:00
+URL: https://variety.com/2026/tv/news/ishowspeed-comscore-creator-undervalued-linear-tv-1236963979
+------------------------------------------------------------
+SUMMARY:
+Comscore has crunched the numbers and come out with a provocative analysis that advertisers are leaving big money on the table by prioritizing traditional TV outlets over top creators who distribute content largely via social video platforms. Comscore’s analysis suggests that digital ad inventory tied to YouTube and other social video platforms has been undervalued […]
+
+CONTENT / EXTRACTED DETAILS:
+Comscore has crunched the numbers and come out with a provocative analysis that advertisers are leaving big money on the table by prioritizing traditional TV outlets over top creators who distribute content largely via social video platforms.
+
+Comscore&#x2019;s analysis suggests that digital ad inventory tied to YouTube and other social video platforms has been undervalued by as much as $50 billion when compared to the cost of ads on traditional platforms to deliver the same amount of ad exposure. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; }); Related Stories 'Unzipped' 4K Restoration to Make Streaming Debut on Criterion Channel (EXCLUSIVE) Nicola Coughlan 'Will Not Be Watching' New 'Harry Potter' Series Over J.K. Rowling's Trans Views: 'It's Not for Me'
+
+The analysis studied the exposure delivered across $11.6 billion spent on creator inventory over the past year and determined that it would have cost $61.6 billion to deliver the same reach across traditional platforms. The gulf is widened by the average CPM rate, which is about $7.50 for creator platforms versus about $30 for linear TV.
+
+Comscore&#x2019;s analysis also found that viewer recall of advertising messages &#x2014; a huge metric for Madison Avenue &#x2014; paced at about 77% of the audience for creator content versus about 58% for linear TV. It also found that consumption is much higher on social, with audiences watching &#x201C;approximately six times more of the content available to them than television audiences,&#x201D; per Comscore. To no one&#x2019;s surprise, the analysis found that creator content draws nearly three times the volume of viewers in the 18-34 demographic compared to linear content.
+
+The report comes as Comscore is revving up its offerings of measurement services that aim to tackle the challenge of capturing the total audience for key creators across multiple platforms. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
+
+Aaron Doades, Comscore&#x2019;s senior VP of product management, believes the data clearly indicates that creator content and ad inventory offers better exposure and efficiency &#x2014; more bang for every buck spent &#x2014; than traditional TV platforms that still command a premium from advertisers. Instead of treating creator content as a still-experimental line item, the biggest marketers should dive in and invest more of their budgets with creators, Comscore's analysis concludes. Certainly, the tightening embrace of mainstream blue-chip marketers and social media creators has been the story of 2026 for Madison Avenue.
+
+&#x201C;As we've started working with creators and the creator media-buying teams at agencies and advertisers, it's become really apparent that creator media just isn't planned the same way as kind of the rest of traditional media, and we started investigating why,&#x201D; Doades tells Variety . &#x201C;We know there's a lot of value there. The lack of measurement has been holding back agencies from planning and transacting on creator media in the same way as traditional media.&#x201D;
+
+Comscore thinks it has bridged the gap.
+
+&#x201C;When we started looking at it, there is an apples-to-apples comparison that we can draw that explains some of the difference here. And when we discovered this huge $50 billion gap, it just naturally came out of the work that we were doing to help the creator ecosystem,&#x201D; Doades said.
+
+A prime example of money left on the table was the audience amassed in July by sports creator and rapper IShowSpeed for livestreams of him watching World Cup matches, including the final on July 19 in New Jersey that ended in a 1-0 victory for Spain against Argentina.
+
+Culture Genesis, the Los Angeles-based creator content platform and ad inventory aggregator that distributes IShowSpeed, reached 32 million viewers for the month of July &#x2014; more than such outlets as ESPN and MTV. More impressive, the audience was primarily the viewers who are most elusive to established network and cable outlets. Some 77% of IShowSpeed&#x2019;s audience was incremental to ESPN for the month, meaning that only 23% of those viewers also watched ESPN in the same period.
+
+&#x201C;These findings from Comscore underscore the growing need for advertisers and agencies to evaluate creator content alongside television, streaming and other premium video,&#x201D; said Shaun Newsum, CEO of Culture Genesis. &#x201C;Comparable audience measurement makes that possible in the planning stage of a campaign when discussions are in the early stages between creators and brands.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
+
+IShowSpeed, aka 21-year-old sports influencer Darren Watkins Jr. of Cincinnati, is just coming to grips with his power to drive viewership and fan engagement around the biggest events in sports. Comscore&#x2019;s analysis is a step toward quantifying the appeal of Speed's content to young sports fans with advertising-friendly reach and demo metrics.
+
+&#x201C;When I&#x2019;m live, I can see how many people are viewing, but I don&#x2019;t always realize how huge these moments are until I see the numbers after,&#x201D; said IShowSpeed. &#x201C;The World Cup was special because people were watching with me from all over the globe for one of the biggest moments in sports and culture. Creators are building audiences that are just as real and just as big as anything else right now, and seeing the data behind it helps prove just how far creator-led entertainment has come.&#x201D;
+
+Doades emphasized the importance of engagement and recall metrics that are strong for the top creators in their sectors, even for advertisements.
+
+&#x201C;We found that for creators, of the portion of their audience that regularly engages with their content, 70-77 percent of that audience ended up fully engaging and paying attention to sponsored content or a brand-integrated piece of content, compared to 58% for a linear TV commercial,&#x201D; he said.
+
+Anjali Gupta, Comscore&#x2019;s head of digital analytics, points out the undeniable tilt of young adults into social video and livestreams. The relatively low lack of duplication in ShowSpeed&#x2019;s audience with linear TV problem should be seen as a red flag for marketers.
+
+&#x201C;There's some overlap, but there are a lot of folks in the same audience in the same demos that will engage with a livestream that are not otherwise engaging with the live event itself,&#x201D; Doades said. &#x201C;From a brand's perspective, if you're sponsoring a live event or a live broadcast, you might think you're reaching everyone that you need to reach. But in fact, there are a lot of folks who will engage with a livestream who are entirely incremental to the live event itself.&#x201D;
+
+============================================================
+[2] Michael Caine's Alfred Changed the DC Icon to Be More Than Just Batman's Butler
+Source: ComicBook.com | Status: expanded | Words: 855
+Published: 2026-12-03T13:17:00+00:00
+URL: https://comicbook.com/movies/feature/michael-caines-alfred-changed-the-dc-icon-to-be-more-than-just-batmans-butler
+------------------------------------------------------------
+SUMMARY:
+Image Courtesy of Warner Bros. Pictures Michael Caine sadly passed away on December 1, 2026, at the age of 93, putting an end to his decades-long career of incredible performances. From family films like 1992's The Muppets Christmas Carol to his many collaborations with director Christopher Nolan, Caine always brought his best to the big screen, making him one of the […]
+
+CONTENT / EXTRACTED DETAILS:
+&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Michael Caine sadly passed away on December 1, 2026 , at the age of 93, putting an end to his decades-long career of incredible performances. From family films like 1992's The Muppets Christmas Carol to his many collaborations with director Christopher Nolan, Caine always brought his best to the big screen, making him one of the most beloved actors of our generation.
+
+While Caine is fantastic in films like The Prestige , Inception , and Interstellar , arguably his most iconic role is his performance as Alfred Pennyworth in The Dark Knight trilogy. Caine took on the role of the butler to Christian Bale's Batman, elevating the character to a level that redefined who Alfred is in the public eye.
+
+Alfred is one of the most iconic elements of the Batman mythos, and anytime a new Batman or Joker pops up, Bruce Wayne's trusted butler has appeared alongside them. From Alan Napier's performance in the live-action 1960s TV series to Andy Serkis' recent iteration in Matt Reeves' The Batman universe, tons of talented actors have taken on the role of Alfred Pennyworth. However, none have elevated the character of Alfred as much as Michael Caine, who made his debut as the character in 2005's Batman Begins .
+
+Throughout the film and its sequels, 2008's The Dark Knight and 2012's The Dark Knight Rises , Alfred became much more than a butler. This version of the character was a confidant, a parental figure, and a friend to Bruce Wayne. Being one of the only people who knew Bruce's identity as Batman, Alfred was the person that he could trust most. Thus, Bruce let him into his mind, asking Alfred for help and allowing him to see Batman for who he truly is.
+
+On top of Alfred's parental and therapeutic roles in Batman's life, he was also a close ally on the side of the superheroics. Alfred was frequently seen in the Batcave, giving input on Bruce's investigations and advising him on villains like Joker. Alfred famously said "Some men just want to watch the world burn," in reference to Bruce's failures to predict Joker's next move, a line that has gone on to become one of the most famous quotes from the trilogy. While Batman is the World's Greatest Detective, Alfred time and time again proved that he has a level of insight beyond Bruce, making the duo a perfect pair in all walks of life.
+
+By the end of the trilogy, Alfred is center stage, with the conclusion of his character arc being in the spotlight just as much as Bruce's. The Dark Knight Rises ends with Alfred inheriting Bruce's estate, with him presumed dead. However, Alfred eventually encounters Bruce and Selena in Italy, giving him the closure of seeing the boy he raised finally having a peaceful life. The Dark Knight trilogy wouldn't work without Alfred, and Alfred wouldn't work without the incredible talent of Michael Caine.
+
+In the 14 years since The Dark Knight trilogy concluded, several new live-action Alfreds have popped up. While some are good, none of them have been able to surpass Caine's performance. The most immediate feature film successor to Caine was Jeremy Irons' portrayal of the character in Batman v Superman: Dawn of Justice and 2017's Justice League . While Irons is a fantastic actor, Alfred was pushed to the sideline in the DCEU. Since Ben Affleck's Batman never got a solo movie, Alfred was constantly playing second fiddle to characters like Superman and Wonder Woman. So, while we did see this Alfred take on the "guy in a chair" role to a greater extent, the DCEU never highlighted his personal connection with Bruce Wayne.
+
+Andy Serkis portrayed Alfred in 2022's The Batman , and while he did a good job, he wasn't given as much focus as Caine's Alfred. There are some emotional moments, but this iteration isn't all that important to the overall story. Jack Bannon plays a younger version in the 2019 TV series Pennyworth , but this iteration is so different that it is near-impossible to compare. Arguably the best live-action Alfred since Caine is Sean Pertwee, who portrays the character in the 2014 TV series Gotham . The lengthy run of the series allowed a lot of time for Alfred to be fleshed out. However, the fact that Bruce Wayne is a child in the series made it a little hard to focus on the elements that make Caine's Alfred so great.
+
+In the years to come, it is inevitable that more takes on Alfred will appear. After all, it is near-impossible to adapt the Bat-Family without bringing Alfred along. However, for as long as there is Batman , Michael Caine will always stand out as a pillar of how incredible Alfred Pennyworth can be.
+
+Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
+
+By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
+
+============================================================
+[3] Picturehouse Create 2027 To Be Livestreamed To Cinemas Across The UK
 Source: Deadline | Status: expanded | Words: 367
 Published: 2026-12-03T13:15:34+00:00
 URL: https://deadline.com/2026/12/picturehouse-create-2027-livestream-cinemas-uk-1237239364
@@ -27,7 +105,7 @@ The jury prize-winning film will now receive, alongside $10,000 USD in post-prod
 "Nothing can replicate the magic of young talent coming together for films, networking, and even karaoke. Plus, the addition of live broadcast events is a huge step towards expanding Create's reach all across the country &#x2013; the future of film can come from anywhere, and, as the festival's ethos goes, there's no experience necessary."
 
 ============================================================
-[2] 'Starstruck' Exec Gregor Sharp Exiting BBC After 15 Years
+[4] 'Starstruck' Exec Gregor Sharp Exiting BBC After 15 Years
 Source: Deadline | Status: expanded | Words: 383
 Published: 2026-12-03T13:06:48+00:00
 URL: https://deadline.com/2026/12/gregor-sharp-leaving-bbc-two-doors-down-starstruck-1237239424
@@ -51,7 +129,7 @@ Sharp co-created Two Doors Down with his former writing partner Simon Carlyle, w
 Former Netflix commissioner Sussman became BBC Director of Comedy earlier this year, replacing Jon Petrie.
 
 ============================================================
-[3] Alan Ritchson Gave Me A Reacher Season 5 Update (And Now I’m Scared)
+[5] Alan Ritchson Gave Me A Reacher Season 5 Update (And Now I’m Scared)
 Source: CinemaBlend | Status: expanded | Words: 187
 Published: 2026-12-03T13:03:31+00:00
 URL: https://www.cinemablend.com/streaming-news/alan-ritchson-reacher-season-5-update-im-scared
@@ -67,7 +145,7 @@ We had this discussion on December 1, which was two days ago. So, odds are that 
 It’s hard to imagine how things could get worse for Reacher. His fight against Paulie in Season 3 was no joke. Then, the knife fight in Season 4 blew my mind. In both cases, once the fights were over, I couldn’t comprehend how the character could take on a tougher opponent. However, Ritchson promised that things will get worse for Reacher in Season 5, and that scares me.
 
 ============================================================
-[4] 'Harry Potter' Crew Reportedly Hung Transgender Pride Flag In Warner Production Office
+[6] 'Harry Potter' Crew Reportedly Hung Transgender Pride Flag In Warner Production Office
 Source: Deadline | Status: expanded | Words: 349
 Published: 2026-12-03T13:02:47+00:00
 URL: https://deadline.com/2026/12/harry-potter-crew-transgender-pride-flag-production-office-1237239418
@@ -95,7 +173,7 @@ Casey Bloys, the HBO boss who was recently appointed chief content officer of Sk
 The first two episodes of the Harry Potter series premiere on Christmas Day. The show stars Dominic McLaughlin, Alastair Stout, and Arabella Stanton as Harry Potter, Ron Weasley, and Hermione Granger.
 
 ============================================================
-[5] 'November 1963' Review: John Travolta in a JFK Assassination Thriller That's Both Sensationalistic and Soporific
+[7] 'November 1963' Review: John Travolta in a JFK Assassination Thriller That's Both Sensationalistic and Soporific
 Source: The Hollywood Reporter | Status: expanded | Words: 731
 Published: 2026-12-03T13:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-reviews/november-1963-review-john-travolta-jfk-assassination-1236767609
@@ -123,7 +201,7 @@ Then, of course, there&#x2019;s the matter of what to do after Oswald was appreh
 Plenty of good movies have revolved around conspiracy theories, but this isn&#x2019;t one of them, its gangster tropes nearly devolving into parody despite Travolta&#x2019;s effectively restrained lead performance. The premise is credible enough considering the massive doubts and inconsistencies regarding the Warren Commission&#x2019;s official report, but November 1963 , lacking the anarchic juice and energy of Stone&#x2019;s take on the subject, mostly proves a slog. Which is the exact opposite of what a film purporting to tell the inside story of the JFK assassination should be.
 
 ============================================================
-[6] 'November 1963' Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It
+[8] 'November 1963' Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It
 Source: Variety | Status: expanded | Words: 1270
 Published: 2026-12-03T13:00:00+00:00
 URL: https://variety.com/2026/film/reviews/november-1963-review-john-travolta-1236963268
@@ -151,7 +229,7 @@ According to the movie, the way this happened is that the mobsters felt double-c
 The best performance in the movie is by Robert Carlyle, who plays the always fascinating figure of Jack Ruby. He&#x2019;s not as good as Danny Aiello was in "Ruby" (1992), but Carlyle makes the corrupt, ailing strip-club owner a figure of vivid desperation, even if the film basically works by reverse-engineering itself back from the moment when Ruby killed Oswald to explain how and why that happened. Travolta, in a mustache and full hair and a shirt with an overly big collar, bites into the chance to portray a cutthroat gangster, and he&#x2019;s fine, but the script doesn&#x2019;t give him enough different notes to play. The director is Roland Joff&#xE9;, who had a moment of prestige back in the '80s, when he made "The Killing Fields" and "The Mission." Maybe he thought a JFK conspiracy movie would have topical currency in our own conspiracy-soaked age. And maybe a better one would. But "November 1963" reminds you that conspiracy theory doesn&#x2019;t just take you down rabbit holes. It takes you into the muck of the untenable.
 
 ============================================================
-[7] 5 Comic Book Movies That Were Masterfully Written, Including One Nobody Talks About
+[9] 5 Comic Book Movies That Were Masterfully Written, Including One Nobody Talks About
 Source: ComicBook.com | Status: expanded | Words: 1405
 Published: 2026-12-03T12:36:00+00:00
 URL: https://comicbook.com/movies/list/5-comic-book-movies-that-were-masterfully-written-including-one-nobody-talks-about
@@ -189,7 +267,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] Film Shoots On New York City Streets Are Soaring. That's By Design
+[10] Film Shoots On New York City Streets Are Soaring. That's By Design
 Source: The Hollywood Reporter | Status: expanded | Words: 2071
 Published: 2026-12-03T12:34:32+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/film-shoots-new-york-city-streets-1236767433
@@ -271,7 +349,7 @@ Yeah, we're seeing everything from Miami Vice shooting in our city streets to A 
 This interview has been edited and condensed for clarity.
 
 ============================================================
-[9] Stanley Tucci Eyeing Role in 'MobLand' Season 3
+[11] Stanley Tucci Eyeing Role in 'MobLand' Season 3
 Source: Variety | Status: expanded | Words: 366
 Published: 2026-12-03T12:25:27+00:00
 URL: https://variety.com/2026/tv/global/stanley-tucci-mobland-season-3-1236964107
@@ -301,7 +379,7 @@ The ploy clearly worked, as &#x201C;MobLand&#x201D; has gone on to become one of
 Reps for Tucci and Paramount+ did not respond by press time.
 
 ============================================================
-[10] 'EastEnders,' 'Silent Witness' Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry
+[12] 'EastEnders,' 'Silent Witness' Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry
 Source: The Hollywood Reporter | Status: expanded | Words: 399
 Published: 2026-12-03T12:13:41+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/eastenders-silent-witness-stories-vertical-drama-versions-1236768552
@@ -325,7 +403,7 @@ The Silent Witness adaptations will build on an initiative first developed by Po
 The vertical content news was unveiled on the final day of Content London 2026 during a BBC Studios panel session , which also featured news of a new partnership with the creatives behind 12 12 12 and The Night Manager , as well as comments on such flagship hits as Blue Planet III and Bluey .
 
 ============================================================
-[11] 'Night Manager' Creator &#038; 'Hanna' Producer Launch Indie Backed By BBC Studios
+[13] 'Night Manager' Creator &#038; 'Hanna' Producer Launch Indie Backed By BBC Studios
 Source: Deadline | Status: expanded | Words: 344
 Published: 2026-12-03T12:12:40+00:00
 URL: https://deadline.com/2026/12/night-manager-david-farr-electric-showroom-bbc-studios-1237239410
@@ -347,7 +425,7 @@ Farr adapted John le Carr&#xE9;'s The Night Manager for the BBC and created an o
 Farr and Coan said: "As a producing/writing partnership we have long been looking for a suitable home to make work together. We are more than happy to have found that home with Jamie Hall, Zai Bennett and BBC Studios. As storytellers we have always strived to make high-quality genre television that entertains, thrills and asks questions of the world we live in. The creation of Electric Showroom Productions will allow us to pursue this with renewed energy and passion."
 
 ============================================================
-[12] AI-Enabled Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch
+[14] AI-Enabled Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch
 Source: Deadline | Status: expanded | Words: 860
 Published: 2026-12-03T12:12:06+00:00
 URL: https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402
@@ -385,7 +463,7 @@ The Screenburn founders said their backgrounds in film and TV mean their AI-enab
 &#x201C;AI labs are inevitably going to do a plug-in function at some point, and then the money just churns away,&#x201D; Viken said. &#x201C;It's better that it&#x2019;s a company made by two writers and that it's distributed to the creative economy rather than just everything being in the hands of five frontier labs.&#x201D;
 
 ============================================================
-[13] AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie 'As Deep As The Grave'
+[15] AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie 'As Deep As The Grave'
 Source: Deadline | Status: expanded | Words: 428
 Published: 2026-12-03T12:09:37+00:00
 URL: https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398
@@ -417,7 +495,7 @@ Director and writer Coerte Voorhees said he was editing down a four-and-a-half-h
 "It's a first &#x200C;step in what is going to be a future that we're all going to have to contend with as actors," said producer John Voorhees. "We continue to lose people that we love, and their &#x200C;legacy and their image still stays with us for many years afterward."
 
 ============================================================
-[14] Fueling The Boom: NYC Backs Indie Filmmakers With $3 Million Fund
+[16] Fueling The Boom: NYC Backs Indie Filmmakers With $3 Million Fund
 Source: Deadline | Status: expanded | Words: 794
 Published: 2026-12-03T12:00:00+00:00
 URL: https://deadline.com/2026/12/nyc-indie-filmmaker-fund-permitting-production-boom-1237239073
@@ -449,7 +527,7 @@ Espinal, who started the job in February, said &#x201C;Being the film capital of
 MOME sits under Su&#x2019;s office of Economic Justice, newly created under Mamdani&#x2019;s administration. &#x201C;Building the strongest economy in New York means supporting the industries that power our city's growth and the workers who make them possible,&#x201D; she said. &#x201C;Making it easier to film here was one of the first things we worked on.&#x201D;
 
 ============================================================
-[15] ‘12 12 12’ Producer, 'The Night Manager' Creator Launch Electric Showroom, Partner With BBC Studios
+[17] ‘12 12 12’ Producer, 'The Night Manager' Creator Launch Electric Showroom, Partner With BBC Studios
 Source: The Hollywood Reporter | Status: expanded | Words: 625
 Published: 2026-12-03T12:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/12-12-12-producer-the-night-manager-writer-bbc-studios-deal-1236768515
@@ -475,7 +553,7 @@ The news was unveiled during a BBC Studios focus panel at Content London. During
 Kate Ward , managing director, unscripted productions at BBC Studios, touted such flagship programming as Blue Planet III . "Factual is a huge part of our business, a massively important part of the unscripted portfolio,: she said. "I really believe our ambition in that genre is limitless. It can perform absolutely as big as any format or any scripted series, and I think Blue Planet shows that it is specialism, it is scale, it is four quadrants, really bringing people together, families across the nation." With 28-day audience numbers coming out on Monday, Ward shared: "We're expecting 10 million &#x2013; that are The Traitors numbers."
 
 ============================================================
-[16] BBC Studios Turning "Seminal" 'EastEnders' &#038; 'Silent Witness' Storylines Into Microdramas
+[18] BBC Studios Turning "Seminal" 'EastEnders' &#038; 'Silent Witness' Storylines Into Microdramas
 Source: Deadline | Status: expanded | Words: 386
 Published: 2026-12-03T11:59:31+00:00
 URL: https://deadline.com/2026/12/bbc-microdrama-eastenders-silent-witness-storylines-1237239397
@@ -503,7 +581,7 @@ RoseBerry is pairing with Pocket Screen Studios, the digital-first label led by 
 "Pocket Screen Studios will open up new possibilities for storytelling - extending the worlds of our much loved shows, reshaping stories for digital audiences and creating original digital-first IP," said Karger.
 
 ============================================================
-[17] Avengers: Doomsday's Final Trailer Confirms a Major Steve Rogers Theory
+[19] Avengers: Doomsday's Final Trailer Confirms a Major Steve Rogers Theory
 Source: ComicBook.com | Status: expanded | Words: 835
 Published: 2026-12-03T11:55:00+00:00
 URL: https://comicbook.com/movies/feature/avengers-doomsdays-final-trailer-confirms-a-major-steve-rogers-theory
@@ -531,7 +609,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] Robert Pattinson Says His 'Dune 3' Villain's Voice Is 'Lawrence of Arabia' Mixed With 'Mrs. Doubtfire'
+[20] Robert Pattinson Says His 'Dune 3' Villain's Voice Is 'Lawrence of Arabia' Mixed With 'Mrs. Doubtfire'
 Source: Variety | Status: expanded | Words: 453
 Published: 2026-12-03T11:44:37+00:00
 URL: https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086
@@ -559,7 +637,7 @@ And though the Esquire interview took place before Pattinson was announced as th
 Read Pattinson's full Esquire U.K. interview here .
 
 ============================================================
-[19] Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’
+[21] Mira Sorvino Says ‘Romy and Michele’ Sequel Asks the Question, ‘Do I Have Any Value if I’m Not in a Relationship?’
 Source: Variety | Status: expanded | Words: 852
 Published: 2026-12-03T11:39:52+00:00
 URL: https://variety.com/2026/film/festivals/mira-sorvino-romy-and-michele-sequel-1236963383
@@ -601,7 +679,7 @@ Sorvino previously produced the Cannes-acclaimed "Lisa Picard Is Famous," direct
 "We're trying to find more things we can work on together," says Backus, who also began as an actor and now runs the unscripted sports outfit Road Heaters. "It's harder and harder to find projects and get them greenlit, so producing is an active part of what we do now. You have to find material that fits your personality, touches your soul and that you want to make."
 
 ============================================================
-[20] What the Political "Chill" in Trump Era and the 'You Can See Everything' "Shot in the Arm" Mean for Docs: Propagate Co-CEO Speaks Out
+[22] What the Political "Chill" in Trump Era and the 'You Can See Everything' "Shot in the Arm" Mean for Docs: Propagate Co-CEO Speaks Out
 Source: The Hollywood Reporter | Status: expanded | Words: 505
 Published: 2026-12-03T11:17:24+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/what-trump-politics-you-can-see-everything-mean-for-docs-1236768499
@@ -625,7 +703,7 @@ That said, compared to other regions, he Owens argued that the U.S. market feels
 Of course, the latest big sign of life in the docs space is A24's record-breaking and buzz-creating You Can See Everything from directors Nathan Fielder and Lance Oppenheim. "The Elizabeth Holmes documentary was a huge shot in the arm to the U.S. theatrical distribution market," Owens highlighted. "I think we're seeing not just the streamers, but theatrical distributors and some of the cablers really trying to double down and going in and looking for those next hot-button issues with great storytellers behind them. So I think it's coming back."
 
 ============================================================
-[21] Elf: 5 Things That Still Don’t Make Sense About Will Ferrell's Christmas Classic After 23 Years
+[23] Elf: 5 Things That Still Don’t Make Sense About Will Ferrell's Christmas Classic After 23 Years
 Source: ComicBook.com | Status: expanded | Words: 1260
 Published: 2026-12-03T11:15:00+00:00
 URL: https://comicbook.com/movies/list/elf-5-things-that-still-dont-make-sense-about-will-ferrells-christmas-classic-after-23-years
@@ -665,7 +743,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind &#038; Steven Ogg Cast In 'Letting Go', Filming Underway
+[24] Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind &#038; Steven Ogg Cast In 'Letting Go', Filming Underway
 Source: Deadline | Status: expanded | Words: 306
 Published: 2026-12-03T11:14:33+00:00
 URL: https://deadline.com/2026/12/jack-champion-percy-hynes-white-cast-letting-go-canada-1237239392
@@ -687,7 +765,7 @@ The production describes the film as a " family story with elements of the super
 Filming is underway in Saint John, New Brunswick, Canada.
 
 ============================================================
-[23] Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’
+[25] Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’
 Source: Variety | Status: expanded | Words: 463
 Published: 2026-12-03T10:46:19+00:00
 URL: https://variety.com/2026/film/global/vin-diesel-michael-caine-tribute-death-1236964069
@@ -725,7 +803,7 @@ The world knows you called me your son&#x2026; I know, that you treated me like 
 I will always be here&#x2026; For Shakira and your family&#x2026;
 
 ============================================================
-[24] 5 Marvel Animation Couples That I Didn't Understand, But Still Rooted For
+[26] 5 Marvel Animation Couples That I Didn't Understand, But Still Rooted For
 Source: ComicBook.com | Status: expanded | Words: 1136
 Published: 2026-12-03T10:33:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-marvel-animation-couples-that-i-didnt-understand-but-still-rooted-for
@@ -763,7 +841,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief
+[27] Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief
 Source: Deadline | Status: expanded | Words: 407
 Published: 2026-12-03T10:15:31+00:00
 URL: https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361
@@ -787,7 +865,7 @@ His departure is not connected to the 1,000-person layoff round, which has seen 
 Dudeck joined earlier this year and has a new team in place with three U.S. comms leads in Naomi Bulochnikov-Paul, Katie Martin Kelly and Kelly Pakula following the exit of Emily Feingold to Disney . Earlier this year, she hired Fl&#xE1;via V&#xED;gio to oversee Latin America and Joy Albert on APAC.
 
 ============================================================
-[26] YMU Signs Karen Loderick-Peace, 'Real Housewives' Star Behind Wildly Viral Comment
+[28] YMU Signs Karen Loderick-Peace, 'Real Housewives' Star Behind Wildly Viral Comment
 Source: Deadline | Status: expanded | Words: 360
 Published: 2026-12-03T10:04:48+00:00
 URL: https://deadline.com/2026/12/ymu-signs-karen-loderick-peace-housewives-star-1237239376
@@ -811,7 +889,7 @@ The exchange went wildly viral and has spawned numerous newspaper columns and me
 With her star shining right now, the signing is coup for London-based YMU. "Karen has that rare quality that makes someone truly compelling," said YMU CEO Mary Bekhait. "She is charismatic, funny, stylish and entirely herself. We see enormous potential in Karen and are excited to bring the breadth of YMU&#x2019;s expertise and global network to building an enduring brand with her."
 
 ============================================================
-[27] Phil Dunster To Make Royal Shakespeare Company Debut In 'Richard II' This Spring
+[29] Phil Dunster To Make Royal Shakespeare Company Debut In 'Richard II' This Spring
 Source: Deadline | Status: expanded | Words: 358
 Published: 2026-12-03T10:00:00+00:00
 URL: https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591
@@ -835,7 +913,7 @@ Upcoming, Dunster will star in Universal Pictures&#x2019; live-action How to Tra
 Director Raggett returns to the RSC following his critically acclaimed productions of Macbeth and Edward II .
 
 ============================================================
-[28] 'Ted Lasso' Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company's 'Richard II'
+[30] 'Ted Lasso' Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company's 'Richard II'
 Source: Variety | Status: expanded | Words: 465
 Published: 2026-12-03T10:00:00+00:00
 URL: https://variety.com/2026/theater/news/ted-lasso-phil-dunster-elizabeth-debicki-richard-ii-rsc-1236963750
@@ -861,7 +939,7 @@ Her stage work includes "My Master Builder" opposite Ewan McGregor at the West E
 Raggett returns to the RSC after his stagings of "Macbeth" and "Edward II." His creative team includes set designer Leslie Travers, costume designer Alex Mullins, lighting designer Matt Daw, sound designer Tingying Dong, fight director Alex Payne, dramaturg Rebecca Latham and casting director Christopher Worrall.
 
 ============================================================
-[29] Godzilla Minus Zero's Black-and-White Rerelease Confirmed, But the Best Version Is Region Locked
+[31] Godzilla Minus Zero's Black-and-White Rerelease Confirmed, But the Best Version Is Region Locked
 Source: ComicBook.com | Status: expanded | Words: 585
 Published: 2026-12-03T09:55:00+00:00
 URL: https://comicbook.com/movies/news/godzilla-minus-zeros-black-and-white-rerelease-confirmed-but-the-best-version-is-region-locked
@@ -885,7 +963,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] This Cancelled Superhero Show Was Too Good to End After Two Seasons
+[32] This Cancelled Superhero Show Was Too Good to End After Two Seasons
 Source: ComicBook.com | Status: expanded | Words: 837
 Published: 2026-12-03T09:53:00+00:00
 URL: https://comicbook.com/tv-shows/feature/this-cancelled-superhero-show-was-too-good-to-end-after-two-seasons
@@ -913,7 +991,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] 'Kill the Pope,' Spy Thriller Inspired by John Paul II Assassination Attempt, Pre-Sells to HBO in Select Markets
+[33] 'Kill the Pope,' Spy Thriller Inspired by John Paul II Assassination Attempt, Pre-Sells to HBO in Select Markets
 Source: The Hollywood Reporter | Status: expanded | Words: 627
 Published: 2026-12-03T09:27:08+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/kill-the-pope-john-paul-ii-spy-thriller-series-hbo-pre-sale-1236768485
@@ -935,7 +1013,7 @@ The eight-episode story is designed to reach "a complete conclusion, with scope 
 Said series creator &#xD6;rnek: &#x201C;I watched the news of the shooting with my father when I was nine, and the questions it raised have stayed with me ever since. This series grows out of that fascination. I wanted to explore the human choices inside a global confrontation: what happens when duty, belief and love pull people in different directions, and how far someone will go to protect a secret, or expose one."
 
 ============================================================
-[32] Before Iron Man &#038; Doom, Robert Downey Jr.'s Trippy Sci-Fi Thriller Was Ahead of Its Time
+[34] Before Iron Man &#038; Doom, Robert Downey Jr.'s Trippy Sci-Fi Thriller Was Ahead of Its Time
 Source: ComicBook.com | Status: expanded | Words: 758
 Published: 2026-12-03T09:12:00+00:00
 URL: https://comicbook.com/movies/feature/before-iron-man-doom-robert-downey-jr-s-trippy-sci-fi-thriller-was-ahead-of-its-time
@@ -963,7 +1041,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called "Netflix Tax"
+[35] BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called "Netflix Tax"
 Source: Deadline | Status: expanded | Words: 552
 Published: 2026-12-03T09:02:20+00:00
 URL: https://deadline.com/2026/12/bbc-licence-fee-slashed-netflix-tax-1237239354
@@ -999,7 +1077,7 @@ Andy Burnham said earlier this week that he was "not going to be the prime minis
 The BBC and the Department for Digital, Culture, Media and Sport have been approached for comment.
 
 ============================================================
-[34] 5 Great Michael Caine Roles That Aren't Alfred or Another Christopher Nolan Character
+[36] 5 Great Michael Caine Roles That Aren't Alfred or Another Christopher Nolan Character
 Source: ComicBook.com | Status: expanded | Words: 1105
 Published: 2026-12-03T08:32:00+00:00
 URL: https://comicbook.com/movies/list/5-great-michael-caine-roles-that-arent-alfred-or-another-christopher-nolan-character
@@ -1039,7 +1117,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[35] 'Pride and Prejudice' Review: Emma Corrin and Jack Lowden Never Spark in Netflix's Fine but Forgettable Austen Adaptation
+[37] 'Pride and Prejudice' Review: Emma Corrin and Jack Lowden Never Spark in Netflix's Fine but Forgettable Austen Adaptation
 Source: The Hollywood Reporter | Status: expanded | Words: 1518
 Published: 2026-12-03T08:01:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-reviews/pride-and-prejudice-review-netflix-emma-corrin-jack-lowden-1236768163
@@ -1097,7 +1175,7 @@ One needn't modernize the text as aggressively as something like Apple TV's The 
 The possibility of giving new life to classics is exactly why it's always okay to keep adapting and re-adapting them. (See BritBox's The Other Bennet Sister .) But giving the same old life to classics? So much here is old-fashioned and, finally, stodgy. I didn't mind watching Netflix's Pride and Prejudice , but it's already vanished from my Austenian memory.
 
 ============================================================
-[36] ‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat
+[38] ‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat
 Source: Variety | Status: expanded | Words: 1160
 Published: 2026-12-03T08:01:00+00:00
 URL: https://variety.com/2026/tv/reviews/pride-and-prejudice-review-netflix-jane-austen-1236963500
@@ -1125,7 +1203,7 @@ The laughter and joy of this Bennet household may read slightly out of step with
 All six episodes of &#x201C;Pride and Prejudice&#x201D; are now streaming on Netflix.
 
 ============================================================
-[37] 'The Violinist' Director Ervin Han on Why a Multi-Country Co-Production Was 'the Only Way' to Make a Singapore Animated Feature
+[39] 'The Violinist' Director Ervin Han on Why a Multi-Country Co-Production Was 'the Only Way' to Make a Singapore Animated Feature
 Source: Variety | Status: expanded | Words: 922
 Published: 2026-12-03T07:22:09+00:00
 URL: https://variety.com/2026/film/awards/violinist-director-coproduction-only-way-1236963963
@@ -1171,7 +1249,7 @@ Han said co-productions within Asia could serve as a foundation for producers, w
 "The most important thing really is still to find the right creative partners. You know, if you haven't got a good fit in that department, then nothing's going to work," he said.
 
 ============================================================
-[38] 'Shark Tank India' Names Sahil Khattar Host of Season 6 (EXCLUSIVE)
+[40] 'Shark Tank India' Names Sahil Khattar Host of Season 6 (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 444
 Published: 2026-12-03T06:30:00+00:00
 URL: https://variety.com/2026/tv/news/shark-tank-india-season-6-sahil-khattar-host-1236963710
@@ -1199,7 +1277,7 @@ L'Or&#xE9;al Paris partnered with the show on a registration window open only to
 No premiere date has been announced. The previous four seasons each ran from January to March.
 
 ============================================================
-[39] 'Dune 3' First Reactions: Denis Villeneuve Delivers 'Show-Stopping Spectacle'; Timothée Chalamet and Zendaya are 'Oscar-Worthy' While Robert Pattinson 'Steals the Show'
+[41] 'Dune 3' First Reactions: Denis Villeneuve Delivers 'Show-Stopping Spectacle'; Timothée Chalamet and Zendaya are 'Oscar-Worthy' While Robert Pattinson 'Steals the Show'
 Source: Variety | Status: expanded | Words: 674
 Published: 2026-12-03T06:03:13+00:00
 URL: https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067
@@ -1231,7 +1309,7 @@ The director added: &#x201C;When you adapt, you kill. It is not the book. It is 
 "Dune: Part Three" opens in theaters nationwide Dec. 18 from Warner Bros. and Legendary. Check out more first reactions to the movie in the posts below.
 
 ============================================================
-[40] Emmay Entertainment Teams With AI Company Dashverse On Film &#038; TV Slate; First Fruit Is Sci-Fi Project 'Ascendance'
+[42] Emmay Entertainment Teams With AI Company Dashverse On Film &#038; TV Slate; First Fruit Is Sci-Fi Project 'Ascendance'
 Source: Deadline | Status: expanded | Words: 684
 Published: 2026-12-03T06:00:00+00:00
 URL: https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037
@@ -1267,7 +1345,7 @@ Emmay's productions include Akshay Kumar and Nimrat Kaur-starrer Airlift , Nikkh
 Founded in 2023, tech biz Dashverse has focused on developing its AI filmmaking agent, with investment from the likes of Peak XV Partners. It had a microdrama app, DashReels, but discontinued this in October in favor of seeking more investment on its AI video production software.
 
 ============================================================
-[41] Zendaya's Best Press Tour Looks, From 'Dune' to 'Challengers' to 'The Odyssey'
+[43] Zendaya's Best Press Tour Looks, From 'Dune' to 'Challengers' to 'The Odyssey'
 Source: The Hollywood Reporter | Status: expanded | Words: 1870
 Published: 2026-12-03T05:39:07+00:00
 URL: https://www.hollywoodreporter.com/lists/zendaya-best-press-tour-looks
@@ -1349,7 +1427,7 @@ At the world premiere held in London, Zendaya stunned in a couture Schiaparelli 
 Zendaya has stayed booked and busy this year, with the Dune: Part Three press tour up next. And it's safe to say I'm already sat at the dinner table, waiting for which stunning looks she's going to feed everyone with next.
 
 ============================================================
-[42] 'Dune: Part Three': First Reactions From the Premiere
+[44] 'Dune: Part Three': First Reactions From the Premiere
 Source: The Hollywood Reporter | Status: expanded | Words: 783
 Published: 2026-12-03T05:31:31+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321
@@ -1385,7 +1463,7 @@ Denis Villeneuve’s #DunePartThree is a phenomenal piece of filmmaking. It bril
 DUNE: PART THREE is a stellar finale to a remarkable trilogy. It&#39;s bolder, darker and more emotionally resonant than before. Every element is on point. It&#39;s bound to be divisive (and has a series first f-bomb) but I was captivated from start to finish. #DuneMovie #DunePartThree pic.twitter.com/Yp0rY4xyHH
 
 ============================================================
-[43] 'Cold War' Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series 'We Will Be Fine'
+[45] 'Cold War' Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series 'We Will Be Fine'
 Source: Variety | Status: expanded | Words: 370
 Published: 2026-12-03T05:03:49+00:00
 URL: https://variety.com/2026/tv/markets-festivals/cold-war-director-longman-leung-sci-fi-series-we-will-be-fine-1236963944
@@ -1411,7 +1489,7 @@ Seah founded Refinery in Singapore, and over 17 years the company has built a sl
 "Commissioning budgets are being cut, and that makes producing for global audiences harder," Seah said. "This project lets us develop a hybrid workflow that keeps people in the driver's seat, using AI to reduce friction and lower production costs."
 
 ============================================================
-[44] 'Doraemon' Creator's 'Esper Mami' Gets New Anime From NHK and Madhouse
+[46] 'Doraemon' Creator's 'Esper Mami' Gets New Anime From NHK and Madhouse
 Source: Variety | Status: expanded | Words: 424
 Published: 2026-12-03T05:00:00+00:00
 URL: https://variety.com/2026/tv/markets-festivals/doraemon-creator-esper-mami-new-anime-nhk-madhouse-1236963876
@@ -1439,7 +1517,7 @@ He died in 1996. "Doraemon" has been translated into 16 languages in 19 countrie
 NHK Enterprises will now take the anniversary series to international buyers.
 
 ============================================================
-[45] 7 Years After Cancellation, A 10/10 Cult Comedy Show Became a $579M Blockbuster Franchise
+[47] 7 Years After Cancellation, A 10/10 Cult Comedy Show Became a $579M Blockbuster Franchise
 Source: ComicBook.com | Status: expanded | Words: 994
 Published: 2026-12-03T04:27:04+00:00
 URL: https://comicbook.com/movies/feature/7-years-after-cancellation-a-10-10-cult-comedy-show-became-a-579m-blockbuster-franchise
@@ -1475,7 +1553,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before 'Dune' and James Bond
+[48] Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before 'Dune' and James Bond
 Source: The Hollywood Reporter | Status: expanded | Words: 570
 Published: 2026-12-03T03:52:28+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601
@@ -1503,7 +1581,7 @@ Pattinson's casting was announced in mid-November , putting an end to years of s
 In his own statement, Pattinson &#x2014; who was not in attendance at the Dune: Part Three premiere as he continues to work on the Batman sequel in London &#x2014; said, "James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honor of a lifetime. I&#x2019;m deeply grateful to Denis, Amy [Pascal], David [Heyman], Tanya [Lapointe] and everyone at Amazon MGM Studios for their belief in me. To say this role is a dream come true is an understatement. I couldn&#x2019;t be more excited about this partnership and the work ahead with this fantastic team."
 
 ============================================================
-[47] One Piece Finally Reveals Nika's True Goal &#038; It Changes Everything Fans Know About Him
+[49] One Piece Finally Reveals Nika's True Goal &#038; It Changes Everything Fans Know About Him
 Source: ComicBook.com | Status: expanded | Words: 567
 Published: 2026-12-03T03:44:00+00:00
 URL: https://comicbook.com/anime/feature/one-piece-finally-reveals-nikas-true-goal-it-changes-everything-fans-know-about-him
@@ -1529,7 +1607,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[48] How Disney Brought Holiday Magic (and Some 'Dancing With the Stars') to New York City
+[50] How Disney Brought Holiday Magic (and Some 'Dancing With the Stars') to New York City
 Source: The Hollywood Reporter | Status: expanded | Words: 746
 Published: 2026-12-03T03:41:51+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/lifestyle-news/disney-holiday-magic-new-york-amber-glenn-pentatonix-1236767993
@@ -1563,54 +1641,4 @@ And for Disney, it was a moment that connected what they do on the screen with w
 "It has been very chaotic since Dancing With the Stars finished, but I am so lucky to be able to do things like this, and it's crazy to think that it's the holiday season already," she told THR . "These are things I never thought I'd get the opportunity to do, and now I'm getting to live out these dreams that I never thought possible."
 
 "Disney doesn't ever do anything small. It's always grand, big, and epic, and it's magical every single time," said Mitch Grassi from Pentatonix. "And that's like what we always strive for in the music we make."
-
-============================================================
-[49] Dragon Ball Super's Lost Potential Makes Its Hiatus Even More Tragic
-Source: ComicBook.com | Status: expanded | Words: 545
-Published: 2026-12-03T03:18:15+00:00
-URL: https://comicbook.com/anime/feature/dragon-ball-supers-lost-potential-makes-its-hiatus-even-more-tragic
-------------------------------------------------------------
-SUMMARY:
-Image Courtesy of Toei Animation Dragon Ball Super was a huge surprise for fans in 2015 when Akira Toriyama returned with a sequel to the main story. The series changed everything fans knew about the story, especially after the introduction of the God of Destruction and the multiverse. It’s no surprise that a sequel written by Akira Toriyama would be a […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Dragon Ball Super was an unexpected surprise fans got in 2015 when the manga was released as a sequel to the main story. The series changed everything fans knew about the story after the introduction of the God of Destruction and the multiverse. It’s no surprise that a sequel written by Akira Toriyama became a massive success. However, things changed in 2024 after the creator’s death, as the manga went on an indefinite hiatus. Instead of cancelling the serialization, the manga confirmed Toyotaro will take over the helm. He has been working closely with Toriyama for several years and also serves as the illustrator of the manga.
-
-However, while the manga has yet to resume its monthly serialization, 2026 has been a huge year with the anime announcements. Dragon Ball Super: Beerus began airing in October as part of the Fall 2026 anime lineup. Additionally, earlier this year, the anime also confirmed the Galactic Patrol Saga , which has yet to share a release window. However, while the story is more exciting than fans can hope for, it doesn’t nearly live up to its expectations. This is especially true for the multiverse that could’ve been explored more thoroughly.
-
-The problem with the multiverse was always that no matter which direction the story was headed towards, covering 12 universes is a lot. Not to mention that it was painfully clear that the story never really seemed like it could explore the four universes that didn’t take part in the Tournament because they were too strong. Jiren stood out the most during the Tournament, but there were several fighters across the universes who were significantly more powerful than him.
-
-It’s obvious that the story just glossed over the four universes because that was only an excuse to limit the number of fighters within the Tournament of Power. A battle royale with 120 fighters would have been way messier for Toriyama to handle, especially since the number of fighters was already too much. The unexplored multiverse also puts into perspective that there’s no way Goku can ever become the most powerful in all universes if there’s no way to measure the powers of the fighters that haven’t even been introduced yet.
-
-Since the 12 universes were too big for a monthly manga to handle, it makes sense why the idea was dropped completely after the Tournament of Power. Dragon Ball Super isn’t like One Piece that has been running weekly for almost three decades while exploring multiple complex storylines and doing justice to the expansive world-building it introduced. No matter how great the story is, there will always be a lingering disappointment over the lost potential of Dragon Ball Super ‘s multiverse.
-
-How do you feel about the Dragon Ball Super manga being on hiatus for such a long time? What are your expectations from the series when it returns? Let us know your thoughts about it in the comments.
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[50] ‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye
-Source: Variety | Status: expanded | Words: 296
-Published: 2026-12-03T03:04:43+00:00
-URL: https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet
-------------------------------------------------------------
-SUMMARY:
-Timothée Chalamet, Zendaya and the rest of the team behind “Dune: Part Three” stepped out Wednesday night at the TCL Chinese Theatre in Hollywood to debut the final chapter of the sprawling sci-fi franchise. Stars Chalamet and Zendaya were joined on the red carpet by director Denis Villeneuve and fellow cast members Jason Momoa, Florence […]
-
-CONTENT / EXTRACTED DETAILS:
-Timothée Chalamet, Zendaya and the rest of the team behind “Dune: Part Three” stepped out Wednesday night at the TCL Chinese Theatre in Hollywood to debut the final chapter of the sprawling sci-fi franchise.
-
-Stars Chalamet and Zendaya were joined on the red carpet by director Denis Villeneuve and fellow cast members Jason Momoa, Florence Pugh, Isaach De Bankolé, Ida Brooke, Nakoa-Wolf Momoa and Anya Taylor-Joy.
-
-The “Dune: Part 3” world premiere was originally set for Dec. 1, but was postponed to the following day due to severe storm warnings. A memo from Warner Bros. announcing the date change read, “Due to the forecast for severe weather in Los Angeles and in consultation with city officials, we are postponing the ‘Dune: Part Three’ world premiere one day to Wednesday, December 2. The safety of our guests, talent and those working on the event is our priority.”
-
-“Dune: Part Three,” based on Frank Herbert's 1969 novel “Dune Messiah,” takes place two decades after Paul Atreides took control of the Imperium, setting in motion a galaxy wide take over. Paul, disillusioned by visions of his crumbling empire, must take on new threats and old allies as he delves deeper into a sprawling conspiracy involving his long-lost love, Chani.
-
-Zendaya and co-star Robert Pattinson recently told The New York Times that “Dune: Part 3” takes some liberties from the plot of “Messiah.” “There’s a lot in this film that is very true to the source material, and there are departures,” Zendaya said, with Pattinson adding: “You got to be kind of crazy if you’re going to be picking fault with this one [over the changes to the books].”
-
-Check out photos from the “Dune: Part 3” premiere below.
-
-Director Denis Villeneuve at the world premiere of "Dune: Part Three."
 
