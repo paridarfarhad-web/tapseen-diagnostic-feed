@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T14:16:20.422Z"
+    "updated_at": "2026-12-04T14:22:20.426Z"
   },
   "articles": [
+    {
+      "id": "44a65c03-bfa7-4dc8-abf9-23d4843b8c63",
+      "title": "U.S. Economy Lost 6,000 Jobs In November; Entertainment Industry Employment Rises",
+      "summary": "The U.S. economy lost jobs in November, according to a surprisingly lackluster report that came after months of estimated employment gains. Employers shed 6,000 jobs during the month, and the employment rate was at 4.0%. The Bureau of Labor Statistics also revised down estimates for September by 57,000, to 3,000, and in October, by 21,000 […]",
+      "content": "The U.S. economy lost jobs in November, according to a surprisingly lackluster report that came after months of estimated employment gains.\n\nEmployers shed 6,000 jobs during the month, and the employment rate was at 4.0%. The Bureau of Labor Statistics also revised down estimates for September by 57,000, to 3,000, and in October, by 21,000 to 144,000. There were gains during the month in health care and manufacturing, but there was slight drop in retail, and bigger declines in hospitality and transportation and warehousing.\n\nJobs in movies and music rose by 1,700 to 331,700, but employment among broadcasting and content providers fell by 2,200 to 323,500. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nAverage hourly earnings for all employees rose by eight cents, to $38.10. Earnings have increased by 3% over the past month. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nHeather Long, chief economist at Navy Federal, wrote on X that it \"was a shockingly bad November jobs report. The big picture takeaway is the U.S. is stuck in a 'low hire, low fire' situation. There's little hiring and little dynamism.\"",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/jobs-november-report-unemployment-1237240574",
+      "published_at": "2026-12-04T14:20:09+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2022/09/GettyImages-1312832850.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 240,
+      "extracted_at": "2026-12-04T14:22:07.782885+00:00",
+      "updated_at": "2026-12-04T14:22:07.782885+00:00"
+    },
     {
       "id": "93b1b2ed-88db-4a6b-b15e-bed9b3ec3843",
       "title": "‘The Twin’ Trailer: Jamie Dornan &#038; Mackenzie Davis Star In Netflix’s Psychological Thriller Arriving January 1",
@@ -742,21 +757,6 @@
       "word_count": 353,
       "extracted_at": "2026-12-04T06:01:21.505575+00:00",
       "updated_at": "2026-12-04T06:01:21.505575+00:00"
-    },
-    {
-      "id": "cd06863b-dca4-477d-a96e-a9f0b341a4d2",
-      "title": "Dispatch Season 2 Announced in Mysterious Trailer",
-      "summary": "Image Courtesy of AdHoc Studio Developer AdHoc Studio is celebrating Dispatch's first anniversary with new behind-the-scenes commentary from the cast and crew, merch, and a concert, but that's not all the team had in store for the event. AdHoc just confirmed at said concert that it is indeed working on a Dispatch sequel. Dispatch Season 2 was shown via the […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Developer AdHoc Studio is celebrating Dispatch 's first anniversary with new behind-the-scenes commentary from the cast and crew, merch, and a concert , but that's not all the team had in store for the event. AdHoc just confirmed at said concert that it is indeed working on a Dispatch sequel.\n\nDispatch Season 2 was shown via the teaser trailer below. All players can hear is a phone ringing as the camera moves in on what seems to be the script for the sequel.\n\nNothing else has been confirmed, though. It is currently unclear what platforms it will launch on or when it is even coming out. As such, it is very likely incredibly early in development and might not be out for some time. AdHoc has not said much, either, leaving players to speculate on the details.\n\nAdHoc is also developing a Critical Role video game and assisting with horror adventure game Until Dawn 2 , but, until now, hasn't confirmed it was working on another Dispatch title, despite entertaining the idea publicly .\n\nAre you excited to play more Dispatch ? Are you hoping for a Waterboy romance option this time? Tell us your thoughts in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/dispatch-season-2-announced-in-mysterious-trailer",
-      "published_at": "2026-12-04T05:56:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 257,
-      "extracted_at": "2026-12-04T05:57:19.266335+00:00",
-      "updated_at": "2026-12-04T05:57:19.266335+00:00"
     }
   ]
 }
