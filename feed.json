@@ -5,13 +5,13 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T04:29:31.765Z"
+    "updated_at": "2026-12-04T04:45:27.540Z"
   },
   "articles": [
     {
       "id": "2e07c842-fe86-4530-aaf6-035ac3dd16ba",
-      "title": "MS NOW Says They've Reached Agreement In Principle With WGAE For Four-Year Contract",
-      "summary": "MS NOW said that they have reached an agreement on a four-year contract with some 300 employees who are members of the Writers Guild of America, East. MS NOW President Rebecca Kutler said in a statement, \"I’m pleased that MS NOW and WGA East have reached an agreement in principle on a new four-year contract. […]",
+      "title": "MS NOW And WGAE Reach Tentative Agreement On New Contract",
+      "summary": "MS NOW said that they have reached an agreement in principle on a four-year contract with the Writers Guild of America, East, which represents about 300 staffers at the network. The union confirmed that a tentative agreement had been reached, with a vote in the coming days. MS NOW President Rebecca Kutler said in a […]",
       "content": "MS NOW said that they have reached an agreement on a four-year contract with some 300 employees who are members of the Writers Guild of America, East.\n\nMS NOW President Rebecca Kutler said in a statement, \"I&#x2019;m pleased that MS NOW and WGA East have reached an agreement in principle on a new four-year contract. Since day one, Versant has stood behind MS NOW with investments in our people and our journalism. We have bargained in good faith, and we have always supported our colleagues&#x2019; right to organize and be represented. One thing that will always remain constant: we will continue to show up for our audience.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThe WGAE did not immediately return a request for comment. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/ms-now-wgae-agreement-four-year-contract-1237240469",
@@ -20,8 +20,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 189,
-      "extracted_at": "2026-12-04T04:29:14.957101+00:00",
-      "updated_at": "2026-12-04T04:29:14.957101+00:00"
+      "extracted_at": "2026-12-04T04:43:16.281718+00:00",
+      "updated_at": "2026-12-04T04:43:16.281718+00:00"
     },
     {
       "id": "164cc1a8-8f29-41ec-89c4-3d73a73f8ff2",
