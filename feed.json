@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T07:26:05.368Z"
+    "updated_at": "2026-12-04T08:10:06.094Z"
   },
   "articles": [
+    {
+      "id": "486c74c3-abb7-44bc-8c13-59c94cda62a1",
+      "title": "Trump Administration \"Concerned\" By UK Plan To Force Netflix Subscribers To Fund BBC",
+      "summary": "The furor over the BBC's funding has reached Washington. The Trump administration has said it is \"concerned\" by the UK government's plan to extend the licence fee to cover commercial streaming services, including Netflix, Disney, and Amazon Prime Video. In a statement widely reported in UK media, the State Department said: \"The United States is […]",
+      "content": "The furor over the BBC 's funding has reached Washington.\n\nThe Trump administration has said it is \"concerned\" by the UK government's plan to extend the licence fee to cover commercial streaming services, including Netflix , Disney, and Amazon Prime Video.\n\nIn a statement widely reported in UK media, the State Department said: \"The United States is concerned with this proposed licensing fee. As we have repeatedly told our foreign counterparts, we continue to oppose measures that discriminate against U.S. companies while also hurting consumers.\" Related Stories Politics Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline News Michael Fassbender Hopes Netflix's 'Kennedy' Has Longevity Of 'The Crown' As U.S. Political Dynasty's Story Gets \"More Emotionally Rich Over Time\"\n\nFor months, the British government has been drawing up plans for the so-called \"Netflix tax,\" but the issue has exploded into the national consciousness after a Sunday Times report said ministers were pushing ahead with the proposals. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nMore than a million Brits have signed a petition condemning the idea , while cabinet ministers have also reportedly raised concerns. Now, the \"Netflix tax\" has created diplomatic tensions with America.\n\nThe Guardian reported on Thursday that Andy Burnham's government is rethinking the plan for BBC funding and could revisit a household levy, which would be a tax paid by every household.\n\nThe idea was dismissed by culture secretary Lisa Nandy as recently as this week. Nandy said it could raise questions about the BBC's independence, while it would also be considered to be politically problematic to introduce a new tax during a cost of living crisis.\n\nA household levy would, however, allow the government to reduce the &#xA3;180 ($233) licence fee while also maintaining the BBC's funding. Currently only 80% of UK households pay the licence fee, but a levy would make compliance universal.\n\nOn Thursday, Burnham said: \"I'm leading a cost of living government, so I want to help people in whatever way I can. If I can take a bit of pressure off here and there, I will. I will do that. So that's very much in my mind as we come towards a decision on the BBC licence fee.\"\n\nThe issue could come to a head as early as next week, when the government is expected to publish a policy paper on the BBC and UK media.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/trump-concerned-uk-force-netflix-subscribers-fund-bbc-1237240500",
+      "published_at": "2026-12-04T08:09:02+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2025/11/BBC-and-Donald-Trump.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 465,
+      "extracted_at": "2026-12-04T08:09:52.33201+00:00",
+      "updated_at": "2026-12-04T08:09:52.33201+00:00"
+    },
     {
       "id": "c080b55c-9744-40af-89ad-373a588149a9",
       "title": "Russell Brand Lodges Appeal Against Rape &#038; Sexual Assault Convictions",
@@ -742,21 +757,6 @@
       "word_count": 766,
       "extracted_at": "2026-12-03T23:41:02.483744+00:00",
       "updated_at": "2026-12-03T23:41:02.483744+00:00"
-    },
-    {
-      "id": "70ef549d-397d-47f2-8c1a-2d7ab7784fc7",
-      "title": "Pedro Pascal Says Margot Robbie Accidentally Insulted His 'Behemoth!' Cello Practice: \"It Sounds So Awful!\"",
-      "summary": "As Pedro Pascal learned to play cello for his latest role in Behemoth!, he quickly learned that everyone's a critic. The Golden Globe nominee recently recalled when Margot Robbie accidentally insulted his cello practice as sounding \"so awful\" when they learned they were staying in the same hotel in Paris. \"There was no way to […]",
-      "content": "As Pedro Pascal learned to play cello for his latest role in Behemoth! , he quickly learned that everyone's a critic.\n\nThe Golden Globe nominee recently recalled when Margot Robbie accidentally insulted his cello practice as sounding \"so awful\" when they learned they were staying in the same hotel in Paris.\n\n\"There was no way to get out of a trip to Paris,\" Pascal told ET . \"So, I found a way to get a cello, and I practiced. And I ran into &#x2014; I won't name names.\"\n\nFollowing some light pressure from co-star Eva Victor, Pascal revealed it was Robbie. \"It&#x2019;s pretty funny,\" he admitted. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nAfter he and Robbie learned they were staying at the same hotel, Pascal added, \"She's like, 'You know, it's the weirdest thing. I've got such a great room. But there's somebody downstairs playing the cello &#x2014; and it sounds so awful!'\"\n\nPremiering Dec. 4 in theaters, Behemoth! stars Pascal as a renowned cellist who returns home to Los Angeles. Written and directed by Tony Gilroy, the film has been hailed as a celebration of the people who make music for movies.\n\nPascal previously told Deadline that Gilroy \" insisted I take a cello with me everywhere I go ,\" which he did while learning the instrument for his part in the film.\n\n\"It was insanely hard, because an essential DNA of the movie was that the central character look convincing playing the cello. If that didn't work we're screwed,\" he said. \"What needed to be achieved was hyper-technical, and when it comes to the cello, you wouldn't believe how hard it is to learn how to hold the bow correctly, just holding, much less doing the actual bowing.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/pedro-pascal-margot-robbie-insulted-behemoth-cello-practice-1237240255",
-      "published_at": "2026-12-03T23:31:24+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Behemoth-Margot-Robbie.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 356,
-      "extracted_at": "2026-12-03T23:33:02.941424+00:00",
-      "updated_at": "2026-12-03T23:33:02.941424+00:00"
     }
   ]
 }
