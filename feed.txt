@@ -1,9 +1,39 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-04T04:01:27.427Z
+Last Updated: 2026-12-04T04:07:29.379Z
 Website: https://tapseen.com
 
 ============================================================
-[1] ‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’
+[1] Federal Film Tax Credit Gets Jump Start As GOP Set 11th Hour Hearing Ahead Of Shutdown Deadline
+Source: Deadline | Status: expanded | Words: 820
+Published: 2026-12-04T04:05:23+00:00
+URL: https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450
+------------------------------------------------------------
+SUMMARY:
+With two weeks left in the Republican-controlled Congress' lame duck session, the long shot goal of making Hollywood great again with a federal film and TV tax credit has sudden become much more focused and realistic. Late Thursday, soon-to-be deposed House Ways and Means Committee chair Rep Jason Smith (R-MO) sent out an official missive […]
+
+CONTENT / EXTRACTED DETAILS:
+With two weeks left in the Republican-controlled Congress' lame duck session, th e long shot goal of making Hollywood great again with a federal film and TV tax credit has sudden become much more focused and realistic.
+
+Late Thursday, soon-to-be deposed House Ways and Means Committee chair Rep Jason Smith (R-MO) sent out an official missive that "the Committee will hold a hearing on the state of domestic film and television production and relevant federal tax policy considerations" next week. Specifically, the session will take place exactly one week from today, December 10, 2026, at 10 a.m. ET. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News MS Now & WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail News Skydance Slams "Delusional Extortion Plot" As Report Links Senior Executive To Biz Talks With Russia-Based Mercenary
+
+Pushed by former Apprentice host and past Emmy nominee Donald Trump , Senate and House lawmakers for both parties introduced legislation back in September that establishes a 20% incentive to compete with the lucrative credits offered by the likes of the UK, Canada and other to lure production out of America. Forming a band that could only be called Strange Bedfellows, the initial co sponsors included Sen. Tim Scott (R-SC) and Sen. Adam Schiff (D-CA) and Rep. Linda Sanchez (D-CA), Rep. Brian Jack (R-GA), Rep. Nathaniel Moran (R-TX) and Rep. Laura Friedman (D-CA). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+With all the heavy Hollywood lobbying from the likes of Skydance's David Ellison , Netflix's Ted Sarandos , CAA, WME, Hills alum Spencer Pratt , the MPA , the Tinseltown guilds, including DGA boss Christopher Nolan , as well as sworn enemies Trump and Sen. Schiff (D-CA) singing from the same choir book, the Ways and Means hearing on the Motion Picture, Television, and Entertainment Revitalization Act looks sure to be a star-studded affair — and we don't just mean big booster Jon Voight .
+
+To that, Chairman Smith today tried to make sure the December 10 session did not run off script and long like an Oscars ceremony.
+
+"In view of the limited time available to hear the witnesses, oral testimony at this hearing will be from invited witnesses only," the notice from the Committee said. "However, any individual or organization not scheduled for an oral appearance may submit a written statement for consideration by the Committee and for inclusion in the printed record of the hearing." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+For those who can't get in the room in the Longworth House Office Building next Thursday, the hearing will be livestreamed and you can be pretty sure C-SPAN will be in the house.
+
+Even with 100 bipartisan co-sponsors currently on board for the legislation, eryone will be keeping an eye on the calendar and the clock as the December 10 tax credits hearing is one day before Congress has to pass either new funding bill or a short-term continuing resolution to keep the government open and running. If no bill is passed and signed soon after by Trump, the federal government will shut down for the second time in a year.
+
+Besides time and a busy exit agenda for the still MAGA dominated GOP, another potential pothole for any federal film and TV tax credit is cost. The Joint Committee on Taxation has yet to release its estimate, but the Cato Institute estimated such a credit as detailed by the MPTER Act could end up costing between $33 billion and $49 billion over a decade. With now Democratic controlled California, New York, Georgia and Texas the likely top beneficiaries of such a federal program, many worry defeated Republicans may be hesitant to vote for the bill even thought Trump has pushed the broad economic and labor impact a national film and TV tax credit could have.
+
+The December 10th date of the still Republican-run powerful Ways and Means Committee get-together also comes one week before Washington finally breaks for the yea Congress won't return until January 3, 2027, when the new 120th Congress will to be sworn in with its House and Senate Democratic majorities. If the tax incentive legislation is punted to next year it many find the Congressional agenda even tighter as Democrats move to undo much of Trump's second term and introduce a slew of affordability themed bills. Among those changes, current ranking member Rep. Richard Neal (D-MA) is poised to be the new Ways and Means chair.
+
+============================================================
+[2] ‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’
 Source: Variety | Status: expanded | Words: 3019
 Published: 2026-12-04T04:00:00+00:00
 URL: https://variety.com/2026/tv/news/cupertino-spoilers-kings-terrifying-ai-stories-skydance-1236963766
@@ -95,7 +125,7 @@ Robert: It was very much a mimicking of what making a TV show is like. So when o
 This interview has been edited and condensed.
 
 ============================================================
-[2] Princess Diana's "Revenge Dress" Heading to Auction, With $150K Starting Bid
+[3] Princess Diana's "Revenge Dress" Heading to Auction, With $150K Starting Bid
 Source: The Hollywood Reporter | Status: expanded | Words: 384
 Published: 2026-12-04T03:31:17+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/lifestyle-news/princess-diana-revenge-dress-auction-1236769285
@@ -125,7 +155,7 @@ Afterward, the British press dubbed her look the "revenge dress," marking it as 
 Princess Diana died in a car crash in Paris in August 1997.
 
 ============================================================
-[3] Marvel Keeps Repeating the Same Wolverine Story, and It's Time for Something New
+[4] Marvel Keeps Repeating the Same Wolverine Story, and It's Time for Something New
 Source: ComicBook.com | Status: expanded | Words: 986
 Published: 2026-12-04T03:21:00+00:00
 URL: https://comicbook.com/comics/feature/marvel-keeps-repeating-the-same-wolverine-story-and-its-time-for-something-new
@@ -163,7 +193,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] 10 Great Anime to Watch on Netflix in December 2026
+[5] 10 Great Anime to Watch on Netflix in December 2026
 Source: ComicBook.com | Status: expanded | Words: 1901
 Published: 2026-12-04T03:19:00+00:00
 URL: https://comicbook.com/anime/list/10-great-anime-to-watch-on-netflix-in-december-2026
@@ -223,7 +253,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[5] Michael Fassbender Hopes Netflix's 'Kennedy' Has Longevity Of 'The Crown' As U.S. Political Dynasty's Story Gets "More Emotionally Rich Over Time"
+[6] Michael Fassbender Hopes Netflix's 'Kennedy' Has Longevity Of 'The Crown' As U.S. Political Dynasty's Story Gets "More Emotionally Rich Over Time"
 Source: Deadline | Status: expanded | Words: 415
 Published: 2026-12-04T03:10:48+00:00
 URL: https://deadline.com/2026/12/michael-fassbender-hopes-netflix-kennedy-longevity-the-crown-1237240440
@@ -249,7 +279,7 @@ Based on Fredrik Logevall's JFK: Coming of Age in the American Century, 1917&#x2
 Premiering March 25, 2027 on Netflix, the biographical drama also features historical figures like Gloria Swanson (Imogen Poots), Charles Lindberg (Wyatt Russell), Winston Churchill (Albert Welling), Franklin D. Roosevelt (Toby Huss) and J. Edgar Hoover (Eddie Marsan).
 
 ============================================================
-[6] All 6 Seasons of an Iconic Teen Supernatural Drama Just Got a New Streaming Home Just a Few Days After Leaving Netflix
+[7] All 6 Seasons of an Iconic Teen Supernatural Drama Just Got a New Streaming Home Just a Few Days After Leaving Netflix
 Source: ComicBook.com | Status: expanded | Words: 565
 Published: 2026-12-04T03:03:28+00:00
 URL: https://comicbook.com/tv-shows/news/all-6-seasons-of-an-iconic-teen-supernatural-drama-just-got-a-new-streaming-home-just-a-few-days-after-leaving-netflix
@@ -273,7 +303,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.
+[8] Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.
 Source: The Hollywood Reporter | Status: expanded | Words: 350
 Published: 2026-12-04T02:54:47+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/taylor-swift-surprise-cameo-chiefs-game-los-angeles-1236769296
@@ -295,7 +325,7 @@ On Wednesday, after director Greta Gerwig presented her the award, Swift gave an
 &#x201C;Life is a mess that we sometimes feel we can control,&#x201D; she later added. &#x201C;But ultimately all we control is our outlook and our reactions. And not that any of you need my advice, but it really helped me to learn that if I could begin to expect the randomness and the calamity of problems that can arise every day, I can truly be grateful for the projects that go smoothly or the blissful days when it all falls into place just right.&#x201D;
 
 ============================================================
-[8] Dragon Ball Super's Perfect Ending Has Been Right in Front Of Us All Along
+[9] Dragon Ball Super's Perfect Ending Has Been Right in Front Of Us All Along
 Source: ComicBook.com | Status: expanded | Words: 920
 Published: 2026-12-04T02:48:00+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-supers-perfect-ending-has-been-right-in-front-of-us-all-along
@@ -327,7 +357,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] The Best Stephen King TV Series of the Century Is About to Get Harder to Watch In 2027
+[10] The Best Stephen King TV Series of the Century Is About to Get Harder to Watch In 2027
 Source: ComicBook.com | Status: expanded | Words: 724
 Published: 2026-12-04T02:30:00+00:00
 URL: https://comicbook.com/tv-shows/news/the-best-stephen-king-tv-series-of-the-century-is-about-to-get-harder-to-watch-in-2027
@@ -351,7 +381,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] 18 Years Ago, One Piece Had Already Solved the Biggest Mystery Behind Luffy's Power
+[11] 18 Years Ago, One Piece Had Already Solved the Biggest Mystery Behind Luffy's Power
 Source: ComicBook.com | Status: expanded | Words: 792
 Published: 2026-12-04T02:26:00+00:00
 URL: https://comicbook.com/anime/feature/18-years-ago-one-piece-had-already-solved-the-biggest-mystery-behind-luffys-power
@@ -381,7 +411,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[11] House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit
+[12] House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit
 Source: Variety | Status: expanded | Words: 487
 Published: 2026-12-04T02:23:11+00:00
 URL: https://variety.com/2026/film/news/house-hearing-hollywood-tax-credit-1236965259
@@ -409,7 +439,7 @@ The bill would create a 20%-30% transferable tax credit for domestic labor costs
 Though support for the measure is bipartisan, backers have stressed the importance of trying to pass the measure before Democrats take control of Congress in January. A delay might slow momentum and cause the proposal to slide down the list of priorities.
 
 ============================================================
-[12] Major Fantasy Anime Reboot Confirms Season 2 Release Date - Watch New Trailer
+[13] Major Fantasy Anime Reboot Confirms Season 2 Release Date - Watch New Trailer
 Source: ComicBook.com | Status: expanded | Words: 602
 Published: 2026-12-04T01:56:37+00:00
 URL: https://comicbook.com/anime/news/major-fantasy-anime-reboot-confirms-season-2-release-date-watch-new-trailer
@@ -437,7 +467,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] 5 Deals That Mephisto Made That Could Come Back to Haunt the Marvel Universe Now That Doctor Doom Erased Them
+[14] 5 Deals That Mephisto Made That Could Come Back to Haunt the Marvel Universe Now That Doctor Doom Erased Them
 Source: ComicBook.com | Status: expanded | Words: 1211
 Published: 2026-12-04T01:55:00+00:00
 URL: https://comicbook.com/comics/list/5-deals-that-mephisto-made-that-could-come-back-to-haunt-the-marvel-universe-now-that-doctor-doom-erased-them
@@ -477,7 +507,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] 'Above the Below' Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller
+[15] 'Above the Below' Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller
 Source: Variety | Status: expanded | Words: 907
 Published: 2026-12-04T01:52:10+00:00
 URL: https://variety.com/2026/film/reviews/above-the-below-review-1236965234
@@ -501,7 +531,7 @@ There are enough jammed doors and slow leaks and misfired flares to stretch this
 By the standards of the genre, there are some cheats here: the speed with which oxygen tanks deplete seems to be variable, and ocean currents are not a factor. Physics become more elastic as the story goes along, with multiple last-gasp rescues before an ending that feels massaged into shape from footage shot to give the filmmakers as many options as possible in the edit.
 
 ============================================================
-[15] The 2027 Best Picture Race 'Odyssey' Has A 'Wild' 'Hail Mary' Week &#038; It's Really 'Everything' [Contender Countdown]
+[16] The 2027 Best Picture Race 'Odyssey' Has A 'Wild' 'Hail Mary' Week &#038; It's Really 'Everything' [Contender Countdown]
 Source: The Playlist | Status: summary_only | Words: 116
 Published: 2026-12-04T01:45:18+00:00
 URL: https://theplaylist.net/the-2027-best-picture-race-odyssey-has-a-wild-hail-mary-week-20261203
@@ -513,7 +543,7 @@ CONTENT / EXTRACTED DETAILS:
 Yes, we had a little fun with the title of this contender countdown post. Because what a week. Sure, the Critics' Choice Awards nominations are tomorrow, but those are just another promotional opportunity to throw a marketing message against the wall. We've never met an AMPAS or guild member who said a CCA nomination influenced their vote, let alone convinced them to watch a screener. Then again, when it looks like 2027 will be the first year in 99 years that a documentary is nominated for Best Picture, perhaps anything is truly possible. Continue reading The 2027 Best Picture Race 'Odyssey' Has A 'Wild' 'Hail Mary' Week & It's Really 'Everything' [Contender Countdown] at The Playlist.
 
 ============================================================
-[16] Gwyneth Paltrow Says "Nobody's Asked Me Yet" To Reprise 'Glee' Role, Despite Marriage To Co-Creator Brad Falchuk
+[17] Gwyneth Paltrow Says "Nobody's Asked Me Yet" To Reprise 'Glee' Role, Despite Marriage To Co-Creator Brad Falchuk
 Source: Deadline | Status: expanded | Words: 261
 Published: 2026-12-04T01:40:24+00:00
 URL: https://deadline.com/2026/12/gwyneth-paltrow-nobody-asked-me-yet-reprise-glee-role-1237240394
@@ -535,7 +565,7 @@ Murphy ended years of speculation about a reboot when he revealed in September t
 A month later, the reboot got a series order from Disney+ and Hulu, with Lea Michele , Heather Morris and Chord Overstreet in talks to reprise their roles.
 
 ============================================================
-[17] The MCU's Blade Movie May Never Happen, but Wesley Snipes' Iconic Handguns Just Sold for a Marvelous Price
+[18] The MCU's Blade Movie May Never Happen, but Wesley Snipes' Iconic Handguns Just Sold for a Marvelous Price
 Source: ComicBook.com | Status: expanded | Words: 703
 Published: 2026-12-04T01:38:00+00:00
 URL: https://comicbook.com/movies/news/the-mcus-blade-movie-may-never-happen-but-wesley-snipes-iconic-handguns-just-sold-for-a-marvelous-price
@@ -559,7 +589,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] ‘RuPaul’s Drag Race’ Season 19 Cast Revealed: Meet the 14 New Queens
+[19] ‘RuPaul’s Drag Race’ Season 19 Cast Revealed: Meet the 14 New Queens
 Source: The Hollywood Reporter | Status: expanded | Words: 1215
 Published: 2026-12-04T01:35:32+00:00
 URL: https://www.hollywoodreporter.com/lists/rupauls-drag-race-season-19-cast-meet-queens
@@ -597,7 +627,7 @@ CONTENT / EXTRACTED DETAILS:
 "Straight from the pages of an '80s or '90s fashion magazine, Vanity Unfair is a walking work of art. This Chicago queen knows her references, serving striking silhouettes, high-concept glamour, and a look that's entirely her own. Unapologetically opinionated, Vanity has a vision, and she's not interested in anyone else's two cents! For this fiercely independent artist, drag means having complete creative control. She knows exactly what she wants, and she's determined to do things her way. Will the Drag Race judges share Vanity's vision?"
 
 ============================================================
-[19] The Empowering Reason Malin Akerman Has ‘No Problem’ Doing Sex Scenes For The Hunting Wives
+[20] The Empowering Reason Malin Akerman Has ‘No Problem’ Doing Sex Scenes For The Hunting Wives
 Source: CinemaBlend | Status: expanded | Words: 255
 Published: 2026-12-04T01:31:00+00:00
 URL: https://www.cinemablend.com/streaming-news/the-empowering-reason-malin-akerman-has-no-problem-doing-sex-scenes-for-the-hunting-wives
@@ -615,7 +645,7 @@ Much like Beyoncé’s alter ego Sasha Fierce who is the more sensual, outspoken
 The Hunting Wives has been called “utterly ridiculous” by critics , but that’s proven not to be a bad thing for the sexy soap with a bit of mystery thriller thrown in. Whether it’s being talked about for its nude scenes , its queer storylines, there is a lot to say, which goes a long way toward its staying power.
 
 ============================================================
-[20] Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson's 'Mistborn' Book Series For Apple
+[21] Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson's 'Mistborn' Book Series For Apple
 Source: Deadline | Status: expanded | Words: 501
 Published: 2026-12-04T01:30:00+00:00
 URL: https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201
@@ -637,7 +667,7 @@ Recently, Chernin Entertainment delivered Backrooms , the international horror s
 In January, Mediawan, the leading independent European studio, announced the signing of an agreement to acquire The North Road Company. The combination creates one of the world&#x2019;s largest independent studios with major creative hubs across five continents and capabilities spanning all genres, formats, and audiences. North Road and its labels will serve as Mediawan&#x2019;s North American hub.
 
 ============================================================
-[21] Crouching Tiger, Hidden Bankers: Southeast Asia's Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil
+[22] Crouching Tiger, Hidden Bankers: Southeast Asia's Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil
 Source: Variety | Status: expanded | Words: 1173
 Published: 2026-12-04T01:21:44+00:00
 URL: https://variety.com/2026/film/news/crouching-tiger-hidden-bankers-asean-incentives-lure-lenders-1236965225
@@ -685,7 +715,7 @@ Asked for the single best model for getting a show from idea to audience, Pozil'
 "I don't think there is a model. I think that everything starts with story, and you get a great story and story always kind of finds its way," he said.
 
 ============================================================
-[22] MS Now &#038; WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail
+[23] MS Now &#038; WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail
 Source: Deadline | Status: expanded | Words: 1070
 Published: 2026-12-04T01:18:09+00:00
 URL: https://deadline.com/2026/12/msnow-wga-union-contract-talks-1237240145
@@ -723,7 +753,7 @@ A number of prominent Democrats, many of whom appear frequently on MS NOW's prog
 To the people in the rooms where it is all happening right now, that backing from hosts and pols is pivotal to their strategy for success tonight. "While other folks are putting the pressure on, the bargaining committee is hunkering down on trying to work with management to get the best deal possible for everyone," a MS NOW Union insider asserts.
 
 ============================================================
-[23] Robert Pattinson Says He Almost Quit Acting To Design Furniture Because He "Wasn't Getting Jobs" After Covid
+[24] Robert Pattinson Says He Almost Quit Acting To Design Furniture Because He "Wasn't Getting Jobs" After Covid
 Source: Deadline | Status: expanded | Words: 344
 Published: 2026-12-04T01:15:11+00:00
 URL: https://deadline.com/2026/12/robert-pattinson-almost-quit-acting-design-furniture-1237240363
@@ -749,7 +779,7 @@ For now, Pattinson can rest assured he won't be fading away anytime soon. This y
 In 2027, Pattinson will star in&#xA0; The Take , a film directed by Fernando Meirelles that also stars Denzel Washington and Daisy Edgar-Jones. He will also reprise his role as Bruce Wayne in The Batman Part II in 2028.
 
 ============================================================
-[24] Doc Talk Podcast: Laura Poitras, Rachel Lauren Mueller, New York Times Op-Docs Filmmakers On Their Oscar-Contending Shorts
+[25] Doc Talk Podcast: Laura Poitras, Rachel Lauren Mueller, New York Times Op-Docs Filmmakers On Their Oscar-Contending Shorts
 Source: Deadline | Status: expanded | Words: 604
 Published: 2026-12-04T01:15:00+00:00
 URL: https://deadline.com/2026/12/doc-talk-podcast-laura-poitras-new-york-times-op-docs-1237240317
@@ -775,7 +805,7 @@ That&#x2019;s on a special episode of Doc Talk hosted by Oscar winner John Ridle
 Listen to the episode above or on major podcast platforms including Spotify , iHeart and Apple .
 
 ============================================================
-[25] Iron Man's Greatest Enemy Is the One Thing Tony Stark Can't Escape
+[26] Iron Man's Greatest Enemy Is the One Thing Tony Stark Can't Escape
 Source: ComicBook.com | Status: expanded | Words: 910
 Published: 2026-12-04T01:12:00+00:00
 URL: https://comicbook.com/comics/feature/iron-mans-greatest-enemy-is-the-one-thing-tony-stark-cant-escape
@@ -805,7 +835,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[26] GameStop Blasts eBay For Allegedly Interfering With the Game Informer Vault Auction &#038; Everyone Else Thinks It's Funny
+[27] GameStop Blasts eBay For Allegedly Interfering With the Game Informer Vault Auction &#038; Everyone Else Thinks It's Funny
 Source: ComicBook.com | Status: expanded | Words: 694
 Published: 2026-12-04T01:08:07+00:00
 URL: https://comicbook.com/collectibles/news/gamestop-blasts-ebay-for-allegedly-interfering-with-the-game-informer-vault-auction-everyone-else-thinks-its-funny
@@ -827,7 +857,7 @@ But even if eBay is interfering with the ability to continue to bid on the Game 
 Of course, there are also fans who are suggesting that the Game Informer Vault auction isn’t even real to begin with. Given GameStop’s rejected attempt to buy eBay earlier this year, some have called this auction — and now this statement — out as being some sort of publicity stunt. One X user even suggested that this whole thing could be a setup for GameStop to make another play for eBay, this time with a lawsui t. I guess we’ll just have to wait and see how it all plays out.
 
 ============================================================
-[27] Where to Buy 2027 Dancing With the Stars Tour Tickets: See Ezra Frech, Amber Glenn, Connor Wood and More
+[28] Where to Buy 2027 Dancing With the Stars Tour Tickets: See Ezra Frech, Amber Glenn, Connor Wood and More
 Source: The Hollywood Reporter | Status: expanded | Words: 235
 Published: 2026-12-04T01:05:19+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/shopping/dancing-with-the-stars-tour-tickets-2027-dates-promo-codes-1236769119
@@ -845,7 +875,7 @@ At a Glance: How to Buy Tickets to Dancing With The Stars 2027 Tour
 Learn more about each ticketing site &#x2014; and their corresponding promo codes &#x2014; below. Note: Since pricing and inventory are constantly fluctuating, we didn't include current pricing details below, and recommend checking each of the five sites listed to compare costs at time of purchase.
 
 ============================================================
-[28] Skydance Australia New Zealand Streaming Chief Beverley McGarvey Tells Asian Academy Creative Awards Audiences Are 'More in Control Than They Ever Have Been'
+[29] Skydance Australia New Zealand Streaming Chief Beverley McGarvey Tells Asian Academy Creative Awards Audiences Are 'More in Control Than They Ever Have Been'
 Source: Variety | Status: expanded | Words: 592
 Published: 2026-12-04T01:04:24+00:00
 URL: https://variety.com/2026/tv/awards/skydance-anz-beverley-mcgarvey-keynote-aaca-1236965220
@@ -873,7 +903,7 @@ McGarvey stressed that the AACA operates as an independent nonprofit with no gov
 With resources uneven across the region, she added, the academy works behind the scenes with networks and governments to help national winners represent their home countries. "The Asian Academy works for our industry and only works when the industry works for it, too," McGarvey said.
 
 ============================================================
-[29] Twitch Names New CEO One Day After The Departure Of Dan Clancy
+[30] Twitch Names New CEO One Day After The Departure Of Dan Clancy
 Source: Deadline | Status: expanded | Words: 301
 Published: 2026-12-04T00:53:01+00:00
 URL: https://deadline.com/2026/12/twitch-new-ceo-stephen-gillett-1237240332
@@ -895,7 +925,7 @@ Clancy joined Twitch in 2019 in a senior product and engineering role, becoming 
 Amazon paid just shy of $1 billion to acquire Twitch in 2014. Like other parts of the tech giant&#x2019;s empire, it has been allowed to operate semi-autonomously, though it has featured prominently in the company&#x2019;s push into advertising in recent years.
 
 ============================================================
-[30] 'Violent Night 2' Review: David Harbour Is Back As Kickass Santa Who Gets Down And Naughty In A Shopping Mall Of Terror For This Nutty Franchise
+[31] 'Violent Night 2' Review: David Harbour Is Back As Kickass Santa Who Gets Down And Naughty In A Shopping Mall Of Terror For This Nutty Franchise
 Source: Deadline | Status: expanded | Words: 948
 Published: 2026-12-04T00:47:05+00:00
 URL: https://deadline.com/2026/12/violent-night-2-review-david-harbour-kickass-mall-santa-1237240292
@@ -923,7 +953,7 @@ Cast: David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantol
 Running Time: 1 hour and 50 minutes
 
 ============================================================
-[31] I Rewatched Beauty And The Beast, And I Realized There Are 2 Characters Who Deserve Their Own Movies
+[32] I Rewatched Beauty And The Beast, And I Realized There Are 2 Characters Who Deserve Their Own Movies
 Source: CinemaBlend | Status: expanded | Words: 235
 Published: 2026-12-04T00:45:00+00:00
 URL: https://www.cinemablend.com/movies/i-rewatched-beauty-and-the-beast-i-realized-2-characters-deserve-movie-chip-lumiere-fifi
@@ -939,7 +969,7 @@ Chip is largely considered the youngest character who is cursed in the Academy A
 At its core, Beauty and the Beast is a love story, so it would make the most sense for a spin-off to also be filled with romance. And who better to be the next leading couple than Romeo-incarnate Lumiere and his feather duster lady, Fifi?
 
 ============================================================
-[32] YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era
+[33] YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era
 Source: Deadline | Status: expanded | Words: 541
 Published: 2026-12-04T00:34:02+00:00
 URL: https://deadline.com/2026/12/youtube-oscars-streaming-deal-pay-cut-disney-1237240308
@@ -967,7 +997,7 @@ In 2029, the Oscars, the red carpet coverage, behind-the-scenes content and Gove
 The deal comes as the 2026 Oscars drew just under 18 million viewers in the U.S. on Disney&#x2019;s ABC and Hulu, down 9% from the year before, continuing the long decline of awards show ratings. So even the amount that YouTube was willing to pay may not have made sense for Disney.
 
 ============================================================
-[33] Star Wars 10 Casting Details Reveal 4 Frontrunners Testing to Lead The New Trilogy
+[34] Star Wars 10 Casting Details Reveal 4 Frontrunners Testing to Lead The New Trilogy
 Source: ComicBook.com | Status: expanded | Words: 237
 Published: 2026-12-04T00:32:07+00:00
 URL: https://comicbook.com/movies/news/star-wars-10-casting-details-reveal-4-frontrunners-to-testing-lead-the-new-trilogy
@@ -985,7 +1015,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[34] You Have Just Weeks Left to Stream One of the Most Divisive Sci-Fi Films Ever Made on HBO Max
+[35] You Have Just Weeks Left to Stream One of the Most Divisive Sci-Fi Films Ever Made on HBO Max
 Source: ComicBook.com | Status: expanded | Words: 513
 Published: 2026-12-04T00:32:01+00:00
 URL: https://comicbook.com/movies/news/you-have-just-weeks-left-to-stream-one-of-the-most-divisive-sci-fi-films-ever-made-on-hbo-max
@@ -1009,7 +1039,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[35] Kevin Feige's Future MCU Tease After Secret Wars Can Only Mean 1 Crossover Movie Is Happening
+[36] Kevin Feige's Future MCU Tease After Secret Wars Can Only Mean 1 Crossover Movie Is Happening
 Source: ComicBook.com | Status: expanded | Words: 897
 Published: 2026-12-04T00:31:00+00:00
 URL: https://comicbook.com/movies/feature/kevin-feiges-future-mcu-tease-after-secret-wars-can-only-mean-1-crossover-movie-is-happening
@@ -1041,7 +1071,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] I'm Really Worried That Doomsday Will Continue The Avengers Movies' Worst Tradition
+[37] I'm Really Worried That Doomsday Will Continue The Avengers Movies' Worst Tradition
 Source: ComicBook.com | Status: expanded | Words: 945
 Published: 2026-12-04T00:04:37+00:00
 URL: https://comicbook.com/movies/feature/im-really-worried-that-doomsday-will-continue-the-avengers-movies-worst-tradition
@@ -1077,7 +1107,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[37] I’ve Never Been A Popcorn Bucket Girlie, But This Disney Tokyo Version Has Me Changing My Tune
+[38] I’ve Never Been A Popcorn Bucket Girlie, But This Disney Tokyo Version Has Me Changing My Tune
 Source: CinemaBlend | Status: expanded | Words: 1305
 Published: 2026-12-04T00:01:00+00:00
 URL: https://www.cinemablend.com/theme-parks/ive-never-been-popcorn-bucket-girlie-tokyo-disney-resort-mickey-changing-tune
@@ -1127,7 +1157,7 @@ Movies Why Yes, I Do Need This Rocky Popcorn Bucket That Brings Iconic Moment To
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[38] 'Star Wars' Screen Tests A Go In Bay Area - The Dish
+[39] 'Star Wars' Screen Tests A Go In Bay Area - The Dish
 Source: Deadline | Status: expanded | Words: 485
 Published: 2026-12-04T00:00:00+00:00
 URL: https://deadline.com/2026/12/star-wars-screen-tests-actors-jon-watts-movie-1237239957
@@ -1151,7 +1181,7 @@ The new Star Wars continues an iconic space opera series going all the way back 
 Next up for the franchise as a whole is Star Wars: Starfighter , a standalone story starring Ryan Gosling as rogue pilot Kade Auberon. Directed by Shawn Levy, the film releases May 28, 2027, coinciding with the franchise's 50th anniversary weekend. Check out a recently released trailer here.
 
 ============================================================
-[39] 'Avengers: Doomsday': Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event
+[40] 'Avengers: Doomsday': Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event
 Source: The Hollywood Reporter | Status: expanded | Words: 417
 Published: 2026-12-03T23:59:22+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147
@@ -1177,7 +1207,7 @@ Later, Channing Tatum's Gambit is seen facing off against Doom and a Sentinel. A
 The crowd went crazy for every response from the castmembers and throughout the footage. Romijn got a big cheer when revealing she was wearing a denim jacket with Patrick Stewart's Professor X on the back. The apparel paid tribute to the longtime X-Men franchise actor, who died Oct. 26 at age 86.
 
 ============================================================
-[40] Godzilla And Ultraman Had an Unofficial Crossover With This Bizarre American Toyline
+[41] Godzilla And Ultraman Had an Unofficial Crossover With This Bizarre American Toyline
 Source: ComicBook.com | Status: expanded | Words: 1210
 Published: 2026-12-03T23:50:00+00:00
 URL: https://comicbook.com/collectibles/news/godzilla-and-ultraman-had-an-unofficial-crossover-with-this-bizarre-american-toyline
@@ -1207,7 +1237,7 @@ The Ray and Uncle Sam have memorable ones.
 Batman. The Goth Kid among Superheroes ^^
 
 ============================================================
-[41] Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short 'The Dream Is a Snail' as Executive Producers (EXCLUSIVE)
+[42] Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short 'The Dream Is a Snail' as Executive Producers (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 845
 Published: 2026-12-03T23:41:28+00:00
 URL: https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150
@@ -1247,7 +1277,7 @@ Salaud Morisset, whose catalog includes 2019 Oscar winner "Skin," recently took 
 The snail story may not end there. A feature-length version, "The Snail Automaton," made the cut for Cannes' Focus Copro' program this year, and FLSH is weighing a possible collaboration on it with EAST Films and Kontribute.
 
 ============================================================
-[42] Michael Ovitz Deposition Relating to Jeffrey Epstein Relationship to be Redacted
+[43] Michael Ovitz Deposition Relating to Jeffrey Epstein Relationship to be Redacted
 Source: The Hollywood Reporter | Status: expanded | Words: 766
 Published: 2026-12-03T23:39:37+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/michael-ovitz-deposition-jeffrey-epstein-relationship-redacted-1236769153
@@ -1281,7 +1311,7 @@ Ovitz's deposition is scheduled for Dec. 8. Lawyers for Ormond may look to move 
 Friendly communications between Ovitz and Epstein surfaced earlier this year when the Justice Department released a trove of materials on the disgraced financier. Emails from 2012 showed that the pair planned to meet at Epstein&#x2019;s Manhattan home and off the coast of St. Barts.
 
 ============================================================
-[43] Pedro Pascal Says Margot Robbie Accidentally Insulted His 'Behemoth!' Cello Practice: "It Sounds So Awful!"
+[44] Pedro Pascal Says Margot Robbie Accidentally Insulted His 'Behemoth!' Cello Practice: "It Sounds So Awful!"
 Source: Deadline | Status: expanded | Words: 356
 Published: 2026-12-03T23:31:24+00:00
 URL: https://deadline.com/2026/12/pedro-pascal-margot-robbie-insulted-behemoth-cello-practice-1237240255
@@ -1307,7 +1337,7 @@ Pascal previously told Deadline that Gilroy " insisted I take a cello with me ev
 "It was insanely hard, because an essential DNA of the movie was that the central character look convincing playing the cello. If that didn't work we're screwed," he said. "What needed to be achieved was hyper-technical, and when it comes to the cello, you wouldn't believe how hard it is to learn how to hold the bow correctly, just holding, much less doing the actual bowing.
 
 ============================================================
-[44] 'Dune' Director Calls Robert Pattinson A "Chameleon" Ahead Of James Bond Filming: "He's An Acrobat As An Actor"
+[45] 'Dune' Director Calls Robert Pattinson A "Chameleon" Ahead Of James Bond Filming: "He's An Acrobat As An Actor"
 Source: Deadline | Status: expanded | Words: 399
 Published: 2026-12-03T23:30:00+00:00
 URL: https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270
@@ -1331,7 +1361,7 @@ In 2027, Pattinson will star in&#xA0; The Take , a film directed by Fernando Mei
 Following months of rumors surrounding who would be cast as James Bond, Pattinson was confirmed to take on the role. At the time of the announcement, Villeneuve said , "I am overjoyed to welcome Robert Pattinson as our new James Bond. He has the timeless soul of 007 and brings a spirit that is completely new. I cannot wait to begin."
 
 ============================================================
-[45] Nancy Glass Has Multiple Offers for a Scripted 'Love Trapped' TV Series (Exclusive)
+[46] Nancy Glass Has Multiple Offers for a Scripted 'Love Trapped' TV Series (Exclusive)
 Source: The Hollywood Reporter | Status: expanded | Words: 670
 Published: 2026-12-03T23:27:48+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/love-trapped-podcast-scripted-tv-series-coming-exclusive-1236769066
@@ -1367,7 +1397,7 @@ The Love Trapped podcast is eligible for a 2027 Golden Globes nomination &#x2014
 Jackie Strause contributed to this story.
 
 ============================================================
-[46] How to Open GTA 6 Vaults &#038; Where to Find the Best Ones
+[47] How to Open GTA 6 Vaults &#038; Where to Find the Best Ones
 Source: ComicBook.com | Status: expanded | Words: 620
 Published: 2026-12-03T23:20:00+00:00
 URL: https://comicbook.com/gaming/feature/gta-6-vaults-locations-how-to-open
@@ -1399,7 +1429,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[47] My Favorite LOTR Location Was Finally Featured In Rings Of Power. Elrond’s Actor Was As Excited About It As Me
+[48] My Favorite LOTR Location Was Finally Featured In Rings Of Power. Elrond’s Actor Was As Excited About It As Me
 Source: CinemaBlend | Status: expanded | Words: 385
 Published: 2026-12-03T23:15:00+00:00
 URL: https://www.cinemablend.com/streaming-news/lotr-rivendell-featured-rings-of-power-season-3-elrond-robert-aramayo-excited
@@ -1421,7 +1451,7 @@ Like me, Aramayo was always looking forward to seeing Rivendell in Rings of Powe
 Well, now I think we all need to go back through Season 3 of Rings of Power and try and spot these little projects Aramayo was talking about.
 
 ============================================================
-[48] Troy Aikman To Leave ESPN After End Of Current NFL Season
+[49] Troy Aikman To Leave ESPN After End Of Current NFL Season
 Source: Deadline | Status: expanded | Words: 481
 Published: 2026-12-03T23:10:39+00:00
 URL: https://deadline.com/2026/12/troy-aikman-leaving-espn-after-nfl-season-1237240240
@@ -1443,7 +1473,7 @@ There are intriguing possibilities for who could fill Aikman's chair. Greg Olsen
 Aikman could also have plenty of options to remain in an analyst role, especially given the growing presence of tech platforms like Prime Video, Netflix and YouTube. The former Dallas Cowboy has also spoken with the owner who drafted him, Jerry Jones, about a potential role with the organization.
 
 ============================================================
-[49] Michael Caine's Top 12 Performances
+[50] Michael Caine's Top 12 Performances
 Source: The Hollywood Reporter | Status: expanded | Words: 1083
 Published: 2026-12-03T23:10:26+00:00
 URL: https://www.hollywoodreporter.com/lists/michael-caine-top-12-performances
@@ -1475,70 +1505,4 @@ Michael Caine is adept at playing the cad, the charmer, the delightful rascal. B
 "You’re a big man, but you’re out of shape. With me, it’s a full-time job." Caine played a lot of hard men in his career, but none as ruthless, cruel, and, let's face it, drop-dead sexy as Jack Carter. The Newcastle gangster returns home from London and goes on a rampage, ostensibly to avenge his dead brother. But we sense that for Carter violence is as essential, as unavoidable, as breathing. Guy Ritchie has spent an career trying, and failing, to recapture the effortless cool in every frame of Caine's performance.
 
 Caine reunited with Alfie director Lewis Gilbert to play the polar opposite of Alfie's caddish lothario in this charming modern spin on Pygmalion , via My Fair Lady . Caine is Frank, a working-class boy made good, now a jaded, alcoholic English professor who rediscovers his love of literature, and of life, while teaching Rita (Julie Walters), a smart, funny Liverpool hairdresser determined to get herself an education (at a time when British universities were free). It's a perfectly pitched platonic romance. Caine goes big when he needs to (his drunken lecture scene is still comic gold), but the real magic comes when he drops the theatrics and simply becomes the role. Sweet, gentle and funny, it's the least showy performance of Caine's career, and the best.
-
-============================================================
-[50] Al Jardine on Losing Fellow Beach Boys Founder Mike Love After 65 Years — 'I Kind of Broke Down; It Caught Me Unawares' — and What the Future Holds for Fans
-Source: Variety | Status: expanded | Words: 2354
-Published: 2026-12-03T23:07:10+00:00
-URL: https://variety.com/2026/music/news/al-jardine-losing-mike-love-death-beach-boys-interview-1236965001
-------------------------------------------------------------
-SUMMARY:
-Al Jardine is the last man standing from the founding lineup of the Beach Boys, with the passing Saturday of Mike Love. He's grateful to carry the mantle forward, but moved by the death of a former bandmate he had a six-and-a-half-decade history with. Even though they had some well-known differences, before and after the […]
-
-CONTENT / EXTRACTED DETAILS:
-Al Jardine is the last man standing from the founding lineup of the Beach Boys , with the passing Saturday of Mike Love . He's grateful to carry the mantle forward, but moved by the death of a former bandmate he had a six-and-a-half-decade history with. Even though they had some well-known differences, before and after the short 2012 reunion tour that brought together all of the surviving members, Jardine continued to think of Love as an older brother &#x2014; even if, literally speaking, he was the only one from the original lineup who was not related by blood.
-
-Both Love and Jardine had been out on the road this year, as ever, separately &#x2014; Love fronting the officially licensed touring component of the Beach Boys, until illness forced him off the road in July, and Jardine fronting the Pet Sounds Band, which is a continuation of the group that Brian Wilson had long toured with before he had to retire two years before his 2025 death. (Bruce Johnston, a near-original member, was part of Love's touring Beach Boys unit until retiring earlier this year.) If you were a Beach Boys fan, you might have wished they could get it together and reform as a single band… except for the fact that having separate Love and Wilson/Jardine groups on the road concurrently meant that you might have the opportunity to hear some of the greatest music ever created in your town twice a year, instead of just once.
-
-Now, carrying on that legacy live will fall to Jardine alone (he and the Pet Sounds Band play their final show of 2026 this Saturday in Clearwater, Florida). Or will it? Some have wondered if the Beach Boys might be kept alive as a touring franchise with John Stamos or even, heaven forbid, the last surviving original touring member, Jardine. Variety asked him about that possibility, catching up over the phone a few days after Love's death.
-
-But first up on our minds, of course: How is he dealing with Love's passing? After all the years of harmony, some jabs and estrangement along the way, and finally… love, Jardine admitted he took the death harder than he thought he would. And in experiencing that dynamic, he is in harmony with just about everyone who ever lived.
-
-Here is a condensed and edited version of our conversation, including some thoughts about what made the Beach Boys America's greatest group, because, with or without a death to bring the topic up, that is a subject that never gets old.
-
-You posted a sweet message to Mike and his family on your socials not too long before he died. You haven't always been seen as being super close with Mike through all the years, but you were clearly becoming sentimental. How did this hit you emotionally, even though you knew it was coming?
-
-Oh yeah, it was tough at first. I called his son, Christian, to empathize, because I knew that he was going through a lot more than I am. And then I kind of broke down. I could hardly even talk, because I didn't realize myself how it affected me. No matter how much you know, it's never what you think it's gonna be when it happens, because your emotions kick in. And, yeah, all the differences we had &#x2014; we're like brothers, you know? Your closest family members get in arguments with one another, and they eventually work it all out emotionally. Mike and I went back all the way to the beginning. And it's hard to imagine that he's not here anymore. But the music that we did together is so powerful that it really heals all the wounds, I think.
-
-It caught me unawares. But I'm recovered now, and I feel good about what we did together, and no hard feelings.
-
-It was nice to see you, Mike and Bruce Johnston standing together at the "Pet Sounds" 60th anniversary celebration at Capitol in May, standing side by side one last time.
-
-Yeah, it was just like the old days, where we were just sharing a moment… in spite of all the differences we might have had. And those differences arise from managerial and agent levels. The business begins to cloud the personal issues. But we were always simpatico, I guess you'd say. Heck, we learned to meditate together. The Maharishi was our spiritual guide through a lot of rough times, and so we shared that together too.
-
-This weekend you'll be in Clearwater, Florida with your band, doing your last show of the year, singing so many of those songs Mike sang and/or co-wrote, with his passing fresh in everyone's minds. Related Stories Mike Love's Cause of Death Revealed Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85
-
-I've always enjoyed singing his leads, to be honest with you &#x2014; and he enjoyed singing mine, when he went out as a Beach Boy… Knowing each other for so long, I was able to understand his intonations a little better maybe than someone else. So I feel like I'm really delivering the lead that he would have delivered. And it sounds authentic, especially with this band, the Brian Wilson band, which actually is called the Pet Sounds Band now. With those singers and arrangements, and my musical director, Darian (Sahanaja), with all those components, it's really like being in the Beach Boys all over again. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-Thinking about Mike's vocal parts, sometimes it's surprising to be reminded Mike was a baritone, anchoring the low spot in your harmonies. Because when you hear those lead vocals, you definitely aren't thinking, "Oh, there's a baritone lead vocal."
-
-No. He had both ranges, and that's what made it interesting. He had kind of a comical voice, and that's what worked too, more of an amusing… I don't know what the term is, but uplifting and fun. He was all about having fun, in the early days especially. And yet there's that baritone [in the harmonies]. Brian carried the highs, the falsetto, and of course Carl (Wilson) and I were sandwiched right there in the middle, and it was a great experience. After the Kingston Trio days, I studied their harmonies very carefully. This was one step beyond that, and we really pulled it off. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-Mike had such a reputation as the businessman of the group, and the ringmaster, or the guy who made the trains run on time. And he also had that reputation for not being into certain types of material the band experimented with. So along with that he may have been stereotyped as not caring about the music at all, compared to the business mechanics. But then you talk to people who would have hour-long conversations with him about doo-wop or about how they crafted the harmonies, and it became apparent that he did care about music, if not in the same way as some others did.
-
-Yeah. He was a very complicated fellow. He had many levels of intelligence. Most of us were just happy to be singing and wondering what the next hit record was gonna be, but Mike was already… Well, he was our older brother, actually &#x2014; that is what he was to all of us. And he had musical intelligence too. So he was like the ringleader, you're right. Of course, Brian was our musical director, which is the ultimate ringleader. But Mike enjoyed touring and having a relationship with the fans, so we had it all.
-
-We were really lucky. Everybody played an important role. Carl had that beautiful voice. Dennis (Wilson) learned to play the drums; he'd never played the drums before. And so I rented some drums and a bass guitar, and we all learned how to play. It was a family affair.
-
-Anything specifically you remember about Mike from those early days when you were first forming the band, and what his role was?
-
-Well, I knew that he and Brian, being first cousins, already had a relationship, a songwriting relationship, kind of like Lennon and McCartney &#x2014; very similar, I think. They knew each other's strengths and weaknesses, and that helped us get going. Particularly our very first song we did, "Surfin'" &#x2014; it was very, very charming, and it all blossomed from there.
-
-The only irritation Mike had was that Brian found other lyricists to write with, and that's kinda painful when you're first cousins and you've been doing this all your life, or all your early adult life. So I think that rubbed him the wrong way a little bit, particularly when we started doing the more sophisticated stuff and Brian just needed to continue on. While the rest of us were on the road, he would be at home writing with Gary Usher, doing great work, and the lyrics always had to be there for us to come home and sing. When I came back into the band (in the mid-'60s), I was able to assist Brian by going out on the road, and he could stay home. It was perfect. He was able to just enjoy having relationships outside of the band, songwriting-wise and recording-wise. He could make the tracks for us so that when we came home, there was something to sing. So it all worked.
-
-It was interesting that you came back into the band at such a crucial moment.
-
-Yeah. I left the band right after the very first recording to go back to school. He called me. He said, "Al, you gotta come back. I can't do this anymore. My dad's driving me crazy," this and that. I picked up the phone and I said, "Are you kidding? I'm there in a minute." Because I had just been through a year of school and needed a little break myself. So I was able to assist him. And then, obviously, we were able to do more complex things like "Pet Sounds," because… Well, Dennis, at the time, was more on a surfboard than he was in front of the microphone. And so it was essential at that point for completing the adventure into new harmony &#x2014; we needed that extra voice, and that was me. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
-
-Mike's lyrics were obviously so different than some of the ones written by Gary Usher or especially Van Dyke Parks. But he did get into the Songwriters Hall of Fame last year, and it's hard to say he didn't deserve that; even if his lyrics were more basic than some of what followed, they really created a unique aesthetic.
-
-Yeah. And then Van Dyke Parks had an amazing, poetic personality, and how he came up with "Heroes and Villains" on that first go with Brian is beyond me. You know, Mike didn't write that way. I don't write that way. I don't know who can write that. Brian needed complementary lyrics to his more advanced musical thinking, and boy, he got them. As a singer and performer, I get the benefit of doing them all now, and it's great.
-
-People are wondering about the future, and Mike needing to come off the road back in July set people to thinking about whether the brand could continue live without him. You were asked by Rolling Stone whether the Beach Boys could regroup in some form, corporately, as a "friends and family" group , if Iconic (which controls the rights) wanted to keep something going. Your response was, in part, that you couldn't see keeping up the kind of tour schedule Mike had always been into. Do you have more thoughts about something branded like that ever coming together, or whether you'll just keep doing what you're doing?
-
-Yeah, I've given it a lot of thought. Nobody's called me about reforming the band. … My (current backing) band membership is superb, and I would like to take the high road and keep doing that. If someone needed a Beach Boys concert, I could probably adapt&#x2014; we could all adapt to a Beach Boys formula &#x2014; because that's who I am and how our musical direction has been going. But we go deeper into the catalog, and I'm sure people would enjoy that too.
-
-I'd like to do a package together with somebody, a complementary group that we could go out together with and enjoy the hits and the deep cuts and just keep the music going, because it's very positive and very uplifting. There's no reason not to do the music, and I don't know if we necessarily have to be called the Beach Boys. Ther music speas for itself. But if there'll be an occasional, I would think, request for quote "Beach Boy" concerts, it depends on the buyers. I don't know. At least there's a Beach Boy. We could go out as "the Beach Boy." [Laughs.] That would be truth in advertising. "Beach Boy Al Jardine and the Endless Summer Band," or the Pet Sounds Band. But I mean, I could do the Beach Boys [as an umbrella name], euphemistically, because it is Beach Boys music. Why not? blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid3' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
-
-We're booking shows [for Al Jardine and the Pet Sounds Band] right now. January is the big booking time, I guess, so I've told them, "Go ahead. Let's get it done, and we can always squeeze some Beach Boy shows in there too" [if the opportunity arises]. I don't see why we can't do both. If I knew more, I'd tell you, but I honestly don't. I haven't a clue what Iconic plans to do with the name, but you'll be the first to know, probably.
 
