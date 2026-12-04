@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T23:00:50.018Z"
+    "updated_at": "2026-12-04T23:06:44.696Z"
   },
   "articles": [
+    {
+      "id": "7d7accd9-2b58-4374-981b-cf34918afcad",
+      "title": "Is Quentin Tarantino Rethinking His 10-Film Plan? His Latest Take Has Me Optimistic",
+      "summary": "So you're sayin' there's a chance!",
+      "content": "Quentin Tarantino famously said he was planning to only make 10 films in his career over a decade ago, but now it seems he’s walking that back a little bit. That makes me optimistic about future films, but it also doesn’t really surprise me. It stems from a conversation the filmmaker had with Brad Pitt and David Fincher as the three promote the upcoming The Further Mis-Adventures of Cliff Booth .\n\nIn the conversation for Netflix , when Pitt asked him about the 10-film thing, Tarantino said:\n\nThat completely makes sense to me, of course. Tarantino is certainly at a point in his career as an artist where he should only be doing things that truly inspire him. If he isn’t over the moon with an idea, he should take a beat and figure out something else, as he did with the canceled Movie Critic movie he was planning, as he explained:\n\nAs someone who just hit the half-century mark in age, I totally get this too, but I also completely understand what Tarantino said next:\n\nI’ll bet it doesn’t, and boy, am I glad it doesn’t!",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/is-quentin-tarantino-rethinking-10-film-plan-latest-take-optimistic",
+      "published_at": "2026-12-04T23:02:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/mpsVGNpUBdn5sJA4btbbKU-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 187,
+      "extracted_at": "2026-12-04T23:06:31.20868+00:00",
+      "updated_at": "2026-12-04T23:06:31.20868+00:00"
+    },
     {
       "id": "c4274c07-f9f9-4ae9-b123-5a62a861bfa2",
       "title": "La Bola Negra Ending: What Do Sebastián And Rafael Wish They Said To Each Other?",
@@ -742,21 +757,6 @@
       "word_count": 106,
       "extracted_at": "2026-12-04T20:10:23.571246+00:00",
       "updated_at": "2026-12-04T20:10:23.571246+00:00"
-    },
-    {
-      "id": "7eda852f-3208-4143-9fcc-596c72565bef",
-      "title": "Georgie & Mandy’s First Marriage Showed The Couple’s Biggest Fight Yet, And I Fear It’s About To Get Way Worse",
-      "summary": "I don't see this going well.",
-      "content": "Warning! The following contains spoilers from the Georgie & Mandy's First Marriage episode \"A New Organist and an Apartment with a Pool.\" Stream the episode with a Paramount+ subscription , and read at your own risk!\n\nA preview for the upcoming episode of Georgie & Mandy's First Marriage , titled \"A Community Center and the Sexiest Kind of Tub,\" has revealed Jana Boggs is popping up again. For those who may not remember or didn't watch Young Sheldon , she was Georgie's long-term girlfriend up until he decided to drop out of high school.\n\nI wonder just how much longer Georgie and Mandy will live in separate places, especially since he also was invested in the idea of having more privacy. Then again, with Georgie's ex being their new neighbor, maybe they might need to revisit the apartment search.\n\nWhile I doubt Georgie and Mandy will break up in Season 3 , I am starting to see a pattern in the things that drive their biggest arguments. Encounters with ex-lovers seem to be a major theme, which I think draws back to both of their insecurities about the age gap between them .",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/georgie-and-mandys-first-marriage-showed-couples-biggest-fight-yet-fear-its-about-get-way-worse",
-      "published_at": "2026-12-04T20:06:57+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/ZQhtipyQ4K3MwNUpR3sSgk-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 193,
-      "extracted_at": "2026-12-04T20:08:23.614914+00:00",
-      "updated_at": "2026-12-04T20:08:23.614914+00:00"
     }
   ]
 }
