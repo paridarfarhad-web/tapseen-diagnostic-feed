@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T15:48:21.815Z"
+    "updated_at": "2026-12-04T15:56:23.341Z"
   },
   "articles": [
+    {
+      "id": "06f02398-0b34-47e4-bfd1-1da8451ac658",
+      "title": "Wheel Of Fortune’s ‘Meatloaf Donuts’ Moment Went So Viral Jimmy Kimmel Took A Break From Trump To Talk About It",
+      "summary": "This was one memorable Wheel guess.",
+      "content": "Wheel of Fortune is one of the longest-running and best game shows of all time . It's still airing weekly on TV (and streaming with a Peacock subscription ), and this week gave us a truly hilarious viral guess fail with \"meatloaf donuts\" on what should have been \"Roasted Chestnuts.\" The clip soon began circulating online, and the chatter got so loud that Jimmy Kimmel took a break from dunking on Donald Trump to talk about it.\n\nI mean, how adorable is that? While going viral for messing up on a game show might seem like a nightmare, at least King had a good sense of humor about it. And getting the chance to meet Kimmel and Guillermo is one heck of a consolation prize.\n\nPoints were made. While a Meatloaf Donut sounds like Rachel Green's infamous Thanksgiving trifle from Friends , the combination of other desserts has ended up becoming quite popular. Of course, the jokes didn't stop there.\n\nI don't know about you, but I'm a little bit nauseated. Charles King seemed very tickled by this, and even tried a bite. While he claimed it was delicious, I'm not sure I believe him. On top of that, Jimmy Kimmel also gifted him a meatloaf donut Christmas wreath, which feels like a missed merchandise opportunity for Wheel of Fortune . Maybe they can be put on sale and split the profits with Kimmel. I'd certainly be tempted to buy one for white elephants.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/wheel-of-fortune-meatloaf-donuts-moment-went-viral-jimmy-kimmel-took-break-from-trump",
+      "published_at": "2026-12-04T15:49:59+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/arkJLk67PMn4qPNBjUPp9H-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 244,
+      "extracted_at": "2026-12-04T15:56:11.276794+00:00",
+      "updated_at": "2026-12-04T15:56:11.276794+00:00"
+    },
     {
       "id": "0a0e1335-5a9a-43dc-b291-9c926eb49d7f",
       "title": "TV Academy Tweaks Emmy Rules For Variety Category (Again) &#038; Guest Performer, Raises Caps, Sets 2027 Calendar (Sans Ceremonies)",
@@ -742,21 +757,6 @@
       "word_count": 419,
       "extracted_at": "2026-12-04T12:36:04.339891+00:00",
       "updated_at": "2026-12-04T12:36:04.339891+00:00"
-    },
-    {
-      "id": "a1659eeb-a647-4df4-a83e-0283ec532933",
-      "title": "'The Tiger Who Came to Tea' Returns to London's West End in August",
-      "summary": "“The Tiger Who Came to Tea” is returning to London’s West End next summer. The Olivier Award-nominated production is based on Judith Kerr’s iconic children’s book of the same name. Adapted and directed by David Wood, Kerr’s tea-guzzling tiger comes to life at Theatre Royal Haymarket in London with sing-a-long songs, magic moments and interactive […]",
-      "content": "&#x201C;The Tiger Who Came to Tea&#x201D; is returning to London&#x2019;s West End next summer.\n\nThe Olivier Award-nominated production is based on Judith Kerr&#x2019;s iconic children&#x2019;s book of the same name.\n\nAdapted and directed by David Wood, Kerr&#x2019;s tea-guzzling tiger comes to life at Theatre Royal Haymarket in London with sing-a-long songs, magic moments and interactive fun. Related Stories 'GTA 6' Developer Rockstar Games' Workers Vote Against Union Recognition (Gaming News Roundup) 'Angry Birds' Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)\n\n&#x201C;The doorbell rings just as Sophie and her Mummy are sitting down to tea,&#x201D; reads the synopsis. &#x201C;Who could it possibly be? What they certainly don&#x2019;t expect to see at the door is a big furry, stripy tiger!&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe show runs from Aug. 2 to Sept. 12 with casting to be announced in due course.\n\n&#x201C;The Tiger Who Came to Tea&#x201D; was first published in 1968 and has since sold over 5 million copies. It was first adapted for stage in 2008 and has since been performed around the world, including Sydney&#x2019;s Opera House as well as Shnaghai, Dubai and Bahrain.\n\nThe West End production sees design by Susie Caulcutt with Emma Clayton as associate director and choreographer.\n\nMusical arrangements are by Peter Pontzen, musical director is Mike Cotton and magical illusions are designed by Scott Penrose. Lighting design is by Tony Simpson and sound design by Shock Productions.\n\nThe show is produced by Nicoll Entertainment.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/theater/global/the-tiger-who-came-to-tea-london-west-end-1236965607",
-      "published_at": "2026-12-04T12:21:33+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Tiger-Who-Came-to-Tea-London.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 263,
-      "extracted_at": "2026-12-04T12:22:02.794001+00:00",
-      "updated_at": "2026-12-04T12:22:02.794001+00:00"
     }
   ]
 }
