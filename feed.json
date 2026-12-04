@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T12:04:18.462Z"
+    "updated_at": "2026-12-04T12:22:14.663Z"
   },
   "articles": [
+    {
+      "id": "a1659eeb-a647-4df4-a83e-0283ec532933",
+      "title": "'The Tiger Who Came to Tea' Returns to London's West End in August",
+      "summary": "“The Tiger Who Came to Tea” is returning to London’s West End next summer. The Olivier Award-nominated production is based on Judith Kerr’s iconic children’s book of the same name. Adapted and directed by David Wood, Kerr’s tea-guzzling tiger comes to life at Theatre Royal Haymarket in London with sing-a-long songs, magic moments and interactive […]",
+      "content": "&#x201C;The Tiger Who Came to Tea&#x201D; is returning to London&#x2019;s West End next summer.\n\nThe Olivier Award-nominated production is based on Judith Kerr&#x2019;s iconic children&#x2019;s book of the same name.\n\nAdapted and directed by David Wood, Kerr&#x2019;s tea-guzzling tiger comes to life at Theatre Royal Haymarket in London with sing-a-long songs, magic moments and interactive fun. Related Stories 'GTA 6' Developer Rockstar Games' Workers Vote Against Union Recognition (Gaming News Roundup) 'Angry Birds' Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)\n\n&#x201C;The doorbell rings just as Sophie and her Mummy are sitting down to tea,&#x201D; reads the synopsis. &#x201C;Who could it possibly be? What they certainly don&#x2019;t expect to see at the door is a big furry, stripy tiger!&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe show runs from Aug. 2 to Sept. 12 with casting to be announced in due course.\n\n&#x201C;The Tiger Who Came to Tea&#x201D; was first published in 1968 and has since sold over 5 million copies. It was first adapted for stage in 2008 and has since been performed around the world, including Sydney&#x2019;s Opera House as well as Shnaghai, Dubai and Bahrain.\n\nThe West End production sees design by Susie Caulcutt with Emma Clayton as associate director and choreographer.\n\nMusical arrangements are by Peter Pontzen, musical director is Mike Cotton and magical illusions are designed by Scott Penrose. Lighting design is by Tony Simpson and sound design by Shock Productions.\n\nThe show is produced by Nicoll Entertainment.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/theater/global/the-tiger-who-came-to-tea-london-west-end-1236965607",
+      "published_at": "2026-12-04T12:21:33+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/Tiger-Who-Came-to-Tea-London.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 263,
+      "extracted_at": "2026-12-04T12:22:02.794001+00:00",
+      "updated_at": "2026-12-04T12:22:02.794001+00:00"
+    },
     {
       "id": "28004927-c873-4438-9a8b-3ca00805c151",
       "title": "'The Violinist' &#038; 'Raahk' Win At Asian Academy Creative Awards",
@@ -742,21 +757,6 @@
       "word_count": 1215,
       "extracted_at": "2026-12-04T01:37:08.184413+00:00",
       "updated_at": "2026-12-04T01:37:08.184413+00:00"
-    },
-    {
-      "id": "0ec75faf-49ed-4fca-9a05-9608e1947ee3",
-      "title": "The Empowering Reason Malin Akerman Has ‘No Problem’ Doing Sex Scenes For The Hunting Wives",
-      "summary": "Malin Akerman is embracing Margo's sexuality, and fans are here for it.",
-      "content": "The Hunting Wives , on the 2026 TV schedule , is known for its steamy sex scenes and spicy moments. In the Netflix series, 48-year-old Malin Akerman plays Margo Banks, the seductive wife of a Texas oil tycoon who leads a clique of housewives, all of whom seem to have secrets of their own. She also embraces her own sexuality in a way that not only feels empowering for the viewer, but for the actress herself.\n\nIf you’ve seen The Hunting Wives , which you can watch with a Netflix subscription , you know that Margo views sexuality as a source of power and freedom. It shapes how she navigates relationships and she uses it to influence others. It’s part of who the character is, and it works because Akerman understands that and is having fun playing with it.\n\nMuch like Beyoncé’s alter ego Sasha Fierce who is the more sensual, outspoken persona that takes over onstage, it feels like Malin Akerman approaches Margo in a similar way. The character gives her the opportunity to use sexuality as a superpower, which has to be empowering, especially when you aren’t that way in your own life.\n\nThe Hunting Wives has been called “utterly ridiculous” by critics , but that’s proven not to be a bad thing for the sexy soap with a bit of mystery thriller thrown in. Whether it’s being talked about for its nude scenes , its queer storylines, there is a lot to say, which goes a long way toward its staying power.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/streaming-news/the-empowering-reason-malin-akerman-has-no-problem-doing-sex-scenes-for-the-hunting-wives",
-      "published_at": "2026-12-04T01:31:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/UgT2v7LJQxVY8VWcMJFYVo-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 255,
-      "extracted_at": "2026-12-04T01:37:07.050844+00:00",
-      "updated_at": "2026-12-04T01:37:07.050844+00:00"
     }
   ]
 }
