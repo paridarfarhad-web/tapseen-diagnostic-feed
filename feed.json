@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T02:31:22.919Z"
+    "updated_at": "2026-12-04T02:55:27.695Z"
   },
   "articles": [
+    {
+      "id": "07fc1e24-e605-4d3d-8cf1-eb67d076e358",
+      "title": "Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.",
+      "summary": "This came a day after she accepted the Sherry Lansing Leadership Award at The Hollywood Reporter's Women in Entertainment gala.",
+      "content": "Despite chatter that she was going to potentially miss Thursday's Chiefs game against the Rams, Taylor Swift made a surprise appearance at Los Angeles's SoFi Stadium to cheer on her husband, Travis Kelce .\n\nHer appearance came a day after the pop superstar graced the cover of The Hollywood Reporter 's Women in Entertainment issue and later accepted the Sherry Lansing Leadership Award at THR 's Women in Entertainment gala Wednesday morning.\n\nSwift was spotted in a stadium box, sitting alongside actress Dakota Johnson and singer Alana Haim, the latter of whom attended the WIE breakfast gala as well. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Music In Defense of Swifties: Taylor's Fans Get a Bad Rap News Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR's Women in Entertainment Event\n\nThe \"I Knew It, I Knew You\" singer, who rarely attends away games due to security reasons, was sporting a vintage-inspired white sweater with the word \"Chiefs\" displayed on the front, paired with a bow in her hair. The last Chiefs away game Swift attended was the AFC Championship Game against the Baltimore Ravens in January 2024.\n\nOn Wednesday, after director Greta Gerwig presented her the award, Swift gave an uplifting speech to a room filled with some of Hollywood's most powerful women . She also reflected on finding a sense of leadership in the industry after once starting out as &#x201C;the youngest, and least experienced person in every room\" by learning from fellow creatives she interacted with.\n\n&#x201C;Life is a mess that we sometimes feel we can control,&#x201D; she later added. &#x201C;But ultimately all we control is our outlook and our reactions. And not that any of you need my advice, but it really helped me to learn that if I could begin to expect the randomness and the calamity of problems that can arise every day, I can truly be grateful for the projects that go smoothly or the blissful days when it all falls into place just right.&#x201D;",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/taylor-swift-surprise-cameo-chiefs-game-los-angeles-1236769296",
+      "published_at": "2026-12-04T02:54:47+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 350,
+      "extracted_at": "2026-12-04T02:55:11.326586+00:00",
+      "updated_at": "2026-12-04T02:55:11.326586+00:00"
+    },
     {
       "id": "006790d4-02d9-4b3f-984d-91b6f332dbb3",
       "title": "The Best Stephen King TV Series of the Century Is About to Get Harder to Watch In 2027",
@@ -446,7 +461,7 @@
     {
       "id": "82fac1ea-998e-4a52-86b6-2c7071518b10",
       "title": "'Star Wars' Screen Tests A Go In Bay Area - The Dish",
-      "summary": "EXCLUSIVE: Readying their next journey to a galaxy far, far away, Lucasfilm this weekend kicks off screen tests for the next Star Wars film from Jon Watts, marking the first installment in a new Skywalker Saga trilogy, sources tell Deadline. Actors are taking to the San Francisco Bay Area to read for two parts, we're […]",
+      "summary": "EXCLUSIVE: Readying their next journey to a galaxy far, far away, Lucasfilm this weekend kicks off screen tests for the Star Wars film from Jon Watts, marking the first installment in a new Skywalker Saga trilogy, sources tell Deadline. Actors are taking to the San Francisco Bay Area to read for two parts, we're told […]",
       "content": "EXCLUSIVE: Readying their next journey to a galaxy far, far away, Lucasfilm this weekend kicks off screen tests for the next Star Wars film from Jon Watts, marking the first installment in a new Skywalker Saga trilogy, sources tell Deadline.\n\nActors are taking to the San Francisco Bay Area to read for two parts, we're told &#x2014; a male and female in their 20s. We've heard the male character referred to as Jace. For these parts, the studio has been looking at up-and-comers out of the UK. While the full extent of those testing is unclear, we've heard actors in the mix include Cormac McAlinden , a thesp from Northern Ireland soon to be seen in Prime Video's Red, White & Royal Wedding ; Scottish-Indonesian actor Gilli Jones ; Oliver Edis , who will be seen coming up in Breakers , the first Netflix series to shoot in Western Australia; and British Independent Film Award winner Safia Oakley-Green . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Lucasfilm Sets 'Star Wars: A New Hope' Imax 70mm Re-Release & New Behind-The-Scenes Doc 'The Hero Awakens' For 50th Anniversary Celebrations News 'Star Wars: Episode IV - A New Hope' To Play At Cosm As Disney Teams With Shared Reality Firm\n\nReps for Lucasfilm declined to comment on testing. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nPrior to this week, the studio had been conducting an extensive casting search for the next entry in the Skywalker Saga, taking place over at least a month and a half. It's unclear whether there will be a third round of casting; most likely, those who do well in this round will advance to the cast. Expect other roles after these two leads to be for more prominent actors who would not require testing.\n\nSkeleton Crew co-creator Jon Watts is set to direct, working from a script by Simon Kinberg, who has already spent years working on the new trilogy. Dave Filoni is set to produce.\n\nThe new Star Wars continues an iconic space opera series going all the way back to 1977's Star Wars: Episode IV &#x2014; A New Hope . The most recent installment of the Skywalker Saga, J.J. Abrams' Episode IX &#x2014; The Rise of Skywalker , released back in 2019.\n\nNext up for the franchise as a whole is Star Wars: Starfighter , a standalone story starring Ryan Gosling as rogue pilot Kade Auberon. Directed by Shawn Levy, the film releases May 28, 2027, coinciding with the franchise's 50th anniversary weekend. Check out a recently released trailer here.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/star-wars-screen-tests-actors-jon-watts-movie-1237239957",
@@ -455,8 +470,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 485,
-      "extracted_at": "2026-12-04T00:01:03.41238+00:00",
-      "updated_at": "2026-12-04T00:01:03.41238+00:00"
+      "extracted_at": "2026-12-04T02:47:10.295551+00:00",
+      "updated_at": "2026-12-04T02:47:10.295551+00:00"
     },
     {
       "id": "69195e3a-9e42-41a9-9805-4c48216438ee",
@@ -742,21 +757,6 @@
       "word_count": 410,
       "extracted_at": "2026-12-03T22:33:02.944716+00:00",
       "updated_at": "2026-12-03T22:33:02.944716+00:00"
-    },
-    {
-      "id": "355cc654-d8b5-4224-b59d-a0bd26073a84",
-      "title": "Jumanji’s A Family Movie, But The Rock’s NSFW Shot At Kevin Hart Was Not (It’s Funny Though)",
-      "summary": "Dwayne Johnson will never stop finding ways to tease Kevin Hart.",
-      "content": "As the Earth continues to spin on its axis, Dwayne Johnson continues to tease Kevin Hart . Those two have spent so many years roasting each other , and I’m glad to see they haven’t let up at all as they promote the 2026 movie release, Jumanji: Open World. The Rock actually got the comedian really good recently with a particularly amusing NSFW moment, and there’s something really delightfully funny about seeing these two take things to a raunchier place than we’re used to, especially when it's related to a family film.\n\nThe final entry in the franchise has the Moana star joining co-stars Kevin Hart, Jack Black and Karen Gillan to chat about all the zany insanity that’s bound to come with the game’s characters escaping into the real world. It seems like the chaos continues as much between the actors as it does for their characters in the film, and I love that The Rock is willing to go there.\n\nA big reason why I think this reboot of Jumanji works is the undeniable cast chemistry . The movies are fun, but the behind-the-scenes content and the press tour interactions show how much these four actors enjoy each other and hyping up fans. Whether it’s sneaking BTS on set or seeing how they wrapped production with a cute car selfie , they’ve given movie-goers countless laughs that let us in on just how much fun they have together. (And yes, often times, those jokes are at the expense of Kevin Hart.)",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/jumanji-family-movie-the-rock-nsfw-shot-kevin-hart-not",
-      "published_at": "2026-12-03T22:30:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/rnxoXFeTwu4ox6mpfdtxgB-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 253,
-      "extracted_at": "2026-12-03T22:34:58.627064+00:00",
-      "updated_at": "2026-12-03T22:34:58.627064+00:00"
     }
   ]
 }
