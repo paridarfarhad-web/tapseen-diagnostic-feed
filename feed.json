@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T22:30:42.597Z"
+    "updated_at": "2026-12-04T22:34:43.370Z"
   },
   "articles": [
+    {
+      "id": "e198f65e-ec5f-449f-a6f8-45229c4813dc",
+      "title": "That Time Pedro Pascal Got Insulted By Margot Robbie Straight To His Face",
+      "summary": "She didn't know though.",
+      "content": "Even when he’s calling someone out for insulting him, Pedro Pascal is charming and adorable. He seems like such a nice guy that although it sounds like he probably deserved the criticism, he still hesitated in naming the person. But the story was also too good to pass up talking about, even when it came to having to admit that another movie star insulted him straight to his face.\n\nUnknowingly, his less than expert playing caught the attention of another famous guest at the hotel he had been practicing in. She had no problem sharing what she thought, all while having no idea it was Pascal that she was insulting. Watch the clip to below to hear about how he clued Margot Robbie in on the hilarious situation:\n\nWhat makes this whole thing so amusing is just how good-natured Pedro Pascal seems to be about it all. His laugh and the look on his face while recalling the story suggests that he's fully aware that he wasn’t a master cello player.\n\nAt first, the Fantastic Four: First Steps star seemed reluctant to call Margot Robbie out for making the insult. I actually found it really funny that it was his Behemoth! co-star Eva Victor, who plays a violinist and fellow musician in the film, that encouraged him to just lay it all out there. He ultimately gave in and made the reveal.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/that-time-pedro-pascal-got-insulted-by-margot-robbie-his-face-behemoth",
+      "published_at": "2026-12-04T22:30:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/NsmjWbr5PBx3MofJ4fGRNc-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 232,
+      "extracted_at": "2026-12-04T22:34:29.804753+00:00",
+      "updated_at": "2026-12-04T22:34:29.804753+00:00"
+    },
     {
       "id": "2e79a224-28d8-44e8-9422-8f9e0bfcd8e8",
       "title": "Black Bear Chief Teddy Schwarzman Calls for Peace and Speaking Out in the Face of Antisemitism at Jewish Federation of Los Angeles Gala",
@@ -742,21 +757,6 @@
       "word_count": 966,
       "extracted_at": "2026-12-04T19:50:23.401745+00:00",
       "updated_at": "2026-12-04T19:50:23.401745+00:00"
-    },
-    {
-      "id": "dcdc2220-cab7-4737-b5a6-1379bbf3f8c8",
-      "title": "Elisabeth Moss to Lead 'The Break-In' Limited Series at Peacock",
-      "summary": "The series comes from the producing team behind 'All Her Fault,' including creator Megan Gallagher.",
-      "content": "Peacock has found the lead actress for its home invasion thriller The Break-In .\n\nElisabeth Moss will star in the limited series, which comes from the team behind All Her Fault &#x2014;&#xA0;showrunner Megan Gallagher and Carnival Films. The Emmy winner will play a woman who becomes convinced a home invasion wasn't a random event.\n\nPeacock picked up the series , based on a novel by Katherine Faulkner, in June. Otto Bathurst ( Fightland, The Abandons ) has also joined the show as lead director; he and Moss will also be executive producers. Related Stories TV Meghann Fahy on Trauma and Finding Hope in 'The Good Daughter' Music Ariana Grande, Peacock Team on 'Eternal Sunshine Tour' Doc, Concert Film\n\nHere's the description for The Break-In : \"Alice Rathbone&#x2019;s (Moss) world is thrown into chaos when a young man named Ezra Jones bursts through the door of her home with a gun. Protecting her young daughter, she kills him in self-defense, and although cleared of any wrongdoing, Alice can&#x2019;t escape her guilt. Convinced that this wasn&#x2019;t just a random home invasion, Alice searches for answers and uncovers a dark web of secrets that connects the Rathbone and Jones families, throwing all their lives into danger.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nGallagher will executive produce The Break-In with Nigel Marchant, Gareth Neame and Daniel Walker of Carnival Films, Moss (via her Love & Squalor Pictures), Lindsey McManus, Christine Sacani, Faulkner, Bathurst, All Her Fault star Sarah Snook and Minkie Spiro. Universal Global Television is the studio.\n\nThe perpetually busy Moss starred in the first season of Apple TV's Imperfect Women earlier this year and is an exec producer of the second season , which will center on Kerry Washington's character. She'll next star in a legal drama at Hulu called Conviction and had a recurring role in the first season of The Testaments, Hulu's follow-up to The Handmaid's Tale . Moss is repped by WME, Ocean Avenue, Ribisi Entertainment Group and Hansen Jacobson.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/elisabeth-moss-the-break-in-peacock-1236769745",
-      "published_at": "2026-12-04T19:45:22+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 346,
-      "extracted_at": "2026-12-04T19:46:23.189266+00:00",
-      "updated_at": "2026-12-04T19:46:23.189266+00:00"
     }
   ]
 }
