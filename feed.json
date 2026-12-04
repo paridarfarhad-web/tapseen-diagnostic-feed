@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T18:04:30.140Z"
+    "updated_at": "2026-12-04T18:08:36.636Z"
   },
   "articles": [
+    {
+      "id": "4ba90d70-5dcb-413c-a8f1-d4195548f02f",
+      "title": "Kyra Sedgwick To EP &#038; Possibly Star In Series Based On \"Kate Fox\" Mystery Books In Works At Hulu From Melissa Rosenberg &#038; A+E Studios",
+      "summary": "EXCLUSIVE: A decade and a half after the end of The Closer, Kyra Sedgwick may headline another crime drama. The Emmy winner is executive producing a TV adaptation of Shannon Baker's \"Kate Fox\" book series. The untitled project comes from Marvel's Jessica Jones creator Melissa Rosenberg, A+E Studios, Range Studios, and 20th Television. The series, […]",
+      "content": "EXCLUSIVE : A decade and a half after the end of The Closer , Kyra Sedgwick may headline another crime drama. The Emmy winner is executive producing a TV adaptation of Shannon Baker's \" Kate Fox \" book series. The untitled project comes from Marvel's Jessica Jones creator Melissa Rosenberg , A+E Studios, Range Studios, and 20th Television.\n\nThe series, described as a modern Western set in the Nebraska Sandhills, is eyed as a potential starring vehicle for Sedgwick. It centers on Kate, a scrappy Nebraska Sandhills rancher, who becomes an unlikely sheriff when her family is attacked. Out here, cattle outnumber people 50 to 1, blood runs deeper than justice, and the hunt for a killer shows Kate just how dark she'll go. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Janeane Garofalo Takes To Hulu With New Stand-Up Special 'With Further Ado' News 'Bob's Burgers' Creator Loren Bouchard Sets Animated Series At Hulu; Glenn Close & Ebon Moss-Bachrach Among Voice Cast\n\nRosenberg, who is writing the adaptation, executive produces alongside Barry Jossen and Tana Jaimeson of A+E Studios, Jacqueline Sacerio, Peter Micelli and Cora Olson for Range Studios as well as Sedgwick, Meredith Bagby, Valerie Stadler via Big Swing Productions. Baker is co-executive producing. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nSharing studio duties are A+E Studios and Range Studios via their producing/investment partnership and Hulu sibling 20th Television. A+E Studios is no longer affiliated with Hulu after the streamer's parent Disney earlier this year sold its 50% stake in A+E Studios parent A+E Global Media.\n\nBaker's Kate Fox collection spans 13 books, starting with the 2016 Stripped Bare . The latest, South Forty , is scheduled for release on Jan. 5, 2027.\n\nIn addition to her stint as creator, executive producer and showrunner of Netflix's Jessica Jones starring Krysten Ritter, Rosenberg is known for writing the Twilight Saga movies based on Stephenie Meyer's novels and for her work on Showtime's Dexter. She is repped by UTA.\n\nSedgwick won an Emmy for her portrayal of Deputy Chief Brenda Leigh Johnson on TNT's The Closer , which ran for seven seasons as one of the biggest series on TV in the late 2000s. Since then, she has focused mostly on directing and producing, most recently helming an episode of Prime Video's breakout series Carrie. Sedgwick is repped by CAA, Range and Schreck Rose Dapello Adams Berlin & Dunham. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nA+E Studios produces Netflix's The Lincoln Lawyer , which is headed into its fifth and final season, Apple TV's Nocturne and Netflix's upcoming Barbaric.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/kyra-sedgwick-kate-fox-series-hulu-melissa-rosenberg-1237240296",
+      "published_at": "2026-12-04T18:07:22+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Kyra-Sedgwick-Kate-Fox-series-and-Melissa-Rosenberg-.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 505,
+      "extracted_at": "2026-12-04T18:08:17.947949+00:00",
+      "updated_at": "2026-12-04T18:08:17.947949+00:00"
+    },
     {
       "id": "a20932a6-8b7a-47b4-bb22-14888446d0a7",
       "title": "Ron Perlman Slams John Wayne Airport Renaming as 'Cancel Culture': 'Grow a F—ing Pair'",
@@ -37,6 +52,21 @@
       "word_count": 655,
       "extracted_at": "2026-12-04T18:04:17.817121+00:00",
       "updated_at": "2026-12-04T18:04:17.817121+00:00"
+    },
+    {
+      "id": "fc310d94-d295-43b4-b976-af6eb015d296",
+      "title": "David Harbour's Adorable First Impression Of Kristen Bell Reveals Why She's In Violent Night 2",
+      "summary": "I'm so glad they finally got to work together.",
+      "content": "The Violent Night franchise needed a Mrs. Claus, and David Harbour couldn’t help but think about a girl he met more than two decades ago. At the time, he was on the upswing of his career and was playing Moses Jackson in Tom Stoppard’s Invention Of Love. Kristen Bell , that girl, was younger than him and had just been cast in her first big role as Becky Thatcher in another Broadway theater’s production of Tom Sawyer. She would come hangout backstage because she was dating another one of the actors. Two decades later, she was the Mrs. Claus that immediately popped into his head.\n\nThe terrifying thing about acting is that you lose your job at the end of every movie, TV show or play. The great thing about acting is that because you’re constantly changing jobs, you get to work with so many different people. If you talk to someone in the game long enough that’s had even a minor bit of success, they almost certainly have stories about working with people who were minor players in whatever they were doing but later went on to fame, fortune and in this case, leading roles in Disney franchises .\n\nViolent Night 2 started rolling out to theaters last night, and it’s expected to put up a solid take at the box office this weekend. Expect to see something around $10M or so once the numbers are fully counted. It won't be enough to unseat Hunger Games , but with good word of mouth, it could have a long shelf life this holiday season too. After all, there’s nothing people like more for Christmas than a Santa movie , except maybe one that features an adorable Mrs. Claus.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/david-harbour-kristen-bell-violent-night-2-how-they-met",
+      "published_at": "2026-12-04T18:02:03+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/YDSfGRm7HmXepRQcFcMJWL-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 288,
+      "extracted_at": "2026-12-04T18:08:17.328949+00:00",
+      "updated_at": "2026-12-04T18:08:17.328949+00:00"
     },
     {
       "id": "54db4be8-0203-45c9-bd5f-ff0f0c72b9da",
@@ -727,36 +757,6 @@
       "word_count": 1331,
       "extracted_at": "2026-12-04T16:32:13.339232+00:00",
       "updated_at": "2026-12-04T16:32:13.339232+00:00"
-    },
-    {
-      "id": "856bab57-6454-4601-a339-984306b22b7b",
-      "title": "HBO's 'The Chain' Casts Tom Sturridge &#038; Théodore Pellerin",
-      "summary": "EXCLUSIVE: HBO has cast two new roles in The Chain, its limited series from Damon Lindelof and Media Res, based on the New York Times bestseller by Adrian McKinty, closing deals with multiple Tony Award nominee Tom Sturridge (The Man I Love) and César Award winner Théodore Pellerin (Nino). The roles in question are being […]",
-      "content": "EXCLUSIVE: HBO has cast two new roles in The Chain , its limited series from Damon Lindelof and Media Res, based on the New York Times bestseller by Adrian McKinty, closing deals with Tom Sturridge ( The Man I Love ) and C&#xE9;sar Award winner Th&#xE9;odore Pellerin ( Nino ).\n\nThe roles in question are being kept under wraps. The duo joins the previously announced Jodie Comer, who stars as Rachel, a suburban mother who must consider the unthinkable when her daughter is kidnapped.\n\nAn eight-episode series, The Chain is written, executive produced and showrun by Lindelof. The pilot story is by Lindelof, Carly Wray and Breannah Gibson, with Lindelof and Wray writing the pilot script. Michael Ellenberg serves as executive producer for Media Res, the co-studio behind the series. Michael Sarnoski directs the pilot and exec produces alongside Shane Salerno, Breannah Gibson and Joseph Iberti, with author McKinty serving as co-executive producer. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News 'The Gilded Age' Hits New Series Viewership High With Bertha-Agnes Presidential Dinner Showdown News 'Harry Potter' Crew Reportedly Hung Transgender Pride Flag In Warner Production Office\n\nIn television, Sturridge has previously been seen on series such as Sweetbitter , Irma Vep and The Hollow Crown . Notable film credits include The Man I Love opposite Rami Malek, Kristen Stewart's The Chronology of Water , Widow Clicquot and Far from the Madding Crowd , to name a few. Upcoming, the English actor will be seen starring opposite Renate Reinsve, Johnny Flynn and Vicky Krieps in Mia Hansen-L&#xF8;ve's If Love Should Die . He is repped by WME and Independent Talent. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nA C&#xE9;sar Award winner for Pauline Loqu&#xE8;s' Nino , Pellerin is otherwise perhaps best known for his Spirit Award-nominated star turn in Alex Russell's Mubi thriller Lurker . Other credits for the Canadian include Boy Erased , On Becoming a God in Central Florida , Never Rarely Sometimes Always and Beau Is Afraid . Next for the actor is Tom Ford's Cry to Heaven . He is repped by Untitled Entertainment, Black Bear, UTA and Adequat.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261",
-      "published_at": "2026-12-04T16:30:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-Man-I-Love-Screening-The-79th-Annual-Cannes-Film-Festival-1000.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 413,
-      "extracted_at": "2026-12-04T17:52:16.939319+00:00",
-      "updated_at": "2026-12-04T17:52:16.939319+00:00"
-    },
-    {
-      "id": "893a0853-630a-498d-a9d8-6515846e507f",
-      "title": "DistroKid Seeks to Dismiss Universal Music Lawsuit As Battle Over AI Slop Songs Heats Up (Exclusive)",
-      "summary": "Two months after UMG sued on claims that DistroKid releases mass amounts of AI slop, the company said UMG \"is flat-out wrong in asserting that DistroKid lacks sufficient filtration or guardrails\" against AI.",
-      "content": "DistroKid has filed a motion to dismiss Universal Music Group 's lawsuit against the indie distribution platform over claims of disseminating AI slop, stating that the world's largest record label sued \"to hobble DistroKid&#x2019;s superior value proposition,\" further arguing that UMG \"is flat-out wrong in asserting that DistroKid lacks sufficient filtration or guardrails\" against AI.\n\n\"Focusing on the conduct of a handful of DistroKid&#x2019;s four million users, UMG erroneously implies that DistroKid broadly enables &#x201C;bad actors&#x201D; to distribute recordings that reduce UMG&#x2019;s streaming royalties,\" DistroKid said in its filing on Friday.\n\nDistroKid's motion to dismiss comes over two months after UMG first filed its lawsuit back in September, with Universal claiming that DistroKid falsely marketed itself as a platform for artists while \"in actuality, DistroKid is flooding platforms with AI-generated &#x201C;slop&#x201D; that siphons revenue and listeners from the legitimate artists.\"\n\nUMG also claimed that DistroKid \"engages in massive, blatant copyright infringement\" as its users upload songs like sped up and slowed down remixes of recording artists' original tracks, and \"continues that distribution even when it knows the tracks infringe Plaintiffs&#x2019; (or others&#x2019;) rights.\"\n\nRegarding the infringement allegations, DistroKid stated that \"among the tens of millions of recordings DistroKid has distributed, UMG alleges that, in five instances, DistroKid continued to distribute recordings on DSPs that had not flagged them.\"\n\nDistroKid said Friday that it isn't incentivized to allow bad actors to upload fraudulent content because \"users pay DistroKid the same fee regardless of how many recordings they upload and regardless of whether any are infringing.\" Conversely, DistroKid argues that with its 35 percent market share over the recorded music landscape UMG has the same financial incentive to artificially inflate streaming activity on the DSPs that it attributes to the &#x201C;bad actors&#x201D; who it alleges do so using DistroKid accounts.\"\n\n\"Whether UMG engages in such conduct itself or turns a blind eye to its artists or their proxies doing so, UMG stands to gain a larger share of the DSP royalty pool,\" DistroKid said. \"Of the parties in this lawsuit, the only one who has no such incentive is DistroKid.\"\n\nDistroKid concluded its motion by pointing toward UMG's ownership of indie distribution platforms CD Baby, FUGA and Soundrop, which UMG had acquired in its purchase of Downtown Music this year, arguing that any potential problems UMG identifies with DistroKid would \"likewise apply to its affiliates.\"\n\n\"If that amounts to wrongdoing &#x2014; and as this motion makes clear, DistroKid has engaged in none &#x2014;UMG should hold itself to its own standards before it asks this Court to invoke its equitable powers against DistroKid,\" the company said.\n\nUMG didn't immediately reply to THR's request for comment on DistroKid's motion to dismiss.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/music/music-industry-news/distrokid-seeks-to-dismiss-umg-ai-lawsuit-1236768978",
-      "published_at": "2026-12-04T16:20:39+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 447,
-      "extracted_at": "2026-12-04T16:22:13.617619+00:00",
-      "updated_at": "2026-12-04T16:22:13.617619+00:00"
     }
   ]
 }
