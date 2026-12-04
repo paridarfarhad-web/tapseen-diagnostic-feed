@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T16:36:26.353Z"
+    "updated_at": "2026-12-04T16:42:27.295Z"
   },
   "articles": [
+    {
+      "id": "d08b4aa7-9797-4744-8ab1-8cbd58385cee",
+      "title": "'Golightly': Lily Collins To Star As Aubrey Hepburn In Gia Coppola's Movie About The Making Of 'Breakfast At Tiffany's'",
+      "summary": "Lily Collin 's biopic that has her play Audrey Hepburn during the making of the classic 1961 film \" Breakfast At Tiffany's \" has an official name, as well as a director. THR reports that Gia Coppola is on board to shoot the pic, now titled \" Golightly .\" It's Coppola's follow-up to her previous film, 2024's \" The Last Showgirl .\" READ MORE: Lily Collins Cast As Iconic Actress Audrey Hepburn In New Film About The Dramatic Making Of 'Breakfast At Tiffany's' Coppola will direct a script from \" Ocean's 8 \" co-writer Olivia Milch for the project, based on Sam Wasson 's New York Times bestseller \" Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast At Tiffany's And The Dawn Of The Modern Woman \"; Milch updates an original screenplay from Alena Smith . Continue reading 'Golightly': Lily Collins To Star As Aubrey Hepburn In Gia Coppola's Movie About The Making Of 'Breakfast At Tiffany's' at The Playlist.",
+      "content": "Lily Collin 's biopic that has her play Audrey Hepburn during the making of the classic 1961 film \" Breakfast At Tiffany's \" has an official name, as well as a director. THR reports that Gia Coppola is on board to shoot the pic, now titled \" Golightly .\" It's Coppola's follow-up to her previous film, 2024's \" The Last Showgirl .\" READ MORE: Lily Collins Cast As Iconic Actress Audrey Hepburn In New Film About The Dramatic Making Of 'Breakfast At Tiffany's' Coppola will direct a script from \" Ocean's 8 \" co-writer Olivia Milch for the project, based on Sam Wasson 's New York Times bestseller \" Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast At Tiffany's And The Dawn Of The Modern Woman \"; Milch updates an original screenplay from Alena Smith . Continue reading 'Golightly': Lily Collins To Star As Aubrey Hepburn In Gia Coppola's Movie About The Making Of 'Breakfast At Tiffany's' at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/golightly-lily-collins-gia-coppola-breakfast-at-tiffanys-20261204",
+      "published_at": "2026-12-04T16:41:44+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/04111506/lily-collins-gia-coppola-audrey-hepburn-1024x623.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 159,
+      "extracted_at": "2026-12-04T16:42:13.89124+00:00",
+      "updated_at": "2026-12-04T16:42:13.89124+00:00"
+    },
     {
       "id": "30c51496-5a12-45e6-9d50-c22fd2977b2b",
       "title": "Ventana Sur Prizes: ‘Huaco Retrato,’ ‘The Damned,’ ‘All These Days’ and ‘Diamond’ Win Big",
@@ -742,21 +757,6 @@
       "word_count": 1103,
       "extracted_at": "2026-12-04T14:32:08.424992+00:00",
       "updated_at": "2026-12-04T14:32:08.424992+00:00"
-    },
-    {
-      "id": "579943e2-99fd-4b08-935e-ee209fdcb2b2",
-      "title": "There’s A Specific Order The Dune Cast Thinks You Should See Dunesday (And I Agree)",
-      "summary": "Dune 3 and Avengers: Doomsday are coming out on the same day.",
-      "content": "A few years ago, Barbenheimer broke the internet, as both Barbie and Oppenheimer hit theaters. Plenty of cinephiles did double features for the two very different projects, and they both did well at the box office. We've got two more huge titles arriving later this month with Avengers: Doomsday and Dune : Part Three , both of which star Florence Pugh . That event has been nicknamed Dunesday , and the Dune cast has a specific order they think you should watch this pair of titles. To be honest, I think I agree.\n\nHonestly, I get it. While cinephiles might be worried about spoilers for Avengers: Doomsday arriving online, I think it makes more sense to watch Dune: Part Three first. That story and world are very specific and likely require the audience's full attention. Afterward, moviegoers could get ready for Robert Downey Jr.'s Doctor Doom and the various epic action sequences that will accompany the upcoming Marvel movie . Doomsday just feels like more of a popcorn movie at this point, one that you could watch after already sitting through Villeneuve's threequel.\n\nWhile Zendaya didn't weigh in on the correct order for the forthcoming double feature, she definitely doesn't want folks to miss out on seeing Dune: Part Three on the biggest screen possible. Considering how epic the visuals on Arrakis were for the previous two films, that tracks. I mean, there's nothing like seeing those epic Sandworms on the big screen... especially if you're also enjoying the new Dune popcorn buckets .\n\nThis totally tracks, as she's got a history of playing both of these characters. Instead of being worried about a rivalry or the order you should watch the titles, the Oscar-nominated actress is more worried about her schedule promoting both titles. Press tours are grueling for one movie, so I can't imagine how crazy it must be to do two at the same time. I guess that's the downside of being an A-lister like Pugh.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/specific-order-dune-part-three-cast-thinks-see-dunesday-i-agree-avengers-doomsday-zendaya-jason-momoa-florence-pugh",
-      "published_at": "2026-12-04T14:28:58+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/GMV9rj8twVEZRprvJqknLY-1920-80.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 329,
-      "extracted_at": "2026-12-04T14:36:07.809819+00:00",
-      "updated_at": "2026-12-04T14:36:07.809819+00:00"
     }
   ]
 }
