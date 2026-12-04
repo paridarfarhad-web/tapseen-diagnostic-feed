@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T00:35:29.445Z"
+    "updated_at": "2026-12-04T00:47:40.183Z"
   },
   "articles": [
+    {
+      "id": "516ab608-d0da-48f6-adf1-ad3f41e8a4d5",
+      "title": "I Rewatched Beauty And The Beast, And I Realized There Are 2 Characters Who Deserve Their Own Movies",
+      "summary": "Someone get Disney animators on the phone!",
+      "content": "Beauty and the Beast is one of my favorite Disney Princess movies , and I’ve lost count of the number of times I've watched it. And yet, with every rewatch, I notice and fall in love with something new. When I was younger, I loved that Belle was an empowered Princess who stood up for herself and her family. Now, as a romance girlie, I appreciate the slow-burn love story between Belle and the Beast. However, on my most recent watch, I found myself less captivated by the romantic Disney couple and more intrigued by two other characters who totally deserve their own movies, or at least shorts.\n\nChip is largely considered the youngest character who is cursed in the Academy Award-nominated movie. It’s easy, then, to assume that he spent the least amount of time as a person, so his transformation from a teacup back into a human would be the most jarring. It would be interesting to see how he adjusts back to “normal” life, and it would be a great fish-out-of-water-style story for young audiences who might also be struggling to understand changes in their own lives.\n\nAt its core, Beauty and the Beast is a love story, so it would make the most sense for a spin-off to also be filled with romance. And who better to be the next leading couple than Romeo-incarnate Lumiere and his feather duster lady, Fifi?",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/i-rewatched-beauty-and-the-beast-i-realized-2-characters-deserve-movie-chip-lumiere-fifi",
+      "published_at": "2026-12-04T00:45:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/qL9ka2GLmvsQciWddd8tP4-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 235,
+      "extracted_at": "2026-12-04T00:47:04.892128+00:00",
+      "updated_at": "2026-12-04T00:47:04.892128+00:00"
+    },
     {
       "id": "dc57fc4d-a68a-4524-84db-496e329a1403",
       "title": "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
@@ -25,7 +40,7 @@
     },
     {
       "id": "da2d47a2-91c9-48d4-bc05-72c69d75fd4e",
-      "title": "Star Wars 10 Casting Details Reveal 4 Frontrunners to Testing Lead The New Trilogy",
+      "title": "Star Wars 10 Casting Details Reveal 4 Frontrunners Testing to Lead The New Trilogy",
       "summary": "The next Star Wars trilogy is set to begin with Star Wars 10, and although details on that movie (and the trilogy overall) are minimal, this new update reveals four names being considered for the cast. The Skywalker Saga was meant to end with Star Wars: The Rise of Skywalker, suggesting that any movies that […]",
       "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google The next Star Wars trilogy is set to begin with Star Wars 10 , and although details on that movie (and the trilogy overall) are minimal, this new update reveals four names being considered for the cast. The Skywalker Saga was meant to end with Star Wars: The Rise of Skywalker , suggesting that any movies that followed, whether they were standalone films or a new trilogy, would not be an additional to movies one through nine. However, it didn't take long for Lucasfilm and Disney to, seemingly, change their minds on this point, as it was previously announced that a new Star Wars trilogy is on its way.\n\nNow, Deadline has reported that Star Wars 10 director Jon Watts will be kicking off screen tests for potential frontrunners this weekend, reportedly seeking one male actor and one female actor both in their 20s. The same report suggests that names in the mix include Cormac McAlinden, Gilli Jones, Oliver Edis, and Safia Oakley-Green. This comes on the heels of what were reportedly several weeks involving a sweeping casting search.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
       "source": "ComicBook.com",
@@ -35,8 +50,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 237,
-      "extracted_at": "2026-12-04T00:33:04.412019+00:00",
-      "updated_at": "2026-12-04T00:33:04.412019+00:00"
+      "extracted_at": "2026-12-04T00:37:04.508579+00:00",
+      "updated_at": "2026-12-04T00:37:04.508579+00:00"
     },
     {
       "id": "46ceece6-1889-4765-b5fa-947f684384b1",
@@ -742,21 +757,6 @@
       "word_count": 129,
       "extracted_at": "2026-12-03T21:38:59.22163+00:00",
       "updated_at": "2026-12-03T21:38:59.22163+00:00"
-    },
-    {
-      "id": "8d3327b8-f059-41ce-b46d-05483b1eafad",
-      "title": "Twitch Hires Former Google Exec Stephen Gillett as New CEO",
-      "summary": "Twitch has named Stephen Gillett its new CEO following Wednesday's announcement that Dan Clancy is stepping down as head of the popular livestreaming platform. Gillett, most recently the chairman and CEO of Verily, a health-tech company that had been a subsidiary of Google, will start in his new role \"early next year,\" Twitch says. Per […]",
-      "content": "Twitch has named Stephen Gillett its new CEO following Wednesday's announcement that Dan Clancy is stepping down as head of the popular livestreaming platform.\n\nPer a blog post shared by the Amazon-owned platform Thursday, \"Stephen has spent his career building and growing technology businesses and, as a longtime gamer himself, knows firsthand how meaningful the communities we build online can be. We&#x2019;ll let Stephen tell you a little more about himself, what brought him to Twitch, and what he&#x2019;s looking forward to as he gets to know our community.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nClancy was elevated to Twitch CEO in 2023 after the departure of longtime chief Emmett Shear. He announced his plans to leave the company in a blog post Wednesday.\n\n&#x201C;After seven years at Twitch, including nearly four as CEO, I am moving on from my role as CEO of Twitch. I know for many of you this will come as a big surprise,&#x201D; Clancy wrote. &#x201C;Writing this blog post is a bit surreal for me. I have had lots of different roles in my career, but being the CEO of Twitch has easily been the one that has meant the most.&#x201D;",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/digital/news/twitch-new-ceo-stephen-gillett-1236964896",
-      "published_at": "2026-12-03T21:37:08+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Stephen-Gillett-Twitch.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 211,
-      "extracted_at": "2026-12-03T22:25:01.629078+00:00",
-      "updated_at": "2026-12-03T22:25:01.629078+00:00"
     }
   ]
 }
