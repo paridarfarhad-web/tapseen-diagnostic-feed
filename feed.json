@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T21:34:39.421Z"
+    "updated_at": "2026-12-04T21:36:40.154Z"
   },
   "articles": [
+    {
+      "id": "2f038f2f-42f2-45c6-9b0f-087d91cbef4d",
+      "title": "Bernadette Peters Joins 'NCIS: New York' As Guest Star",
+      "summary": "Bernadette Peters will join the cast of CBS' LL Cool J-led series NCIS: New York as a guest star. She will portray Kelly Schaeffer, Special Agent Nick Schaeffer’s (Scott Caan) mom. NCIS: New York airs Tuesdays at 9 PM ET/PT on CBS and was recently renewed for a second season. In NCIS: New York, LL […]",
+      "content": "Bernadette Peters will join the cast of CBS ' LL Cool J-led series NCIS: New York as a guest star. She will portray Kelly Schaeffer, Special Agent Nick Schaeffer&#x2019;s (Scott Caan) mom.\n\nNCIS: New York airs Tuesdays at 9 PM ET/PT on CBS and was recently renewed for a second season .\n\nIn NCIS: New York , LL Cool J reprises his NCIS: Los Angeles role as NCIS Special Agent Sam Hanna, who returns to his hometown of New York City to the NCIS field office, partnering with a roguish agent, Nick Schaeffer, and helping lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThe series premiere opens with Sam&#x2019;s friend and Navy reservist Jack Halloway found dead, leading Sam to request permission from Assistant Special Agent-In-Charge Robyn Wells (Jennifer Beals) to investigate his friend&#x2019;s death. As the team investigates Jack&#x2019;s death, they work together to gather key information that can help find the culprits. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe cast also includes Jacqueline Byers, Shane Harper and Devin Druid.\n\nNCIS: New York is produced by CBS Studios and distributed by Paramount Global Content Distribution. R. Scott Gemmill, Byron Balasco, Adam Davidson, Kyle Harimoto, Joe Wilson, LL Cool J and Jason Barrett executive produce, with Balasco serving as showrunner. Executive producers include R. Scott Gemmill, Byron Balasco, Adam Davidson, Kyle Harimoto, LL Cool J and Jason Barrett, with Balasco serving as showrunner.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/bernadette-peters-cast-ncis-new-york-1237241072",
+      "published_at": "2026-12-04T21:35:22+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Bernadette-Peters.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 315,
+      "extracted_at": "2026-12-04T21:36:27.37134+00:00",
+      "updated_at": "2026-12-04T21:36:27.37134+00:00"
+    },
     {
       "id": "b0853a3f-7f7d-4d61-9b54-0d8556f73447",
       "title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
@@ -742,21 +757,6 @@
       "word_count": 325,
       "extracted_at": "2026-12-04T19:24:22.274247+00:00",
       "updated_at": "2026-12-04T19:24:22.274247+00:00"
-    },
-    {
-      "id": "d47a36d6-ca6b-47f9-a8ec-ccc530abcaea",
-      "title": "Paramount Hit With Class Action Over Employee Data Breach",
-      "summary": "The allegedly stolen data includes a directory of roughly 99,000 company employees, payroll records, social security numbers, home addresses and dates of birth, among other sensitive information.",
-      "content": "A proposed class action has been filed against Paramount faulting it for a data breach of employee personal information, accusing the company of failing to adopt adequate security measures to prevent against the hack and alert users of the incident.\n\nOn Nov. 26, the cybercriminal group Inception claimed to have stolen the data. It gave Paramount 24 hours to negotiate a deal for retrieval of the information before it's made available for download.\n\nThe data includes a directory of roughly 99,000 company employees, payroll records, social security numbers, home addresses and dates of birth, among other sensitive information. Other materials that were stolen: master key art for Paramount's movie and TV slate next year across Paramount+, Showtime, BET, MTV, guild residuals ledgers and an accounting report showing financial transactions recorded in CBS's ledger broken out by individual deals, according to a message from the group posted on its website. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV 'South Park' Returns to HBO Max, Will Stream Co-Exclusively With Paramount+ Business Pluto TV's Chief Thinks There's Too Many FAST Channels\n\nThe lawsuit was filed on Thursday in New York federal court as parent company Skydance , which didn't respond to a request for comment, marshals a plan for broad layoffs amid cost-cutting efforts to achieve $6 billion in savings. A Los Angeles County report issued earlier this year placed 2,500 jobs \"at potential risk\" in the area and 6,000 more globally.\n\nThe proposed class action alleges Paramount failed to properly safeguard the information amid a recent series of high-profile hacks. Last month, the intelligence arm of IT service management company Okta reported that a threat it had been tracking, whose targets had previously appeared on the leak site of hacker group ShinyHunters, had begun appearing on a site called Inception, the lawsuit says. The group used voice phishing, in which callers often impersonate support personnel to harvest employees' credentials and multi-factor authentication codes. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe lawsuit claims that Paramount maintains \"unreasonably deficient protections\" to safeguard against data breaches, including a lack of security measures for storing personal information and proper training for employees. The company also failed to follow Federal Trade Commission guidelines and industry standards for data security practices, the complaint says, like disposing of data that's no longer needed and encrypting information stored on computer networks.\n\nEmployees whose information was stolen are at heightened risk for identity theft and fraud, according to the lawsuit. The proposed class members bring claims for negligence, breach of implied contract and unjust enrichment. They seek at least $5 million.\n\nThe hack follows ShinyHunters accessing Ticketmaster's database to harvest the full names, addresses, emails, phone numebrs and credit card information of up to 560 million customers. The Live Nation-owned company took nearly two months to discover the breach and four months to notify impacted users.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/paramount-hit-class-action-employee-data-breach-1236769728",
-      "published_at": "2026-12-04T19:16:48+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 506,
-      "extracted_at": "2026-12-04T19:18:21.457741+00:00",
-      "updated_at": "2026-12-04T19:18:21.457741+00:00"
     }
   ]
 }
