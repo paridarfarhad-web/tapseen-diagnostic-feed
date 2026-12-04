@@ -1,9 +1,43 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-04T13:10:16.721Z
+Last Updated: 2026-12-04T13:18:17.109Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Court Dismisses GB News Challenge Over Ofcom's $130,000 Fine
+[1] GB News Loses Court Bid To Overturn Fine For Breaking UK Impartiality Rules
+Source: Deadline | Status: expanded | Words: 513
+Published: 2026-12-04T13:17:50+00:00
+URL: https://deadline.com/2026/12/gb-news-loses-court-battle-ofcom-rishi-sunak-1237240565
+------------------------------------------------------------
+SUMMARY:
+GB News has lost a legal bid to quash the £100,000 ($130,000) fine it received from Ofcom for breaking UK impartiality rules when broadcasting People’s Forum: The Prime Minister with Rishi Sunak. GB News aired the debate show in February 2024, but was admonished by Ofcom, which concluded that Sunak had a “mostly uncontested platform […]
+
+CONTENT / EXTRACTED DETAILS:
+GB News has lost a legal bid to quash the &#xA3;100,000 ($130,000) fine it received from Ofcom for breaking UK impartiality rules when broadcasting People&#x2019;s Forum: The Prime Minister with Rishi Sunak .
+
+GB News aired the debate show in February 2024, but was admonished by Ofcom , which concluded that Sunak had a &#x201C;mostly uncontested platform to promote the policies and performance of his government."
+
+The news channel, which has established itself as a noisy challenger to the BBC and Sky News since launching in the UK, challenged Ofcom's ruling in a judicial review. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News 'I'm A Celebrity... Get Me Out Of Here!' Row Over "Microaggressions" Sparks 900 Complaints News Sky-ITV: UK Competition Bodies Given Greenlight To Investigate $2.2B Deal By Culture Secretary
+
+On Friday, High Court judge Mrs Justice Collins Rice sided with Ofcom. In her ruling, she said Ofcom's decision was a "painstaking exercise" in discharging its regulatory duties. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+An Ofcom spokesperson said: &#x201C;We welcome today&#x2019;s judgment which unequivocally backs Ofcom&#x2019;s findings that GB News failed to comply with the special impartiality requirements in its programme, People&#x2019;s Forum: The Prime Minister.
+
+&#x201C;This sends a strong message to all broadcasters about the importance of complying with due impartiality rules which, by ensuring that audiences benefit from contrasting views around matters of major political controversy and current public policy, are central to our democracy.&#x201D;
+
+GB News is now considering an appeal. The broadcaster has previously won a landmark legal battle with Ofcom over a report by presenter Jacob Rees-Mogg about Donald Trump .
+
+In a statement, GB News CEO Angelos Frangopoulos said: "GB News respectfully disagrees with the Court's decision and is considering an appeal.
+
+&#x201C;We stand by the format of the People's Forum series and the democratic importance of giving the British people direct access to ask unfiltered questions of elected representatives, allowing the public to decide the issues for themselves.
+
+"We also maintain that Ofcom's decision to launch its investigation without first seeking relevant background information, was premature and undermined well-advanced arrangements for an equivalent programme with the Labour Party. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+&#x201C;We are nevertheless pleased that both Ofcom and the Court have recognised that, in principle, this format is capable of complying with the Broadcasting Code. We remain committed to the format and it will return in 2027.
+
+&#x201C;GB News remains the only broadcaster to succeed in judicial review proceedings against Ofcom in relation to the Broadcasting Code and will continue to robustly defend its journalism and the right to freedom of expression when required."
+
+============================================================
+[2] Court Dismisses GB News Challenge Over Ofcom's $130,000 Fine
 Source: Variety | Status: expanded | Words: 380
 Published: 2026-12-04T13:08:36+00:00
 URL: https://variety.com/2026/tv/global/gb-news-ofcom-rishi-sunak-high-court-1236965625
@@ -31,7 +65,7 @@ This is not the first time the two orgs have tussled in court. Last year the net
 Variety has contacted GB News for comment.
 
 ============================================================
-[2] 'Rivals' Cast Reimagines Wham!'s "Last Christmas" Music Video
+[3] 'Rivals' Cast Reimagines Wham!'s "Last Christmas" Music Video
 Source: The Hollywood Reporter | Status: expanded | Words: 380
 Published: 2026-12-04T13:05:54+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/watch-rivals-cast-wham-last-christmas-music-video-recreated-1236769436
@@ -59,7 +93,7 @@ And the production company wrapped things up with a pun. "We hope you love the v
 Watch the Rivals reimagining of "Last Christmas" right here to see if you can save yourself from tears &#x2013; of joy, that is.
 
 ============================================================
-[3] I Don't Think You Can See Everything Would Have Worked Without Amanda Seyfried
+[4] I Don't Think You Can See Everything Would Have Worked Without Amanda Seyfried
 Source: CinemaBlend | Status: expanded | Words: 255
 Published: 2026-12-04T13:05:00+00:00
 URL: https://www.cinemablend.com/movies/i-dont-think-you-can-see-everything-would-have-worked-without-amanda-seyfried
@@ -75,7 +109,7 @@ Amanda Seyfried shows up in You Can See Everything after the time jump, when Eli
 While Fielder's direction and line of questioning point out the bizarre nature of Holmes and Evans' relationship, he doesn't necessarily react the way the audience might. Amanda Seyfried, however, does just that. Her reactions to Evans getting power of attorney were just how I felt with my mouth agape throughout so much of the movie. And in a project that's largely about three very non-relatable characters, I found it necessary to have an observer like the Mean Girls star involved.
 
 ============================================================
-[4] I Just Found Out Ron Moore’s Favorite Battlestar Galactica Scene Was One ‘The Network Hated’
+[5] I Just Found Out Ron Moore’s Favorite Battlestar Galactica Scene Was One ‘The Network Hated’
 Source: CinemaBlend | Status: expanded | Words: 467
 Published: 2026-12-04T13:01:25+00:00
 URL: https://www.cinemablend.com/television/ron-moore-favorite-battlestar-galactica-scene-caprica-helo-starbuck-syfy-sci-fi-network-hated
@@ -99,7 +133,7 @@ You can see how this happens. The pacing on TV is traditionally very quick. Then
 Moore stuck to his guns with the network. He said he could just feel at the time he “knew this was the show at its best,” and ultimately he won the argument with the cabler. After that, he knew when there were moments he would “fight and die for” and he tried to pepper them into Battlestar Galactica , because he knew that was what the show was really about.
 
 ============================================================
-[5] International Insider: Farewell, Mr Caine; Channel 4 Fumbles Huw Edwards Doc; Spain Lurches Right
+[6] International Insider: Farewell, Mr Caine; Channel 4 Fumbles Huw Edwards Doc; Spain Lurches Right
 Source: Deadline | Status: expanded | Words: 1450
 Published: 2026-12-04T13:00:00+00:00
 URL: https://deadline.com/2026/12/international-insider-michael-caine-dead-reaction-1237240526
@@ -145,7 +179,7 @@ Vox populi: Spain spent nearly 40 years under the brutal dictatorship of General
 School's Out - The cast and crew of Maxton Hall &#x2013; The World Between Us gathered in Berlin for the world premiere of the final season of the Prime Video international hit.
 
 ============================================================
-[6] ‘Backrooms’ Director Kane Parsons Signs A24 Deal, Reportedly Worth $20 Million
+[7] ‘Backrooms’ Director Kane Parsons Signs A24 Deal, Reportedly Worth $20 Million
 Source: Variety | Status: expanded | Words: 419
 Published: 2026-12-04T12:31:30+00:00
 URL: https://variety.com/2026/film/global/backrooms-director-kane-parsons-signs-a24-deal-1236965563
@@ -171,7 +205,7 @@ Speaking at the Torino Film Festival last week, Ejiofor revealed that he had ini
 As Ejiofor has since discovered, age is just a number. As is the reported $20 million figure on the contract Parsons has signed with A24.
 
 ============================================================
-[7] 'The Tiger Who Came to Tea' Returns to London's West End in August
+[8] 'The Tiger Who Came to Tea' Returns to London's West End in August
 Source: Variety | Status: expanded | Words: 263
 Published: 2026-12-04T12:21:33+00:00
 URL: https://variety.com/2026/theater/global/the-tiger-who-came-to-tea-london-west-end-1236965607
@@ -199,7 +233,7 @@ Musical arrangements are by Peter Pontzen, musical director is Mike Cotton and m
 The show is produced by Nicoll Entertainment.
 
 ============================================================
-[8] Superman's Greatest Prison May Now Be the One Place He Can Never Escape
+[9] Superman's Greatest Prison May Now Be the One Place He Can Never Escape
 Source: ComicBook.com | Status: expanded | Words: 845
 Published: 2026-12-04T12:09:00+00:00
 URL: https://comicbook.com/comics/feature/supermans-greatest-prison-may-now-be-the-one-place-he-can-never-escape
@@ -231,7 +265,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] 'The Violinist' &#038; 'Raahk' Win At Asian Academy Creative Awards
+[10] 'The Violinist' &#038; 'Raahk' Win At Asian Academy Creative Awards
 Source: Deadline | Status: expanded | Words: 404
 Published: 2026-12-04T12:03:57+00:00
 URL: https://deadline.com/2026/12/asian-academy-creative-awards-the-violinist-raahk-winners-1237240534
@@ -259,7 +293,7 @@ As for the directing awards, Kazataka Watanabe won Best Direction (Scripted) for
 Here's a full list of winners from the event, which is held annually as part of the Singapore Media Festival.
 
 ============================================================
-[10] Celine Dion to Headline London’s BST Hyde Park Festival in July
+[11] Celine Dion to Headline London’s BST Hyde Park Festival in July
 Source: Variety | Status: expanded | Words: 362
 Published: 2026-12-04T12:00:00+00:00
 URL: https://variety.com/2026/music/global/celine-dion-london-concerts-bst-hyde-park-festival-1236964675
@@ -285,7 +319,7 @@ Dion&#x2019;s return to the stage at one point seemed unlikely after she was dia
 Tickets for her London shows go on sale Dec. 11.
 
 ============================================================
-[11] Mark Rober Plays Principal in New Trailer for Netflix, CrunchLabs Series 'Schooled!'
+[12] Mark Rober Plays Principal in New Trailer for Netflix, CrunchLabs Series 'Schooled!'
 Source: Variety | Status: expanded | Words: 441
 Published: 2026-12-04T11:53:17+00:00
 URL: https://variety.com/2026/tv/global/mark-rober-schooled-netflix-crunchlabs-trailer-1236965527
@@ -315,7 +349,7 @@ Rober, a former NASA engineer and science educator, has garnered more than 77 mi
 &#x201C;I couldn&#x2019;t be more stoked to team up with Netflix and Jimmy Kimmel to bring &#x2018;Schooled!&#x2019; to life,&#x201D; said Rober of the new format when it was first announced earlier this year. &#x201C;Our series is about giving kids a stage big enough for their ideas. This will be the ultimate playground for science, creativity, and competition to come together. I&#x2019;m so pumped to see what these students come up with. My expectations are high. I&#x2019;m ready to be blown away.&#x201D;
 
 ============================================================
-[12] Mediawan's Eric Hannezo on Launching French 'SNL' and Winning Over Gen Z Audiences With Comedy, Rap and Sports
+[13] Mediawan's Eric Hannezo on Launching French 'SNL' and Winning Over Gen Z Audiences With Comedy, Rap and Sports
 Source: Variety | Status: expanded | Words: 1120
 Published: 2026-12-04T11:47:25+00:00
 URL: https://variety.com/2026/tv/global/mediawans-eric-hannezo-french-snl-gen-z-audiences-1236964552
@@ -367,7 +401,7 @@ With competition for audiences increasingly fierce, he believes "what needs to p
 "When you're creating a format, you have to free yourself from conventions and believe that your idea can be better than what's already out there."
 
 ============================================================
-[13] Chris Hemsworth Charged at by Man During 'Avengers: Doomsday' Event in Australia
+[14] Chris Hemsworth Charged at by Man During 'Avengers: Doomsday' Event in Australia
 Source: Variety | Status: expanded | Words: 327
 Published: 2026-12-04T11:41:17+00:00
 URL: https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567
@@ -391,7 +425,7 @@ Bishop added: "The security team all went to work … and Chris Hemsworth looked
 Representatives for Hemsworth, Disney and Marvel did not immediately respond to Variety 's request for comment.
 
 ============================================================
-[14] 5 2000s Christmas Movies That We've All Seen, But Have Aged Like Milk Left for Santa
+[15] 5 2000s Christmas Movies That We've All Seen, But Have Aged Like Milk Left for Santa
 Source: ComicBook.com | Status: expanded | Words: 1093
 Published: 2026-12-04T11:28:00+00:00
 URL: https://comicbook.com/movies/list/5-2000s-christmas-movies-that-weve-all-seen-but-have-aged-like-milk-left-for-santa
@@ -433,7 +467,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] 'History Of Violence': First Look At German Adaptation Of Hit French Novel, Casting Revealed
+[16] 'History Of Violence': First Look At German Adaptation Of Hit French Novel, Casting Revealed
 Source: Deadline | Status: expanded | Words: 410
 Published: 2026-12-04T11:27:19+00:00
 URL: https://deadline.com/2026/12/history-of-violence-first-look-german-adaptation-cast-1237240537
@@ -457,7 +491,7 @@ The film is produced by Flimmer (Christopher Zwickler and Solmaz Sohrabi) in co-
 Louis&#x2019; lauded debut novel The End Of Eddy was published in 2014 when the writer was only 21. It was loosely adapted by Anne Fontaine into the movie Reinventing Marvin , starring Finnegan Oldfield.
 
 ============================================================
-[16] Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event
+[17] Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event
 Source: Deadline | Status: expanded | Words: 374
 Published: 2026-12-04T11:15:24+00:00
 URL: https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539
@@ -477,7 +511,7 @@ Avengers: Doomsday is set to open in theaters on December 18 in the U.S., with H
 Last month, we reported that Doomsday pre-sales are now north of $100M. Tickets went on sale for Avengers: Doomsday on July 20. The film is said to follow the MCU superheroes, including the X-Men, the Fantastic Four, the Thunderbolts, and the Wakandans, as they reunite to take down Robert Downey Jr.&#x2019;s Doctor Doom.
 
 ============================================================
-[17] Disney Confirms the Plot for Its Next Park Ride Turned TV Show, And Yeah, It's Weird
+[18] Disney Confirms the Plot for Its Next Park Ride Turned TV Show, And Yeah, It's Weird
 Source: ComicBook.com | Status: expanded | Words: 585
 Published: 2026-12-04T11:08:00+00:00
 URL: https://comicbook.com/tv-shows/news/disney-confirms-the-plot-for-its-next-park-ride-turned-tv-show-and-yeah-its-weird
@@ -503,7 +537,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] 'Eternal Return’ Review: Naomi Scott and Kit Harington's Chemistry Elevates an Endearing if Over-Plotted Romantasy
+[19] 'Eternal Return’ Review: Naomi Scott and Kit Harington's Chemistry Elevates an Endearing if Over-Plotted Romantasy
 Source: Variety | Status: expanded | Words: 818
 Published: 2026-12-04T11:04:05+00:00
 URL: https://variety.com/2026/film/reviews/eternal-return-review-1236965257
@@ -527,7 +561,7 @@ Still, there is something endearing about how &#x201C;Eternal Return&#x201D; lea
 While the slight twist in the tale is one you will see coming, you&#x2019;re still thankful for its arrival &#x2014; as it propels &#x201C;Eternal Return&#x201D; to a sturdier conclusion about the unknowability of life, in spite of death&#x2019;s inevitability. All you can do is rise to the occasion right in front of you.
 
 ============================================================
-[19] This Christmas Movie Sequel Has Been on My Wishlist for 11 Years Now, But I'm Afraid It's Doomed
+[20] This Christmas Movie Sequel Has Been on My Wishlist for 11 Years Now, But I'm Afraid It's Doomed
 Source: ComicBook.com | Status: expanded | Words: 792
 Published: 2026-12-04T10:48:00+00:00
 URL: https://comicbook.com/movies/feature/this-christmas-movie-sequel-has-been-on-my-wishlist-for-11-years-now-but-im-afraid-its-doomed
@@ -559,7 +593,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] Black Panther 3 Filming Update Is Marvel's Least Surprising News of 2026
+[21] Black Panther 3 Filming Update Is Marvel's Least Surprising News of 2026
 Source: ComicBook.com | Status: expanded | Words: 569
 Published: 2026-12-04T10:45:00+00:00
 URL: https://comicbook.com/movies/news/black-panther-3-filming-update-is-marvels-least-surprising-news-of-2026
@@ -583,7 +617,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] Recasting the Original The Silence of the Lambs for 2026
+[22] Recasting the Original The Silence of the Lambs for 2026
 Source: ComicBook.com | Status: expanded | Words: 979
 Published: 2026-12-04T10:07:00+00:00
 URL: https://comicbook.com/movies/list/recasting-the-original-the-silence-of-the-lambs-for-2026
@@ -619,7 +653,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Lana Del Rey Drops First Holiday Song 'Calico Christmas'
+[23] Lana Del Rey Drops First Holiday Song 'Calico Christmas'
 Source: Variety | Status: expanded | Words: 319
 Published: 2026-12-04T09:54:32+00:00
 URL: https://variety.com/2026/music/news/lana-del-rey-holiday-song-calico-christmas-1236965492
@@ -641,7 +675,7 @@ As she mentioned in her Instagram caption, Del Rey has two albums on the way: "S
 Listen to "Calico Christmas" below.
 
 ============================================================
-[23] Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.
+[24] Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.
 Source: Variety | Status: expanded | Words: 502
 Published: 2026-12-04T09:47:59+00:00
 URL: https://variety.com/2026/tv/global/netflix-tax-uk-bbc-concerning-state-department-1236965501
@@ -675,7 +709,7 @@ It is unclear whether the license fee extension would apply to niche streamers s
 Variety has contacted the Department of Culture, Media and Sport for comment.
 
 ============================================================
-[24] Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner &#038; CEO
+[25] Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner &#038; CEO
 Source: Deadline | Status: expanded | Words: 367
 Published: 2026-12-04T09:39:45+00:00
 URL: https://deadline.com/2026/12/kevin-trehy-in-plain-sight-group-partner-ceo-1237240519
@@ -697,7 +731,7 @@ Trehy joins a leadership team that includes Mark O'Sullivan, Richard Caleel, Par
 IPS has delivered production services on Lionsgate's Now You See Me: Now You Don't in Belgium, Angel Studios' Bonhoeffer in Ireland and Belgium, and Jericho Ridge in Kosovo and the UK.
 
 ============================================================
-[25] Marvel's Forgotten Punisher Movie Still Holds Up 18 Years Later, And Its Star Deserved Another Shot
+[26] Marvel's Forgotten Punisher Movie Still Holds Up 18 Years Later, And Its Star Deserved Another Shot
 Source: ComicBook.com | Status: expanded | Words: 856
 Published: 2026-12-04T09:22:00+00:00
 URL: https://comicbook.com/movies/feature/marvels-forgotten-punisher-movie-still-holds-up-18-years-later-and-its-star-deserved-another-shot
@@ -729,7 +763,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[26] Russell Brand Appeals Rape and Sexual Assault Convictions
+[27] Russell Brand Appeals Rape and Sexual Assault Convictions
 Source: Variety | Status: expanded | Words: 100
 Published: 2026-12-04T09:21:28+00:00
 URL: https://variety.com/2026/film/global/russell-brand-appeal-rape-sexual-assault-convictions-1236965491
@@ -745,7 +779,7 @@ The comedian and actor was sentenced to 10-and-a-half years in prison last month
 According to the BBC, the Court of Appeal has received an application submitted on Brand&#x2019;s behalf, and the Metropolitan Police said it was aware he had "lodged notice of an appeal against his conviction and sentence." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[27] Russell Brand Lodges Appeal Over Rape and Sexual Assault Convictions
+[28] Russell Brand Lodges Appeal Over Rape and Sexual Assault Convictions
 Source: The Hollywood Reporter | Status: expanded | Words: 450
 Published: 2026-12-04T09:14:58+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/russell-brand-appeal-rape-and-sexual-assault-prison-1236769400
@@ -775,7 +809,7 @@ Many have been urging the British government to revise consent laws in England, 
 Read The Hollywood Reporter 's deep-dive into how Brand got caught .
 
 ============================================================
-[28] Tom Cullen &#038; Christopher Eccleston Lead BBC Crime Drama Series 'Furnace Town' With Gareth Evans Directing
+[29] Tom Cullen &#038; Christopher Eccleston Lead BBC Crime Drama Series 'Furnace Town' With Gareth Evans Directing
 Source: Deadline | Status: expanded | Words: 610
 Published: 2026-12-04T09:00:00+00:00
 URL: https://deadline.com/2026/12/tom-cullen-christopher-eccleston-bbc-drama-furnace-town-1237240130
@@ -801,7 +835,7 @@ Lindsay Salt, Director of BBC Drama, commented: &#x201C;In Furnace Town (w/t), P
 Nick Andrews, Head of Commissioning at BBC Cymru Wales, added: " Furnace Town (w/t) is going to be a terrific show! The creative team are world class. We&#x2019;re utterly delighted to be playing our part in commissioning another series that proudly reflects modern Welsh storytelling at its very best &#x2013; and its Port Talbot as you&#x2019;ve never seen before.&#x201D;
 
 ============================================================
-[29] Star Wars Dropped a Wild Mystery Six Years Ago, And We May Never Get an Actual Answer
+[30] Star Wars Dropped a Wild Mystery Six Years Ago, And We May Never Get an Actual Answer
 Source: ComicBook.com | Status: expanded | Words: 1314
 Published: 2026-12-04T08:39:00+00:00
 URL: https://comicbook.com/tv-shows/feature/star-wars-dropped-a-wild-mystery-six-years-ago-and-we-may-never-get-an-actual-answer
@@ -839,7 +873,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] 'EXcape Island': Banijay's Latest Format Tasks Reunited Reality Exes To Escape A Tropical Paradise
+[31] 'EXcape Island': Banijay's Latest Format Tasks Reunited Reality Exes To Escape A Tropical Paradise
 Source: Deadline | Status: expanded | Words: 533
 Published: 2026-12-04T08:30:00+00:00
 URL: https://deadline.com/2026/12/excape-island-banijay-format-acquisition-1237239373
@@ -867,7 +901,7 @@ EXcape Island comes from French format maker AH! Production , which is part of P
 "AH Production has once again demonstrated the enduring appeal of reality competition formats and their ability to spark wider conversations. Together with Banijay Entertainment , we look forward to seeing EXcape Island reach new audiences and territories around the world."
 
 ============================================================
-[31] Trump Administration "Concerned" By UK Plan To Force Netflix Subscribers To Fund BBC
+[32] Trump Administration "Concerned" By UK Plan To Force Netflix Subscribers To Fund BBC
 Source: Deadline | Status: expanded | Words: 465
 Published: 2026-12-04T08:09:02+00:00
 URL: https://deadline.com/2026/12/trump-concerned-uk-force-netflix-subscribers-fund-bbc-1237240500
@@ -897,7 +931,7 @@ On Thursday, Burnham said: "I'm leading a cost of living government, so I want t
 The issue could come to a head as early as next week, when the government is expected to publish a policy paper on the BBC and UK media.
 
 ============================================================
-[32] Russell Brand Lodges Appeal Against Rape &#038; Sexual Assault Convictions
+[33] Russell Brand Lodges Appeal Against Rape &#038; Sexual Assault Convictions
 Source: Deadline | Status: expanded | Words: 439
 Published: 2026-12-04T07:24:22+00:00
 URL: https://deadline.com/2026/12/russell-brand-appeal-rape-sexual-assault-convictions-1237240497
@@ -927,7 +961,7 @@ Brand maintained his innocence throughout the trial. He continued to deny his cr
 Since Brand's conviction, he has faced a number of new allegations of sexual misconduct. The Met Police said "detectives are assessing this information as part of their ongoing enquiries."
 
 ============================================================
-[33] In Nepal's Oscar Hopeful 'Elephants in the Fog,' Non-Professional Actors Challenge Gender and Family Norms
+[34] In Nepal's Oscar Hopeful 'Elephants in the Fog,' Non-Professional Actors Challenge Gender and Family Norms
 Source: The Hollywood Reporter | Status: expanded | Words: 1587
 Published: 2026-12-04T07:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/oscars-2027-international-film-nepal-elephants-in-the-fog-1236761976
@@ -979,7 +1013,7 @@ So, how does he feel? "I'm very happy, but at the same time, it's a very humblin
 "I was talking with Puspa about this award thing when we received the award at Cannes," Shah tells THR . We actually received two awards. One was the jury award, and the other was the best sound creation award." And the latter had special meaning for him and the Kinnar community. Concludes the creative: "Puspa said that for the longest time, people didn't want to hear about them. 'Now that we received the sound award, no one can stop hearing our sound. We are visible.' Hearing that from Puspa and the other women was a [sign that] I'm successful. It was so overwhelming."
 
 ============================================================
-[34] Cuba Gooding Jr.'s Space Thriller 'Quantum Supremacy' Lands at Hong Kong's Cappu Films (EXCLUSIVE)
+[35] Cuba Gooding Jr.'s Space Thriller 'Quantum Supremacy' Lands at Hong Kong's Cappu Films (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 353
 Published: 2026-12-04T06:00:00+00:00
 URL: https://variety.com/2026/film/news/cuba-gooding-jr-space-thriller-quantum-supremacy-cappu-sales-1236963080
@@ -1001,7 +1035,7 @@ Jesse Baget directed the sci-fi action film, an independent production that drew
 Cappu Films has roots in production and now handles international sales alongside selected distribution at home in Hong Kong and in mainland China, with a catalog spanning commercial and arthouse titles. In recent months it has taken worldwide sales on Shan Jiang's Tribeca-premiered queer romance "Ephemera" and, at Tokyo's TIFFCOM in October, closed deals taking Chinese sci-fi thriller "Variant" to North America, Europe, Asia and Latin America.
 
 ============================================================
-[35] Dispatch Season 2 Announced in Mysterious Trailer
+[36] Dispatch Season 2 Announced in Mysterious Trailer
 Source: ComicBook.com | Status: expanded | Words: 257
 Published: 2026-12-04T05:56:12+00:00
 URL: https://comicbook.com/gaming/news/dispatch-season-2-announced-in-mysterious-trailer
@@ -1025,7 +1059,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] MS NOW Reaches Agreement With Writers Guild East
+[37] MS NOW Reaches Agreement With Writers Guild East
 Source: The Hollywood Reporter | Status: expanded | Words: 440
 Published: 2026-12-04T05:22:29+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/ms-now-agreement-writers-guild-east-1236769343
@@ -1049,7 +1083,7 @@ Kutler, MS NOW svp of programming Greg Kordick and MS NOW svp of digital, audio 
 &#x201C;Our responsibility as a company is to create the opportunities, resources, and pathways for our employees to grow alongside that evolution," the memo continued. "We want the people who have helped make MS NOW successful today to be equipped to succeed in whatever this industry looks like five, ten, or twenty years from now. Investing in our employees and investing in the future of our business are not competing priorities. One cannot succeed without the other.&#x201D;
 
 ============================================================
-[37] Druski Releases Debut Album, a Soundtrack to His Netflix Series 'Collect &#038; Praise'
+[38] Druski Releases Debut Album, a Soundtrack to His Netflix Series 'Collect &#038; Praise'
 Source: Variety | Status: expanded | Words: 313
 Published: 2026-12-04T05:00:00+00:00
 URL: https://variety.com/2026/music/news/druski-releases-album-collect-and-praise-1236964919
@@ -1073,7 +1107,7 @@ The series is the first project produced as part of a multi-year deal Druski sig
 Druski has had a big year. In November, he hosted "Saturday Night Live," delivering the show's biggest ratings in two years and the most-streamed episode in Peacock history. Earlier this year, he became the youngest-ever host of the BET Awards.
 
 ============================================================
-[38] MS NOW And WGAE Reach Tentative Agreement On New Contract
+[39] MS NOW And WGAE Reach Tentative Agreement On New Contract
 Source: Deadline | Status: expanded | Words: 189
 Published: 2026-12-04T04:28:42+00:00
 URL: https://deadline.com/2026/12/ms-now-wgae-agreement-four-year-contract-1237240469
@@ -1089,7 +1123,7 @@ MS NOW President Rebecca Kutler said in a statement, "I&#x2019;m pleased that MS
 The WGAE did not immediately return a request for comment. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[39] Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline
+[40] Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline
 Source: Deadline | Status: expanded | Words: 820
 Published: 2026-12-04T04:05:23+00:00
 URL: https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450
@@ -1119,7 +1153,7 @@ Besides time and a busy exit agenda for the still MAGA dominated GOP, another po
 The December 10th date of the still Republican-run powerful Ways and Means Committee get-together also comes one week before Washington finally breaks for the yea Congress won't return until January 3, 2027, when the new 120th Congress will to be sworn in with its House and Senate Democratic majorities. If the tax incentive legislation is punted to next year it many find the Congressional agenda even tighter as Democrats move to undo much of Trump's second term and introduce a slew of affordability themed bills. Among those changes, current ranking member Rep. Richard Neal (D-MA) is poised to be the new Ways and Means chair.
 
 ============================================================
-[40] ‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’
+[41] ‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’
 Source: Variety | Status: expanded | Words: 3019
 Published: 2026-12-04T04:00:00+00:00
 URL: https://variety.com/2026/tv/news/cupertino-spoilers-kings-terrifying-ai-stories-skydance-1236963766
@@ -1211,7 +1245,7 @@ Robert: It was very much a mimicking of what making a TV show is like. So when o
 This interview has been edited and condensed.
 
 ============================================================
-[41] Princess Diana's "Revenge Dress" Heading to Auction, With $150K Starting Bid
+[42] Princess Diana's "Revenge Dress" Heading to Auction, With $150K Starting Bid
 Source: The Hollywood Reporter | Status: expanded | Words: 384
 Published: 2026-12-04T03:31:17+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/lifestyle-news/princess-diana-revenge-dress-auction-1236769285
@@ -1241,7 +1275,7 @@ Afterward, the British press dubbed her look the "revenge dress," marking it as 
 Princess Diana died in a car crash in Paris in August 1997.
 
 ============================================================
-[42] Marvel Keeps Repeating the Same Wolverine Story, and It's Time for Something New
+[43] Marvel Keeps Repeating the Same Wolverine Story, and It's Time for Something New
 Source: ComicBook.com | Status: expanded | Words: 986
 Published: 2026-12-04T03:21:00+00:00
 URL: https://comicbook.com/comics/feature/marvel-keeps-repeating-the-same-wolverine-story-and-its-time-for-something-new
@@ -1279,7 +1313,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] 10 Great Anime to Watch on Netflix in December 2026
+[44] 10 Great Anime to Watch on Netflix in December 2026
 Source: ComicBook.com | Status: expanded | Words: 1901
 Published: 2026-12-04T03:19:00+00:00
 URL: https://comicbook.com/anime/list/10-great-anime-to-watch-on-netflix-in-december-2026
@@ -1339,7 +1373,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] Michael Fassbender Hopes Netflix's 'Kennedy' Has Longevity Of 'The Crown' As U.S. Political Dynasty's Story Gets "More Emotionally Rich Over Time"
+[45] Michael Fassbender Hopes Netflix's 'Kennedy' Has Longevity Of 'The Crown' As U.S. Political Dynasty's Story Gets "More Emotionally Rich Over Time"
 Source: Deadline | Status: expanded | Words: 415
 Published: 2026-12-04T03:10:48+00:00
 URL: https://deadline.com/2026/12/michael-fassbender-hopes-netflix-kennedy-longevity-the-crown-1237240440
@@ -1365,7 +1399,7 @@ Based on Fredrik Logevall's JFK: Coming of Age in the American Century, 1917&#x2
 Premiering March 25, 2027 on Netflix, the biographical drama also features historical figures like Gloria Swanson (Imogen Poots), Charles Lindberg (Wyatt Russell), Winston Churchill (Albert Welling), Franklin D. Roosevelt (Toby Huss) and J. Edgar Hoover (Eddie Marsan).
 
 ============================================================
-[45] All 6 Seasons of an Iconic Teen Supernatural Drama Just Got a New Streaming Home Just a Few Days After Leaving Netflix
+[46] All 6 Seasons of an Iconic Teen Supernatural Drama Just Got a New Streaming Home Just a Few Days After Leaving Netflix
 Source: ComicBook.com | Status: expanded | Words: 565
 Published: 2026-12-04T03:03:28+00:00
 URL: https://comicbook.com/tv-shows/news/all-6-seasons-of-an-iconic-teen-supernatural-drama-just-got-a-new-streaming-home-just-a-few-days-after-leaving-netflix
@@ -1389,7 +1423,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.
+[47] Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.
 Source: The Hollywood Reporter | Status: expanded | Words: 350
 Published: 2026-12-04T02:54:47+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/taylor-swift-surprise-cameo-chiefs-game-los-angeles-1236769296
@@ -1411,7 +1445,7 @@ On Wednesday, after director Greta Gerwig presented her the award, Swift gave an
 &#x201C;Life is a mess that we sometimes feel we can control,&#x201D; she later added. &#x201C;But ultimately all we control is our outlook and our reactions. And not that any of you need my advice, but it really helped me to learn that if I could begin to expect the randomness and the calamity of problems that can arise every day, I can truly be grateful for the projects that go smoothly or the blissful days when it all falls into place just right.&#x201D;
 
 ============================================================
-[47] Dragon Ball Super's Perfect Ending Has Been Right in Front Of Us All Along
+[48] Dragon Ball Super's Perfect Ending Has Been Right in Front Of Us All Along
 Source: ComicBook.com | Status: expanded | Words: 920
 Published: 2026-12-04T02:48:00+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-supers-perfect-ending-has-been-right-in-front-of-us-all-along
@@ -1443,7 +1477,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[48] The Best Stephen King TV Series of the Century Is About to Get Harder to Watch In 2027
+[49] The Best Stephen King TV Series of the Century Is About to Get Harder to Watch In 2027
 Source: ComicBook.com | Status: expanded | Words: 724
 Published: 2026-12-04T02:30:00+00:00
 URL: https://comicbook.com/tv-shows/news/the-best-stephen-king-tv-series-of-the-century-is-about-to-get-harder-to-watch-in-2027
@@ -1467,7 +1501,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[49] 18 Years Ago, One Piece Had Already Solved the Biggest Mystery Behind Luffy's Power
+[50] 18 Years Ago, One Piece Had Already Solved the Biggest Mystery Behind Luffy's Power
 Source: ComicBook.com | Status: expanded | Words: 792
 Published: 2026-12-04T02:26:00+00:00
 URL: https://comicbook.com/anime/feature/18-years-ago-one-piece-had-already-solved-the-biggest-mystery-behind-luffys-power
@@ -1495,32 +1529,4 @@ Do you think One Piece is setting up the stage for Luffy’s Gear 6? What kind o
 Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
 
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[50] House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit
-Source: Variety | Status: expanded | Words: 487
-Published: 2026-12-04T02:23:11+00:00
-URL: https://variety.com/2026/film/news/house-hearing-hollywood-tax-credit-1236965259
-------------------------------------------------------------
-SUMMARY:
-The House Ways and Means Committee will hold a hearing next Thursday on the state of the U.S. film industry, as Congress considers whether to pass the first-ever federal film incentive. The committee's Republican chairman, Jason Smith, issued an advisory indicating that the hearing will address domestic production and "relevant federal tax policy consideration." It […]
-
-CONTENT / EXTRACTED DETAILS:
-The House Ways and Means Committee will hold a hearing next Thursday on the state of the U.S. film industry, as Congress considers whether to pass the first-ever federal film incentive .
-
-The committee's Republican chairman, Jason Smith, issued an advisory indicating that the hearing will address domestic production and "relevant federal tax policy consideration." It will take place at 10 a.m. Eastern. Related Stories 'Thursday Murder Club' Author Says Wife's Casting in Netflix Adaptation Was a Coincidence: 'It Had Nothing to Do With Me' Kevin Kline Reunites With Meryl Streep in 'The Corrections' Series at Netflix
-
-Supporters of the Hollywood tax credit have been looking to line up celebrity speakers for the hearing in the past few days. Congress has just two weeks left to pass a bill this session. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-Noah Wyle appeared at a field hearing on the issue that was organized by Sen. Adam Schiff last March. Matt Loeb, the international president of IATSE, also testified at that hearing. Christopher Nolan, the president of the Directors Guild of America, has also been active on the issue, penning a letter to the leaders of both houses this week.
-
-"The simple truth is that the U.S. cannot compete with the sixty-five national tax incentives offered by other countries that currently lure our work overseas," he wrote, along with Russell Hollander, the guild's national executive director.
-
-The Motion Picture Association and the Hollywood unions have been lobbying for the measure to be included in a bipartisan tax package that would move through both houses by the end of the year. Sen. Ron Wyden, the ranking Democrat on the Senate Finance Committee, has been seen as a pivotal player on the issue, and has raised concerns about the fiscal impact.
-
-President Trump endorsed a federal tax credit for film production in August, and has touted it several times since then as key to saving Hollywood from foreign competition. The Motion Picture, Television and Entertainment Revitalization Act, introduced in September, is now up to 92 sponsors in the House and 14 in the Senate. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-The bill would create a 20%-30% transferable tax credit for domestic labor costs on films and TV shows, including animation and unscripted shows. It would also include post-production and pre-production, and would stack on top of state incentives. In some states, it would create an effective subsidy of 50% or more, surpassing the incentives available in most of Europe and Canada.
-
-Though support for the measure is bipartisan, backers have stressed the importance of trying to pass the measure before Democrats take control of Congress in January. A delay might slow momentum and cause the proposal to slide down the list of priorities.
 
