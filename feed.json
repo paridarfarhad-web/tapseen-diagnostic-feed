@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-04T14:02:21.490Z"
+    "updated_at": "2026-12-04T14:16:20.422Z"
   },
   "articles": [
+    {
+      "id": "93b1b2ed-88db-4a6b-b15e-bed9b3ec3843",
+      "title": "‘The Twin’ Trailer: Jamie Dornan &#038; Mackenzie Davis Star In Netflix’s Psychological Thriller Arriving January 1",
+      "summary": "Remember “The Undertow”? No? Well, to be fair, it’s been a while. First announced in 2024 and shot in Scotland that same year, the Jamie Dornan and Mackenzie Davis psychological thriller has been sitting on the shelf for quite some time. Now sporting a more literal title, “The Twin,” the six-episode limited series is finally seeing the light of day, with Netflix releasing the drama on New Year’s Day, nearly three years after production began. Continue reading ‘The Twin’ Trailer: Jamie Dornan & Mackenzie Davis Star In Netflix’s Psychological Thriller Arriving January 1 at The Playlist.",
+      "content": "Remember “The Undertow”? No? Well, to be fair, it’s been a while. First announced in 2024 and shot in Scotland that same year, the Jamie Dornan and Mackenzie Davis psychological thriller has been sitting on the shelf for quite some time. Now sporting a more literal title, “The Twin,” the six-episode limited series is finally seeing the light of day, with Netflix releasing the drama on New Year’s Day, nearly three years after production began. Continue reading ‘The Twin’ Trailer: Jamie Dornan & Mackenzie Davis Star In Netflix’s Psychological Thriller Arriving January 1 at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/the-twin-trailer-jamie-dornan-mackenzie-davis-netflix-20261204",
+      "published_at": "2026-12-04T14:15:23+00:00",
+      "image_url": "https://www.youtube.com/embed/OCdw-QVXUbU",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 96,
+      "extracted_at": "2026-12-04T14:16:08.186391+00:00",
+      "updated_at": "2026-12-04T14:16:08.186391+00:00"
+    },
     {
       "id": "de937a22-c152-4f08-9ab4-66975fcba92f",
       "title": "Byron Allen Launching BuzzFeed TV in Free Streaming Push",
@@ -742,21 +757,6 @@
       "word_count": 257,
       "extracted_at": "2026-12-04T05:57:19.266335+00:00",
       "updated_at": "2026-12-04T05:57:19.266335+00:00"
-    },
-    {
-      "id": "81af5341-73f8-4f41-b512-84dfcd521d32",
-      "title": "MS NOW Reaches Agreement With Writers Guild East",
-      "summary": "\"Since day one, Versant has stood behind MS NOW with investments in our people and our journalism. We have bargained in good faith, and we have always supported our colleagues’ right to organize and be represented,\" president Rebecca Kutler said in a statement Thursday.",
-      "content": "MS NOW and the Writers Guild of America East have reached an agreement in principle on a four-year contract renewal for its editorial employees represented by WGAE.\n\n\"I&#x2019;m pleased that MS NOW and WGA East have reached an agreement in principle on a new four-year contract,\" president Rebecca Kutler said in a statement Thursday. \"Since day one, Versant has stood behind MS NOW with investments in our people and our journalism. We have bargained in good faith, and we have always supported our colleagues&#x2019; right to organize and be represented. One thing that will always remain constant: we will continue to show up for our audience.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Business Chris Jansing Exiting MS NOW After 28 Years Business Top MS NOW Hosts Sign Letter Urging Versant to Ink Deal With Writers Guild East Members (Exclusive)\n\nMS NOW secured a four-year term for the unit as opposed to the proposed three-year term. The former contract was set to expire on Thursday.\n\nThe agreement arrives after The Hollywood Reporter reported that several on-air hosts and journalists signed an open letter calling on parent company Versant to reach an agreement with its staffers who are members of the WGAE. Rachel Maddow, Jen Psaki, Chris Hayes, Lawrence O&#x2019;Donnell, Ali Velshi, Alicia Menendez, Symone Sanders Townsend, Jacob Soboroff, Chris Jansing and Katie Phang were among those who signed.\n\n&#x201C;Let me be clear: we support our employees' right to organize, to be represented, and to advocate for themselves. That has never been in question, nor should it be,\" Kutler said in a memo sent to staff at the time.\n\nKutler, MS NOW svp of programming Greg Kordick and MS NOW svp of digital, audio and longform Madeleine Haeringer sent a memo to staff on Thursday, which read in part, \"We have spent nearly two and a half months meeting regularly with WGAE representatives, sat at the bargaining table for more than 120 hours, and exchanged approximately 20 proposals.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\n&#x201C;Our responsibility as a company is to create the opportunities, resources, and pathways for our employees to grow alongside that evolution,\" the memo continued. \"We want the people who have helped make MS NOW successful today to be equipped to succeed in whatever this industry looks like five, ten, or twenty years from now. Investing in our employees and investing in the future of our business are not competing priorities. One cannot succeed without the other.&#x201D;",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/ms-now-agreement-writers-guild-east-1236769343",
-      "published_at": "2026-12-04T05:22:29+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 440,
-      "extracted_at": "2026-12-04T05:23:17.9281+00:00",
-      "updated_at": "2026-12-04T05:23:17.9281+00:00"
     }
   ]
 }
