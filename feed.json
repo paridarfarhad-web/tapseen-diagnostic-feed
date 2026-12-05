@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-05T22:35:49.478Z"
+    "updated_at": "2026-12-05T22:43:49.423Z"
   },
   "articles": [
     {
@@ -52,6 +52,21 @@
       "word_count": 362,
       "extracted_at": "2026-12-05T22:31:37.069874+00:00",
       "updated_at": "2026-12-05T22:31:37.069874+00:00"
+    },
+    {
+      "id": "8739d501-6eca-4d86-8acb-8574ec60235f",
+      "title": "'Vought Rising' Reveals Premiere Date and Trailer for 'The Boys' Spinoff",
+      "summary": "Stars Jensen Ackles and Aya Cash took the stage at CCXP in Brazil to debut new footage for the Prime Video prequel series focusing on the origins of Vought International: \"It is its own thing.\"",
+      "content": "The Boys spinoff Vought Rising is ready to explore the nefarious early years of its titular corporation.\n\nVought Rising stars Jensen Ackles and Aya Cash took the CCXP stage on Saturday in S&#xE3;o Paulo, Brazil, to announce that the Prime Video series will premiere globally on March 3, 2027. The castmembers also debuted the prequel show's first full trailer , which can be seen below.\n\nAckles portrays Soldier Boy, while Cash plays Clara Vought, who later becomes known as Stormfront, with both performers reprising their roles from The Boys , the Emmy-winning Prime Video series that signed off in May after five seasons . Set in the 1950s, Vought Rising tells the origin story of Vought International and the gnarly murder mystery surrounding Clara Vought and the early Compound V experiments. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Movies Jake Gyllenhaal's 'Road House 2' Sets 2027 Release and Debuts First 8 Minutes Oscars 2027: Int'l Films in Focus Ireland's Oscar Submission 'Aontas' Is an Irish-Language Heist Western Told in Reverse\n\nFrom the stage, Cash acknowledged that Ackles' passionate supporters helped the series come to life. \"It's clear why I'm here, and it's because of the fan base of this man right here,\" the actress quipped. She teased that fans will get to see her character as \"just a little Nazi named Clara.\"\n\nAckles said he was initially surprised by the appetite for more from Soldier Boy. \"I thought, 'People really want to see more of this guy?' And I'm thankful that they did because you guys are in for a wild ride with Vought Rising .\" He added about the series, \"It is its own thing, but God, I can't wait for you guys to see what we have done. It's pretty special.\" Ackles also teased Soldier Boy's emotional baggage as \"not very dissimilar from his son Homelander.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nCash emphasized that Vought Rising will live up to expectations for fans of The Boys . \"If you love The Boys , this is the DNA of The Boys ,\" she told the audience. \"Let's be honest: The '50s were fucked, so there's plenty to mine there.\"\n\nThe stars then debuted the trailer, which includes Clara Vought declaring, \"With superheroes, we can build an army big enough to seize control.\"\n\nLater in the footage, Soldier Boy says, \"I might be a selfish prick, but I am no monster.\" Clara fires back with, \"You will do as you are told.\"\n\nMarking the fourth series in the world of The Boys , Vought Rising boasts a cast that includes Mason Dye (Bombsight), Will Hochman (Torpedo), KiKi Layne (Alice), Jorden Myrie (Kenneth), Nicolo Pasetti (Fredrick Vought), Elizabeth Posey (Private Angel), Brian J. Smith (Joe) and Ricky Staffieri (Gordy).\n\nAckles and Cash serve as producers for the series, with Paul Grellong as showrunner and executive producer. Eric Kripke, Seth Rogen, Evan Goldberg, James Weaver, Neal H. Moritz, Pavun Shetty, Ori Marmur, Ken F. Levin, Jason Netter, Garth Ennis, Darick Robertson, Phil Sgriccia, Jim Barnes, Gabriel Garcia, Mark Winemaker and Michaela Starr also executive produce. Vought Rising hails from Sony Pictures Television and Amazon MGM Studios, in association with Kripke Enterprises, Point Grey Pictures, Original Film and Grellong Production Supply.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109",
+      "published_at": "2026-12-05T22:30:00+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 570,
+      "extracted_at": "2026-12-05T22:43:36.918126+00:00",
+      "updated_at": "2026-12-05T22:43:36.918126+00:00"
     },
     {
       "id": "c1accef8-5a8b-450b-a743-811c60ed994a",
@@ -742,21 +757,6 @@
       "word_count": 706,
       "extracted_at": "2026-12-05T19:21:27.719216+00:00",
       "updated_at": "2026-12-05T19:21:27.719216+00:00"
-    },
-    {
-      "id": "bf913402-c318-4d4f-994c-c8e1a8bc7b43",
-      "title": "Beyond the Spider-Verse Synopsis Reveals Miles’ Final Chapter But Raises a Major Concern",
-      "summary": "Spider-Man fans have been waiting years to see Miles Morales' Spider-Verse trilogy come to an end with Spider-Man: Beyond the Spider-Verse, but now, a brand-new synopsis may mean some disappointment for those very same fans. After more than three years of minimal news on Beyond the Spider-Verse, there have been several updates of late, from […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Spider-Man fans have been waiting years to see Miles Morales' Spider-Verse trilogy come to an end with Spider-Man: Beyond the Spider-Verse , but now, a brand-new synopsis may mean some disappointment for those very same fans. After more than three years of minimal news on Beyond the Spider-Verse , there have been several updates of late, from the writers recently teasing the introduction of new Spider variants to a trailer teaser surprisingly linking to Spider-Man: Brand New Day . The actual first trailer will reportedly also be released soon, finally giving audiences a closer look at the movie to come.\n\nAmidst those many updates has also been the release of an official synopsis for the movie, which is slated to hit theaters on June 18, 2027. As exciting as such a significant bit of news for the movie is, though, this new synopsis also hints that Miles Morales' narrative arc in Beyond the Spider-Verse will mean some disappointing news for those who are looking forward to seeing their fan-favorite characters together again once more. Check out the exact synopsis and what it could mean for Beyond the Spider-Verse below.\n\nSpider-Man: Across the Spider-Verse's cliffhanger left many characters in a precarious position, with Miles stuck in an alternate universe with a version of himself and his Uncle Aaron who seem ready to kill him and Gwen rushing to Miles' universe to try to save his dad, whose life is in danger. It was, of course, assumed that the narrative would pick up from there, but many were also hoping that this separation wouldn't stay for too long, especially considering that this is the final movie in the trilogy and these characters may not come together on screen again afterwards. However, this new synopsis unfortunately suggests that these characters may actually remain apart for most of the movie.\n\nThe synopsis specifically reads, \"Hunted by Miguel O’Hara’s Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father’s life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.\" In particular, fans are noting that this synopsis suggests Miles will be trapped in this alternate universe for a significant part of the movie, which would, in all likelihood, in turn mean that characters like Miles, Gwen, and the other Spider variants would not spend most of the narrative together.\n\nFor now, that's not confirmed, but it would be a shame, particularly considering the fact that Across the Spider-Verse had similarly seen them separated for a large part of the story. With this movie marking the end of Miles Morales' trilogy, it would be so much better to see them reunited and fighting as one team.\n\nWould you want to see Miles back with the other Spider variants in Beyond the Spider-Verse , or are you hoping to see more of this alternate universe? Let us know your thoughts in the comments down below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/beyond-the-spider-verse-synopsis-reveals-miles-final-chapter-but-raises-a-major-concern",
-      "published_at": "2026-12-05T19:18:58+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 581,
-      "extracted_at": "2026-12-05T19:19:28.048072+00:00",
-      "updated_at": "2026-12-05T19:19:28.048072+00:00"
     }
   ]
 }
