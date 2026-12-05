@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-05T17:31:33.956Z"
+    "updated_at": "2026-12-05T17:33:37.273Z"
   },
   "articles": [
     {
@@ -37,6 +37,21 @@
       "word_count": 1074,
       "extracted_at": "2026-12-05T17:31:22.536016+00:00",
       "updated_at": "2026-12-05T17:31:22.536016+00:00"
+    },
+    {
+      "id": "918d6c8f-7df7-458a-adcf-0d41e5e10e3a",
+      "title": "The Real Tea Behind Why Meghan Markle Wasn't There When Prince Harry Reunited With King Charles",
+      "summary": "What's the alleged reason?",
+      "content": "Even though Prince Harry and King Charles had a reunion, it was not a full family affair, because Meghan Markle wasn’t there. Now, someone has opened up about why she was not present as her husband and father-in-law got together.\n\nSo, that’s apparently why Meghan wasn’t there. It was not a matter of exclusion, and according to Nash it had nothing to do with the actress’s own reported opinions about a shooting weekend (allegedly, she’s not a fan). Rather, it was simply the way things worked out. To that point, she explained:\n\nWhen this meeting happened in October, it wasn’t just Meghan who was not in attendance. Queen Camilla and the Duchess of Sussex’s kids, Prince Archie and Princess Lilibet, weren’t there either.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/tea-why-meghan-markle-wasnt-prince-harry-reunited-king-charles",
+      "published_at": "2026-12-05T17:26:43+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/AqfFEPNf3CaeV58TzRHYVV-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 123,
+      "extracted_at": "2026-12-05T17:33:22.288395+00:00",
+      "updated_at": "2026-12-05T17:33:22.288395+00:00"
     },
     {
       "id": "110ea953-3118-497f-a14d-ac87d9acb690",
@@ -742,21 +757,6 @@
       "word_count": 662,
       "extracted_at": "2026-12-05T12:31:08.99289+00:00",
       "updated_at": "2026-12-05T12:31:08.99289+00:00"
-    },
-    {
-      "id": "0afebc33-3258-4bf8-a7ee-129555d8bb69",
-      "title": "UFC Fight Night: Adesanya vs. Kopylov Livestream, Here’s Where to Watch MMA Online for Free",
-      "summary": "After UFC 334, the promotion company turns to UFC Fight Night to get a better picture surrounding up-and-coming middleweight contenders. And since Shara Magomedov pulled out of the event due to illness, former-UFC champion Israel Adesanya steps in to take his place. On Saturday, Dec. 5, the main event features Nigerian Adesanya (24-6-0) taking on […]",
-      "content": "After UFC 334 , the promotion company turns to UFC Fight Night to get a better picture surrounding up-and-coming middleweight contenders. And since Shara Magomedov pulled out of the event due to illness, former-UFC champion Israel Adesanya steps in to take his place.\n\nOn Saturday, Dec. 5, the main event features Nigerian Adesanya (24-6-0) taking on Russian fighter Roman Kopylov (16-5-0) in a marquee lightweight match. It's scheduled for five rounds. UFC Fight Night: Adesanya vs. Kopylov takes place at ANB Arena in Riyadh, Saudi Arabia. The prelims start at 10 a.m. ET/7 a.m. PT, while the main card starts at 1 p.m. ET/10 a.m. PT. Related Stories Tomi Adeyemi Apologizes After Speaking Out Against 'Children of Blood and Bone' Movie and Now Plans to Support It: 'Sorry for Distracting From the Power of This Moment' Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’\n\nAnd since UFC Fight Night is a high-profile event in Saudi Arabia, it&#x2019;s likely the MMA event may feature a few of celebrity sightings, especially celebrities who have attended in the past at ANB Arena, such as Cristiano Ronaldo, Zack Snyder, Tucker Carlson and others.\n\nUFC Fight Night is not a pay-per-view (PPV) event. The event is available to livestream exclusively on Paramount+. For new subscribers, UFC Fight Night starts at $8.99/month for the Paramount+ Essential plan for access to all UFC events (included numbered and fight night events).\n\nIf you're looking to livestream UFC Fight Night for free, there is a clever workaround since the streamer doesn't offer a free trial. Right now, you can sign up for a 30-day free trial for Walmart+ , which comes with Paramount+ as one its perks.\n\nDirecTV's \"Premier\" Package is one of the best ways for cord-cutters to access live TV, sports and other popular streaming services. Priced at $129.99 for the first month of service ($174.99/month afterward), you get access to more than 185 channels, as well as access to Paramount+ for UFC Fight Night. If you don't want to commit, you can get a five-day free trial to DirecTV here .",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/shopping/news/watch-ufc-fight-night-adesanya-vs-kopylov-mma-live-online-1236964588",
-      "published_at": "2026-12-05T12:00:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/UFC-Fight-Night-Adesanya-vs-Kopylov-Hero-VR-Featured.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 356,
-      "extracted_at": "2026-12-05T12:01:07.575912+00:00",
-      "updated_at": "2026-12-05T12:01:07.575912+00:00"
     }
   ]
 }
