@@ -1,9 +1,103 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-05T21:07:46.648Z
+Last Updated: 2026-12-05T21:11:46.293Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Marlyne Barrett Remembered: One Chicago Castmates Holly Robinson Peete, Steven Weber, Others Pay Tribute
+[1] Is Reality Slipping Away from Us?
+Source: The Hollywood Reporter | Status: expanded | Words: 2109
+Published: 2026-12-05T21:10:07+00:00
+URL: https://www.hollywoodreporter.com/business/digital/ai-deepfakes-reality-simulation-phony-1236770020
+------------------------------------------------------------
+SUMMARY:
+Shows like ‘Phony’ highlight an uncomfortable truth: the line between simulations and actuality is getting increasingly blurry.
+
+CONTENT / EXTRACTED DETAILS:
+This piece is adapted with permission from the Substack Mind and Iron , a weekly newsletter about the future and how to think about it. You can sign up for free here .
+
+Nick Paley, the creator of the fiendishly playful Hulu mystery-drama Phony , has a philosophical answer when the subject of his show&#x2019;s themes comes up.
+
+The show centers on a teenager named Sonny coming to believe that his mother may have been replaced by an impostor &#x2014; he no longer recognizes the very world in front of him &#x2014; and so Paley had a few thought on where we sit wth perception and reality. &#x201C;I look out my window and it looks a lot like the world 20 years ago, but it&#x2019;s actually synthesized and represented to me online in so many way different ways I can&#x2019;t trust,&#x201D; he tells The Hollywood Reporter. &#x201C;And I think one of the reasons the show has caught on with Redditors is because people feel like the world we&#x2019;re living in is a facsimile of the world we use to live in.&#x201D; In other words, we are all Sonny. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization("minsize") ; }); Related Stories Music YouTube to Add Voice Likeness Detection to Combat AI Deepfakes for Recording Artists TV Emmys Tweak Guest Acting Rules, Add Specific Language Around Generative AI to Doc/Nonfiction Categories and Set 2027 Dates
+
+The thought it worth unpacking, because I think Paley has hit upon a major and fundamental shift in the world as we experience it. The ways reality does not present itself as such anymore &#x2014; how it has been splintered and distorted and tucked behind cloaks. This seems to me a key feature of our modern existence, perhaps THE feature, and certainly a source of many problems of said existence. It&#x2019;s a phenomenon likely to play an ever-greater role in the very future that we enter your inbox every week to digest.
+
+In a nutshell the question simply comes down to this: how can we know what&#x2019;s real anymore? Now, already social media has thrown up a pretty good distortion field. Algorithms are personalized, creating a sense that your very individuated reality is everyone&#x2019;s reality &#x2014; and sparking up quite a few moments of tension when we come upon the rest of the world and realize that, whoops, it&#x2019;s not.
+
+We know well the cost of these bubbles &#x2014; how they give us the illusion of accompaniment without the real thing, how they deprive us of the the incentive to go out and actually find community. How they make us stay comfortably cocooned &#x2014; unhealthily cut off from people with different views, or just people, or a musical gathering or a house of worship or a class or a sports rec league or any of the dozens of vehicles humans have used to function normally for many years. &#x201C;My phone reality is better than reality reality, and who cares what the toll is as long as I don&#x2019;t need to confront it.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
+
+We know this, and while I don&#x2019;t think we&#x2019;re very good at staying aware of the problem or combating its effects, we at least have some baseline consciousness about it.
+
+But a whole new reality-warp awaits us, and this one we&#x2019;re radically underprepared for. It&#x2019;s the reality warp that comes from a bargain we are making or maybe have already made or most accurately dozed off and allowed to have made for us&#x2014; a bargain, simply put, to allow simulations to stand in for the real thing.
+
+This is an AI -driven shift, but it&#x2019;s not only an AI-driven shift. In fact I&#x2019;d argue that AI is more symptom than disease. But more on that in a second.
+
+The two most obvious ways this simulation malady has already manifest is indeed with AI, with a) hallucinations and b) deepfakes . Fiction represented as facts that we go on right on whistling along to is a clear marker of the problem. Because what is a hallucination &#x2014; what is a Claude chatbot response that may or may not align with the facts or nuance of the original source material &#x2014; if not a sign of just such a simulation stand-in, with the real thing in this case being the world as it actually is, not as this layer of chatbottiness distorts it.
+
+Ditto deepfakes &#x2014; the generated video and images and &#x201C;slopaganda,&#x201D; as the Oxford dictionary is so eager to call it. The video we are watching with seemingly real people decidedly did not happen in reality, and even in a best case where the creator/distributor is not pretending it did (never mind the bad actors who want to trick us), it still has the effect of elevating the simulation over the reality, with all the attendant dangers. If you watch a video of immigrants in Ohio supposedly attempting to use their pets for food, you may well realize this is sloppified nonsense, but it still gets in your mind as something that&#x2019;s a remote possibility. No shortage of studies confirm the effect that even known visual fictions have on our brains, and it&#x2019;s why deepfakes are so dangerous even when they&#x2019;re labeled as such, whether they&#x2019;re used for political purposes or to show the likeness of a person engaged in non-consensual lewd behavior or anything else. When visual media becomes so easy to gin up, we&#x2019;ve ceded ground to the simulation. We have lost what you might call the Reality Battle. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
+
+But these are just two of the most obvious repercussions of this syndrome; the simulation-not-reality challenge goes well beyond them. It goes to how we accept AI-generated text in a personal note as if a human wrote it, just pretending that what we&#x2019;ve been fed is a thought or feeling that grew wholly out of someone&#x2019;s mind. It goes to the rampant spread of conspiracy theories in lieu of the (often duller) truth. It goes to curated pictures on social media of someone&#x2019;s real life that isn&#x2019;t. Hell, it even goes to pharmacological enhancements like Botox.
+
+All of these phenomena flow from the same syndrome &#x2014; that we have made our peace with letting simulations win. That we have decided, collectively or individually, that it&#x2019;s simply not worth the effort to rip off whatever this veil of fiction is trying to advance; it is simply too appealing or convenient, maybe just this one time or maybe all the time, not to push aside the ersatz. The sharp increase of AI companions and assistants in the next few years will only warp reality further. You can debate the value of talking to a machine as if it&#x2019;s your friend; what no one disputes is you&#x2019;re talking to a non-person fronting as one. The simulation. There&#x2019;s a reason why You Can See Everything is the movie of the moment. Because Elizabeth Holmes created her own reality, but so did Nathan Fielder and Lance Oppenheim, in so many of the choices they make, presenting their actions as a quest for the truth &#x2014; it&#x2019;s even in the title &#x2014; while distorting it at every step. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid3' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
+
+I even think video games are a response to this &#x2014; an understandable way to cope with the losing of the Reality Battle, to at least make it fun.
+
+But anyone complaining we&#x2019;re playing too many video games misses the point, just as anyone who rails against (or, worse, tries to legislate) how much time we spend with AI companions will miss the point (and lose the battle). It would be like trying to fight a guy who&#x2019;s coming at your head with a crowbar by hurling a bottle of Tylenol at him. You need to stop the reasons your head is hurting in the first place.
+
+This is why AI is just a symptom. The problem is not &#x2014; or at least not mainly &#x2014; that a tool allows you to create a deepfake. It&#x2019;s that we&#x2019;ve created a culture that increases the incentive or reduces the consequences of letting the simulation win. In such a culture things like deepfakes and AI companions and layers of distortion will dominate because we have set the terms so that they can. Which of course will blur reality even further, which will make the prospect of seeing through them even more hopeless and disincentivized, and onward. Taken to its mutant extreme it becomes a gamer/Muskian &#x201C;we are living in a sim&#x201D; situation , which sounds like a sane warning until you realize many of the toxic types spreading this actually want the simulation to win. But at least the incels have diagnosed the problem. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid4' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
+
+A study by a pair of University of Illinois at Champaign-Urbana scholars a couple years ago found that nearly half of us now couldn&#x2019;t distinguish between statements of fact and statements of opinion. An even more troubling MIT Media Lab study earlier this year found that when people used AI to determine if a headline was real or fake their ability to make such calls deteriorated drastically in the space of just a month. Of course &#x2014; if you use the sim to determine whether you&#x2019;re in the sim, you&#x2019;re going to end up pretty lost.
+
+Our ability to distinguish real from fake is weaker than ever. And can you blame us? We are but civilians caught in a war with major collateral damage; we can&#x2019;t fight Agent Orange. We can just hold our shirts over our mouths and try not to breathe it. And how long can a person hold a shirt over their mouth?
+
+But I do think the Reality Battle isn&#x2019;t entirely one-sided. It has some some combatants, and weapons. One small example lately is Pangram, which is pretty damn good at detecting AI text, and in its own crucial way can help filter out the prompted from something that actually came from a human. (Don&#x2019;t believe anyone trying to discredit it; they just have a vested interest in the Reality Battle being lost, or are a useful idiot for same. In fact the intensity of the discrediting efforts is only proof that it&#x2019;s effective.) blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid5' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
+
+Another example is the anti-AI social movements, QuitGPT and the like. They may get lumped into some form of economic populism or progressive activism. But I don&#x2019;t see them as partisan in the usual sense. They&#x2019;re insurgents of a whole different kind, trying to win the Reality Battle.
+
+And of course there are the Web sites that jam the distortion fields, Wikipedia and Reddit and credible news outlets. None of them are foolproof, of course, and they can all contribute occasionally to the simulation too. But if they had to declare a side in the Reality Battle, I&#x2019;ve no doubt which one it would be.
+
+Most of all, there are the people, all of us. Because as pleasantly anesthetizing as the simulation can be, or as much as we simply might be innocents caught in its crossfire, I don&#x2019;t think most of us want it nor would we sign up for it, any more than we would sign up to eat only McDonald&#x2019;s for the rest of our lives.Not only is it not good for us &#x2014; it&#x2019;s kind of sickening. Most humans recognize we&#x2019;re better off actively sidelining the simulation; we want to be Neo, not Agent Smith. There&#x2019;s a reason we say &#x2014; for now, hopefully for a long while &#x2014; things like &#x201C;Oh, that video is just AI.&#x201D; We&#x2019;re firing back at the simulation.
+
+In fact as Oxford was declaring slopaganda the word of 2026, its rival Cambridge pegged its word of the year as &#x201C;human.&#x201D; A better emblem of this simulation-reality battle I cannot imagine. The sim forces are throwing up some smokescreens. But we just might be clear-eyed enough to start seeing through them. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid6' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
+
+============================================================
+[2] 5 Forgotten Movie Franchises That Hollywood Needs To Revive (#1 Gave Us A Holiday Classic)
+Source: ComicBook.com | Status: expanded | Words: 1191
+Published: 2026-12-05T21:09:00+00:00
+URL: https://comicbook.com/movies/list/5-forgotten-movie-franchises-that-hollywood-needs-to-revive-1-gave-us-a-holiday-classic
+------------------------------------------------------------
+SUMMARY:
+Franchises have long been one of the dominant forces in modern cinema, with sequels, spin-offs, and reboots generally proving to be consistently successful with audiences. When a movie is popular, it's only natural that filmmakers and studios would seek to capitalize on that success by delivering more of the same, and franchises are the natural […]
+
+CONTENT / EXTRACTED DETAILS:
+&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Franchises have long been one of the dominant forces in modern cinema, with sequels, spin-offs, and reboots generally proving to be consistently successful with audiences. When a movie is popular, it's only natural that filmmakers and studios would seek to capitalize on that success by delivering more of the same, and franchises are the natural result of that. However, once a franchise is established, it's not guaranteed to continue the quality or the popularity of its best entries. Over time, even major movie franchises stutter or stall, and when no new entries of note are released, fans tend to forget all about them.
+
+In the landscape of modern entertainment, attention is currency, and getting these franchises back up and running is an absolute must. With long-dormant movie franchises starting to be revived to some success — Masters of the Universe , Scary Movie , Planet of the Apes , to name just a few — there are several that seem prime contenders for Hollywood's next similar project. The unique qualities of each of the following franchises mean that they could easily work for modern audiences, even if many have already forgotten all about them.
+
+While The Rocketeer never had a full movie franchise, the 1991 movie was itself a revival of a relatively obscure comic book character, and subsequently received a short-lived animated series in 2019. The franchise has been all but forgotten, though, despite Disney's sci-fi flop becoming a cult movie in the years since its release. Even though it currently exists in relative obscurity, The Rocketeer is a prime candidate for a big-screen revival.
+
+In many ways, the 1991 movie was way ahead of its time, and perhaps modern audiences will now be more receptive to its ideas. Giving lesser-known comic book characters the big-screen treatment has proved to be a recipe for massive success over the past two decades, and The Rocketeer could be the next to be rediscovered by movie fans around the world. Its pulpy, nostalgic charm could help set it apart from other superhero movies, and there's so much excellent potential in the franchise that's practically screaming for a revival.
+
+At one time, Zorro was an undeniable pop culture icon. Few characters have enjoyed as many different interpretations as the masked vigilante, who has been fighting injustice in its various forms ever since his literary debut in 1919. Among the many TV adaptations and movie appearances, the most recognizable incarnation of Zorro remains Antonio Banderas' portrayal in The Mask of Zorro . He followed it up with 2005's The Legend of Zorro , but the sequel's relative lack of success saw the franchise almost disappear from mainstream cinema.
+
+While the Zorro franchise survives in other countries around the world, bringing the character back to English-speaking audiences seems like a no-brainer. The idea of fighting social injustice is timeless, and the character's potential for a mix of action, drama, and even romance makes him an obvious contender for a revival. As the first-ever movie superhero , Zorro deserves to maintain a presence in Hollywood, but attempts to bring him back to the big screen seem to keep stalling. Hopefully, the issues get ironed out soon, and Zorro makes a major modern resurgence.
+
+There were many '90s superhero movies that are remembered as pretty underwhelming, but The Mask is not one of them. Jim Carrey's portrayal of the chaotic green-faced title character was outstanding, and while it made some major changes to the comic book source material, it made for an excellent movie. The release of a 2005 sequel titled Son of the Mask was far less impressive, effectively killing the franchise with its poor reputation. However, more than two decades on, it seems as though it's time to revive The Mask for modern audiences.
+
+There are many different ways in which a reboot of The Mask could work, so the potential of a revival seems obvious. With advancements in visual effects technology, Hollywood could easily deliver an updated version of The Mask that rekindles audiences' love for the character. While the tricky part would be establishing the irreverent comedic tone without the presence of Jim Carrey, it seems time to update this unique superhero franchise.
+
+While Nicolas Cage has made many action movies , very few captured the spirit of adventure as completely as National Treasure . After the release of the first film in 2004, a sequel, subtitled Book of Secrets , was released in 2007. Then, the franchise disappeared from the big screen, eventually reappearing in the form of a short-lived TV show in 2024. While talks about a potential third movie have been taking place for more than a decade — the latest update is a simple announcement that it would be happening, but we won't hold our breath — it's beyond time for the movie franchise to be fully revived.
+
+One thing that Hollywood hasn't given us enough of in recent years is swashbuckling action-adventure movies with global treasure hunts. Arguably no movie has ever really done that better than National Treasure , and, as much as we all love Nic Cage, it might be time to reinvent the franchise with a full reboot. Regardless of the specifics, it's definitely time for Hollywood to stop bouncing around the idea and finally get a new National Treasure movie made, because it's exactly the kind of popcorn flick we all need to see on the big screen.
+
+Admittedly, the Gremlins franchise is slated to return in the coming years, but as the project has been talked about for some time and has recently been pushed back to 2028, we're not totally convinced we'll ever see it. The release of Gremlins in 1984 saw the titular creatures become a part of our collective pop culture lexicon and gave us one of the most beloved and unorthodox holiday classics of all time. Its 1990 sequel, Gremlins 2: The New Batch , was marginally less successful, and the franchise then simply went dormant. With the continued popularity of Gremlins , we really need the planned revival to actually happen.
+
+Details on the planned third movie are scarce, but it's not hard to imagine what it will entail. A cute mogwai, a monstrous transformation, and some creatively presented violent mischief by the titular creatures are pretty much the only essential ingredients, and a revival is sure to at least find an audience. Getting the blend of comedy and horror just right is undoubtedly the key, but considering the classic status of the first movie and the cult following of the second, it's hard to see how a new Gremlins movie could fail. All we need now is for Gremlins 3 to make it onto our screens, and we might have one of the most triumphant franchise revivals in many years.
+
+Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
+
+By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
+
+============================================================
+[3] Marlyne Barrett Remembered: One Chicago Castmates Holly Robinson Peete, Steven Weber, Others Pay Tribute
 Source: Deadline | Status: expanded | Words: 256
 Published: 2026-12-05T21:06:14+00:00
 URL: https://deadline.com/2026/12/marlyne-barrett-tributes-reactions-1237241607
@@ -23,7 +117,23 @@ In a comment on Deadline's Instagram post about Barrett's death, actor Sean Anth
 Deadline will refresh this post as more tributes arrive…
 
 ============================================================
-[2] Martin Gonda’s On His Personal Connection To The Real-Life Tragedy That Inspired His Debut Feature ‘Flood’ - Contenders International
+[4] Alan Ritchson, Who Can Sing, Has Some Thoughts About Dueting Arnold Schwarzenegger, Who Cannot, In Man With The Bag
+Source: CinemaBlend | Status: expanded | Words: 227
+Published: 2026-12-05T21:05:28+00:00
+URL: https://www.cinemablend.com/streaming-news/alan-ritchson-can-sing-thoughts-dueting-arnold-schwarzenegger-cannot-man-with-bag
+------------------------------------------------------------
+SUMMARY:
+One of them was on American Idol; the other… was not.
+
+CONTENT / EXTRACTED DETAILS:
+A really important piece of Alan Ritchson lore is that he was on American Idol . The guy can sing; he can sing very well, and it always cracks me up when I see more fans learn about his time on the singing competition . With that in mind, I’ve been dying to see him break out into song in something. Thankfully, he did just that in his movie on the 2026 Christmas schedule , The Man with the Bag . However, he was also dueting with Arnold Schwarzenegger, who, in the Reacher star’s words, is “tone deaf.”
+
+I do get what he’s saying. While I want Alan Ritchson to sing in every project, it’s not logical for him to do that. Plus, as he said, he doesn’t want to show off or do something that’s out of character. And I get it; Reacher singing makes no sense, and for some reason, I feel like Reacher could not carry a tune if he tried.
+
+Listen, Arnold Schwarzenegger might not be able to hit the notes like Ritchson, but he gets an A for effort and festive fun. Seeing him passionately sing along while his co-star sang the song very well was quite endearing, and overall, this duet was one of my favorite moments in the movie (I liked it even more than that hilarious spit take ).
+
+============================================================
+[5] Martin Gonda’s On His Personal Connection To The Real-Life Tragedy That Inspired His Debut Feature ‘Flood’ - Contenders International
 Source: Deadline | Status: expanded | Words: 512
 Published: 2026-12-05T21:00:00+00:00
 URL: https://deadline.com/2026/12/flood-director-interview-1237240649
@@ -51,7 +161,7 @@ Flood was selected by the Slovak Film and Television Academy. No Slovakian film 
 Check back Monday for the panel video.
 
 ============================================================
-[3] David Benavidez vs. Michal Cieslak: Here’s How to Watch the Cruiserweight Unification Title Boxing Match Live Online
+[6] David Benavidez vs. Michal Cieslak: Here’s How to Watch the Cruiserweight Unification Title Boxing Match Live Online
 Source: Variety | Status: expanded | Words: 282
 Published: 2026-12-05T21:00:00+00:00
 URL: https://variety.com/2026/shopping/news/how-to-watch-benavidez-vs-cieslak-ppv-boxing-live-online-1236963296
@@ -75,7 +185,7 @@ Benavidez vs. Cieslak is available as a pay-per-view live boxing event goes for 
 Taking place on Saturday, Dec. 5, David Benavidez vs. Michal Cieslak is available to livestream for $79.99 on DAZN starting at 8 p.m. ET/5 p.m. PT.
 
 ============================================================
-[4] ‘Gondhal’ Director Santosh Davakhar On Turning A Sacred Ritual Into India’s Oscar Entry - Contenders International
+[7] ‘Gondhal’ Director Santosh Davakhar On Turning A Sacred Ritual Into India’s Oscar Entry - Contenders International
 Source: Deadline | Status: expanded | Words: 541
 Published: 2026-12-05T20:45:00+00:00
 URL: https://deadline.com/2026/12/gondhal-stars-director-interview-1237240785
@@ -109,7 +219,7 @@ Kishor Kadam plays Bhivaba, a village elder bent on revenge against a rich and p
 Check back Monday for the panel video.
 
 ============================================================
-[5] Disney’s Latest Box Office Bomb is Now One of the Biggest Losses of 2026
+[8] Disney’s Latest Box Office Bomb is Now One of the Biggest Losses of 2026
 Source: ComicBook.com | Status: expanded | Words: 581
 Published: 2026-12-05T20:43:35+00:00
 URL: https://comicbook.com/movies/news/disneys-latest-box-office-bomb-is-now-one-of-the-biggest-losses-of-2026
@@ -133,7 +243,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] Nintendo Gives Switch and Switch 2 Users The Legend of Zelda: Ocarina of Time Remake Free Gift
+[9] Nintendo Gives Switch and Switch 2 Users The Legend of Zelda: Ocarina of Time Remake Free Gift
 Source: ComicBook.com | Status: expanded | Words: 522
 Published: 2026-12-05T20:40:40+00:00
 URL: https://comicbook.com/gaming/news/the-legend-of-zelda-ocarina-of-time-remake-nintendo-switch-2-free-gift
@@ -161,7 +271,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] 5 Great Open-World Games to Try If You Can't Play GTA 6 Yet
+[10] 5 Great Open-World Games to Try If You Can't Play GTA 6 Yet
 Source: ComicBook.com | Status: expanded | Words: 889
 Published: 2026-12-05T20:30:00+00:00
 URL: https://comicbook.com/gaming/list/5-great-open-world-games-to-try-if-you-cant-play-gta-6-yet
@@ -199,7 +309,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] Anthony Chen's ‘We Are All Strangers’ Wraps His Trilogy And Shines A Light On Hidden Poverty In Singapore – Contenders International
+[11] Anthony Chen's ‘We Are All Strangers’ Wraps His Trilogy And Shines A Light On Hidden Poverty In Singapore – Contenders International
 Source: Deadline | Status: expanded | Words: 503
 Published: 2026-12-05T20:30:00+00:00
 URL: https://deadline.com/2026/12/we-are-strangers-anthony-chen-interview-1237235369
@@ -231,7 +341,7 @@ Chen says We Are All Strangers was &#x201C;the first time I feel I saw him as an
 Check back Monday for the panel video.
 
 ============================================================
-[9] Ananta Looks Even More Exciting After Seeing What GTA 6 Has Done With Its Open World
+[12] Ananta Looks Even More Exciting After Seeing What GTA 6 Has Done With Its Open World
 Source: ComicBook.com | Status: expanded | Words: 995
 Published: 2026-12-05T20:24:33+00:00
 URL: https://comicbook.com/gaming/feature/ananta-looks-even-more-exciting-after-seeing-what-gta-6-has-done-with-its-open-world
@@ -263,7 +373,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] Home Alone: 5 Things That Still Don’t Make Sense About the Christmas Movie After 36 Years
+[13] Home Alone: 5 Things That Still Don’t Make Sense About the Christmas Movie After 36 Years
 Source: ComicBook.com | Status: expanded | Words: 1324
 Published: 2026-12-05T20:24:00+00:00
 URL: https://comicbook.com/movies/list/home-alone-5-things-that-still-dont-make-sense-about-the-christmas-movie-after-36-years
@@ -303,7 +413,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[11] One of TV's Most Memorable Finales Is Also One of Its Most Misremembered, But There's a Reason for That
+[14] One of TV's Most Memorable Finales Is Also One of Its Most Misremembered, But There's a Reason for That
 Source: ComicBook.com | Status: expanded | Words: 1240
 Published: 2026-12-05T20:24:00+00:00
 URL: https://comicbook.com/tv-shows/feature/one-of-tvs-most-memorable-finales-is-also-one-of-its-most-misremembered-but-theres-a-reason-for-that
@@ -337,7 +447,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[12] McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix's ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’
+[15] McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix's ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’
 Source: Variety | Status: expanded | Words: 545
 Published: 2026-12-05T20:21:12+00:00
 URL: https://variety.com/2026/tv/news/mckenna-grace-too-old-daphne-scooby-doo-origins-1236966652
@@ -359,7 +469,7 @@ News of Grace&#x2019;s casting was announced back in February. It&#x2019;s a ret
 " Scooby-Doo: Origins " will follow the gang &#x2014; Shaggy, Fred, Daphne, Velma and Scooby-Doo &#x2014; during their final summer at camp, when &#x201C;old friends Shaggy and Daphne get embroiled in a haunting mystery surrounding a lonely lost Great Dane puppy that may have been a witness to a supernatural murder,&#x201D; the logline reads. &#x201C;Together with the pragmatic and scientific townie, Velma, and the strange, but ever so handsome new kid, Freddy, they set out to solve the case that is pulling each of them into a creepy nightmare that threatens to expose all of their secrets.&#x201D;
 
 ============================================================
-[13] Yannis Economides &#038; Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ - Contenders International
+[16] Yannis Economides &#038; Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ - Contenders International
 Source: Deadline | Status: expanded | Words: 467
 Published: 2026-12-05T20:15:00+00:00
 URL: https://deadline.com/2026/12/broken-vein-star-director-interview-1237240646
@@ -387,7 +497,7 @@ Broken Vein surpassed 155,000 admissions in Greece and was the third-highest-gro
 Check back Monday for the panel video.
 
 ============================================================
-[14] Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100
+[17] Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100
 Source: The Hollywood Reporter | Status: expanded | Words: 1747
 Published: 2026-12-05T20:07:59+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107
@@ -455,7 +565,7 @@ During his Works & Conversations interview, he described his work process.
 "I run the film and I sit at the piano. Nobody is there, I promise you! And I improvise a whole scene," he said. "And when you're not writing anything down, there is a certain relaxation inside, a certain freedom; nobody's going to judge this. Very often what comes out of these improvisations is something that days and weeks later you're desperately trying to recover, because it was absolutely from the gut. It's when you look at the film and suddenly the film speaks to you and into your fingers."
 
 ============================================================
-[15] I Didn’t Expect Zendaya To Give Punk Rock With A Leather Jacket Bodysuit And Thigh-High Boots (But I’m Obsessed)
+[18] I Didn’t Expect Zendaya To Give Punk Rock With A Leather Jacket Bodysuit And Thigh-High Boots (But I’m Obsessed)
 Source: CinemaBlend | Status: expanded | Words: 379
 Published: 2026-12-05T20:02:12+00:00
 URL: https://www.cinemablend.com/movies/didnt-expect-zendaya-punk-rock-leather-jacket-bodysuit-thigh-high-boots-obsessed-dune-3
@@ -475,7 +585,7 @@ It's wild to think that Zendaya is on her fourth big movie press tour of 2026, a
 At this point, I can't even imagine what could be next! I expect there are many more press looks ahead, and I have no doubt fashionistas will be analyzing them. Of course, I'm also ready for my jaw to drop when it comes to the release of Dune: Part Three . The conclusion of Denis Villeneuve 's acclaimed trilogy, the threequel picks up with Zendaya's Chani, who is now a mother but still a freedom fighter for the Fremen, seventeen years after the events of the previous film.
 
 ============================================================
-[16] Final Golden Globes Nominations Predictions: 'The Odyssey' Chases History as Robert Pattinson Eyes a Rare Film Hat Trick
+[19] Final Golden Globes Nominations Predictions: 'The Odyssey' Chases History as Robert Pattinson Eyes a Rare Film Hat Trick
 Source: Variety | Status: expanded | Words: 993
 Published: 2026-12-05T20:01:11+00:00
 URL: https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623
@@ -573,7 +683,7 @@ Projected Nomination Tally (TV) : &#x201C;DTF St. Louis,&#x201D; &#x201C;East of
 Projected Nomination Tally (Networks) : Netflix (21); HBO Max (18); Apple TV (16); Hulu (8)
 
 ============================================================
-[17] Where to Watch UCLA vs. Indiana Big Ten Championship Game Online
+[20] Where to Watch UCLA vs. Indiana Big Ten Championship Game Online
 Source: The Hollywood Reporter | Status: expanded | Words: 393
 Published: 2026-12-05T20:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/watch-ucla-indiana-big-ten-championship-game-2026-free-fox-1236769322
@@ -605,7 +715,7 @@ After the trial, plans start at $54.99 for the first month and $64.99 monthly th
 That said, local channel availability depends on your TV market. Visit Sling.com to check station availability and package options , starting as low as $4.99 per day or $19.99 per month.
 
 ============================================================
-[18] Mike Leigh Breaks Down the Emotional Bedside Singalong in ‘Tender Loving Care’
+[21] Mike Leigh Breaks Down the Emotional Bedside Singalong in ‘Tender Loving Care’
 Source: The Hollywood Reporter | Status: expanded | Words: 889
 Published: 2026-12-05T20:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/mike-leigh-bedside-singalong-scene-tender-loving-care-1236766696
@@ -633,7 +743,7 @@ Leigh continues: "When you get it down to the actual thing that happens in front
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[19] Marlyne Barrett Dies: 'Chicago Med' Star Was 48
+[22] Marlyne Barrett Dies: 'Chicago Med' Star Was 48
 Source: Deadline | Status: expanded | Words: 591
 Published: 2026-12-05T20:00:00+00:00
 URL: https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570
@@ -665,7 +775,7 @@ Barrett is survived by her two children, husband, parents and three siblings.
 Greg Evans contributed to this report.
 
 ============================================================
-[20] Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48
+[23] Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48
 Source: Variety | Status: expanded | Words: 359
 Published: 2026-12-05T20:00:00+00:00
 URL: https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636
@@ -689,7 +799,7 @@ In addition to "Chicago Med," Barrett also appeared in 10 episodes of "Chicago F
 Her film credits include "Hitch," "Quest," and "After Everything." She executive produced and starred in the Oscar-nominated short film "Night Call" and made her film directorial debut with the short "Haimerican." Barrett directed over 20 regional theater productions in New York.
 
 ============================================================
-[21] Cypriot Writer-Director Myrsini Aristidou On Her “Very Personal” Debut Feature ‘Hold Onto Me’ – Contenders International
+[24] Cypriot Writer-Director Myrsini Aristidou On Her “Very Personal” Debut Feature ‘Hold Onto Me’ – Contenders International
 Source: Deadline | Status: expanded | Words: 578
 Published: 2026-12-05T19:45:00+00:00
 URL: https://deadline.com/2026/12/hold-onto-me-myrsini-aristidou-interview-cyprus-oscars-1237240797
@@ -717,7 +827,7 @@ Aristidou said the casting process was quite a difficult one, particularly when 
 Check back Monday for the panel video.
 
 ============================================================
-[22] 7 Valuable Delibird Pokémon Cards Collectors Would Love to Find Under the Christmas Tree
+[25] 7 Valuable Delibird Pokémon Cards Collectors Would Love to Find Under the Christmas Tree
 Source: ComicBook.com | Status: expanded | Words: 1298
 Published: 2026-12-05T19:44:00+00:00
 URL: https://comicbook.com/collectibles/news/7-valuable-delibird-pokemon-cards-collectors-would-love-to-find-under-the-christmas-tree
@@ -745,7 +855,7 @@ The scarcity of Pokémon cards from the game's relatively brief e-Reader era has
 The most valuable Delibird card on this list also happens to be my favorite, largely due to the utterly distinctive artwork of one of the Pokémon TCG 's most idiosyncratic illustrators: Tomokazu Komiya. The artist's instantly recognizable style, with its exaggerated features, delightfully wonky perspectives, and unusual textures, has made his work the subject of many an artist-specific Pokémon card collection (and for good reason). Here, a rather determined-looking Delibird trundles along a brilliantly green hillside, with angular evergreen trees and a sparkling holographic sky behind it. There's something suitably Christmassy about the whole affair, even without a speck of snow on the ground. Released in 2001, Neo Revelation is perhaps best remembered for introducing Shining Pokémon to the TCG via its secret rare Shining Gyarados and Shining Magikarp cards, though its regular holographic offerings are replete with gems such as this Komiya-illustrated beauty. If you've got a Benjamin to spare this holiday season, there are certainly worse presents you could give yourself.
 
 ============================================================
-[23] Major Shonen Jump Series Ends After 14 Years With Final Release
+[26] Major Shonen Jump Series Ends After 14 Years With Final Release
 Source: ComicBook.com | Status: expanded | Words: 615
 Published: 2026-12-05T19:43:41+00:00
 URL: https://comicbook.com/anime/news/major-shonen-jump-series-ends-after-14-years-with-final-release
@@ -771,7 +881,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[24] I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update
+[27] I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update
 Source: CinemaBlend | Status: expanded | Words: 439
 Published: 2026-12-05T19:30:04+00:00
 URL: https://www.cinemablend.com/television/tracker-ep-shares-update-russell-secret-about-colter-jensen-ackles
@@ -791,7 +901,7 @@ At this point, I can't even begin to predict what this secret is and what will h
 It’s going to be difficult for me knowing we’ll have to wait a little longer for this secret to come back around, especially since it could have a major impact on Colter. Obviously, it has to be something pretty big for Russell to basically cut his brother off. At the very least, this secret gives me something to look forward to when Tracker returns in the new year, and there’s no telling what else will be in store.
 
 ============================================================
-[25] Moshe Rosenthal Unveils Reverse Coming-Out Story At Heart Of LGBT Family Drama In Israeli Oscar Entry ‘Tell Me Everything’ – Contenders International
+[28] Moshe Rosenthal Unveils Reverse Coming-Out Story At Heart Of LGBT Family Drama In Israeli Oscar Entry ‘Tell Me Everything’ – Contenders International
 Source: Deadline | Status: expanded | Words: 535
 Published: 2026-12-05T19:30:00+00:00
 URL: https://deadline.com/2026/12/tell-me-everything-director-interview-1237235362
@@ -829,7 +939,7 @@ Rosenthal credits rising young actor Yair Mazor in the role of 12-year-old Boaz 
 Check back Monday for the panel video.
 
 ============================================================
-[26] Xbox Insider Gives New Update on Halo 7
+[29] Xbox Insider Gives New Update on Halo 7
 Source: ComicBook.com | Status: expanded | Words: 537
 Published: 2026-12-05T19:27:00+00:00
 URL: https://comicbook.com/gaming/news/xbox-insider-gives-new-update-on-halo-7
@@ -857,7 +967,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Taylor Swift, Lady Gaga, Phoebe Bridgers Boost Oscar's Original Song Category
+[30] Taylor Swift, Lady Gaga, Phoebe Bridgers Boost Oscar's Original Song Category
 Source: Variety | Status: expanded | Words: 706
 Published: 2026-12-05T19:20:00+00:00
 URL: https://variety.com/2026/artisans/news/taylor-swift-oscars-original-song-category-1236966263
@@ -901,7 +1011,7 @@ In alphabetical order by song title, likely to make that list:
 "Your God Is Sleeping" from "Behemoth!" The pop-rock track that fascinates the cellist at the heart of Tony Gilroy's film, performed at a Hollywood nightspot, was penned by Lukas Frank, one of the film's nine composers.
 
 ============================================================
-[28] Beyond the Spider-Verse Synopsis Reveals Miles’ Final Chapter But Raises a Major Concern
+[31] Beyond the Spider-Verse Synopsis Reveals Miles’ Final Chapter But Raises a Major Concern
 Source: ComicBook.com | Status: expanded | Words: 581
 Published: 2026-12-05T19:18:58+00:00
 URL: https://comicbook.com/movies/news/beyond-the-spider-verse-synopsis-reveals-miles-final-chapter-but-raises-a-major-concern
@@ -927,7 +1037,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] Jorge Theilen Armand &#038; Asia Argento On Shooting ‘Death Has No Master’ In Venezuela: “It’s Like Working On Quicksand” – Contenders International
+[32] Jorge Theilen Armand &#038; Asia Argento On Shooting ‘Death Has No Master’ In Venezuela: “It’s Like Working On Quicksand” – Contenders International
 Source: Deadline | Status: expanded | Words: 616
 Published: 2026-12-05T19:15:00+00:00
 URL: https://deadline.com/2026/12/death-has-no-master-asia-argento-director-interview-1237240970
@@ -957,7 +1067,7 @@ For Argento, filming in the South American country reminded her of making movies
 Check back Monday for the panel video.
 
 ============================================================
-[30] As Oscar Shortlist Voting Looms, the Academy Music Branch Digs Into Original Scores That Use a Wide Range of Sounds and Techniques
+[33] As Oscar Shortlist Voting Looms, the Academy Music Branch Digs Into Original Scores That Use a Wide Range of Sounds and Techniques
 Source: Variety | Status: expanded | Words: 764
 Published: 2026-12-05T19:15:00+00:00
 URL: https://variety.com/2026/artisans/news/oscar-shortlist-music-branch-original-scores-1236966278
@@ -1003,7 +1113,7 @@ Preliminary voting begins Dec. 7, with shortlist announcements scheduled for Dec
 "You Can See Everything" (Ari Balouzian). Composer Balouzian (who also did this year's "Primetime") created the entire score for this enormously popular film&#x2014;about convicted Theranos founder Elizabeth Holmes' last days before prison&#x2014;alone in his studio in order to maintain the project's secrecy.
 
 ============================================================
-[31] Doomsday Poster Has Hidden Faces That Fans Think Spoils Major Team Doom Members
+[34] Doomsday Poster Has Hidden Faces That Fans Think Spoils Major Team Doom Members
 Source: ComicBook.com | Status: expanded | Words: 503
 Published: 2026-12-05T19:11:17+00:00
 URL: https://comicbook.com/movies/news/doomsday-poster-has-hidden-faces-that-fans-think-spoils-major-team-doom-members
@@ -1027,7 +1137,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] Blue Eye Samurai Season 2 Hypes Mizu's Revenge With New Trailers - Watch Now
+[35] Blue Eye Samurai Season 2 Hypes Mizu's Revenge With New Trailers - Watch Now
 Source: ComicBook.com | Status: expanded | Words: 616
 Published: 2026-12-05T19:07:04+00:00
 URL: https://comicbook.com/anime/news/blue-eye-samurai-season-2-hypes-mizus-revenge-with-new-trailers-watch-now
@@ -1055,7 +1165,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] For Karen Gillan’s Latest Jumanji Look, She Ditched The Shorts For Sheer Pants
+[36] For Karen Gillan’s Latest Jumanji Look, She Ditched The Shorts For Sheer Pants
 Source: CinemaBlend | Status: expanded | Words: 182
 Published: 2026-12-05T19:06:25+00:00
 URL: https://www.cinemablend.com/movies/karen-gillans-jumanji-look-ditched-shorts-sheer-pants
@@ -1071,7 +1181,7 @@ This outfit was part of the Jumanji cast’s press days in Cancun, and I’m sim
 Really, we need to take a moment for these pants specifically. I’ve seen a lot of sheer fashion in my day, and I’m used to seeing the trend done through dresses. So, this is a refreshing, slightly more casual and really cool take on the fad that’s been a big hit in Hollywood for years now.
 
 ============================================================
-[34] For The Record, I Still Hate That Luke Skywalker Rumor About Ryan Gosling's Star Wars Movie
+[37] For The Record, I Still Hate That Luke Skywalker Rumor About Ryan Gosling's Star Wars Movie
 Source: CinemaBlend | Status: expanded | Words: 236
 Published: 2026-12-05T19:05:00+00:00
 URL: https://www.cinemablend.com/movies/for-the-record-still-hate-that-luke-skywalker-rumor-about-ryan-gosling-star-wars-starfighter
@@ -1089,7 +1199,7 @@ The Star Wars universe exists within a galaxy where there are an incredible numb
 Assuming Kade will be an adaptation of the character Cade, why is it so important to the franchise that every character has ties to the original story? To me, it's almost like the greater universe shouldn't exist, and you might as well confine this thing to a single town. Star Wars loves to planet hop and do things on a massive scale, but somehow can't figure out a way to introduce relevant characters unrelated to ones it's already established.
 
 ============================================================
-[35] 7 Marvel Heroes Whose Greatest Enemies Started Out As Friends &#038; 1 Became the MCU’s Best Redemption
+[38] 7 Marvel Heroes Whose Greatest Enemies Started Out As Friends &#038; 1 Became the MCU’s Best Redemption
 Source: ComicBook.com | Status: expanded | Words: 1308
 Published: 2026-12-05T19:03:00+00:00
 URL: https://comicbook.com/comics/list/7-marvel-characters-whose-greatest-enemies-were-once-their-closest-friends
@@ -1123,7 +1233,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] When Sherry Lansing Shot the Sheriff
+[39] When Sherry Lansing Shot the Sheriff
 Source: The Hollywood Reporter | Status: expanded | Words: 442
 Published: 2026-12-05T19:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/sherry-lansing-actress-studio-chief-1236766159
@@ -1145,7 +1255,7 @@ Her previous acting career, however, was a smidge less inspiring. The high point
 This story appeared in the Dec. 2 issue of The Hollywood Reporter magazine. Click here to subscribe .
 
 ============================================================
-[37] Viola Davis Exits Paramount+'s Thriller Series 'Ascent' Due to Creative Differences
+[40] Viola Davis Exits Paramount+'s Thriller Series 'Ascent' Due to Creative Differences
 Source: The Hollywood Reporter | Status: expanded | Words: 372
 Published: 2026-12-05T18:48:08+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/viola-davis-exits-paramount-series-ascent-1236770086
@@ -1171,7 +1281,7 @@ Davis is an EGOT winner who made history in 2015 as the first Black woman to win
 Deadline first reported the news of Davis' exit.
 
 ============================================================
-[38] Nicolas Wadimoff Is On A Mission To Give A Human Face To Gazans In Swiss Oscar Entry ‘Who Is Still Alive’ – Contenders International
+[41] Nicolas Wadimoff Is On A Mission To Give A Human Face To Gazans In Swiss Oscar Entry ‘Who Is Still Alive’ – Contenders International
 Source: Deadline | Status: expanded | Words: 544
 Published: 2026-12-05T18:45:00+00:00
 URL: https://deadline.com/2026/12/who-is-still-alive-nicolas-wadimoff-interview-1237235547
@@ -1205,7 +1315,7 @@ As the film screens on festival and awards circuits, Wadimoff hopes it will give
 Check back Monday for the panel video.
 
 ============================================================
-[39] Jujutsu Kaisen Just Won TikTok's Anime of the Year Ahead of Season 4
+[42] Jujutsu Kaisen Just Won TikTok's Anime of the Year Ahead of Season 4
 Source: ComicBook.com | Status: expanded | Words: 605
 Published: 2026-12-05T18:32:34+00:00
 URL: https://comicbook.com/anime/news/jujutsu-kaisen-just-won-tiktoks-anime-of-the-year-ahead-of-season-4
@@ -1233,7 +1343,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[40] Dawood Hilmandi's Own Family History Became The Subject Of His IDFA-Winning Doc ‘Paikar’ - Contenders International
+[43] Dawood Hilmandi's Own Family History Became The Subject Of His IDFA-Winning Doc ‘Paikar’ - Contenders International
 Source: Deadline | Status: expanded | Words: 459
 Published: 2026-12-05T18:30:00+00:00
 URL: https://deadline.com/2026/12/paikar-director-dawood-hilmandi-interview-dutch-oscar-entry-1237240642
@@ -1261,7 +1371,7 @@ After IDFA, Paikar played Hot Docs, where it received the Emerging International
 Check back Monday for the panel video.
 
 ============================================================
-[41] Robert Pattinson’s ‘Primetime’ Rain Scene Took Three Hours to Get Right
+[44] Robert Pattinson’s ‘Primetime’ Rain Scene Took Three Hours to Get Right
 Source: The Hollywood Reporter | Status: expanded | Words: 321
 Published: 2026-12-05T18:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/robert-pattinson-primetime-rain-scene-1236766711
@@ -1287,7 +1397,7 @@ The shot was also complicated in that the glass of the window reflected the room
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[42] How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston
+[45] How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston
 Source: Variety | Status: expanded | Words: 981
 Published: 2026-12-05T18:30:00+00:00
 URL: https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316
@@ -1335,7 +1445,7 @@ Duffy, who serves as production supervisor on "The Lincoln Lawyer," agrees about
 "L.A. needs to get on the ball," he says. "We have the best crews and the best opportunities to show different cities. It&#x2019;s nice to be part of projects that show off L.A. really well, like 'The Lincoln Lawyer.' It&#x2019;s a great show that does a great job of showing the city."
 
 ============================================================
-[43] Laurence Rosenthal, Emmy-Winning and Oscar-Nominated Composer of ‘The Miracle Worker,’ ‘Becket' and ‘Peter the Great,’ Dies at 100
+[46] Laurence Rosenthal, Emmy-Winning and Oscar-Nominated Composer of ‘The Miracle Worker,’ ‘Becket' and ‘Peter the Great,’ Dies at 100
 Source: Variety | Status: expanded | Words: 890
 Published: 2026-12-05T18:27:43+00:00
 URL: https://variety.com/2026/music/news/laurence-rosenthal-dead-the-miracle-worker-composer-1236966589
@@ -1377,7 +1487,7 @@ He recently collaborated with Brazilian author Daniel Azevedo on a book about hi
 His wife Diana died in 2014. Survivors include three children, two stepdaughters, nine grandchildren, two great-grandchildren and his partner of 11 years, Sheilla Sklar.
 
 ============================================================
-[44] ‘16 And Pregnant' Star Whitney Purvis Gets 20 Years For Involuntary Manslaughter
+[47] ‘16 And Pregnant' Star Whitney Purvis Gets 20 Years For Involuntary Manslaughter
 Source: Deadline | Status: expanded | Words: 494
 Published: 2026-12-05T18:23:47+00:00
 URL: https://deadline.com/2026/12/whitney-purvis-16-and-pregnant-prison-sentence-1237241547
@@ -1403,7 +1513,7 @@ Purvis' arrest last year came just a month after her teenage son Weston Jr. - wh
 In a Facebook post after Weston's death, Purvis said her son lacked proper medical care despite suffering from diabetes, Addison&#x2019;s disease, and alpha-1 antitrypsin deficiency. The boy's father denied the claims. She later wrote a post stating, "I have two more sons that still need me. As much I feel life has no purpose now, I have to find the courage to get out of bed and face another day for them which is challenging. I hope with time it gets easier but for now I'm just existing for them and not for myself."
 
 ============================================================
-[45] Viola Davis Exits Paramount+ Series ‘Ascent’
+[48] Viola Davis Exits Paramount+ Series ‘Ascent’
 Source: Variety | Status: expanded | Words: 361
 Published: 2026-12-05T18:18:59+00:00
 URL: https://variety.com/2026/tv/news/viola-davis-exits-paramounts-ascent-1236966602
@@ -1429,7 +1539,7 @@ Production on the show was slated to begin in Los Angeles in 2027; it is unclear
 Deadline was first to report the news of Davis&#x2019; exit.
 
 ============================================================
-[46] ‘Aontas’ Duo On “Subverting” The Heist Genre And Using Reverse Chronology In Irish-Language Thriller – Contenders International
+[49] ‘Aontas’ Duo On “Subverting” The Heist Genre And Using Reverse Chronology In Irish-Language Thriller – Contenders International
 Source: Deadline | Status: expanded | Words: 690
 Published: 2026-12-05T18:15:00+00:00
 URL: https://deadline.com/2026/12/aontas-damian-mccann-carrie-crowley-interview-1237240662
@@ -1461,7 +1571,7 @@ She continued: &#x201C;I just loved the script. I thought it was amazing and rea
 Check back Monday for the panel video.
 
 ============================================================
-[47] ‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending
+[50] ‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending
 Source: Variety | Status: expanded | Words: 3087
 Published: 2026-12-05T18:15:00+00:00
 URL: https://variety.com/2026/tv/global/pride-and-prejudice-netflix-series-book-changes-ending-explained-1236963062
@@ -1575,66 +1685,4 @@ It also represents Lizzy finally letting Darcy into her secret hideout, where sh
 Of course, Alderton, Corrin and Lowden all know that now that the series is out, there will be a flood of opinions and comparisons to previous adaptation and the book itself. But perhaps that's a good thing.
 
 "When you have a story like this, it's so wonderful that it will keep being adapted, and we shouldn't be afraid of that," Corrin says. "Everyone will always have their favorite adaptations, and they should. But also, I'm glad that new generations can meet this story. There might be teenagers who've never read the book and haven't watched an adaptation, and this will be their first introduction to it. It's a lovely way of celebrating an amazing piece of work."
-
-============================================================
-[48] How ‘The Invite,’ ‘Digger,’ ‘Wicker’ and ‘The Odyssey’ Scores Broke the Rules and Found Unique Sounds
-Source: Variety | Status: expanded | Words: 1207
-Published: 2026-12-05T18:15:00+00:00
-URL: https://variety.com/2026/artisans/focus/unusual-film-scores-invite-digger-wicker-odyssey-1236962823
-------------------------------------------------------------
-SUMMARY:
-You don’t always need an orchestra, say the composers responsible for some of this year’s most intriguing and unusual scores. In the case of “The Invite,” Olivia Wilde’s comedy-drama about a couple whose marriage may be in trouble, English composer Devonté Hynes’ initial impulse was to consider operatic excerpts for the score. “It struck me […]
-
-CONTENT / EXTRACTED DETAILS:
-You don&#x2019;t always need an orchestra, say the composers responsible for some of this year&#x2019;s most intriguing and unusual scores. In the case of &#x201C; The Invite ,&#x201D; Olivia Wilde&#x2019;s comedy-drama about a couple whose marriage may be in trouble, English composer Devont&#xE9; Hynes&#x2019; initial impulse was to consider operatic excerpts for the score. &#x201C;It struck me that this is more like theater than film,&#x201D; he says. &#x201C;You have these four central characters, it&#x2019;s dialogue-heavy, there&#x2019;s essentially one set. I started thinking about this heightened sense in terms of opera, but then I very quickly got to the opposite side of that, which is, well, maybe it&#x2019;s just a single instrument.&#x201D; Hynes&#x2019; surprising idea: A single cello to play the entire score. &#x201C;It is an extremely intimate and versatile instrument. When you play it, you&#x2019;re hugging it, you&#x2019;re feeling it on your chest. It can be rugged and intense, light and fevery, it can be lush if you layer it. It can go to so many different places.&#x201D; Hynes convinced Wilde, despite the unconventional approach. &#x201C;I couldn&#x2019;t believe that Olivia was so down with this idea of all cello. It&#x2019;s kind of a crazy thing to bring to a director, but she was so excited by it.&#x201D; Unlike on previous films he&#x2019;s worked on, Hynes wrote specific short pieces for each scene where music was necessary. Although Hynes plays cello himself, he recruited New York cellist Kirin McElwain for most of the score. &#x201C;It&#x2019;s just her and I and a lot of overdubs,&#x201D; he explains. &#x201C;Even the percussive moments are all on cello. And in one piece, we placed a screwdriver on the strings&#x201D; for an especially weird sound. Wilde visited the New York recording sessions and &#x201C;it was incredible,&#x201D; Hynes says, to have the director immediately respond to the music she was hearing. At no time, Hynes adds, did anyone reject the notion that a film with major stars could be scored with a single instrument. &#x201C;The psychosis went around,&#x201D; Hynes says with a laugh. One of the year&#x2019;s most controversial films also featured one of the most unusual scores: &#x201C; Digger ,&#x201D; Alejandro G. I&#xF1;&#xE1;rritu&#x2019;s twisty black comedy &#x2014; with Tom Cruise as an arrogant oil magnate who triggers a worldwide environmental crisis &#x2014; marked English pop writer Cosmo Sheldrake&#x2019;s first movie score. The director called Sheldrake after hearing his 2020 album &#x201C;Wake Up Calls,&#x201D; built entirely from the calls of endangered birds, and the issues depicted in &#x201C;Digger&#x201D; appealed to the composer. As Sheldrake told WaterTower Records on release of the soundtrack: &#x201C;[The film] is about the ecological and human costs of unbridled greed and extractivism, as well as the political absurdities that facilitate such behavior.&#x201D; &#x201C;Avian Elegy,&#x201D; which opens the film, consists of the sounds of a nightingale, bittern, ring ouzel and long-eared owl. The much-later cue &#x201C;Drowning&#x201D; features the calls of a humpback whale, long-horned sculpin, a haddock courting and a sperm whale echolocating. Sheldrake was on the set, coaching a chorus of extras singing &#x201C;blah blah blah&#x201D; and the singing submarine pilots. The score, often lighthearted and playful, features Sheldrake playing multiple instruments including mellotron, woodwinds, musical saw and percussion as well as whistling and singing wordless vocals. &#x201C; Wicker ,&#x201D; in which a tiny village&#x2019;s fisherwoman asks a basket weaver to make her a husband, demanded a colorful and equally offbeat score. Scottish composer Anna Meredith was the choice of directors Alex Huston Fischer and Eleanor Wilson. &#x201C;We spoke a lot about the world, the otherness, the familiarity and unfamiliarity of it, the sort of timelessness, but also the fable quality [of the story],&#x201D; Meredith says. &#x201C;It should feel acoustic, with wooden instruments,&#x201D; she decided, and these medieval sounds seemed &#x201C;a great match, specifically to the wicker-husband side of the film.&#x201D; Meredith enlisted London&#x2019;s top recorder player, Otto Hashmi, to play most of her music. &#x201C;Recorders are brilliant, but they don&#x2019;t have a huge range, so quite often you&#x2019;re having to move to a new recorder just to access a few extra notes,&#x201D; she says. &#x201C;We moved from tiny little baby ones, only 20 centimeters, to lots in the conventional treble tenor range, into some bonkers instruments I&#x2019;ve never seen before.&#x201D; One contrabass recorder was seven feet tall. The villagers were primarily represented by a small string section (violas and celli). The composer liked the idea of &#x201C;starting small, and seeing what you can do, rather than having every sound in the world. You&#x2019;re having to think really creatively.&#x201D; She says she enjoyed &#x201C;the challenge of trying to cover the humor and pathos and sadness and quirkiness with this kind of a smaller palette.&#x201D; For &#x201C; The Odyssey ,&#x201D; his third collaboration with director Christopher Nolan (after &#x201C;Tenet&#x201D; and &#x201C;Oppenheimer&#x201D;), composer Ludwig G&#xF6;ransson spent months researching what little is known of music in the seventh and eighth centuries B.C. He discovered the plucked, harp-like lyre (which still exists), a wind instrument called the aulos (now extinct), rudimentary percussion and the human voice, among the sounds of the time. &#x201C;Chris wanted the sound to be completely different from what an audience is used to,&#x201D; G&#xF6;ransson says. &#x201C;Something different from those &#x2018;50s and &#x2018;60s sword-and-sandals movies&#x201D; &#x2014; most of which employed traditional orchestra and choirs. The Bronze Age setting also suggested something else: the use of bronze gongs and the notion of banging metal sheets as a wartime alarm in ancient Troy. &#x201C;A cacophony of sounds would come at you and grow into some kind of thematic motif for Odysseus. Chris kept calling it &#x2018;Odysseus&#x2019; Lament,&#x2019;&#x201D; G&#xF6;ransson reports. &#x201C;It was very important that I find musicians that could actually play these instruments the way they&#x2019;re intended to be heard,&#x201D; he notes. Traveling in Europe, he found lyre performer Rosa Fragorapti and aulos restorer-performer Callum Armstrong, and recorded both playing their instruments. He also conferred with an ethnomusicologist in Greece and recorded ensembles of traditional flautists and iso-polyphonic folk singers in Albania, and rented dozens of gongs of all sizes, shapes and materials, finding ways to turn their unique noises into musical material. G&#xF6;ransson sent Nolan off to last year&#x2019;s &#x201C;Odyssey&#x201D; shoot with 42 minutes of early material to consider. He also visited the Aeolian Islands, where Nolan filmed the Sirens sequence, and spent time at Peter Gabriel&#x2019;s Real World Studios near Bath, England, recording still more material. He eventually added multiple layers of English singer James Blake and the voice of Nolan&#x2019;s daughter Flora to the soundscape. &#x201C;The first time you really hear the full version of Odysseus&#x2019; theme is when he&#x2019;s finally home with his wife, talking with Penelope,&#x201D; he says. &#x201C;James Blake&#x2019;s background vocals were also a breakthrough. There&#x2019;s a depth in his voice; he is in a lot of the more emotional parts of the film.&#x201D; G&#xF6;ransson also recorded a 28-voice L.A. choir for the Calypso scenes. &#x201C;We needed something tense and scary. We used female voices doing interesting experimental vocalizations, making you feel dizzy. Lotus flowers, you know?&#x201D; G&#xF6;ransson&#x2019;s own odyssey occupied 16 months and resulted in &#x201C;four or five hours&#x201D; of music, less than three of which made it into the final film. Related Stories Ubisoft Massive Entertainment Boss Christoph Hartmann on His Amazon Games Exit and Turning 'Splinter Cell' Studio Into 'A24 of Video Gaming' (EXCLUSIVE)
-
-============================================================
-[49] I Didn’t See It Coming When Avengers: Doomsday’s Joe Russo Said Fans Only Need To See Two MCU Entries Before The Film
-Source: CinemaBlend | Status: expanded | Words: 284
-Published: 2026-12-05T18:12:22+00:00
-URL: https://www.cinemablend.com/movies/avengers-doomsday-joe-russo-says-watch-endgame-loki-before-film
-------------------------------------------------------------
-SUMMARY:
-One of the Russos has spoken.
-
-CONTENT / EXTRACTED DETAILS:
-Avengers: Doomsday is finally set to arrive this month, and the hype is building. That’s in great part because the upcoming Marvel movie is one part of the culmination of the Multiverse Saga. Of course, since Phase Four began in 2021, various MCU movies and TV shows have been released. With that, fans have been under the impression that they need to do a lot of homework before Doomsday . So I was surprised to hear Joe Russo name only two entries as required viewing before the Marvel Cinematic Universe team-up film.
-
-At first glance, some may find this to be a bit of a relief yet, as an MCU fanatic myself, I wouldn’t have expected the Doomsday helmer to only name two titles while speaking with The Times . I mean, there are so many films from Phase Four to Phase Six that are filled with multiversal-based conflicts or other important developments like Shang-Chi and the Legend of the Ten Rings , Thunderbolts* and The Fantastic Four: First Steps . Of course, while Russo only names two, I can understand why those particular titles would stand out.
-
-Endgame is an obvious answer, considering that Doomsday is its direct sequel in the Avengers franchise. More specifically, fans will want to check out Endgame: Encore for those post-credits tags (and that version of the 2019 film is streamable with a Disney+ subscription ). As for Loki , even more than five years after its debut, it remains one of the most consequential MCU shows due to its multiverse-based nature. Of course, the titular character will also play a role in Doomsday , which Tom Hiddleston promises won’t overwrite the character’s fate in the show’s finale.
-
-============================================================
-[50] ‘Union Town’ Trailer: New York City UPS, Amazon, And Delivery App Workers Fight For Fair Wages In Barbara Kopple’s Oscar Contender
-Source: Deadline | Status: expanded | Words: 754
-Published: 2026-12-05T18:07:29+00:00
-URL: https://deadline.com/2026/12/union-town-trailer-exclusive-1237241526
-------------------------------------------------------------
-SUMMARY:
-EXCLUSIVE: The Oscar-contending documentary Union Town will receive the Human Rights Award at Hamptons Doc Fest on Sunday, the latest honor for the film by two-time Academy Award winner Barbara Kopple. The filmmaker is expected to be on hand for the award presentation and screening at the Sag Harbor Cinema. Kopple’s documentary, the third in […]
-
-CONTENT / EXTRACTED DETAILS:
-EXCLUSIVE: The Oscar-contending documentary Union Town will receive the Human Rights Award at Hamptons Doc Fest on Sunday, the latest honor for the film by two-time Academy Award winner Barbara Kopple .
-
-The filmmaker is expected to be on hand for the award presentation and screening at the Sag Harbor Cinema. Kopple&#x2019;s documentary, the third in a trilogy of films on American labor after Harlan County USA and American Dream , &#x201C;chronicles essential workers in New York City&#x2019;s last-mile delivery industry amid an explosive resurgence of organized labor in the nation&#x2019;s largest metropolis,&#x201D; according to a synopsis. &#x201C;Interweaving struggles within UPS , Amazon, and the mostly immigrant app-based bike delivery workforce, Union Town uncovers the human face of modern labor and organizing.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories Podcast Doc Talk Podcast Hits Road With Makers Of 'Union Town', 'Black Sunflowers', 'Edward Said: Between Worlds' & Camden Film Festival Leaders Documentary Oscar Winner Barbara Kopple On 'Union Town,' Her Third Towering Film On American Labor - Camden Film Festival
-
-The synopsis continues, &#x201C;Filmed over the course of three years, the film asks what solidarity means in a world divided between those who have power, and those who must fight for it.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
-
-We have your exclusive first look at the film in the trailer above.
-
-NYC Mayor Zohran Mamdani is among the fans of Kopple and her film. He introduced Union Town at its DOC NYC Centerpiece screening last month, telling the audience the documentary &#x201C;depicts the work that so many New Yorkers are leading on factory floors, and in Amazon warehouses, calling for better contracts, calling for a fairer economy, where exploitation is no longer allowed to be a business model.&#x201D;
-
-Among the central figures in Union Town : Antonio Rosario, a veteran of a 1997 strike at UPS who serves as the Teamsters lead union organizer for Amazon workers in the northeast; Shellyann Elliston, a UPS delivery driver &#x201C;who struggles under the physical demands of long shifts,&#x201D; and warehouse worker Dexter Cox, who is &#x201C;forced to sleep in his car so he can work a grueling &#x2018;split-shift&#x2019; to make his 8-hour day.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
-
-If workers and union organizers are the heroes of this story, the villain might be said to be modern American capitalism and corporate interests that serve shareholders first, ignoring basic needs of working people &#x2013; like a living wage, for instance, or for UPS drivers, air-conditioned trucks to deal with summertime conditions that can be brutally hot.
-
-The exploitative impulse of corporate CEOs is embodied in the person of Carol Tom&#xE9;, chief executive of UPS. In the trailer, she gloats about bots taking human jobs: &#x201C;I have seen robots unloading trailers,&#x201D; she enthuses. &#x201C;Robots don&#x2019;t get sick. They don&#x2019;t call out. I like the robots!&#x201D;
-
-&#x201C;She was a great character, wasn't she?&#x201D; Kopple told Deadline in an interview at the Camden International Film Festival in Maine, where Union Town held its U.S. premiere. She contrasted Tom&#xE9; with other more circumspect CEOs who may do the same thing as Tom&#xE9; but less gleefully. &#x201C;She just said it all because none of the others would. We had stuff with [other CEOs] and they would just say, &#x2018;Of course, they can have a union of their choice, but we think we're doing very fine.&#x2019; Nothing. But she just told you everything. A book of war is in her office and in her conference room, a football helmet and boxing gloves.&#x201D;
-
-Union Town premiered at the Venice Film Festival in September and earned a nomination for Best Political Documentary at the Critics&#x2019; Choice Documentary Awards. The film is directed and produced by Barbara Kopple and produced by Hannes Hosp and Peter Palandjian. Executive producers are Peter Palandjian and Glenn Rigberg. Cinematography is by Timothy Grucza, Hannes Hosp, and Rachel Beth Anderson. The film was edited by Francisco Bello, Hannes Hosp, and Deborah Peretz. Jongnic Bontemps composed the score.
-
-U.S. and international sales are being handled by Autlook Filmsales.
-
-Watch the trailer for Union Town above.
 
