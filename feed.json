@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-05T14:51:27.423Z"
+    "updated_at": "2026-12-05T15:15:27.099Z"
   },
   "articles": [
+    {
+      "id": "f3a03c59-604a-4381-8d0d-9494b6ea1728",
+      "title": "Taylor Swift Finally Talked About Directing A Movie Again, And Now I’m Confused",
+      "summary": "I'm ready to see her director era.",
+      "content": "Look, Taylor Swift has given us so many bangers that as far as I’m concerned, everything she does from now on is just a bonus level as a fan. But, ever since the pop star started becoming a director, I’ve been anticipating the day she’d direct her own movie . However, then she signed on for one and never talked about it again. That is, until she brought it up again this week in a vague way, and I am so perplexed about it.\n\nIf you missed the news, back in December of 2022 (yes, FOUR years ago) it was officially announced by Searchlight Pictures that Taylor Swift had “written an original script” and was set to direct it for the studio. The presidents of Searchlight even commented on it, saying it was a “genuine joy and privilege to collaborate with her as she embarks on this exciting and new creative journey”.\n\nThe announcement had Swifties making theories left and right (as they do) about what her directorial debut would be. And then… there was nothing but crickets regarding the untitled movie. Obviously, Swift hasn’t been taking many breaks. In 2023, she began the Eras Tour (which lasted for almost two years), she released two re-recorded albums along with two new ones, put out her Eras Tour movie and wrote a song for Toy Story 5 . Oh, and she got married to Travis Kelce . But, it’s a little weird that this deal was made and then just didn’t happen, you know?\n\nThat all brings me to her recent comments. During her THR The Hollywood Reporter interview with Julia Roberts she had this to say about her future movie career:\n\nHmm…. so, did she originally pitch one of the scripts to Searchlight, and then decide to press pause until life isn’t so chaotic? I’m surprised she decided not to clarify things, but then again, maybe being vague works the best in her favor. Swift also said this:\n\nI mean, on one hand, the comments make it clear that her focus is on music right now, but on the other, I’m just so curious what happened between the movie announcement and today. Perhaps she wasn’t expecting the Eras Tour (which she doesn't know how to follow up ) to be the sort of mass phenomenon that it became?",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/taylor-swift-finally-talked-about-directing-movie-again-confused",
+      "published_at": "2026-12-05T15:09:02+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ArKFY7pPCFC5gft26efNUb-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 388,
+      "extracted_at": "2026-12-05T15:15:15.605745+00:00",
+      "updated_at": "2026-12-05T15:15:15.605745+00:00"
+    },
     {
       "id": "2455dad3-182a-4717-93e6-031eaf378e45",
       "title": "Jazz Icon Billie Holiday Receives Trump Pardon For 1947 Drug Conviction",
@@ -742,21 +757,6 @@
       "word_count": 1242,
       "extracted_at": "2026-12-05T01:24:37.768454+00:00",
       "updated_at": "2026-12-05T01:24:37.768454+00:00"
-    },
-    {
-      "id": "587779e8-baef-4197-a000-14bf0d8b4aec",
-      "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
-      "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department's pardon website on Friday. Trump also granted a pardon to boxer […]",
-      "content": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail.\n\nHoliday, whose legal name was Eleanora Fagan, was added to the Justice Department's pardon website on Friday. Trump also granted a pardon to boxer Joe Louis for tax offenses.\n\nHoliday died in 1959 at the age of 44. She wrote about the drug case in her 1956 memoir, \"Lady Sings the Blues.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series DistroKid Seeks Dismissal of Universal Music Copyright Lawsuit, Accusing It of Trying to Kill Rival With ‘Superior Value’\n\n\"It was called 'the United States of America versus Billie Holiday,'\" she wrote. \"And that's just the way it felt.\"\n\nThe case was featured in the 2015 book, \"Chasing the Scream: The First and Last Days of the War on Drugs,\" in which author Johann Hari argued that Holiday's prosecution was part of a larger effort to use drug crimes to suppress racial minorities. The book became the inspiration for the 2021 film, \"The United States v. Billie Holiday,\" starring Andra Day and directed by Lee Daniels.\n\n&#x201C;It was a war on Black excellence,&#x201D; said the screenwriter, Suzan-Lori Parks, in a conversation with Oprah Winfrey at the film's virtual premiere . &#x201C;That&#x2019;s the truth that&#x2019;s ready to be heard in this country, I hope.&#x201D;\n\nHoliday was arrested following a raid on her hotel room while she was performing in Philadelphia. She served her sentence at the Federal Women&#x2019;s Reformatory in Alderson, W. Va.\n\n\"I didn&#x2019;t sing a note the whole time I was in Alderson,\" she wrote in her memoir. \"The whole basis of my singing is feeling… In the whole time I was there I didn't feel a thing.\"\n\nHoliday's New York cabaret card was revoked due to the case, so upon her release she was unable to perform in the city's nightclubs. She was allowed to perform at concert venues, however, and made a storied comeback performance at Carnegie Hall 10 days after her release.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361",
-      "published_at": "2026-12-05T01:19:47+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2019/02/billie-holiday.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 373,
-      "extracted_at": "2026-12-05T01:20:39.901273+00:00",
-      "updated_at": "2026-12-05T01:20:39.901273+00:00"
     }
   ]
 }
