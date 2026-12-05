@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-05T23:21:51.800Z"
+    "updated_at": "2026-12-05T23:25:57.367Z"
   },
   "articles": [
+    {
+      "id": "80acad28-e322-4280-8224-822e69041c1a",
+      "title": "What Has Scott Pelley Been Up To Since Getting Fired From CBS News? He Just Dropped An Update",
+      "summary": "He's not exactly just twiddling his thumbs.",
+      "content": "For 37 years, Scott Pelley worked at CBS News, where he served in a variety of roles, from chief White House correspondent to CBS Evening News anchor. The veteran newsman also notably served as a correspondent on the news magazine show 60 Minutes . Pelley’s tenure with the company ultimately came to an end this past May when he was fired shortly after making a comment about the company’s editor-in-chief, Bari Weiss. Anyone who’s been wondering what Pelley’s been up to since should know there’s been an update.\n\nWhile Pelley isn’t providing too many specific details, it sounds like he’s managed to remain booked. You can see the still from the documentary Pelley participated in by taking a look at the post below:\n\nScott Pelley was fired shortly after what was later referred to as “Black Thursday” at CBS News. It was on that day that Bari Weiss let go of several major employees, including 60 Minutes correspondents Sharyn Alfonsi and Cecilia Vega. Pelley was apparently let go after he had a heated conversation with the aforementioned show’s EP, Nick Bilton. It was during that conversation that Pelley apparently accused Weiss of “murdering” the show . Just recently, Pelley was asked if he regretted his conversation with Bilton, and he asserted that he didn’t because he “stood up for” his colleagues.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/scott-pelley-work-update-months-after-cbs-news-firing",
+      "published_at": "2026-12-05T23:21:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xAYsCPW38cqfqmjhfPETLP-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 221,
+      "extracted_at": "2026-12-05T23:25:38.389198+00:00",
+      "updated_at": "2026-12-05T23:25:38.389198+00:00"
+    },
     {
       "id": "6a81a7d0-3328-4bb3-bc34-97907b8be093",
       "title": "New Mortal Kombat Game Detail Revealed, and It's Not What Fans Were Hoping For",
@@ -742,21 +757,6 @@
       "word_count": 591,
       "extracted_at": "2026-12-05T20:01:28.982133+00:00",
       "updated_at": "2026-12-05T20:01:28.982133+00:00"
-    },
-    {
-      "id": "bb0f9302-bcf7-48b2-b092-9c9eac40604a",
-      "title": "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
-      "summary": "Marlyne Barrett, best known for her role as Maggie Lockwood on NBC's \"Chicago Med,\" died on Dec. 5 after a brief illness. She was 48. “Marlyne’s contributions to ‘Chicago Med’ were invaluable and her loss is immeasurable to all us – her friends and family, her colleagues and, of course, those fans who truly adored […]",
-      "content": "Marlyne Barrett , best known for her role as Maggie Lockwood on NBC's \" Chicago Med ,\" died on Dec. 5 after a brief illness. She was 48.\n\n\"Marlyne was a valued member of the Wolf and Chicago families, and we are deeply saddened to lose her so soon,\" Peter Jankowski, COO of Wolf Entertainment, said in a statement. \"Her optimism and spirit will always be woven into the DNA of our show both on screen and off.\" Related Stories Laurence Rosenthal, Emmy-Winning and Oscar-Nominated Composer of ‘The Miracle Worker,’ ‘Becket' and ‘Peter the Great,’ Dies at 100 Black Bear Chief Teddy Schwarzman Calls for Peace and Speaking Out in the Face of Antisemitism at Jewish Federation of Los Angeles Gala\n\nBarrett appeared in 198 episodes of \"Chicago Med,\" portraying a charge nurse on the series' 2015 debut. She starred on 10 seasons before stepping away in 2025. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nIn July 2022, Barrett shared that she had been diagnosed with uterine and ovarian cancer. Two years later, she announced that, after undergoing 30 rounds of chemotherapy and surgery, the cancer went into remission. She worked on \"Chicago Med\" during chemo &#x2014; something she said she was extremely grateful for.\n\n&#x201C;I don't think that people realize mobility means life,&#x201D; she told People magazine. &#x201C;So as long as I was able to move, work, laugh at everybody's bad jokes. People were treating me like I was normal, even when my eyebrows were no longer present. It made the time fun, not necessarily having to think about [my health] all the time.&#x201D;\n\nIn addition to \"Chicago Med,\" Barrett also appeared in 10 episodes of \"Chicago Fire\" and five of \"Chicago PD,\" as well as episodes of Wolf's \"Law & Order,\" \"Law & Order: SVU,\" and \"Law & Order: Trial By Jury.\"\n\nHer film credits include \"Hitch,\" \"Quest,\" and \"After Everything.\" She executive produced and starred in the Oscar-nominated short film \"Night Call\" and made her film directorial debut with the short \"Haimerican.\" Barrett directed over 20 regional theater productions in New York.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636",
-      "published_at": "2026-12-05T20:00:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/chicago-med-901-maggie2.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 359,
-      "extracted_at": "2026-12-05T20:05:30.084866+00:00",
-      "updated_at": "2026-12-05T20:05:30.084866+00:00"
     }
   ]
 }
