@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-05T04:52:59.149Z"
+    "updated_at": "2026-12-05T05:07:04.835Z"
   },
   "articles": [
+    {
+      "id": "9a21975d-1579-48ee-bd53-81c9c3b6e76e",
+      "title": "Trump Names UN Ambassador Michael Waltz as Next White House Press Secretary",
+      "summary": "President Donald Trump has found his next White House press secretary: Michael Waltz, who currently serves at the U.S. ambassador to the United Nations. Trump announced his latest pick for White House press secretary Friday night in a post on Truth Social. According to the president, Waltz will be starting on Jan. 1, 2027, as […]",
+      "content": "President Donald Trump has found his next White House press secretary: Michael Waltz , who currently serves at the U.S. ambassador to the United Nations.\n\nTrump announced his latest pick for White House press secretary Friday night in a post on Truth Social. According to the president, Waltz will be starting on Jan. 1, 2027, as press secretary. His replacement at the UN \"will be announced at an appropriate time,\" according to Trump.\n\nWaltz, 52, will take over the role after the brief tenure of Katie Zacharia , who served as Trump&#x2019;s press secretary for just five days before she was let go in October &#x2014; the shortest tenure in White House history. She succeeded Karoline Leavitt, who held the position from Jan. 20, 2025 through Aug. 27. In October, Leavitt announced she joining Fox News Channel as a contributor. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\n\"I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World,\" Trump wrote. \"Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job.\"",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463",
+      "published_at": "2026-12-05T05:05:23+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/Michael-Waltz.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 233,
+      "extracted_at": "2026-12-05T05:06:49.407692+00:00",
+      "updated_at": "2026-12-05T05:06:49.407692+00:00"
+    },
     {
       "id": "febcfe65-8f03-4976-9eae-b8bbf3de3db3",
       "title": "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
@@ -742,21 +757,6 @@
       "word_count": 1017,
       "extracted_at": "2026-12-04T22:36:30.140042+00:00",
       "updated_at": "2026-12-04T22:36:30.140042+00:00"
-    },
-    {
-      "id": "e198f65e-ec5f-449f-a6f8-45229c4813dc",
-      "title": "That Time Pedro Pascal Got Insulted By Margot Robbie Straight To His Face",
-      "summary": "She didn't know though.",
-      "content": "Even when he’s calling someone out for insulting him, Pedro Pascal is charming and adorable. He seems like such a nice guy that although it sounds like he probably deserved the criticism, he still hesitated in naming the person. But the story was also too good to pass up talking about, even when it came to having to admit that another movie star insulted him straight to his face.\n\nUnknowingly, his less than expert playing caught the attention of another famous guest at the hotel he had been practicing in. She had no problem sharing what she thought, all while having no idea it was Pascal that she was insulting. Watch the clip to below to hear about how he clued Margot Robbie in on the hilarious situation:\n\nWhat makes this whole thing so amusing is just how good-natured Pedro Pascal seems to be about it all. His laugh and the look on his face while recalling the story suggests that he's fully aware that he wasn’t a master cello player.\n\nAt first, the Fantastic Four: First Steps star seemed reluctant to call Margot Robbie out for making the insult. I actually found it really funny that it was his Behemoth! co-star Eva Victor, who plays a violinist and fellow musician in the film, that encouraged him to just lay it all out there. He ultimately gave in and made the reveal.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/that-time-pedro-pascal-got-insulted-by-margot-robbie-his-face-behemoth",
-      "published_at": "2026-12-04T22:30:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/NsmjWbr5PBx3MofJ4fGRNc-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 232,
-      "extracted_at": "2026-12-04T22:34:29.804753+00:00",
-      "updated_at": "2026-12-04T22:34:29.804753+00:00"
     }
   ]
 }
