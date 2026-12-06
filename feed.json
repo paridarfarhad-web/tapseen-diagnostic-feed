@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-06T23:22:59.691Z"
+    "updated_at": "2026-12-06T23:30:57.532Z"
   },
   "articles": [
+    {
+      "id": "9d764880-1232-49ed-8ac4-a4ee6ad386b5",
+      "title": "Taylor Swift Reflects On The Inspiration For Her Grammy-Nominated Original 'Toy Story 5' Song",
+      "summary": "Someone may need to ping Director's Guild of America president Christopher Nolan because the famed DGA Theater in Los Angeles keeps having microphone issues. That was the funny throughline during a post-screening Q&A of \"Toy Story 5\" featuring moderator Conan O'Brien, Joan Cusack, Bonnie Hunt , co-screenwriter Kenya Harris , producer Lindsey Collins, and, yes, the one and only Taylor Swift. READ MORE: RAYE and Rosalía lead all 2027 Grammy Award nominees as Taylor Swift, Charli XCX and Lady Gaga get Oscar boosts [Complete List] The screening and conversation were for a packed theater of guild, AMPAS, and ASIFA members. Continue reading Taylor Swift Reflects On The Inspiration For Her Grammy-Nominated Original 'Toy Story 5' Song at The Playlist.",
+      "content": "Someone may need to ping Director's Guild of America president Christopher Nolan because the famed DGA Theater in Los Angeles keeps having microphone issues. That was the funny throughline during a post-screening Q&A of \"Toy Story 5\" featuring moderator Conan O'Brien, Joan Cusack, Bonnie Hunt , co-screenwriter Kenya Harris , producer Lindsey Collins, and, yes, the one and only Taylor Swift. READ MORE: RAYE and Rosalía lead all 2027 Grammy Award nominees as Taylor Swift, Charli XCX and Lady Gaga get Oscar boosts [Complete List] The screening and conversation were for a packed theater of guild, AMPAS, and ASIFA members. Continue reading Taylor Swift Reflects On The Inspiration For Her Grammy-Nominated Original 'Toy Story 5' Song at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/taylor-swift-grammy-nominated-original-toy-story-5-song-20261206",
+      "published_at": "2026-12-06T23:29:12+00:00",
+      "image_url": "https://www.youtube.com/embed/hDU4GB1PTxc",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 119,
+      "extracted_at": "2026-12-06T23:30:45.393894+00:00",
+      "updated_at": "2026-12-06T23:30:45.393894+00:00"
+    },
     {
       "id": "4dfdb0e2-d6cc-4e7d-be99-efb05a35c3c8",
       "title": "This Lost Cartoon Network Classic Combined Beloved Sci-Fi Lore With Perfect Looney Tunes Characters",
@@ -742,21 +757,6 @@
       "word_count": 1294,
       "extracted_at": "2026-12-06T19:00:32.535793+00:00",
       "updated_at": "2026-12-06T19:00:32.535793+00:00"
-    },
-    {
-      "id": "344f2e81-8c83-4fb9-ac76-12d1971d36c9",
-      "title": "Larian Studios May Reveal New Divinity Trailer Soon",
-      "summary": "Courtesy of Larian Studios Larian Studios may have something new to show for Divinity next week, potentially giving fans their first fresh look at the upcoming RPG since its announcement. A cryptic message attributed to the developer's Chinese social media account has sparked speculation about a possible new trailer, with the timing pointing toward The Game Awards 2026. Nothing […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Larian Studios may have something new to show for Divinity next week, potentially giving fans their first fresh look at the upcoming RPG since its announcement. A cryptic message attributed to the developer's Chinese social media account has sparked speculation about a possible new trailer, with the timing pointing toward The Game Awards 2026. Nothing has been officially confirmed, but several clues have fans wondering whether Larian is preparing to bring its next big RPG back into the spotlight.\n\nThe speculation began after Larian's Chinese social media account seemingly hinted that a \"jailbreak\" would happen next week. As reported by Monv , the remark appeared in the comments of an official Weibo post and was subsequently highlighted by users on Reddit . While the wording doesn't explicitly mention Divinity or a new trailer, it appears to connect with a running joke the studio has made about the game's recent recognition.\n\nEarlier this month, Larian celebrated Divinity winning the Most Anticipated Game award at PC Gaming Show: Most Wanted 2026. In a post on the studio's official forums, a Larian community manager joked that the team was \"in jail\" because of the award. That comment gives the reported jailbreak reference some additional context, suggesting the latest message may be another part of the studio's ongoing joke.\n\nThere is also an older tease that makes the possibility of a new reveal particularly interesting. Earlier this year, Larian shared an image on social media featuring its writing director dressed in a prisoner's uniform. The accompanying message suggested that the team would share more about Divinity once it managed to break out. The apparent Weibo comment could be a continuation of that same promotional thread, although Larian hasn't explained what the upcoming jailbreak actually means.\n\nThe timing has naturally brought The Game Awards into the conversation. The ceremony takes place on December 10, and next week's apparent jailbreak window lines up with the event. There's also another reason the show would make sense: Larian originally unveiled Divinity during The Game Awards 2025. Its return to the same stage would come almost exactly one year after that first announcement.\n\nHowever, fans should keep their expectations measured. The reported message doesn't explicitly promise a trailer, gameplay footage, or even a specific announcement. It's possible the studio has something else planned for next week, and the connection to The Game Awards remains speculation based on timing and previous teases.\n\nFor now, Larian has not officially confirmed a new Divinity trailer or announced an appearance at the ceremony. Still, between the prison-themed jokes and the suspicious timing of the latest message, fans have a reason to keep an eye on the studio as The Game Awards approaches.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/larian-studios-may-reveal-new-divinity-trailer-soon",
-      "published_at": "2026-12-06T18:51:22+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 507,
-      "extracted_at": "2026-12-06T18:52:31.661116+00:00",
-      "updated_at": "2026-12-06T18:52:31.661116+00:00"
     }
   ]
 }
