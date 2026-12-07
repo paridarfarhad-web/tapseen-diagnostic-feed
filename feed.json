@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T09:51:29.580Z"
+    "updated_at": "2026-12-07T09:53:28.367Z"
   },
   "articles": [
+    {
+      "id": "239b22f1-7152-4c97-8d69-7189a5f486c9",
+      "title": "‘Spider-Man: Beyond The Spider-Verse’ Trailer: Miles Morales Returns In Animated Threequel",
+      "summary": "We have the first trailer for Spider-Man: Beyond the Spider-Verse. The flick is the last instalment in the Spider-Verse film series. The film’s official synopsis reads: Hunted by Miguel O’Hara’s Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes […]",
+      "content": "We have the first trailer for Spider-Man: Beyond the Spider-Verse .\n\nThe flick is the last instalment in the Spider-Verse film series.\n\nThe film&#x2019;s official synopsis reads: Hunted by Miguel O&#x2019;Hara&#x2019;s Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father&#x2019;s life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written. Related Stories News 'Spider-Man: Beyond The Spider-Verse 'First Look Amplifies The Stakes Of Family Bonds \"If He Saves His Father, We Could Lose Everything,\"; Phil Lord & Chris Miller Tease Set-Up News 'Beyond The Spider-Verse' Director Bob Persichetti On \"Limitless\" Fan Expectations And \"Never Saying No\"\n\nBob Persichetti and Justin K. Thompson have directed the film from a screenplay by Phil Lord, Christopher Miller, and David Callaham. The producers are Lord, Miller, Amy Pascal, Avi Arad, and Jinko Gotoh. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nReturning voice cast members include Shameik Moore, Hailee Steinfeld, and Mahershala Ali. The wider voice ensemble also features Brian Tyree Henry, Oscar Isaac, Jharrel Jerome, Luna Lauren Velez, Jason Schwartzman, Jake Johnson, Nicolas Cage, Karan Soni, John Mulaney, Daniel Kaluuya, Kimiko Glenn, and Liev Schreiber.\n\nThis trailer debuted earlier this month at an event attended by Deadline&#x2019;s Destiny Jackson . Lord and Miller spoke about making the film. Miller said the filmmakers faced the challenge of picking up after the previous film&#x2019;s cliffhanger, which left Miles trapped in the wrong universe.\n\n&#x201C;This is a tricky thing because we left on a cliffhanger, but that cliffhanger was several years ago,\" he said. \"So, we have to remind the audience where we left off, where Miles is trapped in the wrong dimension. He&#x2019;s stuck, and everybody is looking for him across the multiverse. And so, reminding everybody of all of the stakes of the movie, of Miles&#x2019; father, and the reasons why everyone&#x2019;s doing all the things they&#x2019;re doing.&#x201D;\n\nLord added that they wanted to do so &#x201C;in a way that&#x2019;s not a PowerPoint presentation, or like homework,&#x201D; and without making audiences feel left out if they hadn&#x2019;t seen the first two films. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n&#x201C;This movie&#x2019;s going to stand on its own two feet and still be a really satisfying conclusion, picking up where the last one left off,&#x201D; he said.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-1237242402",
+      "published_at": "2026-12-07T09:51:50+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/04/Spider-Man-Beyond-the-Spider-Verse-1.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 497,
+      "extracted_at": "2026-12-07T09:53:14.903967+00:00",
+      "updated_at": "2026-12-07T09:53:14.903967+00:00"
+    },
     {
       "id": "50f6e8e5-3bdd-442a-9a98-eb3372d67f7e",
       "title": "Ruben Ostlund's Jury Takes the Stage as Hainan Island Film Festival Opens With Nod to China's Crossover Hits",
@@ -742,21 +757,6 @@
       "word_count": 615,
       "extracted_at": "2026-12-07T00:38:48.465508+00:00",
       "updated_at": "2026-12-07T00:38:48.465508+00:00"
-    },
-    {
-      "id": "30c87d98-802b-4bbc-b15c-f1a0dc766d68",
-      "title": "Netflix’s In A Holidaze Has A Major Surprise Cameo, And There’s A BTS Detail I Can't Get Over",
-      "summary": "Talk about Christmas magic!",
-      "content": "As expected, Christmas movies have taken over the 2026 TV schedule , but what I didn’t expect was for so many of them to be packed full of cameos. From Jodi Benson’s cameo in the Easter-egg-filled Disney World movie , Holiday Every After, and Paris Hilton’s scene-stealing performance in Clashing Through the Snow, there really is no shortage of famous faces. Now, there’s one more surprise cameo to add to the list, thanks to Netflix’s latest book-to-screen adaptation , In A Holidaze.\n\nIn the film, Jackie plays Elyse, the divorced mother of Mae (Maddie Ziegler), who spends the Christmas holiday at the winter cabin with her ex-husband and best friend’s family, gloating about her new husband, Victor. The mostly unseen Victor is a busy orthodontist who hasn’t made the trip up to the cabin yet. However, that changes at the end of the film when he shows up on Christmas morning to surprise Elyse, and the two exchange a passionate kiss.\n\nAccording to an interview the film’s director, Tiffany Paulsen, did with TV Insider , Adam wasn’t originally part of the cast. In fact, it was Jackie who suggested they ask her off-screen husband if he wanted the role since they still hadn’t cast it yet. Adam said yes, and even decided to go uncredited in the holiday flick. That just shows how on board he was to finally get to play his actual wife’s husband on screen.\n\nIt’s fun to see the couple switch roles this time, with Jackie getting to play the bigger role while Adam takes on the cameo. And it’s even more special that In A Holidaze is the film that finally allows them to be married on screen, considering it happened organically. Plus, Jackie and Adam aren't the only couple in the film who are married in real life. Patton Oswalt and his wife, Meredith Salenger, also appear in the film, with Salenger's character harboring a crush on Oswalt's.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/streaming-news/netflix-in-a-holidaze-has-adam-sandler-cameo-bts-detail",
-      "published_at": "2026-12-07T00:06:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/tr4n4RV6nsu4o66KgTa5K3-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 324,
-      "extracted_at": "2026-12-07T00:10:46.297264+00:00",
-      "updated_at": "2026-12-07T00:10:46.297264+00:00"
     }
   ]
 }
