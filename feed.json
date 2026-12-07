@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T21:31:57.304Z"
+    "updated_at": "2026-12-07T21:36:00.419Z"
   },
   "articles": [
+    {
+      "id": "980bf3ee-c345-40e8-8557-3c64b6647068",
+      "title": "Druski’s New Netflix Show Is About Megachurch Pastors. One Of Them Is Not Happy In Real Life",
+      "summary": "Some spoke out about the Netflix series.",
+      "content": "A megachurch pastor from Ohio is blasting Mike Epps and Druski and preaching to his congregation that Collect & Praise should not be streamed with a Netflix subscription . As more tune in to see his comedy series mocking figures who allegedly exploit their congregation for fame and fortune, one pastor says he's ignoring the positives.\n\nVernon went on to say that a pastor with his level of education should strive to do well for themselves financially, and that they pass that wealth onto the congregation and community. He also rolled a slideshow highlighting events in which the church provided sneakers, food, and shelter to those in need.\n\nThere's been a lot of discussion surrounding Collect & Praise , which feels like an offshoot of HBO's The Righteous Gemstones . To draw another comparison, the series never received an Emmy nomination during its entire run on the network, despite widespread acclaim from critics.\n\nDruski is closing out the 2026 TV schedule with a bang, and with the way audiences are reacting, one has to think another season could be made. The creative has a multi-year deal with Netflix, so I wouldn't be surprised at all to hear the series was renewed. Especially if he and Mike Epps feel as though there's more material they didn't get to in the first six episodes. Based on the way the series ended, I have a feeling they'd be up for making more.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/druski-new-netflix-show-megachurch-pastors-one-of-them-not-real-life-collect-praise",
+      "published_at": "2026-12-07T21:31:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DrqnXRV4PYjagzKEhsKv8e-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 239,
+      "extracted_at": "2026-12-07T21:35:44.109576+00:00",
+      "updated_at": "2026-12-07T21:35:44.109576+00:00"
+    },
     {
       "id": "73303d3c-b5b6-46b0-92ca-520a6e573082",
       "title": "Deadline Launches Its Contenders Film Documentary Streaming Site",
@@ -742,21 +757,6 @@
       "word_count": 766,
       "extracted_at": "2026-12-07T19:13:49.459084+00:00",
       "updated_at": "2026-12-07T19:13:49.459084+00:00"
-    },
-    {
-      "id": "02b6bc35-332b-4207-a0e8-517d25ea9d30",
-      "title": "Charter CEO Says Company Is \"Not Here To Save Video\", Urges TV Programmers To Help With Pivot To Internet",
-      "summary": "Charter Communications CEO Chris Winfrey says the company is now emphasizing Spectrum internet service over its pay-TV systems despite its deep roots as a top cable operator. The strategy is \"pivoting a little bit\" from the initial push to integrate streaming into TV packages, and Charter is now actively encouraging TV programmers to help the […]",
-      "content": "Charter Communications CEO Chris Winfrey says the company is now emphasizing Spectrum internet service over its pay-TV systems despite its deep roots as a top cable operator. The strategy is \"pivoting a little bit\" from the initial push to integrate streaming into TV packages, and Charter is now actively encouraging TV programmers to help the […]",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/chris-winfrey-ceo-spectrum-parent-charter-1237242955",
-      "published_at": "2026-12-07T19:10:54+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Spectrum-store.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 56,
-      "extracted_at": "2026-12-07T20:35:41.773694+00:00",
-      "updated_at": "2026-12-07T20:35:41.773694+00:00"
     }
   ]
 }
