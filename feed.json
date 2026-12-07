@@ -5,23 +5,38 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T16:13:47.061Z"
+    "updated_at": "2026-12-07T16:15:45.561Z"
   },
   "articles": [
     {
+      "id": "7035b6c7-8f06-481d-adf2-a4ef3d35c7a7",
+      "title": "Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest",
+      "summary": "Tom Cruise landed a Golden Globe nomination Monday morning for best actor in a motion picture comedy or musical for his performance as eccentric Texas oil billionaire Digger Rockwell in Digger. It's notable because it was his first nomination since 2021, when he returned his three previous Globe awards in protest. Cruise returned the trophies […]",
+      "content": "Tom Cruise landed a Golden Globe nomination Monday morning for best actor in a motion picture comedy or musical for his performance as eccentric Texas oil billionaire Digger Rockwell in Digger . It's notable because it was his first nomination since 2021, when he returned his three previous Globe awards in protest.\n\nCruise returned the trophies he had won over the years back to the Hollywood Foreign Press Association in 2021 over the organization's slow efforts to reform its lack of diversity. He had previously won Golden Globes for 1990&#x2019;s Born on the Fourth of July , 1997&#x2019;s Jerry Maguire and 1999&#x2019;s Magnolia . The Globes were not televised on NBC in 2022 over the controversy. It returned in 2023 after the HFPA expanded its voting body to include more diverse members. Cruise never publicly commented on the return of his trophies. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nDigger, which divided film critics and bombed at the box office, also scored a directing nomination for Alejandro G. I&#xF1;&#xE1;rritu. It stars Cruise as the title character, an oil magnate who triggers a massive ecological disaster and scrambles to cast himself as humanity's savior. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe Warner Bros. film grossed only $18 million domestically on a production budget north of $160 million, and earned $51 million globally.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/tom-cruise-golden-globes-digger-nomination-1237242661",
+      "published_at": "2026-12-07T16:15:26+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/10/MCDDIGG_WB025.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 280,
+      "extracted_at": "2026-12-07T16:15:32.480418+00:00",
+      "updated_at": "2026-12-07T16:15:32.480418+00:00"
+    },
+    {
       "id": "bad7e048-904f-49fe-ae25-ab283531486c",
       "title": "Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie",
-      "summary": "\" The Further Mis-Adventures of Cliff \" is heading to Netflix later this month for its exclusive streaming debut after giving traditional audiences a chance to see the new film starring Brad Pitt , with a collaboration between director David Fincher and screenwriter Quentin Tarantino (the first time since the 1990s that other filmmakers have tackled one of his scripts). We're learning a little bit more about Tarantino's next big project, \" The Popinjay Cavalier ,\" a swashbuckling comedic London play with Sacha Baron Cohen leading it, which nearly was a movie. Continue reading Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie at The Playlist.",
-      "content": "\" The Further Mis-Adventures of Cliff \" is heading to Netflix later this month for its exclusive streaming debut after giving traditional audiences a chance to see the new film starring Brad Pitt , with a collaboration between director David Fincher and screenwriter Quentin Tarantino (the first time since the 1990s that other filmmakers have tackled one of his scripts). We're learning a little bit more about Tarantino's next big project, \" The Popinjay Cavalier ,\" a swashbuckling comedic London play with Sacha Baron Cohen leading it, which nearly was a movie. Continue reading Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie at The Playlist.",
+      "summary": "\" The Further Mis-Adventures of Cliff \" is heading to Netflix later this month for its exclusive streaming debut after giving traditional audiences a chance to see the new film starring Brad Pitt on IMAX screens, with a collaboration between director David Fincher and screenwriter Quentin Tarantino (the first time since the 1990s that other filmmakers have tackled one of his scripts). We're learning a little bit more about Tarantino's next big project, \" The Popinjay Cavalier ,\" a swashbuckling comedic London play with Sacha Baron Cohen leading it, which nearly was a movie. Continue reading Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie at The Playlist.",
+      "content": "\" The Further Mis-Adventures of Cliff \" is heading to Netflix later this month for its exclusive streaming debut after giving traditional audiences a chance to see the new film starring Brad Pitt on IMAX screens, with a collaboration between director David Fincher and screenwriter Quentin Tarantino (the first time since the 1990s that other filmmakers have tackled one of his scripts). We're learning a little bit more about Tarantino's next big project, \" The Popinjay Cavalier ,\" a swashbuckling comedic London play with Sacha Baron Cohen leading it, which nearly was a movie. Continue reading Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie at The Playlist.",
       "source": "The Playlist",
       "source_url": "https://theplaylist.net/quentin-tarantino-sacha-baron-cohen-stage-comedy-conceived-movie-20261207",
       "published_at": "2026-12-07T16:12:38+00:00",
       "image_url": "https://www.youtube.com/embed/KLTWD6lDyIQ",
       "language": "en",
       "content_status": "summary_only",
-      "word_count": 115,
-      "extracted_at": "2026-12-07T16:13:31.381325+00:00",
-      "updated_at": "2026-12-07T16:13:31.381325+00:00"
+      "word_count": 117,
+      "extracted_at": "2026-12-07T16:15:32.761421+00:00",
+      "updated_at": "2026-12-07T16:15:32.761421+00:00"
     },
     {
       "id": "c8de38bb-f706-4178-a81f-93d5b6d5306b",
@@ -742,21 +757,6 @@
       "word_count": 438,
       "extracted_at": "2026-12-07T14:15:25.703595+00:00",
       "updated_at": "2026-12-07T14:15:25.703595+00:00"
-    },
-    {
-      "id": "14be9037-98dc-4b81-8119-5ffa07905195",
-      "title": "‘The Odyssey,’ ‘La Bola Negra,’ ‘The Invite’ &#038; ‘Beef’ Lead 2027 Golden Globes Nominations [Complete List]",
-      "summary": "The guild awards are still to come, but the Golden Globes nominations cap off a busy week on the awards circuit. As expected, Christopher Nolan’s “ The Odyssey ” led all film nominees with nine nominations, followed by “ La Bola Negra ” and “ The Invite ,” each with seven. On the television side, Netflix’s “ Beef ” topped the field with five nominations, while “ The Diplomat ,” “ DTF St. Continue reading ‘The Odyssey,’ ‘La Bola Negra,’ ‘The Invite’ & ‘Beef’ Lead 2027 Golden Globes Nominations [Complete List] at The Playlist.",
-      "content": "The guild awards are still to come, but the Golden Globes nominations cap off a busy week on the awards circuit. As expected, Christopher Nolan’s “ The Odyssey ” led all film nominees with nine nominations, followed by “ La Bola Negra ” and “ The Invite ,” each with seven. On the television side, Netflix’s “ Beef ” topped the field with five nominations, while “ The Diplomat ,” “ DTF St. Continue reading ‘The Odyssey,’ ‘La Bola Negra,’ ‘The Invite’ & ‘Beef’ Lead 2027 Golden Globes Nominations [Complete List] at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/the-odyssey-la-bola-negra-the-invite-beef-lead-2027-golden-globes-nominations-complete-list-20261207",
-      "published_at": "2026-12-07T14:13:25+00:00",
-      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/07091114/golden-globes-2026-nominations-1024x619.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 94,
-      "extracted_at": "2026-12-07T14:15:25.951299+00:00",
-      "updated_at": "2026-12-07T14:15:25.951299+00:00"
     }
   ]
 }
