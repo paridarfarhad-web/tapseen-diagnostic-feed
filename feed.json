@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T14:31:38.383Z"
+    "updated_at": "2026-12-07T14:33:39.659Z"
   },
   "articles": [
+    {
+      "id": "c8266516-5af5-467a-9a31-22dc808baf0e",
+      "title": "Kevin Feige Not Closing Door On AI For MCU, 'Avengers: Secret Wars' Sticking To December 2027 Release: \"We Have Not Used AI Yet\"",
+      "summary": "\" Avengers: Doomsday \" isn't that far away, and audiences are getting their eyeballs on the next big Multiverse event film. There is a global promotional push for \"Doomsday\" already, with some cast members and Marvel Studios' co-president Kevin Feige making the rounds at press events in Brazil, Australia, and now South Korea. The latter had Feige commenting on something everyone is pretty much curious about: the studio's policy on AI, even though Marvel Comics and the source material are heavily built on human creatives (writers and artists). Continue reading Kevin Feige Not Closing Door On AI For MCU, 'Avengers: Secret Wars' Sticking To December 2027 Release: \"We Have Not Used AI Yet\" at The Playlist.",
+      "content": "\" Avengers: Doomsday \" isn't that far away, and audiences are getting their eyeballs on the next big Multiverse event film. There is a global promotional push for \"Doomsday\" already, with some cast members and Marvel Studios' co-president Kevin Feige making the rounds at press events in Brazil, Australia, and now South Korea. The latter had Feige commenting on something everyone is pretty much curious about: the studio's policy on AI, even though Marvel Comics and the source material are heavily built on human creatives (writers and artists). Continue reading Kevin Feige Not Closing Door On AI For MCU, 'Avengers: Secret Wars' Sticking To December 2027 Release: \"We Have Not Used AI Yet\" at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/kevin-feige-talks-ai-mcu-avengers-secret-coming-december-2027-20261207",
+      "published_at": "2026-12-07T14:32:23+00:00",
+      "image_url": "https://www.youtube.com/embed/1u0YC-_891I",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 116,
+      "extracted_at": "2026-12-07T14:33:26.351924+00:00",
+      "updated_at": "2026-12-07T14:33:26.351924+00:00"
+    },
     {
       "id": "63e813b4-d40f-41a4-91ab-3e2c8ece0d2f",
       "title": "'Babylon Berlin' Season 5 Gets North American Launch Date (Exclusive)",
@@ -742,21 +757,6 @@
       "word_count": 404,
       "extracted_at": "2026-12-07T10:19:13.804372+00:00",
       "updated_at": "2026-12-07T10:19:13.804372+00:00"
-    },
-    {
-      "id": "f79196e7-03fa-4b20-b5e2-15c292ddb83d",
-      "title": "YouTube Viewing Overshadows Top Broadcasters In Big Five European Countries – Ampere Analysis",
-      "summary": "It's been the big talking point in Europe over recent months and now the chatter is playing out as data. An Ampere Analysis study shows YouTube viewing has overtaken local free-to-air networks, with 75% using the Google-owned streaming platform and 72% watching free-TV channels in the UK, France, Germany, Spain and Italy combined. With that, […]",
-      "content": "It's been the big talking point in Europe over recent months and now the chatter is playing out as data.\n\nAn Ampere Analysis study shows YouTube viewing has overtaken local free-to-air networks, with 75% using the Google-owned streaming platform and 72% watching free-TV channels in the UK, France, Germany, Spain and Italy combined.\n\nWith that, the proportion of viewers watching YouTube without using local free-to-air broadcast services has nearly doubled since 2019.\n\nOver the same period, the share using those using broadcast services without watching YouTube fell by 9%. This was based on a Q3 2026 survey that questioned internet users aged 18-64 about their viewing habits. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Tom Cullen & Christopher Eccleston Lead BBC Crime Drama Series 'Furnace Town' With Gareth Evans Directing News Trump Administration \"Concerned\" By UK Plan To Force Netflix Subscribers To Fund BBC\n\nHowever, over half of viewers still watch both YouTube and traditional TV (55%) &#x2013; a figure that has remained relatively stable. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe fact that YouTube has become such an important player is an increasing irritant of European networks and global streamers. Last week, Netflix EMEA chief Larry Tanz said YouTube's content should be subject to the same regulatory guardrails as TV networks and streamers, given its popularity.\n\nAmpere's survey showed the shift from broadcast TV to YouTube was most pronounced in Germany, Spain and Italy &#x2013; whose networks are less likely to use the Google service to promote and distribute their content.\n\nFrance T&#xE9;l&#xE9;visions and the UK's BBC have both been distributing content on YouTube, as they experiment with how to expand reach and better monetize their content. As such, France and the UK saw the proportion of viewers who use both YouTube and local broadcast services grow.\n\nUsers who only use YouTube are unsurprisingly younger than other viewers. Some 45% are aged 18-34, compared with 33% of the full sample. Among those who use local broadcast services without watching YouTube, 67% are aged 45-64, compared with 44% of the full sample.\n\nJosh Rustage, Research Manager at Ampere Analysis, said: \"In the UK and France, where broadcasters have embraced YouTube, broadcast TV usage has held up better. We&#x2019;re seeing a more pronounced shift away from broadcast in Germany and Spain. For broadcasters looking to reach younger viewers, YouTube offers a way to reach people who don&#x2019;t currently use their channels or on-demand services.\"",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/youtube-viewing-europe-tops-broadcasters-ampere-analysis-1237242398",
-      "published_at": "2026-12-07T10:08:35+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/01/Screenshot-2026-01-12-at-18.07.12-e1768241547410.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 465,
-      "extracted_at": "2026-12-07T10:09:13.379888+00:00",
-      "updated_at": "2026-12-07T10:09:13.379888+00:00"
     }
   ]
 }
