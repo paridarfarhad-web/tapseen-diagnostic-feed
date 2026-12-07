@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T13:51:37.395Z"
+    "updated_at": "2026-12-07T13:53:46.576Z"
   },
   "articles": [
+    {
+      "id": "178c5524-cc2c-4972-a6f6-0eff482db043",
+      "title": "A24 Secures $400 Million Investment As It Tops All Studios in Golden Globe Nominations",
+      "summary": "The indie studio is now valued at $5 billion in the new investment from the investment firm XN.",
+      "content": "A24 has raised more cash, in a deal that values the independent studio at $5 billion.\n\nThe new round is led by the investment firm XN, and comes as the studio's documentary You Can See Everything is generating significant Oscar buzz, and as it seeks to expand around the world with bigger, buzzier titles alongside its long-running strategy of developing a filmmaker-friendly slate of films and shows.\n\nIn fact, A24 led all film studios in Golden Globe nominations Monday with 18.\n\nThe Wall Street Journal , which first reported the news, pegged the investment at $400 million with a $5 billion valuation. The studio remains independent, with revenue more than doubling over the past two years.\n\n&#x201C;We believe in the power of curation and creativity,\" XN founder Gaurav Kapadia said in a statement to The Hollywood Reporter . \"A24&#x2019;s mastery of both has made it a generational brand and the home of choice for the world&#x2019;s best storytellers. XN is proud to partner with the A24 team.&#x201D;\n\nThe studio currently has Club Kid in theaters, with Jesse Eisenberg's The Debut coming later this month. It also, of course, released Kane Parsons' Backrooms earlier this year, with the studio inking a rich deal with the director last week for film and TV projects. In fact A24 has a new TV series debuting almost every month in 2027.\n\nBeyond film and TV A24 also owns the Cherry Lane Theater in New York, and has forged collaborations with the likes of Google and Dior .\n\nA24 last raised cash in 2024, with Josh Kushner's Thrive Capital leading that round at a $3.5 billion valuation.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/a24-raises-400-million-investment-you-can-see-everything-xn-1236770591",
+      "published_at": "2026-12-07T13:53:02+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 271,
+      "extracted_at": "2026-12-07T13:53:26.844826+00:00",
+      "updated_at": "2026-12-07T13:53:26.844826+00:00"
+    },
     {
       "id": "c8bd96b7-08e9-466a-8475-3d670d67c915",
       "title": "47 Years Ago, A 10/10 Sci-Fi Show Leaped to the Big Screen &#038; Launched a $2 Billion Franchise",
@@ -41,7 +56,7 @@
     {
       "id": "6a65f04b-1263-47d4-878f-ca3cb2a16f57",
       "title": "New York Times Clinches Deal to Acquire Letterboxd For $330 Million",
-      "summary": "The New York Times has entered into an agreement to acquire Letterboxd from PE firm Tiny Ltd. in a $330 million cash deal expected to close in the first quarter of 2027. The site will be free to access with paid subscription options, as it is today, and will continue to operate from Auckland, New […]",
+      "summary": "The New York Times has entered into an agreement to acquire Letterboxd from Canadian private equity firm Tiny Ltd. in a $330 million cash deal expected to close in the first quarter of 2027. The site will be free to access with paid subscription options, as it is today, and will continue to operate from […]",
       "content": "The New York Times has entered into an agreement to acquire Letterboxd from PE firm Tiny Ltd. in a $330 million cash deal expected to close in the first quarter of 2027.\n\nThe site will be free to access with paid subscription options, as it is today, and will continue to operate from Auckland, New Zealand as a stand-alone product run by its current leadership team, including the co-founders Matthew Buchanan and Karl von Randow. Buchanan will report to Joy Robins, a member of the executive committee at The Times.\n\nFounded in 2011, Letterboxd has grown to 35 million members globally with A-list celebrities and everyday fans using the platform to discover, discuss and rate films. The company reach has made it an increasingly potent tool for independent film marketing and it was the target of an industry bidding war, with the NYC ultimately prevailing. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Trump's \"Noisy Name-Calling\" Mocked By NYT After Bored POTUS Starts Thanksgiving Ranting Against Reporter's Nvidia Dispatch Video Games 'GTA VI' Sales Surge Past $2 Billion On Launch Day As Vice City Mania Takes Over\n\n\"We see The Times as the ideal long-term home for Letterboxd,\" said Buchanan. \"They understand what our team and our members have built together, and their support means Letterboxd can keep getting better for film fans for years to come.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"Our strategy is to have world-class news coverage and lifestyle products so essential that people seek them out by name and build habits with them. Our products are in giant spaces where passionate audiences deeply engage with high quality, trustworthy experiences that leave them nourished, not depleted. Film, and watching more generally, is a space that fits those criteria perfectly, and is a natural place for The Times to expand,&#x201D; said NYT president and CEO Meredith Kopit Levien.\n\n\"Letterboxd has built a vibrant community of tens of millions of highly engaged film fans. As a stand-alone company, Letterboxd is already profitable and fast-growing. We believe we have the unique ability to accelerate its growth as a new pillar within our portfolio of leading lifestyle products. And we have a track record of acquiring beloved products like Wirecutter, The Athletic and Wordle and helping them to thrive, while preserving their distinctive strengths.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nLetterboxd is immediately additive to The Times's adjusted operating profit, and the transaction is consistent with The Times's high bar for strategic M&A, including the expectation of an attractive risk-adjusted financial return.\n\nAllen & Company LLC acted as financial adviser and Morgan, Lewis & Bockius LLP acted as lead legal adviser to The New York Times Company. LionTree Advisors LLC acted as financial adviser and Chapman Tripp and Norton Rose Fulbright acted as legal advisers to Letterboxd.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/new-york-times-to-acquire-letterboxd-in-cash-deal-1237242463",
@@ -50,8 +65,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 544,
-      "extracted_at": "2026-12-07T13:39:22.997098+00:00",
-      "updated_at": "2026-12-07T13:39:22.997098+00:00"
+      "extracted_at": "2026-12-07T13:53:23.634972+00:00",
+      "updated_at": "2026-12-07T13:53:23.634972+00:00"
     },
     {
       "id": "19938197-679a-4d2a-aaec-12d8a4824817",
@@ -70,7 +85,7 @@
     },
     {
       "id": "25dd6f8c-ef0e-4217-b6b9-12a5683ab9dd",
-      "title": "'Obsession' Breakout Inde Navarrette Nabs Golden Globe Nomination for Female Actor in a Motion Picture Musical or Comedy",
+      "title": "'Obsession' Breakout Inde Navarrette Nabs Golden Globe Nomination for Best Actress in a Comedy",
       "summary": "After taking over the box office and horror fandom earlier this year, “Obsession” is kicking off its awards season run with the Golden Globes. Director Curry Barker’s horror sensation has been nominated for best motion picture musical or comedy and cinematic and box office achievement at the 2027 Golden Globes. Breakout star Inde Navarrette is […]",
       "content": "After taking over the box office and horror fandom earlier this year, &#x201C; Obsession &#x201D; is kicking off its awards season run with the Golden Globes .\n\nDirector Curry Barker&#x2019;s horror sensation has been nominated for best motion picture musical or comedy and cinematic and box office achievement at the 2027 Golden Globes. Breakout star Inde Navarrette is also up for best female actor in a motion picture musical or comedy. Related Stories Berlin Film Festival to Open With 'Zoma,' a Courtroom Drama With an AI Twist Willem Dafoe to Head Berlin Film Festival Jury\n\nIn the motion picture musical or comedy category, \"Obsession\" will face off against \"The Debut,\" \"I Play Rocky,\" \"The Invite,\" \"Project Hail Mary\" and \"Wild Horse Nine.\" For the cinematic and box office achievement award, its competitors are \"Backrooms,\" \"Godzilla Minus Zero,\" \"Michael,\" \"The Odyssey,\" \"Spider-Man: Brand New Day,\" \"Toy Story 5\" and \"You Can See Everything.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nNavarrette is nominated alongside Hannah Einbinder for \"Teenage Sex and Death at Camp Miasma,\" Julianne Moore for \"The Debut,\" Olivia Wilde for \"The Invite,\" Zendaya for \"The Drama\" and Olivia Colman for \"Wicker.\"\n\n\"Obsession\" was a box-office darling when it released earlier this year on May 15. Made for under $1 million, \"Obsession\" debuted with $17.2 million but then became the rare film to continually grow over three weekends, unprecedented for a low-budget, horror film. It ended its run with an astounding $524 million worldwide.\n\nWhile there aren&#x2019;t any sequel plans for &#x201C;Obsession,&#x201D; Barker is staying busy in the horror genre. His next movie, &#x201C;Anything but Ghosts,&#x201D; will release on May 7. Barker will star alongside his \"Obsession\" actor and creative partner Cooper Tomlinson, plus Aaron Paul, Bryce Dallas Howard, Matthew Lillard and Violet McGraw. It stars two fake paranormal investigators who uncover real-life ghosts. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nNavarrette is also high in demand after &#x201C;Obsession.&#x201D; She landed the coveted role of Rogue in Marvel&#x2019;s upcoming &#x201C;X-Men&#x201D; movie in 2028. She&#x2019;ll star alongside Sadie Sink as Jean Grey, Kit Connor as Cyclops, Adam Driver as Mr. Sinister, Christopher Abbott as Charles Xavier, Samara Weaving as Emma Frost, Maya Boyd as Storm, Asa Germann as Angel and Ben Wang as Iceman.",
       "source": "Variety",
@@ -80,8 +95,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 401,
-      "extracted_at": "2026-12-07T13:27:24.633944+00:00",
-      "updated_at": "2026-12-07T13:27:24.633944+00:00"
+      "extracted_at": "2026-12-07T13:53:27.101262+00:00",
+      "updated_at": "2026-12-07T13:53:27.101262+00:00"
     },
     {
       "id": "3426d745-1b42-46ee-9eac-d9a4772fb699",
@@ -742,21 +757,6 @@
       "word_count": 2398,
       "extracted_at": "2026-12-07T07:01:07.244686+00:00",
       "updated_at": "2026-12-07T07:01:07.244686+00:00"
-    },
-    {
-      "id": "77a011e3-975e-4ad8-80c3-5209924feda0",
-      "title": "Ram Pothineni Reveals Title, First Glimpse of Directorial Debut With Riteish Deshmukh, Jackie Shroff (EXCLUSIVE)",
-      "summary": "Telugu cinema star Ram Pothineni has unveiled the title and a first look for his directorial debut, which will be called \"Eka Vrika – The Story of a Lone Wolf.\" The psychological action thriller, which he has also written and headlines, is now scheduled to hit theaters in summer 2027. The film features BRiteish Deshmukh […]",
-      "content": "Telugu cinema star Ram Pothineni has unveiled the title and a first look for his directorial debut, which will be called \"Eka Vrika &#x2013; The Story of a Lone Wolf.\"\n\nThe psychological action thriller, which he has also written and headlines, is now scheduled to hit theaters in summer 2027.\n\nThe film features BRiteish Deshmukh and Jackie Shroff . Pothineni plays a fearless character who goes his own way. Related Stories Adam Driver Teases His ‘X-Men’ Villain Mister Sinister to Seth Meyers 'Aquamarine' TV Series Greenlit at Disney+, Disney Channel\n\n\"I just wanted to make a cool action film that an action film buff like me would love watching on the big screen. Directing while acting was challenging, but I had fun doing it,\" Pothineni said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nPothineni first announced the project on his birthday, May 15, under the working title \"RAPO23,\" marking his 23rd film. He revealed at the time that he would play a character named Veera, and the film was then slated for December 2026.\n\nThe cast has grown since then. Samyuktha Menon was announced as the female lead, and \"Raja Shivaji\" star Deshmukh joined the Hyderabad shoot in October in a role that marks his first Telugu-language film.\n\nBehind the camera, S. Thirunavukkarasu serves as cinematographer and Sam C.S. provides the score. Krishna Pothineni produces through RAPO Cinematics.\n\nPothineni made his screen debut in 2006's \"Devadasu,\" which won him a Filmfare award for best male debut in the South Indian category, and broke through with the action-comedy \"Ready.\" He later starred in Puri Jagannadh's \"iSmart Shankar\" (2019) and its 2024 sequel, \"Double iSmart.\" Most recently, he starred in \"Andhra King Taluka,\" for which he also wrote lyrics and sang. He is also set to make his Tamil-language film debut alongside superstar Rajinikanth in \"Dharman,\" directed by Ashwath Marimuthu and produced by actor-filmmaker Kamal Haasan's Raaj Kamal Films International.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/ram-pothineni-title-first-glimpse-directorial-debut-1236967146",
-      "published_at": "2026-12-07T05:37:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Eka-Vrika-first-look.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 332,
-      "extracted_at": "2026-12-07T05:39:02.323204+00:00",
-      "updated_at": "2026-12-07T05:39:02.323204+00:00"
     }
   ]
 }
