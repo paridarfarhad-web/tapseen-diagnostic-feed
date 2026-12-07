@@ -1,9 +1,39 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-07T10:01:29.335Z
+Last Updated: 2026-12-07T10:09:27.127Z
 Website: https://tapseen.com
 
 ============================================================
-[1] The British Independent Film Awards: Mike Leigh, Bill Nighy &#038; Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard
+[1] YouTube Viewing Overshadows Top Broadcasters In Big Five European Countries – Ampere Analysis
+Source: Deadline | Status: expanded | Words: 465
+Published: 2026-12-07T10:08:35+00:00
+URL: https://deadline.com/2026/12/youtube-viewing-europe-tops-broadcasters-ampere-analysis-1237242398
+------------------------------------------------------------
+SUMMARY:
+It's been the big talking point in Europe over recent months and now the chatter is playing out as data. An Ampere Analysis study shows YouTube viewing has overtaken local free-to-air networks, with 75% using the Google-owned streaming platform and 72% watching free-TV channels in the UK, France, Germany, Spain and Italy combined. With that, […]
+
+CONTENT / EXTRACTED DETAILS:
+It's been the big talking point in Europe over recent months and now the chatter is playing out as data.
+
+An Ampere Analysis study shows YouTube viewing has overtaken local free-to-air networks, with 75% using the Google-owned streaming platform and 72% watching free-TV channels in the UK, France, Germany, Spain and Italy combined.
+
+With that, the proportion of viewers watching YouTube without using local free-to-air broadcast services has nearly doubled since 2019.
+
+Over the same period, the share using those using broadcast services without watching YouTube fell by 9%. This was based on a Q3 2026 survey that questioned internet users aged 18-64 about their viewing habits. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News Tom Cullen & Christopher Eccleston Lead BBC Crime Drama Series 'Furnace Town' With Gareth Evans Directing News Trump Administration "Concerned" By UK Plan To Force Netflix Subscribers To Fund BBC
+
+However, over half of viewers still watch both YouTube and traditional TV (55%) &#x2013; a figure that has remained relatively stable. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+The fact that YouTube has become such an important player is an increasing irritant of European networks and global streamers. Last week, Netflix EMEA chief Larry Tanz said YouTube's content should be subject to the same regulatory guardrails as TV networks and streamers, given its popularity.
+
+Ampere's survey showed the shift from broadcast TV to YouTube was most pronounced in Germany, Spain and Italy &#x2013; whose networks are less likely to use the Google service to promote and distribute their content.
+
+France T&#xE9;l&#xE9;visions and the UK's BBC have both been distributing content on YouTube, as they experiment with how to expand reach and better monetize their content. As such, France and the UK saw the proportion of viewers who use both YouTube and local broadcast services grow.
+
+Users who only use YouTube are unsurprisingly younger than other viewers. Some 45% are aged 18-34, compared with 33% of the full sample. Among those who use local broadcast services without watching YouTube, 67% are aged 45-64, compared with 44% of the full sample.
+
+Josh Rustage, Research Manager at Ampere Analysis, said: "In the UK and France, where broadcasters have embraced YouTube, broadcast TV usage has held up better. We&#x2019;re seeing a more pronounced shift away from broadcast in Germany and Spain. For broadcasters looking to reach younger viewers, YouTube offers a way to reach people who don&#x2019;t currently use their channels or on-demand services."
+
+============================================================
+[2] The British Independent Film Awards: Mike Leigh, Bill Nighy &#038; Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard
 Source: Deadline | Status: expanded | Words: 1189
 Published: 2026-12-07T10:00:00+00:00
 URL: https://deadline.com/2026/12/british-independent-film-awards-mike-leigh-bill-nighy-olivia-wilde-1237242296
@@ -35,7 +65,7 @@ What this all means in the long run, at least for awards voters in the UK, is op
 We can probably assume that the apparent snubs for the likes of Ink and Elsinore aren&#x2019;t likely to carry over to the BAFTAs, which, taking those films at face value, is how we think it should be. After all, they come with well-known names, festival laurels, studio logos, and a bit of glossy marketing. But by thinking that, do we start to believe that films costing $12-15 million are now the big time? And, by extension, does that mean the true cost of an independent film is now, well, next to nothing at all? It's a tough business, and it's only getting tougher.
 
 ============================================================
-[2] UTA Hires Rebecca Boyce To London Creators Division
+[3] UTA Hires Rebecca Boyce To London Creators Division
 Source: Deadline | Status: expanded | Words: 305
 Published: 2026-12-07T10:00:00+00:00
 URL: https://deadline.com/2026/12/uta-rebecca-boyce-london-creators-1237242391
@@ -57,7 +87,7 @@ Hatchett and Ty Flynn, Partner & Agent, UTA Creators, said: "Rebecca brings over
 Early next year, UTA will move into a new London HQ with Curtis Brown and soccer agency ROOF for the first time.
 
 ============================================================
-[3] 'NAZA' Directors on Backlash, Including Calls to Revoke Their Israeli Citizenship, and Releasing Their Hot-Button Doc for Free Online
+[4] 'NAZA' Directors on Backlash, Including Calls to Revoke Their Israeli Citizenship, and Releasing Their Hot-Button Doc for Free Online
 Source: Variety | Status: expanded | Words: 759
 Published: 2026-12-07T10:00:00+00:00
 URL: https://variety.com/2026/film/global/naza-directors-backlash-releasing-doc-free-online-1236964027
@@ -97,7 +127,7 @@ Meanwhile, Abraham is just glad that more than 100,000 people across the U.S. ha
 He added, "I think it's important for Americans to engage with this film… because it's obviously a topic that is much discussed in America and has been very relevant in the midterm elections. Our film contains really crucial information for an American audience to engage with. And I hope that happens when it comes out online."
 
 ============================================================
-[4] Golden Globes Nominations 2027 (Updating Live)
+[5] Golden Globes Nominations 2027 (Updating Live)
 Source: Variety | Status: expanded | Words: 590
 Published: 2026-12-07T10:00:00+00:00
 URL: https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529
@@ -173,7 +203,7 @@ BEST PERFORMANCE IN STAND-UP COMEDY ON TELEVISION
 Variety parent company PMC owns Dick Clark Prods. in a joint venture with Eldridge.
 
 ============================================================
-[5] ‘Spider-Man: Beyond The Spider-Verse’ Trailer: Miles Morales Returns In Animated Threequel
+[6] ‘Spider-Man: Beyond The Spider-Verse’ Trailer: Miles Morales Returns In Animated Threequel
 Source: Deadline | Status: expanded | Words: 497
 Published: 2026-12-07T09:51:50+00:00
 URL: https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-1237242402
@@ -201,7 +231,7 @@ Lord added that they wanted to do so &#x201C;in a way that&#x2019;s not a PowerP
 &#x201C;This movie&#x2019;s going to stand on its own two feet and still be a really satisfying conclusion, picking up where the last one left off,&#x201D; he said.
 
 ============================================================
-[6] Ruben Ostlund's Jury Takes the Stage as Hainan Island Film Festival Opens With Nod to China's Crossover Hits
+[7] Ruben Ostlund's Jury Takes the Stage as Hainan Island Film Festival Opens With Nod to China's Crossover Hits
 Source: Variety | Status: expanded | Words: 427
 Published: 2026-12-07T09:49:45+00:00
 URL: https://variety.com/2026/film/festivals/ruben-ostlund-jury-hainan-island-film-festival-opens-1236967501
@@ -227,7 +257,7 @@ The opening ceremony began with a Hainan indigenous performance led by Vivi Jian
 This year's HIIFF will also host the China premieres of Korean master Lee Chang-dong's "Possible Love," winner of the Silver Lion Grand Jury Prize at Venice, and Danish filmmaker May el-Toukhy's Golden Lion winner "Woman Unknown." The festival runs through Dec. 12.
 
 ============================================================
-[7] The Best Disney+ Show of 2026 Can Be Watched in a Single Afternoon, And That's the Right Way
+[8] The Best Disney+ Show of 2026 Can Be Watched in a Single Afternoon, And That's the Right Way
 Source: ComicBook.com | Status: expanded | Words: 808
 Published: 2026-12-07T09:19:00+00:00
 URL: https://comicbook.com/tv-shows/feature/the-best-disney-show-of-2026-can-be-watched-in-a-single-afternoon-and-thats-the-right-way
@@ -257,7 +287,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] 'Spider-Man: Beyond the Spider-Verse' Trailer: Miles Morales Tries to Save His Father in Final Chapter of Animated Trilogy
+[9] 'Spider-Man: Beyond the Spider-Verse' Trailer: Miles Morales Tries to Save His Father in Final Chapter of Animated Trilogy
 Source: Variety | Status: expanded | Words: 358
 Published: 2026-12-07T09:09:59+00:00
 URL: https://variety.com/2026/film/news/spider-man-beyond-spider-verse-trailer-miles-morales-1235942460
@@ -275,7 +305,7 @@ The film ends with Miles hurrying to prevent his father Jefferson Davis' canon-e
 Bob Persichetti and Justin K. Thompson direct the third movie of the beloved animated trilogy, and it's written by Phil Lord, Christopher Miller and David Callaham. Many of the cast members of the previous two movies will return, including Shameik Moore as Miles, Hailee Steinfeld as Gwen Stacy, Brian Tyree Henry, Jake Johnson, Jason Schwartzman, Karan Soni, John Mulaney, Nicolas Cage, Oscar Isaac, Daniel Kaluuya and Kimiko Glenn. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[9] Tokyo Grand Prix Winner 'Sister Brother Manhole Cover' Lands Japan, India and Brazil Deals for Coccinelle Film Sales (EXCLUSIVE)
+[10] Tokyo Grand Prix Winner 'Sister Brother Manhole Cover' Lands Japan, India and Brazil Deals for Coccinelle Film Sales (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 537
 Published: 2026-12-07T09:02:47+00:00
 URL: https://variety.com/2026/film/news/sister-brother-manhole-cover-japan-india-brazil-deals-1236967488
@@ -315,7 +345,7 @@ Manchevski's first feature, "Before the Rain," won the Golden Lion at Venice in 
 The Japanese, Indian and Brazilian deals add to a run that has also taken the film to festivals in Cairo and Belgrade since its Tokyo win.
 
 ============================================================
-[10] Neon Boarding 'NAZA' Proves Hollywood Distribution Landscape "Less Censorious" Than Before, Says Producer James Wilson
+[11] Neon Boarding 'NAZA' Proves Hollywood Distribution Landscape "Less Censorious" Than Before, Says Producer James Wilson
 Source: Deadline | Status: expanded | Words: 1202
 Published: 2026-12-07T09:00:00+00:00
 URL: https://deadline.com/2026/12/naza-drops-guardian-hollywood-landscape-less-censorious-1237239464
@@ -375,7 +405,7 @@ In the meantime, Abraham and Szor are promoting NAZA while continuing to do what
 "The process of vetting, verifying and cross checking interviews including specific incidents in the film was very rigorous and lengthy," he added. "We of course will continue to speak through our reporting in the future."
 
 ============================================================
-[11] Anjali Patil's Anahat Films Follows Busan Winner 'Selvi' With Sci-Fi, Crime Thriller and Documentaries (EXCLUSIVE)
+[12] Anjali Patil's Anahat Films Follows Busan Winner 'Selvi' With Sci-Fi, Crime Thriller and Documentaries (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 494
 Published: 2026-12-07T08:43:20+00:00
 URL: https://variety.com/2026/film/news/anjali-patil-anahat-films-new-slate-1236967483
@@ -401,7 +431,7 @@ Vinodh Baluchamy's "A Tree Under a Mountain" was part of the Bazaar's Recommends
 "Selvi" now travels to the International Film Festival of Kerala (IFFK), where it will get its Indian premiere as an International Competition title.
 
 ============================================================
-[12] Batman vs. Deathstroke: Who Wins &#038; Who’s Got the Best Gadgets
+[13] Batman vs. Deathstroke: Who Wins &#038; Who’s Got the Best Gadgets
 Source: ComicBook.com | Status: expanded | Words: 1388
 Published: 2026-12-07T08:35:00+00:00
 URL: https://comicbook.com/comics/feature/batman-vs-deathstroke-who-wins-whos-got-the-best-gadgets
@@ -441,7 +471,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] Skydance Teams With Mediawan to Produce TV Dramas Across 7 Markets
+[14] Skydance Teams With Mediawan to Produce TV Dramas Across 7 Markets
 Source: The Hollywood Reporter | Status: expanded | Words: 756
 Published: 2026-12-07T08:27:47+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/skydance-mediawan-team-to-produce-international-tv-dramas-1236770540
@@ -479,7 +509,7 @@ Mediawan group chief content officer d&#x2019;Arvieu said the agreement would cr
 &#x201C;The most compelling series begin with a distinctive creative voice and a strong sense of place. Skydance shares our belief that stories rooted in their own cultures can resonate far beyond their borders,&#x201D; she said.
 
 ============================================================
-[14] 'Spider-Man: Beyond the Spider-Verse' Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father
+[15] 'Spider-Man: Beyond the Spider-Verse' Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father
 Source: The Hollywood Reporter | Status: expanded | Words: 215
 Published: 2026-12-07T08:23:32+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543
@@ -499,7 +529,7 @@ The voice cast for Beyond the Spider-Verse includes Brian Tyree Henry, Shameik M
 The final installment in the Spider-Verse trilogy hits theaters on June 18, 2027.
 
 ============================================================
-[15] Skydance &#038; Mediawan Strike International TV Production Pact
+[16] Skydance &#038; Mediawan Strike International TV Production Pact
 Source: Deadline | Status: expanded | Words: 400
 Published: 2026-12-07T07:48:23+00:00
 URL: https://deadline.com/2026/12/skydance-mediawan-international-tv-production-pact-1237242359
@@ -525,7 +555,7 @@ Projects greenlit from the pact will launch globally, including on Skydance&#x20
 Mediawan owns companies such as See-Saw Films from the UK and Australia, Leonine Studios in Germany, and Perro Azul in Mexico. The Paris-based company also owns The North Road Company, LuckyChap and Plan B Entertainment in the U.S., along with numerous companies in France.
 
 ============================================================
-[16] Korea Box Office: Mystery Thriller 'White Blast' Crosses 1 Million Admissions to Hold Top Spot Over 'Crayon Shin-chan'
+[17] Korea Box Office: Mystery Thriller 'White Blast' Crosses 1 Million Admissions to Hold Top Spot Over 'Crayon Shin-chan'
 Source: Variety | Status: expanded | Words: 800
 Published: 2026-12-07T07:38:27+00:00
 URL: https://variety.com/2026/film/box-office/korea-box-office-white-blast-crayon-shin-chan-1236967464
@@ -561,7 +591,7 @@ Rounding out the top 10, Toho's "Until We Meet Again" debuted with $70,511 from 
 The overall market collective gross for the weekend was $5.3 million, down from last week's $5.7 million.
 
 ============================================================
-[17] China Box Office: DC's 'Clayface' Takes Top Spot Ahead of Disney’s 'Hexed' in Sluggish Market
+[18] China Box Office: DC's 'Clayface' Takes Top Spot Ahead of Disney’s 'Hexed' in Sluggish Market
 Source: Variety | Status: expanded | Words: 470
 Published: 2026-12-07T07:05:35+00:00
 URL: https://variety.com/2026/film/box-office/china-box-office-clayface-hexed-1236967460
@@ -585,7 +615,7 @@ Renaissance Films' Taiwanese teen romance "I Liked You" rounded out the top five
 Mainland China's overall weekend box office gross contracted to $16.2 million amid a sluggish early-December corridor. Year-to-date box office revenue stands at $4.85 billion, trailing the same period in 2025 by 33.9%.
 
 ============================================================
-[18] Mediawan Boss Pierre-Antoine Capton on Landmark Skydance Deal and Becoming a 'Natural Partner' for Hollywood's International Ambitions
+[19] Mediawan Boss Pierre-Antoine Capton on Landmark Skydance Deal and Becoming a 'Natural Partner' for Hollywood's International Ambitions
 Source: Variety | Status: expanded | Words: 2398
 Published: 2026-12-07T07:00:00+00:00
 URL: https://variety.com/2026/film/global/mediawan-boss-pierre-antoine-capton-skydance-deal-1236967172
@@ -701,7 +731,7 @@ As I was saying earlier, we&#x2019;re very ambitious but very disciplined. We ha
 Legendary Entertainment recently revived its bid to acquire Lionsgate. Is Mediawan out of the picture?
 
 ============================================================
-[19] Ram Pothineni Reveals Title, First Glimpse of Directorial Debut With Riteish Deshmukh, Jackie Shroff (EXCLUSIVE)
+[20] Ram Pothineni Reveals Title, First Glimpse of Directorial Debut With Riteish Deshmukh, Jackie Shroff (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 332
 Published: 2026-12-07T05:37:00+00:00
 URL: https://variety.com/2026/film/news/ram-pothineni-title-first-glimpse-directorial-debut-1236967146
@@ -727,7 +757,7 @@ Behind the camera, S. Thirunavukkarasu serves as cinematographer and Sam C.S. pr
 Pothineni made his screen debut in 2006's "Devadasu," which won him a Filmfare award for best male debut in the South Indian category, and broke through with the action-comedy "Ready." He later starred in Puri Jagannadh's "iSmart Shankar" (2019) and its 2024 sequel, "Double iSmart." Most recently, he starred in "Andhra King Taluka," for which he also wrote lyrics and sang. He is also set to make his Tamil-language film debut alongside superstar Rajinikanth in "Dharman," directed by Ashwath Marimuthu and produced by actor-filmmaker Kamal Haasan's Raaj Kamal Films International.
 
 ============================================================
-[20] Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards
+[21] Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards
 Source: Variety | Status: expanded | Words: 478
 Published: 2026-12-07T05:22:44+00:00
 URL: https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393
@@ -757,7 +787,7 @@ Chris Willman, chief music critic, won for commentary/analysis in film for his e
 Variety veteran Dan Doperalski took the top prize for photo in the music/theater arts category for his shot of the stars and singers behind Netflix&#x2019;s &#x201C;K-pop Demon Hunters.&#x201D;
 
 ============================================================
-[21] Roscoe's House Of Chicken And Waffles Shuts Its Doors
+[22] Roscoe's House Of Chicken And Waffles Shuts Its Doors
 Source: Deadline | Status: expanded | Words: 395
 Published: 2026-12-07T05:18:20+00:00
 URL: https://deadline.com/2026/12/roscoes-house-of-chicken-and-waffles-closed-1237242259
@@ -781,7 +811,7 @@ Roscoe's ownership said it was "doing everything we can to find a way forward" i
 "We're taking this one day at a time and doing everything we can to find a way forward. We hope to welcome you back to our tables soon. Until then, from Mr. Hudson and all of us at Roscoe's, thank you for making room for us in your lives for all these years."
 
 ============================================================
-[22] Watch the Golden Globes Nominations Livestream
+[23] Watch the Golden Globes Nominations Livestream
 Source: The Hollywood Reporter | Status: expanded | Words: 337
 Published: 2026-12-07T05:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/watch-2027-golden-globes-nominations-livestream-online-1236769197
@@ -807,7 +837,7 @@ The 2027 Golden Globes will air on CBS and stream on Paramount+ on Sunday, Jan. 
 Golden Globes producer Dick Clark Productions is owned by Penske Media Eldridge, a joint venture between Penske Media Corporation and Eldridge that also owns The Hollywood Reporter .
 
 ============================================================
-[23] Skydance and Mediawan Strike Five-Year International Scripted Production Deal
+[24] Skydance and Mediawan Strike Five-Year International Scripted Production Deal
 Source: Variety | Status: expanded | Words: 767
 Published: 2026-12-07T05:00:00+00:00
 URL: https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101
@@ -843,7 +873,7 @@ Elisabeth d&#x2019;Arvieu, Mediawan&#x2019;s group CCO, said the deal would open
 &#x201C;The most compelling series begin with a distinctive creative voice and a strong sense of place. Skydance shares our belief that stories rooted in their own cultures can resonate far beyond their borders,&#x201D; d&#x2019;Arvieu said.
 
 ============================================================
-[24] 'Galileo' Broadway Review: Raúl Esparza In A Musical That Shouts To The Heavens
+[25] 'Galileo' Broadway Review: Raúl Esparza In A Musical That Shouts To The Heavens
 Source: Deadline | Status: expanded | Words: 1553
 Published: 2026-12-07T04:30:00+00:00
 URL: https://deadline.com/2026/12/galileo-broadway-review-raul-esparza-1237239895
@@ -893,7 +923,7 @@ Strong's book is chock-a-block with winks and snark, sometimes amusing, more oft
 Title: Galileo Venue: Broadway&#x2019;s Shubert Theatre Director: Michael Mayer Book: Danny Strong Music: Zoe Sarnak and Michael Weiner Cast: Ra&#xFA;l Esparza, Jeremy Kushnier, Joy Woods, Bradley Dean, Jordon Lee Garcia, Javier Mu&#xF1;oz, with Gabrielle Elisabeth, Adam Halpin, Nicole Kyoung-Mi Lambert, Rico Lebron, Michael J. Mainwaring, Terica Marie, Rob Marnell, Alexander Mendoza, Ramone Nelson, Matty Palmer, Chase Peacock, David Rowen, Madeleine Spacapan, Erica Sweany Running time: 2 hr 30 min (including intermission)
 
 ============================================================
-[25] 'Galileo' Broadway Review: Raúl Esparza-Led Rock Musical Falls Short of the Heavens
+[26] 'Galileo' Broadway Review: Raúl Esparza-Led Rock Musical Falls Short of the Heavens
 Source: Variety | Status: expanded | Words: 933
 Published: 2026-12-07T04:30:00+00:00
 URL: https://variety.com/2026/legit/reviews/galileo-broadway-review-raul-esparza-1236964843
@@ -925,7 +955,7 @@ A fantasia of vocal bombast and design hullabaloo attempting to compensate for s
 Still, at an especially perilous time for the economics of the form, and amid a continuing flow of unoriginal IP, producers taking big swings is a brave and necessary thing. As Galileo himself would attest, they don&#x2019;t always pay off.
 
 ============================================================
-[26] California On Location Awards: 'Fallout,' 'Further Mis-Adventures of Cliff Booth' Take Top Honors
+[27] California On Location Awards: 'Fallout,' 'Further Mis-Adventures of Cliff Booth' Take Top Honors
 Source: Variety | Status: expanded | Words: 1123
 Published: 2026-12-07T04:30:00+00:00
 URL: https://variety.com/2026/film/locations/california-on-location-awards-fallout-cliff-booth-1236967317
@@ -995,7 +1025,7 @@ Public Employee of the Year, County El Dorado County Fire Protection District: J
 Public Employee of the Year, State California Department of Transportation: Victor Ortega, Transportation Engineer
 
 ============================================================
-[27] 'Cliff Booth', 'Fallout' Among Winners At California On Location Awards
+[28] 'Cliff Booth', 'Fallout' Among Winners At California On Location Awards
 Source: Deadline | Status: expanded | Words: 971
 Published: 2026-12-07T04:30:00+00:00
 URL: https://deadline.com/2026/12/california-on-location-awards-2026-winners-list-1237241140
@@ -1061,7 +1091,7 @@ Public Employee of the Year, State California Department of Transportation: Vict
 Lifetime Achievement Award Rick Schuler
 
 ============================================================
-[28] 'Possible Love' Wins Best Film From The Los Angeles Film Critics Association
+[29] 'Possible Love' Wins Best Film From The Los Angeles Film Critics Association
 Source: The Playlist | Status: summary_only | Words: 88
 Published: 2026-12-07T03:49:06+00:00
 URL: https://theplaylist.net/possible-love-wins-best-film-from-the-los-angeles-film-critics-association-20261206
@@ -1073,7 +1103,7 @@ CONTENT / EXTRACTED DETAILS:
 A long week of award season precursors is almost at an end. After "You Can See Everything" took the NYFCC top prize, and the National Board of Review surprised with "Project Hail Mary," the West Coast critics finally had their say. And, in a delightful surprise, the Los Angeles Film Critics Association selected Lee Chang-dong 's "Possible Love" as their Best Film of 2026. "You Can See Everything" was the runner-up. Continue reading 'Possible Love' Wins Best Film From The Los Angeles Film Critics Association at The Playlist.
 
 ============================================================
-[29] Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’
+[30] Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’
 Source: Variety | Status: expanded | Words: 929
 Published: 2026-12-07T03:44:35+00:00
 URL: https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374
@@ -1127,7 +1157,7 @@ I ask Guitarricadelafuente if he has thought about what he might do to perform t
 &#x201C;La Bola Negra&#x201D; is available on Netflix.
 
 ============================================================
-[30] 'Ramayana,' 'Varanasi' Scanning Specialist VolumX Brings Digital Double Tech to Annapurna Studios in Hyderabad (EXCLUSIVE)
+[31] 'Ramayana,' 'Varanasi' Scanning Specialist VolumX Brings Digital Double Tech to Annapurna Studios in Hyderabad (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 486
 Published: 2026-12-07T03:30:00+00:00
 URL: https://variety.com/2026/film/news/ramayana-varanasi-scanning-firm-volumx-annapurna-1236967019
@@ -1151,7 +1181,7 @@ Annapurna was founded by Telugu actor and producer Akkineni Nageswara Rao and ha
 C.V. Rao, chief technology officer at Annapurna Studios, said: "By bringing advanced photometric scanning alongside motion capture and virtual production in Hyderabad, we're giving filmmakers a way to plan digital characters from the start, not just after the shoot. For actors, imagine being 60 and having a 3D record of how you actually looked at 20. Scans taken over a career can give you and the filmmakers you work with a real likeness to build on when a story calls for a younger version of your character. You should have a say in when and how that likeness is used."
 
 ============================================================
-[31] Marvel's Canadian X-Men Have a Long, Strange History, and It's Time to Bring Them Back
+[32] Marvel's Canadian X-Men Have a Long, Strange History, and It's Time to Bring Them Back
 Source: ComicBook.com | Status: expanded | Words: 1230
 Published: 2026-12-07T03:24:00+00:00
 URL: https://comicbook.com/comics/feature/marvels-canadian-x-men-have-a-long-strange-history-and-its-time-to-bring-them-back
@@ -1189,7 +1219,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] 21 Years Ago, Bleach Changed Forever With One of the Biggest Plot Twists in Shonen
+[33] 21 Years Ago, Bleach Changed Forever With One of the Biggest Plot Twists in Shonen
 Source: ComicBook.com | Status: expanded | Words: 561
 Published: 2026-12-07T03:21:27+00:00
 URL: https://comicbook.com/anime/feature/21-years-ago-bleach-changed-forever-with-one-of-the-biggest-plot-twists-in-shonen
@@ -1215,7 +1245,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] 10 Great Anime to Binge on Crunchyroll in December 2026
+[34] 10 Great Anime to Binge on Crunchyroll in December 2026
 Source: ComicBook.com | Status: expanded | Words: 1999
 Published: 2026-12-07T03:07:07+00:00
 URL: https://comicbook.com/anime/list/10-great-anime-to-binge-on-crunchyroll-in-december-2026
@@ -1275,7 +1305,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[34] ‘The Gilded Age’ Star Ben Ahlers Hopes Jack Trotter Can Represent “A New Sort Of Wealth” While Maintaining “Center We All Love Him For”
+[35] ‘The Gilded Age’ Star Ben Ahlers Hopes Jack Trotter Can Represent “A New Sort Of Wealth” While Maintaining “Center We All Love Him For”
 Source: Deadline | Status: expanded | Words: 713
 Published: 2026-12-07T03:05:00+00:00
 URL: https://deadline.com/2026/12/the-gilded-age-jack-trotter-wealth-season-4-ben-ahlers-1237242160
@@ -1303,7 +1333,7 @@ The dinner with Mr. and Mrs. Summers emphasizes Jack&#x2019;s different approach
 One gentleman seemingly on the fringe with Jack who continues to frequent the same spaces he does is Andrew Burnap&#x2019;s Porter, who encourages him to keep going and is confident that things will work out for the budding inventor.
 
 ============================================================
-[35] 90 Day Fiancé’s Niles Continues To Confuse Me After That Bizarre Sex Talk With Mr. Arc
+[36] 90 Day Fiancé’s Niles Continues To Confuse Me After That Bizarre Sex Talk With Mr. Arc
 Source: CinemaBlend | Status: expanded | Words: 209
 Published: 2026-12-07T03:01:00+00:00
 URL: https://www.cinemablend.com/television/90-day-fiance-niles-bizarre-sex-talk-with-mr-arc
@@ -1321,7 +1351,7 @@ Niles, with almost no hesitation, told Mr. Arc it had been two years since he an
 Arc then went on to encourage Niles to take some herbs he would give him, in order to get his sex drive going. All the while, I'm watching this 90 Day Fiancé scene with my jaw on the floor, because what is even happening? What is Niles doing, and why is he listening to this guy, who isn't even his real father ?
 
 ============================================================
-[36] The MCU's Next Era Could Be Its Most Divided Yet, and That's a Good Thing
+[37] The MCU's Next Era Could Be Its Most Divided Yet, and That's a Good Thing
 Source: ComicBook.com | Status: expanded | Words: 803
 Published: 2026-12-07T02:59:41+00:00
 URL: https://comicbook.com/movies/feature/the-mcus-next-era-could-be-its-most-divided-yet-and-thats-a-good-thing
@@ -1349,7 +1379,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[37] The Apothecary Diaries Season 3 Sets Up 2026 Finale With Special Promo
+[38] The Apothecary Diaries Season 3 Sets Up 2026 Finale With Special Promo
 Source: ComicBook.com | Status: expanded | Words: 599
 Published: 2026-12-07T02:47:21+00:00
 URL: https://comicbook.com/anime/news/the-apothecary-diaries-season-3-sets-up-2026-finale-with-special-promo
@@ -1375,7 +1405,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] This Vintage Daredevil Artwork Puts Foggy Nelson in the Spotlight, and It's a Classic Moment for the Character
+[39] This Vintage Daredevil Artwork Puts Foggy Nelson in the Spotlight, and It's a Classic Moment for the Character
 Source: ComicBook.com | Status: expanded | Words: 541
 Published: 2026-12-07T02:42:00+00:00
 URL: https://comicbook.com/collectibles/news/this-vintage-daredevil-artwork-puts-foggy-nelson-in-the-spotlight-and-its-a-classic-moment-for-the-character
@@ -1395,7 +1425,7 @@ Speaking of the artists, another reason why this artwork costs so much is probab
 Do you think Daredevil: Born Again made the right choice with Foggy's fate? Let us know in the comments.
 
 ============================================================
-[39] I Was Shocked By Kayce's Romantic Choice, But The Marshals Showrunner Gave Me A Good Explanation
+[40] I Was Shocked By Kayce's Romantic Choice, But The Marshals Showrunner Gave Me A Good Explanation
 Source: CinemaBlend | Status: expanded | Words: 330
 Published: 2026-12-07T02:31:00+00:00
 URL: https://www.cinemablend.com/television/i-shocked-kayce-romantic-choice-shelby-marshals-showrunner-good-explanation
@@ -1417,7 +1447,7 @@ Continuing this line of thought, Hudnut told me that Kayce and Shelby’s decisi
 Ultimately, I don’t think this relationship will last. Hudnut’s comments make me think it’s more of a Band-Aid for Kayce than anything. And honestly, that makes a lot of sense.
 
 ============================================================
-[40] Tom Hiddleston’s Avengers: Doomsday Comments Suggest the Rest of the Cast Is Deceiving Fans
+[41] Tom Hiddleston’s Avengers: Doomsday Comments Suggest the Rest of the Cast Is Deceiving Fans
 Source: ComicBook.com | Status: expanded | Words: 689
 Published: 2026-12-07T02:28:25+00:00
 URL: https://comicbook.com/movies/news/tom-hiddlestons-avengers-doomsday-comments-suggest-the-rest-of-the-cast-is-deceiving-fans
@@ -1445,7 +1475,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] 4 Books That Desperately Need a Movie Adaptation (#3 Already Had a Terrible One)
+[42] 4 Books That Desperately Need a Movie Adaptation (#3 Already Had a Terrible One)
 Source: ComicBook.com | Status: expanded | Words: 1183
 Published: 2026-12-07T02:14:59+00:00
 URL: https://comicbook.com/movies/list/4-books-that-desperately-need-a-movie-adaptation-3-already-had-a-terrible-one
@@ -1479,7 +1509,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] 5 Superhero Items Everyone Wished Santa Could Make Real &#038; 1 Could Make You Anything You Want
+[43] 5 Superhero Items Everyone Wished Santa Could Make Real &#038; 1 Could Make You Anything You Want
 Source: ComicBook.com | Status: expanded | Words: 1259
 Published: 2026-12-07T02:02:00+00:00
 URL: https://comicbook.com/comics/list/5-superhero-items-everyone-wished-santa-could-make-real-1-could-make-you-anything-you-want
@@ -1517,7 +1547,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] 'Marshals' Boss on Kayce Dutton's Demons and Midseason Romance: "People Are Rooting for Him"
+[44] 'Marshals' Boss on Kayce Dutton's Demons and Midseason Romance: "People Are Rooting for Him"
 Source: The Hollywood Reporter | Status: expanded | Words: 2078
 Published: 2026-12-07T02:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/marshals-midseason-finale-kayce-dutton-romance-interview-1236770461
@@ -1583,7 +1613,7 @@ You'll see Jimmy very soon when we come back in January. He will make his triump
 Marshals is streaming all episodes on Paramount+ and returns with new episodes after a midseason finale on Jan. 17,. 2017.
 
 ============================================================
-[44] Sebastian Stan’s Latest Batman Part 2 Comments Indicate Which Villain He's Not Playing
+[45] Sebastian Stan’s Latest Batman Part 2 Comments Indicate Which Villain He's Not Playing
 Source: ComicBook.com | Status: expanded | Words: 582
 Published: 2026-12-07T01:51:11+00:00
 URL: https://comicbook.com/movies/news/sebastian-stans-latest-batman-part-2-comments-indicate-which-villain-hes-not-playing
@@ -1609,7 +1639,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[45] Elijah Wood Teases New 'Lord of the Rings' Movie's Story: "A Deeper Dive Into Gollum's Psyche"
+[46] Elijah Wood Teases New 'Lord of the Rings' Movie's Story: "A Deeper Dive Into Gollum's Psyche"
 Source: The Hollywood Reporter | Status: expanded | Words: 533
 Published: 2026-12-07T01:48:08+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457
@@ -1635,7 +1665,7 @@ Wood added that he filmed his scenes in New Zealand over the summer for the feat
 The actor was 20 when he first hit the screen as Frodo in The Lord of the Rings: The Fellowship of the Ring , which was released in theaters Dec. 19, 2001. Based on the writing of J.R.R. Tolkien, the movie was the first in director Peter Jackson's trilogy that collectively surpassed $2.9 billion at the global box office and amassed 17 Oscars. Wood had a cameo in Jackson's The Hobbit: An Unexpected Journey .
 
 ============================================================
-[46] Denis Villeneuve Responds To Florence Pugh's Pitch To Play A Bond Villain
+[47] Denis Villeneuve Responds To Florence Pugh's Pitch To Play A Bond Villain
 Source: Deadline | Status: expanded | Words: 336
 Published: 2026-12-07T01:35:09+00:00
 URL: https://deadline.com/2026/12/denis-villeneuve-florence-pugh-bond-villain-1237242153
@@ -1661,7 +1691,7 @@ Pugh's Puss in Boots co-star Olivia Colman has made it known that she would like
 Colman&#x2019;s Pride and Prejudice co-star Rufus Sewell also threw his name in the hat and said he &#x201C;could be a bad guy, too.&#x201D;
 
 ============================================================
-[47] One of Robin Williams' Most Overlooked Movies Is Impossible to Stream in America - but Is Finally on Netflix UK
+[48] One of Robin Williams' Most Overlooked Movies Is Impossible to Stream in America - but Is Finally on Netflix UK
 Source: ComicBook.com | Status: expanded | Words: 661
 Published: 2026-12-07T01:30:00+00:00
 URL: https://comicbook.com/movies/news/one-of-robin-williams-most-overlooked-movies-is-impossible-to-stream-in-america-but-is-finally-on-netflix-uk
@@ -1685,7 +1715,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[48] Ridley Scott’s Cult Sci-Fi TV Series Is One of the 2020s Best, And It's Still Lost on Streaming
+[49] Ridley Scott’s Cult Sci-Fi TV Series Is One of the 2020s Best, And It's Still Lost on Streaming
 Source: ComicBook.com | Status: expanded | Words: 622
 Published: 2026-12-07T01:29:59+00:00
 URL: https://comicbook.com/tv-shows/feature/ridley-scotts-cult-sci-fi-tv-series-is-one-of-the-2020s-best-and-its-still-lost-on-streaming
@@ -1709,7 +1739,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[49] Taylor Swift Shares Her Takeaway From 'Toy Story 5&#8242; in Filmmakers' Panel: 'You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be'
+[50] Taylor Swift Shares Her Takeaway From 'Toy Story 5&#8242; in Filmmakers' Panel: 'You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be'
 Source: Variety | Status: expanded | Words: 1616
 Published: 2026-12-07T01:02:57+00:00
 URL: https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294
@@ -1743,28 +1773,4 @@ Bonnie Hunt, sitting next to Swift, turned the conversation back toward the pop 
 "I think it's the shared experience," said Hunt. "Storytelling is so powerful. I started my career as an oncology nurse, and I used to bring in my VHS and my VHS recorder into the hospital and show movies… and stuff. And with my own experience being one of seven kids with my mom and dad, the pressure, a lot of stuff going on. I remember so vividly, as young as I can look back, how powerful storytelling was. And music, your music, is the soundtrack of so many of our lives." Hunt returned to her family recollections. "I just remember my dad, in a moment, laughing at a 'Honeymooners' rerun, or at Dick Van Dyke… It's that power when you're a kid and you look at your folks laughing, or just a moment of release, or a cancer patient being free from worry or pain or anxiety. Because powerful storytelling does that — it heals us. Music heals us. It is so medicinal and so powerful…
 
 "And seeing you play at the premiere when you and Randy Newman (sang together), I am not kidding, I was so emotionally moved by the simplicity, but also the complex beauty of your brilliance… Because I was in a room with a group of strangers, and we don't do that as much… It's easy to stay home and watch something, but to share this together… And to hear that music that my Taylor got up and sang with Randy Newman, it was such a beautiful moment of two different generations coming together through art and and powerfully moving this whole audience emotionally. That's what it's all about, just being with you guys today and us being together. It's the shared experience of storytelling, and it's the best job in the world."
-
-============================================================
-[50] Jason Momoa's $102M Video Game Movie Is Fighting Its Way to Streaming Success After Disappointing at the Box Office
-Source: ComicBook.com | Status: expanded | Words: 693
-Published: 2026-12-07T01:00:00+00:00
-URL: https://comicbook.com/movies/news/jason-momoas-102m-video-game-movie-is-fighting-its-way-to-streaming-success-after-disappointing-at-the-box-office
-------------------------------------------------------------
-SUMMARY:
-Courtesy of Paramount Pictures Jason Momoa has had quite a year at the box office, but not in a good way. Supergirl released in the summer with some high expectations but failed to connect with audiences and became a financial bomb as a result, and in October Momoa was also part of another movie that should have been a […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Jason Momoa has had quite a year at the box office, but not in a good way. Supergirl released in the summer with some high expectations but failed to connect with audiences and became a financial bomb as a result, and in October Momoa was also part of another movie that should have been a crowd-pleasing winner only for it to collapse with a $102 million global haul. That movie is now finding an audience at home following its digital release that has seen it surge up the Apple Store and Amazon charts. The film of course is Street Fighter , based on the Capcom video game, which managed to deliver what many fans wanted but couldn't entice them into cinemas to watch it. It seems like many other recent movies, that many people have opted to skip it in theaters and wait for its inevitable quick turnaround to PVOD release.
-
-Under the direction of Kitao Sakurai, Street Fighter was never expected to be a huge blockbuster movie but many believed it could rival the recent release of Mortal Kombat II , which made around $130 million. However, despite getting off to a reasonable opening weekend at #1 in the domestic box office, the movie soon dropped down the chart and out of cinemas a couple of weeks later. Reviews from critics did not perhaps help its overall performance, with the Tomatometer peaking at 41% as many felt the film tried too hard to appeal to fans of the game, leaving the movie as a whole a "hot mess." Audiences were happier with the film, giving it a firm 78% rating which was a substantial increase on the 21% of the original 1994 movie version. Maybe that is why the film is finally now finding an audience with streamers, giving it the kind of boost it really needed after its box office disappointment.
-
-Just like the recent Mortal Kombat movies, Street Fighter completely embraces the crazy characters of the video game franchise. Andrew Koji leads as Ryu, alongside Noah Centineo as Ken Masters and Callina Liang as Chun-Li, while the film leaned heavily on stunt casting, featuring WWE stars Cody Rhodes as Guile and Roman Reigns, along with Curtis "50 Cent" Jackson as Balrog, Orville Peck as Vega, and Vidyut Jammwal as Dhalsim. Momoa, who also serves as a producer, threw himself into the role of the feral green-skinned Blanka. This huge roster of famous faces and classic game characters is partly why critics gave the movie such poor reviews, as they felt the sheer volume of characters resulted in no meaningful story arcs for any of them and it became more about throwing characters together for brief high-energy action scenes and little else.
-
-The film certainly didn't gain the same level of hate that 1994's adaptation of Street Fighter was subjected to, as even now it is considered one of the worst video game movies of all time - even if it has managed to gain a cult following in the process. With a physical release set for February 7, 2027 and the inevitable streaming release to follow, Street Fighter will claw back some of its theatrical losses, but probably not enough to make anyone think it is a good idea to consider greenlighting a sequel. For Momoa, though, his biggest movie of the year will be in a couple of weeks when Dune: Part 3 opens in cinemas on December 18. While the film is going up against the might of Avengers: Doomsday , it is still expected to be one of the biggest films of the year as it brings Denis Villeneuve's trilogy to a close.
-
-Did Street Fighter make you want to head out to cinemas or is it one you were happy to skip? Let us know in the comments.
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
