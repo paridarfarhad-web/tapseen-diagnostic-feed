@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T20:47:56.704Z"
+    "updated_at": "2026-12-07T20:51:55.860Z"
   },
   "articles": [
+    {
+      "id": "dd7b5b5e-f3b6-4fdd-a013-d9ed94fe86b6",
+      "title": "'Love Island USA' Winner Amaya Makes Movie Acting Debut In Comedy ‘One Last Bad Decision’",
+      "summary": "EXCLUSIVE: Love Island USA alum Amaya Espinal, also known as Amaya, is making her feature-film acting debut in One Last Bad Decision, an ensemble comedy-drama written and directed by Venezuelan filmmaker Andreina P. Aristeiguieta. Amaya, who won season seven of Love Island USA alongside Bryan Arenales in July 2025, will star in the film as […]",
+      "content": "EXCLUSIVE: Love Island USA alum Amaya Espinal , also known as Amaya, is making her feature-film acting debut in One Last Bad Decision , an ensemble comedy-drama written and directed by Venezuelan filmmaker Andreina P. Aristeiguieta.\n\nAmaya, who won season seven of Love Island USA alongside Bryan Arenales in July 2025, will star in the film as \"Titi, the former girlfriend of Andy, a bi woman in her late 20s who is part of a once-inseparable group of friends brought back together five years after the fallout that broke their relationship.\"\n\nblogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News 'Love Island USA' Winner Amaya Espinal Signs With Gersh & Untitled Entertainment News AI Social Media Account Stole Your Joke? Here's What To Do -- Comedy Means Business Podcast\n\nAlso starring are Emilia Tosta ( Mayans M.C. ), Carlo Arrechea ( S.W.A.T .), Didi Romero ( Gina Yei ), Gabriel Tarantini ( 100 Days to Fall in Love ), Alma Matrecito ( Come Back to Me ), Angela Rinc&#xF3;n ( Vikki RPM ), and comedian Mayce Galoni.\n\nCurrently in production in LA, the film is produced by Emmi Grullon alongside Aristeiguieta through GPA Pictures, with Christina Fialho, president of the bi+ media advocacy organization Rewrite the BiLine, serving as co-producer. Veteran cinematographer Horacio Martinez is director of photography.\n\nAmaya is repped by Untitled Entertainment, Gersh Agency and Hansen, Jacobson. Tosta is repped by Michael Greene Artists Agency, Elysian Heights, and Myman Greenspan. Romero is repped by Daniel Hoff Agency. Arrechea is repped by Peter Kallinteris Agency. Tarantini is repped by 3G Management. Mayce Galoni is repped by Fourth Wall Management. P. Aristeiguieta is repped by Say Less Projects.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265",
+      "published_at": "2026-12-07T20:50:11+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2277618271.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 344,
+      "extracted_at": "2026-12-07T20:51:43.365744+00:00",
+      "updated_at": "2026-12-07T20:51:43.365744+00:00"
+    },
     {
       "id": "b2222f5c-8bd0-4318-8455-72dd348fd3d6",
       "title": "Fortnite Rumor Claims Epic Is Bringing Back Treasure Rewards in 2027",
@@ -742,21 +757,6 @@
       "word_count": 205,
       "extracted_at": "2026-12-07T18:57:37.508953+00:00",
       "updated_at": "2026-12-07T18:57:37.508953+00:00"
-    },
-    {
-      "id": "6c730e72-0d88-44a2-8baf-40ce934bc52b",
-      "title": "'The White Lotus' Eyes All-Star Final Season With Returning Cast",
-      "summary": "HBO boss Casey Bloys all but confirms creator Mike White is planning a season of returning favorites: \"I feel very confident in his plan.\"",
-      "content": "What's the best way to conclude an anthology drama that was partly inspired by Survivor ?\n\nWith an all-star season, of course.\n\nHBO boss Casey Bloys (who was recently promoted to a major content overseer gig within HBO's new parent company Skydance) is all but confirming some longtime speculation about the next two seasons of The White Lotus .\n\nDuring a deep-dive interview with The Hollywood Reporter' s Lacey Rose covering everything from Harry Potter to his new bosses, Bloys said The White Lotus creator Mike White is looking to do a fifth season under the theme of wellness followed by a sixth-and-final season that brings back some returning favorites. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV 'Harry Potter' Showrunner on Whether a Marauders Adaptation Was Floated -- and Who's Playing Voldemort TV John Lithgow and Nick Frost Geek Out: 'Harry Potter' Stars on Defending \"Genius\" J.K. Rowling -- and Recasting Dumbledore\n\n\"Well, [White] just finished shooting season four,\" Bloys said. \"I was in France and I got to see Mike, and I will say he&#x2019;s already thinking about season five, and he&#x2019;s noodling on the idea of playing with ecotourism. I don&#x2019;t know where it&#x2019;ll take place or anything like that. And then I think a potential sixth season would be the final season and coming from Survivor and The Amazing Race , again, he&#x2019;s just noodling, but it would be some sort of all-star season. And similar to [ Girls creator Lena Dunham], what&#x2019;s really fun with Mike is when he talks about his ideas, you can tell when he locks in on something. So, I feel very confident in his plan. But he just finished shooting, so he&#x2019;s got to edit, deliver and take a break first.\"\n\nWhite first floated the idea of doing an all-star cast to THR back in 2023, telling us, &#x201C;If the show goes on for a couple of seasons, it would be fun to have an all-star season.&#x201D; And again during our 2025 oral history of the show , Patrick Schwarzenegger said, &#x201C;I&#x2019;ve heard rumors of them doing an all-star season,\" and White replied, \"I&#x2019;d love to do that.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nSome potential surviving characters that might make sense to return for the final season include Connie Britton's Nicole Mossbacher and Sydney Sweeney's Olivia Mossbacher from season one, Aubrey Plaza's Harper Spiller and Theo James' Cameron Sullivan from season two, and, definitely, Parker Posey's Victoria Ratliff from season three along with Schwarzenegger. There are also, of course, two characters that have already been recurring, which one might expect in season six &#x2014; Natasha Rothwell's Belinda Lindsey and Jon Gries' Greg Hunt (aka Gary).\n\nThe White Lotus season four will premiere on HBO during the first half of 2027.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/the-white-lotus-season-6-returning-cast-1236770961",
-      "published_at": "2026-12-07T18:55:43+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 492,
-      "extracted_at": "2026-12-07T18:57:37.62278+00:00",
-      "updated_at": "2026-12-07T18:57:37.62278+00:00"
     }
   ]
 }
