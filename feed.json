@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T13:33:36.494Z"
+    "updated_at": "2026-12-07T13:35:42.612Z"
   },
   "articles": [
     {
@@ -37,6 +37,21 @@
       "word_count": 544,
       "extracted_at": "2026-12-07T13:31:23.404549+00:00",
       "updated_at": "2026-12-07T13:31:23.404549+00:00"
+    },
+    {
+      "id": "19938197-679a-4d2a-aaec-12d8a4824817",
+      "title": "Spider-Man: Beyond The Spider-Verse Trailer Has Me In My Feels",
+      "summary": "Miles Morales is so back.",
+      "content": "Spider-Man is one of the most popular superheroes of all time, and he's been adapted a number of times throughout the years. In live-action Brand New Day broke box office records over the summer, and now fans can point their attention to the next animated adventure. Spider-Man: Beyond the Spider-Verse's first trailer just arrived, and I'm already deep in my feels about the forthcoming threequel.\n\nThe footage (seen above) picks up immediately after Across the Spider-Verse' s ending , where Miles Morales is trapped in an alternative universe with a variant of himself that has become the villainous Prowler. The two bicker, and he's able to break out and presumably start an epic adventure with the help of his fellow Spider-Men.\n\nLuckily Miles won't be on this multiversal adventure alone, as we see him unite with his fellow Spider-Men. Chief among them is obviously Hailee Steinfeld's Spider-Gwen , and their conversation about their relationship. The will-they-won't-they has been going on for three movies now, and it seems like we'll finally get some closure one way or another in Beyond the Spider-Verse . I am ready for some answers for sure, although seeing them struggle to connect and define their relationship also has me in my feels.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/spider-man-beyond-the-spider-verse-trailer-has-me-in-my-feels",
+      "published_at": "2026-12-07T13:27:54+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bk3TSmiJRmP9PgrbGiCyqF-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 206,
+      "extracted_at": "2026-12-07T13:35:23.211697+00:00",
+      "updated_at": "2026-12-07T13:35:23.211697+00:00"
     },
     {
       "id": "25dd6f8c-ef0e-4217-b6b9-12a5683ab9dd",
@@ -742,21 +757,6 @@
       "word_count": 478,
       "extracted_at": "2026-12-07T05:29:03.810429+00:00",
       "updated_at": "2026-12-07T05:29:03.810429+00:00"
-    },
-    {
-      "id": "f79f14d4-14cf-470a-930b-a15958f63b35",
-      "title": "Roscoe's House Of Chicken And Waffles Shuts Its Doors",
-      "summary": "Roscoe's House of Chicken and Waffles, an L.A. institution with locations in Hollywood, South Los Angeles, Inglewood, Long Beach and on La Brea, shut its doors this weekend, maybe for the last time. \"This is one of the hardest announcements we’ve ever had to make. After carefully weighing our options for keeping our doors open, […]",
-      "content": "Roscoe's House of Chicken and Waffles, an L.A. institution with locations in Hollywood, South Los Angeles, Inglewood, Long Beach and on La Brea, shut its doors this weekend, maybe for the last time.\n\n\"This is one of the hardest announcements we&#x2019;ve ever had to make. After carefully weighing our options for keeping our doors open, we&#x2019;ve made the decision to suspend all business operations at Roscoe&#x2019;s House of Chicken N&#x2019; Waffles until further notice. We are still working through what comes next,\" reads an announcement posted to the chain's Instagram page.\n\nOpen for more than 50 years, Roscoe's was a community institution in Los Angeles. This being L.A., the chain became a part of pop culture, appearing in Jackie Brown , Tapeheads , Swingers , Rush Hour and Soul Plane . Then-President Barack Obama stopped in for a No. 9 in 2011. Roscoe's was also immortalized by a name check from the Notorious B.I.G. on \"Going Back to Cali.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Atmospheric River-Fed Storm Soaks L.A.; Neighborhoods Flood; One Man Missing News Supervisors Vote To Move Forward With Removing John Wayne's Name From Orange County Airport\n\nWhether one or more of the Roscoe's locations will ever see another customer is an open question. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nIn October, a site called SanDiegoVille reported that a formal Notice of Trustee&#x2019;s Sale had been posted at the in-the-works Roscoe&#x2019;s location in San Diego. It cited a public foreclosure auction and claimed $21,179,115 was owed on a loan in which multiple properties connected to Roscoe&#x2019;s were collateral.\n\nRoscoe's ownership said it was \"doing everything we can to find a way forward\" in this weekend's statement.\n\n\"We're taking this one day at a time and doing everything we can to find a way forward. We hope to welcome you back to our tables soon. Until then, from Mr. Hudson and all of us at Roscoe's, thank you for making room for us in your lives for all these years.\"",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/roscoes-house-of-chicken-and-waffles-closed-1237242259",
-      "published_at": "2026-12-07T05:18:20+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/roscoes-logo.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 395,
-      "extracted_at": "2026-12-07T05:19:01.660947+00:00",
-      "updated_at": "2026-12-07T05:19:01.660947+00:00"
     }
   ]
 }
