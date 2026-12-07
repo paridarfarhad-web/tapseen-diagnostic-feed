@@ -1,9 +1,37 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-07T17:03:53.976Z
+Last Updated: 2026-12-07T17:07:46.241Z
 Website: https://tapseen.com
 
 ============================================================
-[1] 5 Marvel Heroes Who Got Their Own Captain America-Level Upgrade
+[1] Trump Administration Allocates TikTok Settlement Funds For Proposed Triumphal Arch And Other D.C. Construction Projects
+Source: Deadline | Status: expanded | Words: 428
+Published: 2026-12-07T17:07:02+00:00
+URL: https://deadline.com/2026/12/trump-tiktok-arch-1237242729
+------------------------------------------------------------
+SUMMARY:
+A large portion of TikTok's $400 million outlay to settle alleged children's privacy violations is being allocated to pay for Donald Trump's proposed Triumphal Arch and other D.C. construction projects, according to multiple news outlets. The Washington Post and other outlets reported that $300 million was being used for the projects. A Justice Department spokesperson […]
+
+CONTENT / EXTRACTED DETAILS:
+A large portion of TikTok 's $400 million outlay to settle alleged children's privacy violations is being allocated to pay for Donald Trump 's proposed Triumphal Arch and other D.C. construction projects, according to multiple news outlets.
+
+The Washington Post and other outlets reported that $300 million was being used for the projects.
+
+A Justice Department spokesperson told the Post, "This is not the first settlement that has resulted in a public gift to D.C. beautification projects." She declined to discuss details of the settlement negotiations. Related Stories News How AI Slop & Content Creators Are Fueling A Backlash Against BBC Funding News Chuck Schumer Will Not Seek Re-Election In 2028; Announcement Comes Days After He Fought Off Challenge To Serve As Senate Majority Leader
+
+In August, the DOJ announced that it had secured a $400 million settlement with TikTok over alleged violations of the Children's Online Privacy Act. The DOJ had sued over the collection of children's personal information. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Trump's proposed 250-foot arch would rise in the middle of a traffic circle on the other side of the Potomac River from the Lincoln Memorial.
+
+A White House official said, "The use of these funds was thoroughly vetted and found to be legal by the Department of Justice."
+
+Per the Post, $300 million of the settlement money went into a Department of the Interior account. There had been earlier reports of that sum showing up in the National Park Service account, but financial reports did not identify the source of the money.
+
+Two federal judges have blocked construction of the arch in separate cases brought by veterans, the state of Virginia and the District of Columbia. In the most recent ruling last week, U.S. District Judge Tanya Chutkan concluded that ultimately Congress had to give its approval to build the arch.
+
+Trump has raised private donations to fund at least a portion of the White House ballroom, while Congress appropriated $257 million for repairs and renovation of the Kennedy Center. Trump also has proposed other projects, including an overhaul of East Potomac Park into a championship golf course. That project, too, is being challenged in court.
+
+============================================================
+[2] 5 Marvel Heroes Who Got Their Own Captain America-Level Upgrade
 Source: ComicBook.com | Status: expanded | Words: 992
 Published: 2026-12-07T17:03:00+00:00
 URL: https://comicbook.com/comics/list/5-marvel-heroes-who-got-their-own-captain-america-level-upgrade
@@ -33,7 +61,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[2] 'Harry Potter' Showrunner Francesca Gardiner Tells J.K. Rowling Haters That HBO Series Is Safe Space: "Our Show Is For Everyone"
+[3] 'Harry Potter' Showrunner Francesca Gardiner Tells J.K. Rowling Haters That HBO Series Is Safe Space: "Our Show Is For Everyone"
 Source: Deadline | Status: expanded | Words: 617
 Published: 2026-12-07T17:02:32+00:00
 URL: https://deadline.com/2026/12/harry-potter-francesca-gardiner-jk-rowling-safe-space-1237240547
@@ -67,7 +95,7 @@ Gardiner oversees Harry Potter alongside lead director Mark Mylod.
 The first two episodes of Harry Potter and the Philosopher&#x2019;s Stone premiere on HBO on Christmas Day. Deadline's full Harry Potter coverage is here .
 
 ============================================================
-[3] Crunchyroll Confirms Major Isekai Return for Season 2 After 4 Years - Watch Trailer
+[4] Crunchyroll Confirms Major Isekai Return for Season 2 After 4 Years - Watch Trailer
 Source: ComicBook.com | Status: expanded | Words: 593
 Published: 2026-12-07T17:01:48+00:00
 URL: https://comicbook.com/anime/news/crunchyroll-confirms-major-isekai-return-for-season-2-after-4-years-watch-trailer
@@ -93,7 +121,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] J.K. Rowling Reveals What Convinced Her To Adapt 'Harry Potter' For Television
+[5] J.K. Rowling Reveals What Convinced Her To Adapt 'Harry Potter' For Television
 Source: Deadline | Status: expanded | Words: 505
 Published: 2026-12-07T17:00:00+00:00
 URL: https://deadline.com/2026/12/j-k-rowling-what-convinced-adapt-harry-potter-hbo-1237242357
@@ -127,7 +155,7 @@ Rowling serves as an executive producer on Harry Potter . When the series was fi
 The first two episodes of Harry Potter and the Philosopher&#x2019;s Stone premiere on HBO on Christmas Day. Deadline's full Harry Potter coverage is here .
 
 ============================================================
-[5] A24, TodayTix Launch LocalStages Platform For Community Theater Inspired By Jesse Eisenberg's ‘The Debut’
+[6] A24, TodayTix Launch LocalStages Platform For Community Theater Inspired By Jesse Eisenberg's ‘The Debut’
 Source: Deadline | Status: expanded | Words: 757
 Published: 2026-12-07T17:00:00+00:00
 URL: https://deadline.com/2026/12/a24-odaytix-community-theater-platofmr-jesse-eisenberg-the-debut-1237242566
@@ -157,7 +185,7 @@ Earlier today, A24 confirmed a $400 million cash infusion by investment firm XN 
 TodayTix, part of Ari Emanuel&#x2019;s and Mark Shapiro&#x2019;s new holding MARI Group, partners with more than 10,000 theaters, producers and cultural institutions globally from Broadway and the West End to local theater and live attractions. Its app hosts signature access programs such as Rush and Lottery, which offer discount prices and exclusive entry, while the TodayTix Rewards loyalty program offers exclusive perks.
 
 ============================================================
-[6] Netflix Unveils New Episodes Of 'Sesame Street,' 'Puffin Rock' &#038; More Animated Series, Reveals 'Motel Transylvania' First Look
+[7] Netflix Unveils New Episodes Of 'Sesame Street,' 'Puffin Rock' &#038; More Animated Series, Reveals 'Motel Transylvania' First Look
 Source: Deadline | Status: expanded | Words: 271
 Published: 2026-12-07T17:00:00+00:00
 URL: https://deadline.com/2026/12/netflix-sesame-street-puffin-rock-renewed-animation-motel-transylvania-1237241100
@@ -181,7 +209,7 @@ There's also new details about the upcoming Motel Transylvania series, following
 Along with a release date, Netflix also shared a first look image from the new animated series, which is embedded below.
 
 ============================================================
-[7] How NBC's Big "Experiment" With 'The Traitors: New Blood' Seduced A Fresh Audience To The Franchise
+[8] How NBC's Big "Experiment" With 'The Traitors: New Blood' Seduced A Fresh Audience To The Franchise
 Source: Deadline | Status: expanded | Words: 940
 Published: 2026-12-07T17:00:00+00:00
 URL: https://deadline.com/2026/12/traitors-new-blood-new-audience-franchise-ratings-nbc-1237242350
@@ -223,7 +251,7 @@ So far, so good, but the real tell will be how much of the New Blood audience is
 "We're hoping that it's created a virtuous cycle here. This whole experiment, I think, has been pretty unique, frankly, in the marketplace. There's not a lot of examples where a streaming show kind of goes the other way onto linear. I couldn't find really any other examples of that happening," Kaplan says. "So we established this really high passion audience through a streaming show, extended it to linear, and now the hope is that it works again back in the other direction."
 
 ============================================================
-[8] Designer and Brain Dead Co-Founder Kyle Ng Joins Funko as Global Creative Director
+[9] Designer and Brain Dead Co-Founder Kyle Ng Joins Funko as Global Creative Director
 Source: The Hollywood Reporter | Status: expanded | Words: 501
 Published: 2026-12-07T17:00:00+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/funko-creative-director-kyle-ng-brain-dead-brand-1236769887
@@ -247,7 +275,7 @@ In an earlier interview, Ng revealed some of his secret sauce for building a bra
 Funko has been around since 1998 with headquarters in Washington and offices, retail spots, operations and licensed partnerships worldwide. More than just the recognizable range of Pop! line, Bitty Pop! and Pop! Yourself, Funko products span vinyl figures, micro-collectibles, fashion accessories, apparel, plush, action toys, high-end art and music collectibles and more.
 
 ============================================================
-[9] Jack Whitehall Returns to Host the BRIT Awards for Record 7th Time
+[10] Jack Whitehall Returns to Host the BRIT Awards for Record 7th Time
 Source: The Hollywood Reporter | Status: expanded | Words: 485
 Published: 2026-12-07T17:00:00+00:00
 URL: https://www.hollywoodreporter.com/music/music-news/jack-whitehall-host-brit-awards-2027-record-seventh-time-1236770748
@@ -267,7 +295,7 @@ Whitehall previously hosted in 2026, 2025 and 2018-2021. His new U.K. arena tour
 Said Stacey Tang, chair of the 2027 BRIT Awards committee and co-president of RCA Records at Sony Music UK: "Seven shows says a lot about just how brilliant Jack is at what he does. He brings wit, warmth and just the right amount of unpredictability. After such a memorable first year together in Manchester, we&#x2019;re thrilled to have him back at the helm for another huge celebration of music in 2027.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[10] Dakota Johnson, Ellen Burstyn Audition as Marilyn Monroe in Maggie Gyllenhaal's Short 'Flesh Impact' (Exclusive Clip)
+[11] Dakota Johnson, Ellen Burstyn Audition as Marilyn Monroe in Maggie Gyllenhaal's Short 'Flesh Impact' (Exclusive Clip)
 Source: The Hollywood Reporter | Status: expanded | Words: 602
 Published: 2026-12-07T17:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/dakota-johnson-marilyn-monroe-maggie-gyllenhaal-flesh-impact-1236770040
@@ -293,7 +321,7 @@ Flesh Impact &#x2014;&#xA0;presented by automaker Genesis and currently in conte
 The short debuted at the Venice Film Festival in September and has since made the rounds at Busan International Film Festival, Mill Valley Film Festival, SCAD Savannah Film Festival, Camerimage International Film Festival, Stockholm International Film Festival and Tirana International Film Festival, the latter at which it won a prize for best short.
 
 ============================================================
-[11] Netflix Stuffs Kids Stockings With 'Sing' and 'Steps' Shorts, New Animated Film 'Eddie and the Beanstalk'
+[12] Netflix Stuffs Kids Stockings With 'Sing' and 'Steps' Shorts, New Animated Film 'Eddie and the Beanstalk'
 Source: The Hollywood Reporter | Status: expanded | Words: 594
 Published: 2026-12-07T17:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/netflix-new-movies-tv-shows-kids-preschool-tweens-teens-1236770735
@@ -321,7 +349,7 @@ On the matter of the Matters, next year, Salish is getting her own Netflix podca
 Finally, here's a new Sunshine Girls clip released on Monday:
 
 ============================================================
-[12] Denis Villeneuve Explains Why ‘Dune: Part Three’ Isn’t Called ‘Dune Messiah’ &#038; Cites Changes To Chani: “I Took Big Liberties”
+[13] Denis Villeneuve Explains Why ‘Dune: Part Three’ Isn’t Called ‘Dune Messiah’ &#038; Cites Changes To Chani: “I Took Big Liberties”
 Source: The Playlist | Status: summary_only | Words: 112
 Published: 2026-12-07T16:53:24+00:00
 URL: https://theplaylist.net/denis-villeneuve-dune-part-three-dune-messiah-chani-20261207
@@ -333,7 +361,7 @@ CONTENT / EXTRACTED DETAILS:
 " Dune: Part Three " was originally going to be called " Dune Messiah ," but after a slew of changes made by the screenwriters to help beef up the movie, they decided not to use that title out of respect for those differences, something that director Denis Villeneuve has addressed as he fessed up to how his film isn't a one-to-one adaptation of the book (something we think book fans were clued into from the trailers hinting at a bigger action scope and some character deviations). Continue reading Denis Villeneuve Explains Why ‘Dune: Part Three’ Isn’t Called ‘Dune Messiah’ & Cites Changes To Chani: “I Took Big Liberties” at The Playlist.
 
 ============================================================
-[13] Nielsen Restructures, With Divisions Focused on Measurement and AI
+[14] Nielsen Restructures, With Divisions Focused on Measurement and AI
 Source: Variety | Status: expanded | Words: 466
 Published: 2026-12-07T16:51:28+00:00
 URL: https://variety.com/2026/tv/news/nielsen-restructures-measurement-ai-1236967788
@@ -361,7 +389,7 @@ Nielsen said Jascent, a new unit, will work on developing products tied to AI, a
 Meanwhile, Nielsen's Gracenote unit, will be lead by Jon Carpenter. The operation will continue to serve as a business focused on metadata, or digital tags that help make content identifiable so it can be measured and discovered.
 
 ============================================================
-[14] ‘Possible Love’ Star Jeon Do-Yeon On Making History With Korea’s First Golden Globes Nomination For Best Actress: “Now My Phone Is On Fire”
+[15] ‘Possible Love’ Star Jeon Do-Yeon On Making History With Korea’s First Golden Globes Nomination For Best Actress: “Now My Phone Is On Fire”
 Source: Deadline | Status: expanded | Words: 861
 Published: 2026-12-07T16:51:25+00:00
 URL: https://deadline.com/2026/12/possible-love-jeon-do-yeon-lee-chang-dong-golden-globes-1237242745
@@ -387,7 +415,7 @@ The film takes place in a working-class community that has been devastated by co
 Since Possible Love debuted on the Lido in Competition at the Venice Film Festival &#x2014; where Lee won Best Director &#x2014; the last three months have been a rocket ride for Jeon and rest of the film team. When did she first realize they had something special? &#x201C;I&#x2019;m still feeling that the film is special now,&#x201D; she says. &#x201C;I think really when we started screening the film and attending Q&As and being able to communicate with the audience, I really felt the specialness of the work. And I do feel that people also find it special; in that last moments of the film, where the characters are watching the moon, the audience can also think about the meaning of the moon and if they have something like that in their lives.&#x201D;
 
 ============================================================
-[15] Elon Musk's Starlink Has Eyes On Broadband Prize, But Verizon CEO Says Current Service "Just Doesn't Work"
+[16] Elon Musk's Starlink Has Eyes On Broadband Prize, But Verizon CEO Says Current Service "Just Doesn't Work"
 Source: Deadline | Status: expanded | Words: 579
 Published: 2026-12-07T16:49:41+00:00
 URL: https://deadline.com/2026/12/elon-musk-starlink-broadband-verizon-dan-schulman-1237242685
@@ -417,7 +445,7 @@ However many years it takes Musk, "I think we&#x2019;ll be more than ready when 
 All WiFi service providers will face new challenges in the 2030s, Schulman said, due to bandwidth-sapping demand for AI agents and robots. "There will be an explosion in traffic," he said, noting that Musk has offered the same outlook.
 
 ============================================================
-[16] Kevin Feige Addresses Marvel's Plans For AI in Filmmaking, "Maybe We'll Use It"
+[17] Kevin Feige Addresses Marvel's Plans For AI in Filmmaking, "Maybe We'll Use It"
 Source: ComicBook.com | Status: expanded | Words: 523
 Published: 2026-12-07T16:49:00+00:00
 URL: https://comicbook.com/movies/news/kevin-feige-addresses-marvels-plans-for-ai-in-filmmaking-maybe-well-use-it
@@ -447,7 +475,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[17] Doomsday Directors’ Answer to a Major Doctor Doom Question “Just Lit The Internet on Fire”
+[18] Doomsday Directors’ Answer to a Major Doctor Doom Question “Just Lit The Internet on Fire”
 Source: ComicBook.com | Status: expanded | Words: 618
 Published: 2026-12-07T16:41:43+00:00
 URL: https://comicbook.com/movies/news/doomsday-directors-answer-to-a-major-doctor-doom-question-just-lit-the-internet-on-fire
@@ -473,7 +501,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] The 2010s’ Most Underrated Fantasy Show Premiered 12 Years Ago, And It’s Quietly Part of a Huge Franchise
+[19] The 2010s’ Most Underrated Fantasy Show Premiered 12 Years Ago, And It’s Quietly Part of a Huge Franchise
 Source: ComicBook.com | Status: expanded | Words: 1016
 Published: 2026-12-07T16:36:00+00:00
 URL: https://comicbook.com/tv-shows/feature/the-2010s-most-underrated-fantasy-show-premiered-12-years-ago-and-its-quietly-part-of-a-huge-franchise
@@ -507,7 +535,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[19] One Piece Creator Breaks Silence on New Movies With First Look Design
+[20] One Piece Creator Breaks Silence on New Movies With First Look Design
 Source: ComicBook.com | Status: expanded | Words: 613
 Published: 2026-12-07T16:35:19+00:00
 URL: https://comicbook.com/anime/news/one-piece-creator-breaks-silence-on-new-movies-with-first-look-design
@@ -533,7 +561,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] Actor Fired From Home Alone Called BS On Reach Out Claims After Director’s ‘Awful’ Acting Comments
+[21] Actor Fired From Home Alone Called BS On Reach Out Claims After Director’s ‘Awful’ Acting Comments
 Source: CinemaBlend | Status: expanded | Words: 293
 Published: 2026-12-07T16:32:07+00:00
 URL: https://www.cinemablend.com/movies/actor-fired-from-home-alone-called-bs-reach-out-claims-after-directors-awful-acting-comments-chris-columbus-daniel-roebuck
@@ -553,7 +581,7 @@ Roebuck went on to say that he would love to speak to Columbus, though to his kn
 Reading between the lines here is tricky. Though it seems clear that Roebuck hasn’t heard anything and is still at least a little mad about it, it also seems perfectly reasonable that Columbus is apologetic for the comments he made on his son’s podcast, The Wildmen. Whatever went on behind the scenes of Home Alone , clearly there is a serious case of miscommunication going on here in 2026.
 
 ============================================================
-[21] 'The Sopranos' Remastered: HBO Max Now Streaming Iconic Series in 4K Ultra HD
+[22] 'The Sopranos' Remastered: HBO Max Now Streaming Iconic Series in 4K Ultra HD
 Source: Variety | Status: expanded | Words: 310
 Published: 2026-12-07T16:31:55+00:00
 URL: https://variety.com/2026/tv/news/the-sopranos-remastered-4k-ultra-hd-hbo-max-1236967762
@@ -573,7 +601,7 @@ Along with Gandolfini, the cast of the series also included Edie Falco, Lorraine
 The series won 21 Emmy Awards out of 112 total nominations during its run, it was the first non-broadcast show to win the Emmy Award for outstanding drama series. It is widely hailed as one of the best, if not the best, television shows of all time and continues to have a lasting impact on popular culture even nearly 20 years after it went off the air.
 
 ============================================================
-[22] Quentin Tarantino Says People Make “Too Much” Of The Retirement Plan He’s Talked Up For Years: “It’s Not That Big Of A Deal”
+[23] Quentin Tarantino Says People Make “Too Much” Of The Retirement Plan He’s Talked Up For Years: “It’s Not That Big Of A Deal”
 Source: The Playlist | Status: summary_only | Words: 99
 Published: 2026-12-07T16:27:40+00:00
 URL: https://theplaylist.net/quentin-tarantino-downplays-retirement-narrative-11th-film-20261207
@@ -585,7 +613,7 @@ CONTENT / EXTRACTED DETAILS:
 For more than two decades — yes, two— Quentin Tarantino has publicly contemplated retiring from filmmaking, and for the last 14 years, he’s been talking up his self-imposed ten-film cutoff. He’s explained the philosophy ad nauseam, cited the diminishing returns of aging filmmakers, and turned the identity of his tenth, supposedly final, movie into one of Hollywood’s most enduring guessing games. Now, apparently, everyone else has made too much of it. Continue reading Quentin Tarantino Says People Make “Too Much” Of The Retirement Plan He’s Talked Up For Years: “It’s Not That Big Of A Deal” at The Playlist.
 
 ============================================================
-[23] Popular Power Rangers Game Confirmed to Shut Down Forever in Mere Weeks
+[24] Popular Power Rangers Game Confirmed to Shut Down Forever in Mere Weeks
 Source: ComicBook.com | Status: expanded | Words: 586
 Published: 2026-12-07T16:20:56+00:00
 URL: https://comicbook.com/gaming/news/power-rangers-video-game-battle-for-the-grid-shut-down
@@ -613,7 +641,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[24] 'North Of North' Star Narrating 'Arctic' Natural History Series For Netflix
+[25] 'North Of North' Star Narrating 'Arctic' Natural History Series For Netflix
 Source: Deadline | Status: expanded | Words: 504
 Published: 2026-12-07T16:19:10+00:00
 URL: https://deadline.com/2026/12/netflix-arctic-series-north-of-north-narrator-anna-lambe-1237242708
@@ -637,7 +665,7 @@ Series producer Fothergill added: "The Arctic is warming faster than anywhere el
 Producers are Emily Franke, Huw Cordey, Jamie Curtis Hayward, Nicholas Gates and Nick Shoolingin-Jordan. Composer is Steven Price.
 
 ============================================================
-[25] Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest
+[26] Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest
 Source: Deadline | Status: expanded | Words: 280
 Published: 2026-12-07T16:15:26+00:00
 URL: https://deadline.com/2026/12/tom-cruise-golden-globes-digger-nomination-1237242661
@@ -655,7 +683,7 @@ Digger, which divided film critics and bombed at the box office, also scored a d
 The Warner Bros. film grossed only $18 million domestically on a production budget north of $160 million, and earned $51 million globally.
 
 ============================================================
-[26] Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie
+[27] Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie
 Source: The Playlist | Status: summary_only | Words: 117
 Published: 2026-12-07T16:12:38+00:00
 URL: https://theplaylist.net/quentin-tarantino-sacha-baron-cohen-stage-comedy-conceived-movie-20261207
@@ -667,7 +695,7 @@ CONTENT / EXTRACTED DETAILS:
 " The Further Mis-Adventures of Cliff " is heading to Netflix later this month for its exclusive streaming debut after giving traditional audiences a chance to see the new film starring Brad Pitt on IMAX screens, with a collaboration between director David Fincher and screenwriter Quentin Tarantino (the first time since the 1990s that other filmmakers have tackled one of his scripts). We're learning a little bit more about Tarantino's next big project, " The Popinjay Cavalier ," a swashbuckling comedic London play with Sacha Baron Cohen leading it, which nearly was a movie. Continue reading Quentin Tarantino Says His Sacha Baron Cohen Stage Comedy 'The Popinjay Cavalier' Was Originally Conceived As A Movie at The Playlist.
 
 ============================================================
-[27] 'Dune 3' Almost Entirely Snubbed by the Golden Globe Nominations
+[28] 'Dune 3' Almost Entirely Snubbed by the Golden Globe Nominations
 Source: The Hollywood Reporter | Status: expanded | Words: 508
 Published: 2026-12-07T16:11:41+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/dune-3-golden-globe-nominations-snub-1236770796
@@ -699,7 +727,7 @@ Check out the full list of 2027 Golden Globe nominations .
 Golden Globes producer Dick Clark Productions is owned by Penske Media Eldridge, a joint venture between Penske Media Corporation and Eldridge that also owns The Hollywood Reporter .
 
 ============================================================
-[28] Black Clover Season 2 Preview Teases Lucifero's Terrifying Power
+[29] Black Clover Season 2 Preview Teases Lucifero's Terrifying Power
 Source: ComicBook.com | Status: expanded | Words: 597
 Published: 2026-12-07T16:10:08+00:00
 URL: https://comicbook.com/anime/news/black-clover-season-2-preview-teases-luciferos-terrifying-power
@@ -725,7 +753,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] I Was Actually On Mrs. Kirkland’s Side On This Week’s Gilded Age. Until I Wasn’t
+[30] I Was Actually On Mrs. Kirkland’s Side On This Week’s Gilded Age. Until I Wasn’t
 Source: CinemaBlend | Status: expanded | Words: 315
 Published: 2026-12-07T16:02:52+00:00
 URL: https://www.cinemablend.com/television/i-was-on-mrs-kirklands-side-this-weeks-gilded-age-until-i-wasnt
@@ -743,7 +771,7 @@ I was finally on Mrs. Kirkland's side during this storyline, but she found a way
 Just when I thought she was on the right side of history, Mrs. Kirkland continues to have an antagonistic role on The Gilded Age . William wants to move from New York to Washington D.C., so that he can actually practice medicine on the greater population and perform surgeries. Peggy does not, given how her career as a writer has been thriving in The Big Apple. During their dinner at Newport, she also expressed interest on keeping her career going after she becomes a mother, which also feels like foreshadowing to a larger argument between the Newlyweds. Dr. Kirkland seems like a good guy, but the way his wife is taking center stage might be too much for him... especially with his mother fanning the flames of that argument.
 
 ============================================================
-[30] 'Harry Potter' Showrunner on Whether a Marauders Adaptation Was Floated — and Who's Playing Voldemort
+[31] 'Harry Potter' Showrunner on Whether a Marauders Adaptation Was Floated — and Who's Playing Voldemort
 Source: The Hollywood Reporter | Status: expanded | Words: 1259
 Published: 2026-12-07T16:02:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/harry-potter-marauders-voldemort-showrunner-interview-1236765863
@@ -785,7 +813,7 @@ Only seconds remain with Francesca Gardiner and Mark Mylod. With the season two 
 Harry Potter and the Philosopher's Stone hits HBO Max Dec. 25.
 
 ============================================================
-[31] Inde Navarrette Jokes Her Neighbors Might Call the Police Over Golden Globe Nomination Reaction: "I'm Just Overjoyed"
+[32] Inde Navarrette Jokes Her Neighbors Might Call the Police Over Golden Globe Nomination Reaction: "I'm Just Overjoyed"
 Source: The Hollywood Reporter | Status: expanded | Words: 754
 Published: 2026-12-07T16:01:36+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/inde-navarrette-golden-globe-nomination-reaction-1236770714
@@ -817,7 +845,7 @@ The actress is thrilled to see genre-bending films across the board thriving, sh
 The 2027 Golden Globes, hosted for the third time by returning emcee Nikki Glaser , will air live on Sunday, Jan. 10, 2027 at 4:30 p.m. ET / 7:30 p.m. PT on CBS and Paramount+. Golden Globes producer Dick Clark Productions is owned by Penske Media Eldridge, a joint venture between Penske Media Corporation and Eldridge that also owns The Hollywood Reporter .
 
 ============================================================
-[32] Cannes Critics' Week Unveils 13th Next Step Cohort
+[33] Cannes Critics' Week Unveils 13th Next Step Cohort
 Source: Deadline | Status: expanded | Words: 941
 Published: 2026-12-07T16:00:00+00:00
 URL: https://deadline.com/2026/12/cannes-critics-week-13th-next-step-cohort-1237242375
@@ -835,7 +863,7 @@ DAUGHTERS OF THE BURNING HEART (Germany, France) Dir: Xandra Popescu Synopsis: I
 LES VAPEURS D&#x2019;ALGER (Algeria/ France) Dir: Sarra Ryma Synopsis: Following the closure of a refinery in the middle of the Algerian Sahara, Rayane and Ahmed transport dromedaries westward, accompanied by songs about wandering and love. THE SUMMER HOLIDAY (Romania) Dir: Vasile Todinca Synopsis: Following a romantic breakup, 15-year-old Matei finds a seasonal job at a spa resort in western Romania. Confronted with the brutality of the working world and the ravages of tourism, he decides to rebel. A SUMMER TALE (Germany, Indonesia) Dir: Berthold Wahjudi Synopsis: Summer 2006, Germany. 13-year-old Siegfried is the only Asian student at his school. Using humor as a weapon against racism, he wins over his classmate Charlotte. But the arrival of a new German-Chinese student soon sparks a popularity war&#x2014;and a competition to win Charlotte&#x2019;s heart.
 
 ============================================================
-[33] Inside Hogwarts: How HBO Lavished $170M Recreating 'Harry Potter's Wizarding World In Dazzling Detail
+[34] Inside Hogwarts: How HBO Lavished $170M Recreating 'Harry Potter's Wizarding World In Dazzling Detail
 Source: Deadline | Status: expanded | Words: 1990
 Published: 2026-12-07T16:00:00+00:00
 URL: https://deadline.com/2026/12/inside-hogwarts-how-hbo-created-harry-potter-set-1237231736
@@ -903,7 +931,7 @@ References to the Muggle world also punctuate Diagon Alley, with posters adverti
 Harry Potter and the Philosopher's Stone premieres on HBO on Christmas Day. Deadline's full Harry Potter coverage is here .
 
 ============================================================
-[34] 'Harry Potter' Stars Dominic McLaughlin, Arabella Stanton &#038; Alastair Stout Reveal The Advice They Received From J.K. Rowling
+[35] 'Harry Potter' Stars Dominic McLaughlin, Arabella Stanton &#038; Alastair Stout Reveal The Advice They Received From J.K. Rowling
 Source: Deadline | Status: expanded | Words: 490
 Published: 2026-12-07T16:00:00+00:00
 URL: https://deadline.com/2026/12/harry-potter-dominic-mclaughlin-jk-rowling-advice-1237226569
@@ -937,7 +965,7 @@ Stanton added: "My wand keeps breaking at the moment, which isn't great. Hopeful
 Click on the video above to watch the full interview with Dominic McLaughlin, Arabella Stanton, and Alastair Stout . Deadline's full Harry Potter coverage is here .
 
 ============================================================
-[35] Antonio Banderas Joins Producing Team Of Broadway-Bound 'Take The Lead' Musical Adaptation
+[36] Antonio Banderas Joins Producing Team Of Broadway-Bound 'Take The Lead' Musical Adaptation
 Source: Deadline | Status: expanded | Words: 870
 Published: 2026-12-07T16:00:00+00:00
 URL: https://deadline.com/2026/12/antonio-banderas-take-the-lead-broadway-musical-1237241131
@@ -975,7 +1003,7 @@ Producer Nabatoff said in a statement, &#x201C;I first heard Pierre's story more
 Added Price, &#x201C;Antonio is Take the Lead to so many people around the world. His passion for theater runs deep, from his Tony-nominated Broadway debut in Nine to the work he champions every day at his Teatro del Soho CaixaBank in M&#xE1;laga, Spain. Having him on our team as we carry this show forward is a dream.&#x201D;
 
 ============================================================
-[36] 'Eddie And The Beanstalk': Netflix Unveils First Look At Rich Moore Animated Film From Skydance Animation
+[37] 'Eddie And The Beanstalk': Netflix Unveils First Look At Rich Moore Animated Film From Skydance Animation
 Source: Deadline | Status: expanded | Words: 426
 Published: 2026-12-07T16:00:00+00:00
 URL: https://deadline.com/2026/12/eddie-and-the-beanstalk-netflix-first-look-skydance-animation-1237241181
@@ -1001,13 +1029,13 @@ The animated film will be the last release under the Paramount-Netflix agreement
 "Netflix and Paramount have mutually agreed to conclude their animated film agreement," the companies said in a joint statement at the time. "Both companies remain fully committed to the successful releases of Ray Gunn and the untitled Jack and the Beanstalk project on Netflix, and additionally will continue their longstanding content licensing relationship. We are proud of our collaboration to date and look forward to bringing these upcoming films to audiences around the world."
 
 ============================================================
-[37] 'Kamathipura Express' Director on Making an "Anti-White Savior Story" in India's Red-Light District
+[38] 'Kamathipura Express' Director on Making an "Anti-White Savior Story" in Mumbai's Red-Light District
 Source: The Hollywood Reporter | Status: expanded | Words: 1515
 Published: 2026-12-07T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/kamathipura-express-short-film-family-india-poland-warsaw-1236769470
 ------------------------------------------------------------
 SUMMARY:
-Leon Korzyński, 24, discusses his love for India, the guerrilla shoots for his short film, discovering a now rising Bollywood star and what comes after his Student Academy Awards bronze medal.
+Leon Korzyński, 24, discusses his love for India, the guerrilla shoots for his short film, discovering a now-rising Bollywood star and what comes after his Student Academy Awards bronze medal.
 
 CONTENT / EXTRACTED DETAILS:
 Few films this awards season travel as far as Kamathipura Express , writer-director Leon Korzy&#x144;ski's short about family, love and freedom, which sends a Polish outsider across India.
@@ -1063,7 +1091,7 @@ Do you know yet if you want to bring back the two stars from the short?
 No. I have to finish my script first and get to know my characters. I think they will change in the longer story. The title will be different, but some of the ideas will be pretty similar. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid4' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
 
 ============================================================
-[38] John Lithgow and Nick Frost Geek Out: 'Harry Potter' Stars on Defending "Genius" J.K. Rowling — and Recasting Dumbledore
+[39] John Lithgow and Nick Frost Geek Out: 'Harry Potter' Stars on Defending "Genius" J.K. Rowling — and Recasting Dumbledore
 Source: The Hollywood Reporter | Status: expanded | Words: 1195
 Published: 2026-12-07T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/harry-potter-john-lithgow-nick-frost-interview-jk-rowling-1236764856
@@ -1099,7 +1127,7 @@ Frost explains that he thinks Robbie Coltrane's depiction of Hagrid was "beautif
 Francesca Gardiner ( Succession ) is the showrunner and Mark Mylod ( Game of Thrones ) will direct several episodes of Harry Potter and the Philosopher's Stone on HBO Max.
 
 ============================================================
-[39] Ben Stiller's Big Moment From 'Focker-In-Law' and Stiller's Soda Expansion to Knicks Doc and A24 Film
+[40] Ben Stiller's Big Moment From 'Focker-In-Law' and Stiller's Soda Expansion to Knicks Doc and A24 Film
 Source: The Hollywood Reporter | Status: expanded | Words: 2903
 Published: 2026-12-07T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/lifestyle-news/ben-stiller-soda-brand-focker-in-law-interview-knicks-doc-1236764639
@@ -1183,7 +1211,7 @@ I&#x2019;m thankful, first and foremost, for my family and my relationships with
 Interview edited for length and clarity.
 
 ============================================================
-[40] The Strangest Pop Culture Scandals of 2026: Ed Sheeran, Sydney Sweeney, Elizabeth Holmes and More
+[41] The Strangest Pop Culture Scandals of 2026: Ed Sheeran, Sydney Sweeney, Elizabeth Holmes and More
 Source: Variety | Status: expanded | Words: 1494
 Published: 2026-12-07T16:00:00+00:00
 URL: https://variety.com/lists/pop-culture-scandals-2026-ed-sheeran-sydney-sweeney-elizabeth-holmes-jensen-huang
@@ -1215,7 +1243,7 @@ Sheeran, for his part, alleged that removing Macklemore from the tour was the pr
 Kelly Clarkson is not only the first “American Idol” winner, the powerhouse singer behind pop hits like “Since U Been Gone,” a longtime coach on NBC”s “The Voice” and the former host of daytime TV’s “The Kelly Clarkson Show,” but also incredibly passionate about Molly, a one-of-a-kind mechanical bird — so much so that, on Oct. 10, she ventured all the way to Brooklyn Heights to Art of Play, a curiosity shop, in hopes of purchasing the singing-and-dancing bird. Well, after spending five minutes in the store, Clarkson took to social media to say she was treated rudely and dismissively by the staff (like Julia Roberts in “Pretty Woman”) who refused to sell her the bird, even though it had a price tag of $15,000. The shop’s owner accused Clarkson of lying, Clarkson fired back and then the internet went wild. Really wild . Pablo Torre, the Pulitzer Prize-winning podcast journalist , managed to get security footage of Clarkson’s trip to Art of Play that people analyzed like the Zapruder film, and the owner did a weird interview with TMZ and raised the price of Molly to $15 million. It became such a widespread story that Paul Rudd decided to investigate things for himself (in true Lady Gaga fashion ).
 
 ============================================================
-[41] Disney+ Shows Lead 2026 Velma Award Wins for Outstanding LGBTQ Representation in Children’s Media (EXCLUSIVE)
+[42] Disney+ Shows Lead 2026 Velma Award Wins for Outstanding LGBTQ Representation in Children’s Media (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 867
 Published: 2026-12-07T16:00:00+00:00
 URL: https://variety.com/2026/awards/columns/disney-plus-velma-winners-lgbtq-representation-childrens-media-1236967417
@@ -1265,7 +1293,7 @@ The Frenemy Meet-Cute Sports Edition Award &#x201C;Dragon Striker&#x201D; Episod
 The Two Dads are Good, Two MerDads are Better Award! &#x201C;Rafi the Wishing Wizard&#x201D; BBC
 
 ============================================================
-[42] ESPN Executive Shuffle Could Signal Era of 'Sportsmaxxing' at Disney
+[43] ESPN Executive Shuffle Could Signal Era of 'Sportsmaxxing' at Disney
 Source: Variety | Status: expanded | Words: 977
 Published: 2026-12-07T15:50:00+00:00
 URL: https://variety.com/2026/tv/news/espn-executive-shuffle-sportsmaxxing-disney-1236967675
@@ -1301,7 +1329,7 @@ And the strategy could put ESPN in a bigger crunch, one in which its efforts wil
 Sports will never be everything at Disney, but it might be more than what it once was — so long as the games still bring the crowds.
 
 ============================================================
-[43] Vincent Bolloré Slapped In Face As He Arrives At Paris Court For African Ports Trial
+[44] Vincent Bolloré Slapped In Face As He Arrives At Paris Court For African Ports Trial
 Source: Deadline | Status: expanded | Words: 494
 Published: 2026-12-07T15:48:11+00:00
 URL: https://deadline.com/2026/12/vincent-bollore-slapped-paris-court-african-ports-trial-1237242679
@@ -1333,7 +1361,7 @@ The physical attack and trial come amid a growing backlash against Bollor&#xE9; 
 Bollor&#xE9;&#x2019;s son Cyrille Bollor&#xE9;, who is the current Chairman and CEO of the Bollor&#xE9; Group, has categorically denied the accusations . &#x201C;There is no political project&#x201D;, he told the group&#x2019;s AGM in May, adding that any suggestion to that effect was "a giant lie."
 
 ============================================================
-[44] Golden Globes Producer on If Taylor Swift and Tom Cruise Will Attend; Announcers Cara Delevingne and Mike Colter on Tricky Nominee Names
+[45] Golden Globes Producer on If Taylor Swift and Tom Cruise Will Attend; Announcers Cara Delevingne and Mike Colter on Tricky Nominee Names
 Source: Variety | Status: expanded | Words: 998
 Published: 2026-12-07T15:42:01+00:00
 URL: https://variety.com/2026/tv/news/golden-globes-taylor-swift-tom-cruise-attend-nominee-names-1236967643
@@ -1377,7 +1405,7 @@ It was noticeable that Delevingne and Colter both pronounced the title to HBO Ma
 Delevingne also celebrated the motion picture &#x2014; drama nomination for &#x201C;Club Kid.&#x201D; &#x201C;I would have been furious if they were nominated. We&#x2019;re just burning it down,&#x201D; she joked. As for key rival &#x201C;The Odyssey&#x201D;: &#x201C;Sit down, it&#x2019;s our turn! They had their moment. If you like gay people, don&#x2019;t vote for &#x2018;The Odyssey&#x2019;!&#x201D;
 
 ============================================================
-[45] DC’s First Christmas Special Is Way Weirder than Everyone Remembers, and It’s All Thanks to Superman
+[46] DC’s First Christmas Special Is Way Weirder than Everyone Remembers, and It’s All Thanks to Superman
 Source: ComicBook.com | Status: expanded | Words: 889
 Published: 2026-12-07T15:42:00+00:00
 URL: https://comicbook.com/comics/feature/dcs-first-christmas-special-is-way-weirder-than-everyone-remembers-and-its-all-thanks-to-superman
@@ -1407,7 +1435,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] Attack on Titan Shares First Look at MAPPA's Anime Return - Watch
+[47] Attack on Titan Shares First Look at MAPPA's Anime Return - Watch
 Source: ComicBook.com | Status: expanded | Words: 612
 Published: 2026-12-07T15:41:40+00:00
 URL: https://comicbook.com/anime/news/attack-on-titan-shares-first-look-at-mappas-anime-return-watch
@@ -1435,7 +1463,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[47] Golden Globe Nominations Surprises and Snubs: Polarizing 'Digger' Scores Two Nods as 'Dune 3,' 'Elsinore' Underperform
+[48] Golden Globe Nominations Surprises and Snubs: Polarizing 'Digger' Scores Two Nods as 'Dune 3,' 'Elsinore' Underperform
 Source: The Hollywood Reporter | Status: expanded | Words: 747
 Published: 2026-12-07T15:36:20+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/golden-globes-2027-snubs-surprises-digger-dune-3-cliff-booth-1236770770
@@ -1465,7 +1493,7 @@ But the real TV story Monday morning were the surprise nominations. Spider-Noir 
 Other surprise TV nominees include drama actor contenders Colin Farrell ( Sugar ) and Tom Hardy ( Mobland ); supporting actor Ben Whishaw ( Black Doves ); supporting actress Cailee Spaeny ( Beef ), landing a Globe nomination after her notable Emmys snub; comedy actor nominee Ethan Hawke, in what's the first big nomination for The Lowdown ; and comedy actress nominee Tina Fey ( The Four Seasons ), coming as the Fey executive-produced The Fall and Rise of Reggie Dinkins was shut out.
 
 ============================================================
-[48] Jeff Bezos &#038; Facebook Co-Founder Eduardo Saverin Get Greenlight To Buy Into English Football Giants Liverpool
+[49] Jeff Bezos &#038; Facebook Co-Founder Eduardo Saverin Get Greenlight To Buy Into English Football Giants Liverpool
 Source: Deadline | Status: expanded | Words: 1094
 Published: 2026-12-07T15:34:00+00:00
 URL: https://deadline.com/2026/12/liverpool-fc-deal-close-jeff-bezos-eduardo-saverin-1237030021
@@ -1521,7 +1549,7 @@ The news comes at a very delicate time for world football, with European associa
 The plan was scrapped after UEFA and several other bodies rejected the plan . Infantino has been urged to resign, but it appears he has the support to continue in the role, at least for now.
 
 ============================================================
-[49] I Wasn’t Expecting Chris Hemsworth’s Response To THAT Theory Cillian Murphy’s Playing Doctor Doom
+[50] I Wasn’t Expecting Chris Hemsworth’s Response To THAT Theory Cillian Murphy’s Playing Doctor Doom
 Source: CinemaBlend | Status: expanded | Words: 299
 Published: 2026-12-07T15:32:41+00:00
 URL: https://www.cinemablend.com/movies/i-wasnt-expecting-chris-hemsworths-response-theory-cillian-murphy-doctor-doom-avengers
@@ -1539,22 +1567,4 @@ More recently, Alan Cumming discussed how confusing filming Doomsday could be , 
 I’m inclined to agree. Murphy is an incredible actor, and after watching his work in Oppenheimer and Peaky Blinders , I can easily imagine him playing a terrifying Marvel villain. There’s also something amusing about the possibility of Murphy and Downey joining the same superhero mystery after starring together in Christopher Nolan’s Oppenheimer .
 
 I’m more interested in how Marvel explains the resemblance between Victor von Doom and Tony Stark than in whether the studio somehow managed to sneak another Oscar winner into the movie. But I’ll admit that Hemsworth has made me a little more curious about the possibilities.
-
-============================================================
-[50] I Never Knew The Big Bang Theory’s Co-Creator Had Such A Hard Time Dealing With The Show Ending
-Source: CinemaBlend | Status: expanded | Words: 312
-Published: 2026-12-07T15:28:16+00:00
-URL: https://www.cinemablend.com/television/the-big-bang-theory-co-creator-chuck-lorre-talks-hard-time-after-show-ended
-------------------------------------------------------------
-SUMMARY:
-Although I'm surprised, I totally get it.
-
-CONTENT / EXTRACTED DETAILS:
-The Big Bang Theory ’s series finale features plenty of sweet moments. For example, Leonard and Penny find out they’re going to be parents, Sheldon and Amy win the Nobel Prize and Sarah Michelle Gellar makes a surprise cameo . Many might agree that our favorite characters get a sweet conclusion, but the end of the hit sitcom was particularly bittersweet for co-creator Chuck Lorre . As I just learned, the veteran TV producer had a particularly hard time letting go of the show, which debuted in 2007.
-
-I never would've thought the prolific producer would get so emotional, but I see where he's coming from. The CBS sitcom ran for more than 10 seasons , and as a result, the cast and crew became close over the years. When you’ve made amazing memories with people for so long, it can be hard to let that go.
-
-Fans definitely tuned in for that final episode, “The Stockholm Syndrome,” which earned nearly 18 million viewers the night it aired in May 2019. That marked the show’s highest total since its Season 9 premiere in 2015. My favorite moment of the defining episode has to be Sheldon’s Nobel Prize speech, where, instead of making the speech all about himself, he thanks his friends and family for the honor. Given Sheldon started the series with a massive ego, it was nice to see his growth by giving credit where it was due.
-
-And work, he did. While Big Bang was going, Lorre was also producing the spinoff series, Young Sheldon . And after Sheldon’s prequel show ended with seven seasons , then came another offshoot, George and Mandy's First Marriage . Lorre and co. have since further expanded the franchise with a TBBT spinoff called Stuart Fails to Save the Universe , and it debuted this year as part of the 2026 TV schedule .
 
