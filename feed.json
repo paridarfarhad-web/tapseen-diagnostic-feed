@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T19:34:46.619Z"
+    "updated_at": "2026-12-07T19:37:57.103Z"
   },
   "articles": [
+    {
+      "id": "bdb14448-8f9a-4fbe-9012-96ff6d57d02d",
+      "title": "Harry Potter’s Director Just Spoke Out On Voldemort Speculation, But Now I Only Have More Questions",
+      "summary": "This only has me even more confused.",
+      "content": "We're just a couple of weeks out from the premiere of Harry Potter and the Philosopher's Stone , and finally getting some answers from director Mark Mylod about Voldemort. There's been all sorts of speculation about who is playing the big bad, and based on this response, it sounds like all of them are wrong.\n\nMylod claims the Harry Potter series coming to those with an HBO Max subscription doesn't have its Voldemort yet. It's certainly possible, considering Ralph Fiennes didn't take the role until The Goblet of Fire , with various actors filling in for flashbacks, and when the villain was on the back of Professor Quirrell's head.\n\nAt the same time, I can't imagine that Harry Potter and the Philosopher's Stone wouldn't find a Voldemort actor from the jump. Especially when the series is airing weekly on streaming, having someone ready to go in the role would only get viewers even more hyped and ready for future seasons.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/harry-potters-director-just-spoke-out-voldemort-speculation",
+      "published_at": "2026-12-07T19:34:52+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/4LQx5TdnYQZgpsE8RMiA7N-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 160,
+      "extracted_at": "2026-12-07T19:37:39.005337+00:00",
+      "updated_at": "2026-12-07T19:37:39.005337+00:00"
+    },
     {
       "id": "88ff61aa-5638-4baa-bee2-d0e7491cbbcd",
       "title": "HBO's Harry Potter Team Addresses Voldemort Casting And What's Taking So Long",
@@ -742,21 +757,6 @@
       "word_count": 213,
       "extracted_at": "2026-12-07T17:59:36.186893+00:00",
       "updated_at": "2026-12-07T17:59:36.186893+00:00"
-    },
-    {
-      "id": "312bc887-528a-41e2-8cfc-4f9e809e2c66",
-      "title": "'Wicked' Stars Jennafer Newberry and Jessie Davidson Perform on Southwest Airlines Flight",
-      "summary": "The actresses sang three songs from the musical, including \"Defying Gravity,\" \"Popular\" and \"For Good,\" on a flight from Nashville to New York.",
-      "content": "Southwest Airlines gave passengers a Wicked experience on a recent flight.\n\nPassengers traveling from Nashville to New York LaGuardia on Dec. 3 were treated to a live, on-board performance by Jennafer Newberry and Jessie Davidson, who are starring on Broadway in the beloved musical as Glinda and Elphaba, respectively.\n\nDuring the flight, Davidson performed \"Defying Gravity\" and Newberry performed \"Popular\" before they duetted on \"For Good.\" It was part of the airlines' Live at 35 program, which is celebrating its 15th year. The program features artists performing at \"35,000 feet\" &#x2014; hence the name &#x2014; for a plane full of passengers. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Movies Laurence Rosenthal, Composer on 'Becket,' 'Man of La Mancha' and 'Fantasy Island,' Dies at 100 Lifestyle Broadway Sees Highest-Grossing, Best-Attended Thanksgiving Week Ever\n\nTwo pairs of tickets to the Broadway show were given away during the flight, and additional Southwest Customers received a ticket discount code. After the flight, passengers stepped off the jet bridge at LaGuardia onto a green carpet and into an Emerald City-themed gate activation.\n\n&#x201C;Nobody brings fun to the sky like Southwest, and [on Dec. 3] we defied gravity,&#x201D; said Sabrina Callahan, senior vp chief digital and marketing officer at Southwest Airlines. &#x201C;We love bringing people closer to the experiences they crave, whether that is a surprise performance at 35,000 feet or a Wicked -inspired wonderland waiting at the gate. When people are looking for a fun travel experience, we hope they remember there is no place like Southwest.&#x201D;\n\nWatch a passenger-filmed video below.\n\nLast month, Simple Plan, Hoobastank, The Used and Lolo performed on a Southwest plane headed from Los Angeles to Orlando, where all four acts took the stage at the Vans Warped Tour. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe day before, Southwest hosted the first-ever live gaming tournament in the sky, with Twitch creators competing and livestreaming from a Starlink-equipped Southwest aircraft from Austin to San Diego on their way to TwitchCon. In June, the Plain White T&#x2019;s, one of Live at 35&#x2019;s very first performers, returned on board to perform &#x201C;Hey There Delilah.\" Additional Live at 35 flights with surprise guests are planned for Dec. 11 and Dec. 17.\n\nThe event celebrated Wicked and its cultural impact. Wicked is the fourth-longest-running show in Broadway history and has been performed in more than 100 cities in 16 countries around the world. Overall, the show has been seen by nearly 75 million people worldwide and has nearly $6.5 billion in global sales.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/wicked-jennafer-newberry-jessie-davidson-perform-plane-1236770839",
-      "published_at": "2026-12-07T17:56:24+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 449,
-      "extracted_at": "2026-12-07T18:07:35.060662+00:00",
-      "updated_at": "2026-12-07T18:07:35.060662+00:00"
     }
   ]
 }
