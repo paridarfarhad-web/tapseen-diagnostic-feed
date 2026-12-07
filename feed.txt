@@ -1,9 +1,111 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-07T20:43:58.195Z
+Last Updated: 2026-12-07T20:45:57.325Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Netflix's Ted Sarandos on Why He Hired Pamela Abdy and Michael De Luca, Where Streamer Sees Value of AI, Slowing Viewer Engagement and More
+[1] AI Social Media Account Stole Your Joke? Here's What To Do — Comedy Means Business Podcast
+Source: Deadline | Status: expanded | Words: 1286
+Published: 2026-12-07T20:45:00+00:00
+URL: https://deadline.com/2026/12/ai-stand-up-comedy-joke-theft-comedy-means-business-podcast-1237242961
+------------------------------------------------------------
+SUMMARY:
+For comedian Olivia Carter, the phenomenon of AI joke theft first came into focus six months ago. When someone flagged a reel that had an AI avatar performing one of her jokes verbatim, she couldn't view it directly — the offending account had blocked her from seeing it. Admittedly, at that point, she found the […]
+
+CONTENT / EXTRACTED DETAILS:
+For comedian Olivia Carter , the phenomenon of AI joke theft first came into focus six months ago.
+
+When someone flagged a reel that had an AI avatar performing one of her jokes verbatim, she couldn't view it directly &#x2014; the offending account had blocked her from seeing it. Admittedly, at that point, she found the incident somewhat "funny," even if she did report it &#x2013; unaware of just how prevalent AI joke theft would become.
+
+Fast forward a few months, she says, and she was getting sent reels of six physically distinct AI avatars performing one of her jokes. "And that's when I got kind of scared," she said. "It was the first time I saw how many of these reels actually exist on Instagram and the gravity of the problem." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Carter's comments came as part of a special edition of Comedy Means Business , filmed in front of a live audience at UCB Theatre in New York City as part of the New York Comedy Festival . This came just following the FAA's historic nationwide grounding of flights, which left people on edge on November 13, with questions about AI's potential role in the chaos. Joining Carter for our discussion of a dystopian tech trend were Logan Potter , a manager at Authentic Talent and Literary Management; Amanda Barkin , counsel in the Litigation Group at Frankfurt Kurnit Klein & Selz; and Christopher Barrie , an assistant professor at New York University specializing in the intersection of social media, AI and politics. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+AI joke theft is problematic for comics on multiple levels. Nobody likes to be plagiarized or to see others profit from the work they've poured so much time and attention into. Likewise, placing a sexualized avatar over one's body, and using ripped-off jokes to link to AI-driven OnlyFans accounts , couldn't be more off-putting.
+
+At the same time, for most comedians looking to expand their audience and promote tour dates, posting on social remains a necessity. We therefore convened the NYCF panel to discuss how to grapple with social platforms as AI joke theft continues to grow in prevalence. We discussed the impact of the trend from all the key angles &#x2014; emotional, financial, artistic and legal &#x2014; first and foremost offering insight on what comics should know but might not yet. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+After Carter reflected on the "weird sci-fi experience" of finding her jokes plagiarized by AI avatars, and how the trend has led her to reconsider her posting habits, Barrie turned to the platforms. He assessed whether they currently have the tools necessary to grapple with the scenario we're seeing: AI accounts stealing jokes, disappearing when reported, and find ways to quickly resurface content in a nightmare game of Whac-A-Mole.
+
+Spoiler alert: The platforms absolutely have the necessary tools. And their willingness to curtail AI joke theft, or lack thereof, is a matter of conflicting incentives.
+
+"At the end of the day, you're going to see Instagram and other platforms come out with press releases about how they value original creators on their platforms and so on. And that is true," said Barrie. "The awkward truth is, they also value AI generated content on their platforms because they rely on growth, and they rely on so-called 'UGC,' user-generated content. That means you need to find constant new sources of that growth and content generation, and AI is one source of that."
+
+Potter and Barkin rounded out the panel by breaking down the rights content creators waive when they post on social media, how the legal world approaches stand-up comedy , and how comics should respond if they find their own jokes ripped off on social.
+
+Potter pointed out that while apps like Instagram allow creators to turn off features like stitching that would enable others to make direct use of their material, "third party loopholes" make it impossible to fully control where your content ends up.
+
+"The rights that comedians and creators are granting the platforms is very different than how people can execute using the content regardless," she summarized. Going forward, she said, "being discerning about what you post is going to be incredibly important."
+
+Barkin explained that jokes are in fact a form of intellectual property that can be copyrighted, though she argued that take-down requests through social platforms are likely a more effective means of grappling with joke thieves than pursuing a lawsuit. Breaking down what comics need to do to back up their ownership of copyright to their material, she asserted that a combination of moral and financial pressure applied to platforms may be the most useful tool for artists, as a collective, in getting social platforms to take their concerns seriously. (Whereas shame tends to be a powerful force governing joke theft when it's one human stealing from another, it's not so relevant to AI scenarios.)
+
+Elsewhere in the panel, we guessed at who the mystery figures behind AI comedy accounts are and compared how the varying platforms currently negotiate their relationships with AI content. We also discussed silver linings for comics: those consuming AI material are not necessarily the same people who would be coming out to shows, and it shouldn't be assumed that AI plagiarists are making much money off the stolen jokes. Finally, we unpacked predictions for how the advent of AI changes the broader social media landscape, and the possibility of new AI platforms rising up that reject AI content entirely.
+
+Shortly after our panel, Instagram's Adam Mosseri announced the rollout to select creators of new "content protection" features that notify creators when direct visual copies of their work emerge. The change allows them to either add a link to the copy, crediting their original work, or hide the copy altogether. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid2' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+"We're also working quickly on ways to catch copies that are harder to spot, like when someone takes scripts or jokes and uses AI to swap out the visuals,&#x201D; Mosseri wrote on Threads. "We will not get everything right at first, but we'll keep improving as fast as we can. More to come."
+
+Reached by phone, Authentic's Potter told us this is "a step in the right direction if implemented correctly. However, this relies on Instagram having pretty airtight AI moderation services on their content which up to this point there hasn't been." She said this fix has long been needed to address aggregators ripping off creators' work, and it may have more immediate application there.
+
+Potter wondered what "as fast as we can" means in relation to an issue that's pressing in the present moment. She also questioned whether AI itself would be used to moderate AI content for the purposes Mosseri was discussing, noting that issues with this are already common &#x2014; AI moderators flagging real creator content as AI, for example.
+
+"What are the ethics of using AI to moderate AI? Where does human intervention come in for this problem?" she wondered. "I think there are a lot of unanswered questions."
+
+Check out our full conversation on AI joke theft by clicking above.
+
+============================================================
+[2] Ryan Murphy Spills ‘Glee’ Reboot Details, Opens ‘The Shards’ Season 2 Writers’ Room and Celebrates ‘Love Story’ Golden Globe Noms
+Source: Variety | Status: expanded | Words: 1475
+Published: 2026-12-07T20:44:18+00:00
+URL: https://variety.com/2026/tv/news/glee-reboot-start-filming-spring-ryan-murphy-olivia-rodrigo-1236967998
+------------------------------------------------------------
+SUMMARY:
+“Lots of joyful calls” is how Ryan Murphy described his Monday morning as the Golden Globes revealed its slate of nominees for 2027. The busiest producer in Hollywood took time out of his jam-packed schedule to celebrate two nods for “Love Story,” his hit FX series that recaptured the magic and tragedy of John F. […]
+
+CONTENT / EXTRACTED DETAILS:
+&#x201C;Lots of joyful calls&#x201D; is how Ryan Murphy described his Monday morning as the Golden Globes revealed its slate of nominees for 2027.
+
+The busiest producer in Hollywood took time out of his jam-packed schedule to celebrate two nods for &#x201C; Love Story ,&#x201D; his hit FX series that recaptured the magic and tragedy of John F. Kennedy Jr. and Carolyn Bessette&#x2019;s short-lived romance. The series is competing in the best limited or anthology series category, and Sarah Pidgeon received her first nomination for portraying Bessette, the New York fashionista who stole the nation&#x2019;s attention when she found herself falling for American royalty. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; }); Related Stories Chris Columbus on 'Gremlins 3' and Why His 'Harry Potter' Legacy Feels 'Slightly Tainted': J.K. Rowling Controversy 'Breaks My Heart' Emma Watson Makes Rare Public Appearance to Honor Original 'Harry Potter' Director and Fights Back Tears: 'I Am Who I Am as an Actor Because of You'
+
+Murphy, whose shows over the past two decades have accumulated dozens of Globes, Emmys and other statuettes, still gets excited about award shows.
+
+&#x201C;Oh my God, it's showbiz. It's show business ,&#x201D; Murphy told Variety the morning of the Globe nominations. &#x201C;There's something very fun about it. When I was a kid, it&#x2019;s what I always wanted to be a part of.&#x201D;
+
+Murphy talked about beating the odds with the nostalgic biodrama, and shot down one idea for a Season 2 for the &#x201C;Love Story&#x201D; anthology series while teasing another. He also spilled some details about his upcoming &#x201C; Glee &#x201D; reboot and the future of &#x201C; The Shards .&#x201D;
+
+It's exciting. What I love about that show is that it was an underdog show. People thought it was going to be something that it wasn't, and [it turned out to be] such a big hit &#x2014; from a ratings perspective and in terms of its cultural impact. So all of us who made it are just talking and cheering. I&#x2019;m really proud of Sarah Pidgeon, who walked in and auditioned and was the second person in the door. And as soon as I saw her, I was like, &#x201C;She's the one.&#x201D; And now she's having such an incredible year. It feels celebratory and joyful, so it's been a great morning.
+
+I had a long talk with Sarah this weekend for an hour, and I've been trying to get Sarah on the phone, but I can tell she's being bombarded with stuff. We've texted and everything. I love her. She's the best.
+
+That's a very interesting question. You never make anything for awards, and you never know [how well] anything's going to do. The public decides what works and what doesn't. Awards, to me, are just the cherry on top. It's a cause to get everybody who made it seen and recognized, and a nomination for an actor or a costume designer &#x2014; these things can change people's lives. They can change people's economics. That's just how Hollywood is.
+
+I always find awards very joyful. And on nomination mornings, sometimes you wake up and you don't get nominated, and you're blue, but life goes on. Sometimes, like today, you do get nominated, and I still get so excited because when I was a kid, I was obsessed with the award shows. I would have Oscar-night slumber parties, so yeah, the fact that I get to be there in the room with all these people I idolized. I always wonder, &#x201C;How did I get here?&#x201D; I feel very lucky.
+
+No, because I've always told them in the same way. I've told many of them, from O.J. and Versace to the "Monster" series. The best thing you can do is just try and interpret a story with integrity. Biopics, the things that I make that are true-life stories, are not documentaries &#x2014; although I have done those, like with Andy Warhol , and I have a couple other ones coming out this year.
+
+They're different energies, and that was so vindicating for "Love Story" to be so widely embraced. There were some things about it that some people, not all people, felt were controversial. But I back up our writers and say we really tried to be truthful and honest based on our research and everything that we had. I think we stuck the landing with that one, I really do, and I'm incredibly proud of it.
+
+I think both. I don't read anything about me at all. However, I will tell you, when we put out the "Love Story" screen test, which we did a couple weeks before we started shooting, there was such a hue and cry. I was like, &#x201C;OK, so people think we missed the boat here. Let's pause.&#x201D; And I really course-corrected with that show. For example, Sarah Pidgeon was going to wear a wig, and we had done a lot of wig tests, and that one that people saw was very early. But based on what people were saying, I went to Sarah and I was like, "Will you dye your own hair so that it looks real?" And she said yes. We had only shot for like three hours of one day. We got to pause and fix it and step back, and that's an example of where not taking it personally and listening to what people say can really make a difference. That was a blessing. Thank God that happened because then you see the show and you're like, &#x201C;Thank God Sarah didn't wear a wig and thank God we got the clothes right.&#x201D; It took some more time. So I follow both [the feedback and my instinct]. Listening to the audience, listening to passion, is always a very smart thing.
+
+It's hard when people are saying, &#x201C;You're mid, you suck.&#x201D; You have to take the constructive criticism and get to the truth of it.
+
+I just don't think that that's what that show should be. I think the reason why "Love Story" worked is because it was something that young people could relate to, or had some recent nostalgia for. The clothes, the hair, the soundtrack, particularly the '90s. I've certainly done older period pieces with "Feud." I did "Bette and Joan," and I did "Truman Capote and the Swans," but I think "Love Story" has a more youthful energy. I love Liz Taylor. I think people have done a lot of Liz Taylor, but it's just not something that I would want to do.
+
+I will tell you, unequivocally, we're not doing Elizabeth Taylor. That's just not what I think we want to do. Maybe we will never do another [season of &#x201C;Love Story&#x201D;] again. Sarah Pidgeon and I were talking about that on Saturday. It was such a perfect thing. How do you top it? And sometimes you don't, so you move on to the next thing.
+
+I do. I have an idea. All I'll say about the idea is I think there are all kinds of love stories. That's all I'm going to say. There are many different ways to talk about love stories without it necessarily being romantic love, if that makes any sense to you.
+
+Something! Something fresh. Something new. Something young.
+
+Oh my God. Those songs in [the original &#x201C;Glee&#x201D;] were all songs that I chose out of just my love for those songs. I was very interested to see that Olivia Rodrigo was interested in doing "Glee." She did a song [&#x201C;Deja Vu&#x201D;] where actually there was a lyric about it. And she said she wanted Lea [Michele] to do "Vampire." So Lea and I were talking about that, and I was listening to it. I was like, &#x201C;Huh, that's interesting.&#x201D; So I would say Olivia's work. I think she's great.
+
+I don't know what we're doing with "The Shards." We're working in a writers' room. We're working on scripts. We're trying to figure it out. A lot of these things are about creative direction and scheduling. I have so many things going that I'm always interested in. Is it ready yet? Is it right yet? I love "The Shards." I love the cast. I just saw Kaia [Gerber] and Hayes [Warner]. I had dinner with them this weekend. So we're working on it. We're trying to figure it out.
+
+I got a lot of stuff cooking, man. The only thing that I know for sure is happening right now is that scripts are done and people are hired for "Glee," and that starts shooting in the spring. Everything else, I'm just writing and figuring it out. And I'm happy about that because I don't want to do something unless I know exactly what it is, and those things take time.
+
+This interview has been edited and condensed.
+
+============================================================
+[3] Netflix's Ted Sarandos on Why He Hired Pamela Abdy and Michael De Luca, Where Streamer Sees Value of AI, Slowing Viewer Engagement and More
 Source: Variety | Status: expanded | Words: 1676
 Published: 2026-12-07T20:41:44+00:00
 URL: https://variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711
@@ -63,7 +165,7 @@ In "Cliff Booth," according to Sarandos, "most of the people who debate about [t
 &#x201C;The Further Mis-Adventures of Cliff Booth&#x201D; had a cast and crew of 700 people, Sarandos said. "These are people making movies and AI tools that are making them even better than they could have even one year ago, let alone five years ago," Sarandos said.
 
 ============================================================
-[2] X-Men Fans Can Own a Unique Piece of Wolverine from the Movie Ryan Reynolds Blamed Hugh Jackman for Making a "Trash Fire"
+[4] X-Men Fans Can Own a Unique Piece of Wolverine from the Movie Ryan Reynolds Blamed Hugh Jackman for Making a "Trash Fire"
 Source: ComicBook.com | Status: expanded | Words: 685
 Published: 2026-12-07T20:36:00+00:00
 URL: https://comicbook.com/collectibles/news/x-men-fans-can-own-a-unique-piece-of-wolverine-from-the-movie-ryan-reynolds-blamed-hugh-jackman-for-making-a-trash-fire
@@ -85,7 +187,7 @@ Yet from that dubious beginning, things did not turn out too bad. Reynolds decid
 Was X-Men Origins: Wolverine the biggest misfire of the X-Men franchise? Let us know your thoughts in the comments.
 
 ============================================================
-[3] David Harbour Joins Curry Barker’s 'Anything But Ghosts'
+[5] David Harbour Joins Curry Barker’s 'Anything But Ghosts'
 Source: Variety | Status: expanded | Words: 442
 Published: 2026-12-07T20:34:44+00:00
 URL: https://variety.com/2026/film/news/david-harbour-anything-but-ghosts-curry-barker-1236967984
@@ -113,7 +215,7 @@ Harbour is represented by WME and Sloane, Offer, Weber & Dern.
 Deadline was first to report the casting.
 
 ============================================================
-[4] Ted Sarandos Previews Netflix’s Theatrical Year, Says 'Narnia' and 'Charlie' Mark "Important" Experiment
+[6] Ted Sarandos Previews Netflix’s Theatrical Year, Says 'Narnia' and 'Charlie' Mark "Important" Experiment
 Source: The Hollywood Reporter | Status: expanded | Words: 681
 Published: 2026-12-07T20:30:45+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/ted-sarandos-netflix-theatrical-cliff-boothai-pam-mike-hire-1236770969
@@ -145,7 +247,7 @@ And Sarandos also discussed the controversial use of AI by David Fincher in The 
 "Most of the people who debate about it can't identify where it is, and also the things that he did with it is things he couldn't have done without new advancements in the tools that make the movie-making process possible, not just cheaper, but possible," Sarandos said. "The de-aging of the actors in that movie, a couple, five years ago that cost $40 million. Now it's practically in camera."
 
 ============================================================
-[5] Léa Seydoux Was Once Un-Invited to the Golden Globes for Speaking Out Against Harassment. Now She's Nominated for the First Time Ever.
+[7] Léa Seydoux Was Once Un-Invited to the Golden Globes for Speaking Out Against Harassment. Now She's Nominated for the First Time Ever.
 Source: The Hollywood Reporter | Status: expanded | Words: 762
 Published: 2026-12-07T20:28:17+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/lea-seydoux-interview-golden-globes-gentle-monster-1236770931
@@ -167,7 +269,7 @@ Instead, she'll be able to focus her energy on Gentle Monster , and on making he
 Golden Globes producer Dick Clark Productions is owned by Penske Media Eldridge, a joint venture between Penske Media Corporation and Eldridge that also owns The Hollywood Reporter .
 
 ============================================================
-[6] Cindy Crawford Pens Heartbreaking Tribute to Late Son Presley Gerber: 'I Can’t Imagine Feeling Joy Again Right Now'
+[8] Cindy Crawford Pens Heartbreaking Tribute to Late Son Presley Gerber: 'I Can’t Imagine Feeling Joy Again Right Now'
 Source: Variety | Status: expanded | Words: 723
 Published: 2026-12-07T20:20:35+00:00
 URL: https://variety.com/2026/tv/news/cindy-crawford-presley-gerber-death-son-1236967969
@@ -201,7 +303,7 @@ I know I will never be the old Cindy and that&#x2019;s terrifying. I&#x2019;ve a
 If you see me out in the world, please don&#x2019;t ask me how I&#x2019;m doing. I&#x2019;m not okay and being out in the world doesn&#x2019;t mean that I am. I know it&#x2019;s hard to know what to say, but you don&#x2019;t have to say anything. You can just acknowledge my pain without asking anything of me. A hand over your heart says it all
 
 ============================================================
-[7] AI Music Generator Suno Is Fine With YouTube Demonetizing AI Songs
+[9] AI Music Generator Suno Is Fine With YouTube Demonetizing AI Songs
 Source: The Hollywood Reporter | Status: expanded | Words: 518
 Published: 2026-12-07T20:19:11+00:00
 URL: https://www.hollywoodreporter.com/music/music-industry-news/suno-endorses-youtube-decision-to-demonetize-ai-music-1236770914
@@ -233,7 +335,7 @@ Meanwhile, YouTube was just the latest platform to further carve out its AI musi
 While Spotify and Apple Music have still allowed fully AI-generated music to exist on their services, they both instituted AI labeling tools, and Spotify announced this year that it would not recommend AI songs in its algorithms and editorial playlists.
 
 ============================================================
-[8] New 2027 Crunchyroll Anime Gives a Fairy Tale Classic a Murderous Twist - Watch Trailer
+[10] New 2027 Crunchyroll Anime Gives a Fairy Tale Classic a Murderous Twist - Watch Trailer
 Source: ComicBook.com | Status: expanded | Words: 582
 Published: 2026-12-07T20:16:00+00:00
 URL: https://comicbook.com/anime/news/new-2027-crunchyroll-anime-gives-a-fairy-tale-classic-a-murderous-twist-watch-trailer
@@ -259,7 +361,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] ‘Toy Story 5’ Director Kenna Harris &#038; Producer Lindsey Collins On Golden Globe Nominations: “Jessie Deserves The Greatest Movie Ever"; ‘Toy Story 6’ Potential
+[11] ‘Toy Story 5’ Director Kenna Harris &#038; Producer Lindsey Collins On Golden Globe Nominations: “Jessie Deserves The Greatest Movie Ever"; ‘Toy Story 6’ Potential
 Source: Deadline | Status: expanded | Words: 1679
 Published: 2026-12-07T20:15:55+00:00
 URL: https://deadline.com/2026/12/toy-story-5-golden-globes-nominations-interview-1237243153
@@ -313,7 +415,7 @@ COLLINS: We would joke around on our press tour with Andrew being like, Toy Stor
 So, the answer to your question is, I don&#x2019;t know. I don&#x2019;t think we&#x2019;re ever going to say never. But I also feel like if nothing else, this franchise has shown that it can handle so much diverse storytelling. And it has this interesting magic in a bottle feel to it that makes it feel like anything these characters do, any situation they&#x2019;re in, we&#x2019;re leaning forward. So it holds a special place in our heart, but it also has the ability, I think, to bear massive storytelling paths that can go off into the future. Would I like to see a Toy Story 6 ? Yes, I would. Do I have any idea what that might be? I have zero.
 
 ============================================================
-[10] MGK Is Reportedly ‘Obsessed’ With Dakota Johnson, But His Pals Say It’s Giving Megan Fox
+[12] MGK Is Reportedly ‘Obsessed’ With Dakota Johnson, But His Pals Say It’s Giving Megan Fox
 Source: CinemaBlend | Status: expanded | Words: 206
 Published: 2026-12-07T20:15:41+00:00
 URL: https://www.cinemablend.com/movies/mgk-reportedly-obsessed-dakota-johnson-his-pals-giving-megan-fox
@@ -329,7 +431,7 @@ Well, it certainly sounds like he's smitten. If this source is to be believe, MG
 While Dakota Johnson and Machine Gun Kelly haven't confirmed their relationship yet, this definitely makes it sound like the rock star is ready to move forward in a big way. Whether or not Johnson actually moves in with him remains to be seen, but smart money says that it would quickly go viral if the two celebs decide to cohabitate.
 
 ============================================================
-[11] 'Terrifier' Actress' Novel Deepfake Porn Claim Dismissed
+[13] 'Terrifier' Actress' Novel Deepfake Porn Claim Dismissed
 Source: The Hollywood Reporter | Status: expanded | Words: 389
 Published: 2026-12-07T20:15:22+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155
@@ -353,7 +455,7 @@ The court has now dismissed six of eight claims in the case while keeping the co
 Among Corcoran&#x2019;s central arguments on this issue involves the timeline of her payments. She began receiving backend profits in 2022, more than seven years after the deal was reached, possibly meaning that Dark Age believed she was owed money beyond the two-year term stated in the contract. It could suggest that both sides treated the agreement as covering more than the 2016 movie.
 
 ============================================================
-[12] 'Resolution': Dave Fanco, Alison Brie &#038; Jessica Rothe Set For New Year’s Horror Film Helmed By Christopher Landon
+[14] 'Resolution': Dave Fanco, Alison Brie &#038; Jessica Rothe Set For New Year’s Horror Film Helmed By Christopher Landon
 Source: The Playlist | Status: summary_only | Words: 92
 Published: 2026-12-07T20:13:03+00:00
 URL: https://theplaylist.net/resolution-dave-fanco-alison-brie-jessica-rothe-christopher-landon-20261207
@@ -365,7 +467,7 @@ CONTENT / EXTRACTED DETAILS:
 After co-starring in the NEON horror film " Together ," husband-and-wife actors Dave Franco and Alison Brie are reuniting for another genre project, " Resolution ," which will see them in front of the camera alongside actress Jessica Rothe ("Happy Death Day"), with Christopher Landon in the director's chair. READ MORE: ‘Mommy’s Home’: Dave Franco & Willa Fitzgerald To Star In Lionsgate’s Cryogenic Horror Flick Helmed By David F. Continue reading 'Resolution': Dave Fanco, Alison Brie & Jessica Rothe Set For New Year’s Horror Film Helmed By Christopher Landon at The Playlist.
 
 ============================================================
-[13] He Sold the World on Fyre Festival. Ten Years Later, He Says He Did a Great Job
+[15] He Sold the World on Fyre Festival. Ten Years Later, He Says He Did a Great Job
 Source: The Hollywood Reporter | Status: expanded | Words: 2928
 Published: 2026-12-07T20:06:47+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/fyre-festival-10-years-oren-aks-billy-mcfarland-1236770937
@@ -549,7 +651,7 @@ I guess there's some value in keeping the legend alive.
 I just talked to this girl here at an Art Basel event in Miami. She was like 27. My friend was like, "Tell her about Fyre Festival." And she was like, "What's that?"
 
 ============================================================
-[14] Mike Colter and Cara Delevingne Celebrate Recognition for 'Club Kid,' Taylor Swift and 'Digger' at Golden Globes Nominations Announcement
+[16] Mike Colter and Cara Delevingne Celebrate Recognition for 'Club Kid,' Taylor Swift and 'Digger' at Golden Globes Nominations Announcement
 Source: The Hollywood Reporter | Status: expanded | Words: 510
 Published: 2026-12-07T20:05:41+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/mike-colter-cara-delevingne-golden-globes-nominations-1236770988
@@ -577,7 +679,7 @@ He added of Nikki Glaser, who is back to host for the third straight year, "she 
 Golden Globes producer Dick Clark Productions is owned by Penske Media Eldridge, a joint venture between Penske Media Corporation and Eldridge that also owns The Hollywood Reporter .
 
 ============================================================
-[15] The Best Horror Films Of 2026
+[17] The Best Horror Films Of 2026
 Source: The Playlist | Status: summary_only | Words: 98
 Published: 2026-12-07T20:02:00+00:00
 URL: https://theplaylist.net/the-best-horror-films-of-2026-20261207
@@ -589,7 +691,7 @@ CONTENT / EXTRACTED DETAILS:
 If the state of the world is any indication, horror filmmakers won’t be running out of material anytime soon. But one of the more exciting things about horror in 2026 was how varied the genre’s offerings were. The year’s filmmakers found plenty to be frightened of in the psychic junkyard of late capitalism, the indignities of modern dating, the legacy of colonialism, and whatever the hell our kids are watching on their iPads. Others just wanted to make something wonderfully gross, and God bless ’em for it. Continue reading The Best Horror Films Of 2026 at The Playlist.
 
 ============================================================
-[16] Tyler Perry Studios Dream Collective Reveals Top 10 Filmmakers For Inaugural 2025-26 Program
+[18] Tyler Perry Studios Dream Collective Reveals Top 10 Filmmakers For Inaugural 2025-26 Program
 Source: Deadline | Status: expanded | Words: 393
 Published: 2026-12-07T20:00:00+00:00
 URL: https://deadline.com/2026/12/tyler-perry-studios-dream-collective-filmmakers-2025-26-1237239977
@@ -613,7 +715,7 @@ The inaugural program took 1,000 applicants through three phases - online sessio
 The Tyler Perry Studios Dream Collective was led by Robyne Gordon, Head of Business Affairs, Tyler Perry Studios; Dawn Hudson, Founder and Co-Executive Director ; and Nekisa Cooper, Co-Executive Director.
 
 ============================================================
-[17] 'Harry Potter' Series Art Director Says Plans Are Already Being Drawn Up For Season 3
+[19] 'Harry Potter' Series Art Director Says Plans Are Already Being Drawn Up For Season 3
 Source: Deadline | Status: expanded | Words: 435
 Published: 2026-12-07T20:00:00+00:00
 URL: https://deadline.com/2026/12/harry-potter-art-director-plans-season-3-1237240577
@@ -639,7 +741,7 @@ Gardiner added: &#x201C;It&#x2019;s a little bit like we&#x2019;re all on the Ho
 The first two episodes of Harry Potter and the Philosopher&#x2019;s Stone premiere on HBO on Christmas Day. Deadline's full Harry Potter coverage is here .
 
 ============================================================
-[18] Suno Endorses YouTube's Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music
+[20] Suno Endorses YouTube's Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music
 Source: Variety | Status: expanded | Words: 656
 Published: 2026-12-07T20:00:00+00:00
 URL: https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842
@@ -667,7 +769,7 @@ That extends to how its users are engaging with the platform. A Suno spokesperso
 Still, industry consternation remains. Universal Music Group and Sony Music Entertainment filed new lawsuits against Suno this fall over its &#x201C;v6&#x201C;&#xA0;models, arguing the label-backed effort still infringes on their respective copyrights, while lawsuits over how Suno allegedly exploits artists' identities have come from the likes of Americana singer Jason Isbell and a collection of group s managing the rights to Elvis Presley's music. Suno has denied elements of each respective lawsuit and continues to challenge them in court.
 
 ============================================================
-[19] Globe-Nominated 'I Play Rocky' Breakout Anthony Ippolito On The Biggest Thing He Learned From Meeting Sylvester Stallone
+[21] Globe-Nominated 'I Play Rocky' Breakout Anthony Ippolito On The Biggest Thing He Learned From Meeting Sylvester Stallone
 Source: Deadline | Status: expanded | Words: 764
 Published: 2026-12-07T19:57:59+00:00
 URL: https://deadline.com/2026/12/i-play-rocky-anthony-ippolito-sylvester-stallone-globe-1237243015
@@ -701,7 +803,7 @@ And of this year's crop of films, apart from I Play Rocky , Ippolito said he'd r
 I Play Rocky is in theaters now.
 
 ============================================================
-[20] 5 Things About The Hunger Games You'll See Differently After Watching Sunrise on the Reaping
+[22] 5 Things About The Hunger Games You'll See Differently After Watching Sunrise on the Reaping
 Source: ComicBook.com | Status: expanded | Words: 1391
 Published: 2026-12-07T19:53:00+00:00
 URL: https://comicbook.com/movies/list/5-things-about-the-hunger-games-youll-see-differently-after-watching-sunrise-on-the-reaping
@@ -739,7 +841,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] Scream 8 Filming Update Confirms Neve Campbell's Return Is Very Soon
+[23] Scream 8 Filming Update Confirms Neve Campbell's Return Is Very Soon
 Source: ComicBook.com | Status: expanded | Words: 613
 Published: 2026-12-07T19:49:38+00:00
 URL: https://comicbook.com/movies/news/scream-8-filming-update-confirms-neve-campbells-return-is-very-soon
@@ -769,7 +871,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Pedro Pascal Reflects On “Romantic” Experience Shooting ‘Behemoth!’ After Receiving Golden Globe Nomination During Press For ‘Avengers: Doomsday’
+[24] Pedro Pascal Reflects On “Romantic” Experience Shooting ‘Behemoth!’ After Receiving Golden Globe Nomination During Press For ‘Avengers: Doomsday’
 Source: Deadline | Status: expanded | Words: 607
 Published: 2026-12-07T19:46:15+00:00
 URL: https://deadline.com/2026/12/pedro-pascal-behemoth-golden-globe-nomination-doomsday-1237243041
@@ -797,7 +899,7 @@ The actor also hinted that he is most looking forward to seeing the X-Men in the
 He concluded the interview by shouting out "parents of this massive endeavor," Doomsday directors Joe and Anthony Ruso as well as stars Robert Downey Jr., Chris Evans, Chris Hemsworth and Anthony Mackie.
 
 ============================================================
-[23] Curry Barker's 'Anything But Ghosts' Casts David Harbour
+[25] Curry Barker's 'Anything But Ghosts' Casts David Harbour
 Source: Deadline | Status: expanded | Words: 611
 Published: 2026-12-07T19:45:00+00:00
 URL: https://deadline.com/2026/12/curry-barker-next-movie-anything-but-ghosts-david-harbour-1237242783
@@ -827,7 +929,7 @@ Harbour's film, Evil Genius directed by Courteney Cox, was recently acquired by 
 Harbour is repped by WME and Sloane, Offer, Weber & Dern.
 
 ============================================================
-[24] Cindy Crawford "Shattered" Over Death of Son Presley Gerber, Reveals She'll "Never Be the Same"
+[26] Cindy Crawford "Shattered" Over Death of Son Presley Gerber, Reveals She'll "Never Be the Same"
 Source: The Hollywood Reporter | Status: expanded | Words: 724
 Published: 2026-12-07T19:44:17+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/cindy-crawford-son-presley-gerber-death-overdose-instagram-1236771099
@@ -855,7 +957,7 @@ Today's Instagram post from Crawford marks her most lengthy statement to date ab
 She added: &#x201C;My best buddy, my great protector, the hardest I&#x2019;ve ever laughed and the one true love of my life &#x2014; you lit all my candles and took all of my monsters away. And I love you."
 
 ============================================================
-[25] Carrie Coon Talks Playing A Different Side Of Bertha On 'The Gilded Age' &#038; Lack Of Leading Film Roles For Women—Golden Globe Reactions
+[27] Carrie Coon Talks Playing A Different Side Of Bertha On 'The Gilded Age' &#038; Lack Of Leading Film Roles For Women—Golden Globe Reactions
 Source: Deadline | Status: expanded | Words: 1565
 Published: 2026-12-07T19:39:33+00:00
 URL: https://deadline.com/2026/12/carrie-coon-george-addiction-gilded-age-golden-globe-nom-1237242764
@@ -909,7 +1011,7 @@ COON: I think all actresses long for complicated characters. None of us want to 
 I'm eager to show another side of my capacity because, you know, we all want to keep working. You hope that one job leads to another, and someday the Gilded Age will end. I don't know when, maybe not for 10 more years, and I'd like to continue working. Films like The Liberation and playing the lead in the film don't come along very often for me. There aren't that many female-led films made in any given year. So it's really rare for me to get the opportunity to play the lead in a film. I really hope people get a chance to see it.
 
 ============================================================
-[26] Harry Potter’s Director Just Spoke Out On Voldemort Speculation, But Now I Only Have More Questions
+[28] Harry Potter’s Director Just Spoke Out On Voldemort Speculation, But Now I Only Have More Questions
 Source: CinemaBlend | Status: expanded | Words: 160
 Published: 2026-12-07T19:34:52+00:00
 URL: https://www.cinemablend.com/streaming-news/harry-potters-director-just-spoke-out-voldemort-speculation
@@ -925,7 +1027,7 @@ Mylod claims the Harry Potter series coming to those with an HBO Max subscriptio
 At the same time, I can't imagine that Harry Potter and the Philosopher's Stone wouldn't find a Voldemort actor from the jump. Especially when the series is airing weekly on streaming, having someone ready to go in the role would only get viewers even more hyped and ready for future seasons.
 
 ============================================================
-[27] HBO's Harry Potter Team Addresses Voldemort Casting And What's Taking So Long
+[29] HBO's Harry Potter Team Addresses Voldemort Casting And What's Taking So Long
 Source: ComicBook.com | Status: expanded | Words: 560
 Published: 2026-12-07T19:32:29+00:00
 URL: https://comicbook.com/tv-shows/news/hbos-harry-potter-team-addresses-voldemort-casting-and-whats-taking-so-long
@@ -951,7 +1053,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] Zac Efron And 'Landman's Michelle Randolph To Star In Olympic Rom-Com 'Winter Games' For Netflix
+[30] Zac Efron And 'Landman's Michelle Randolph To Star In Olympic Rom-Com 'Winter Games' For Netflix
 Source: Deadline | Status: expanded | Words: 741
 Published: 2026-12-07T19:30:00+00:00
 URL: https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161
@@ -979,7 +1081,7 @@ High-concept, high-quality romantic comedies are a hot commodity at the streamer
 Efron continues to be represented by WME, Range Media Partners, Viewpoint, and Gang, Tyre, Ramer, Brown & Passman and Johnson Shapiro Slewett & Kole. Randolph is repped by UTA, D2 Management and Gang, Tyre, Ramer, Brown & Passman. Colaizzo is repped by CAA and Steve Warren and Cunnane is repped by CAA and Heroes and Villains Entertainment.
 
 ============================================================
-[29] GTA 6 PC Port - When Will Rockstar Bring the Game to Steam and Other Platforms?
+[31] GTA 6 PC Port - When Will Rockstar Bring the Game to Steam and Other Platforms?
 Source: ComicBook.com | Status: expanded | Words: 742
 Published: 2026-12-07T19:30:00+00:00
 URL: https://comicbook.com/gaming/feature/gta-6-pc-release-steam-grand-theft-auto-vi-explained
@@ -1011,7 +1113,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] I’m Glad Nic Cage’s Spider-Noir Got Noms, But Am Sad Another Superhero Show Got Shut Out
+[32] I’m Glad Nic Cage’s Spider-Noir Got Noms, But Am Sad Another Superhero Show Got Shut Out
 Source: CinemaBlend | Status: expanded | Words: 334
 Published: 2026-12-07T19:28:35+00:00
 URL: https://www.cinemablend.com/streaming-news/nicolas-cage-spider-noir-got-noms-lanterns-shut-out
@@ -1029,7 +1131,7 @@ While I honestly didn’t see these nods coming, I’m definitely happy for the 
 It would be an understatement to say that DC’s Lanterns made quite an impression on TV this year. While a portion of superhero fans weren’t keen on the HBO drama series changing up elements of Green Lantern lore, the show still received critical acclaim for its writing and performances. It seemed very likely that lead actors Aaron Pierre and Kyle Chandler , at the very least, would receive Golden Globes nods. I honestly also don’t think a Best Television Series – Drama nom would’ve been out of the question.
 
 ============================================================
-[31] Lionsgate Vice Chair On Sale Chatter: “We Like Our Position Right Now”
+[33] Lionsgate Vice Chair On Sale Chatter: “We Like Our Position Right Now”
 Source: The Hollywood Reporter | Status: expanded | Words: 631
 Published: 2026-12-07T19:25:20+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/lionsgate-vice-chair-michael-burns-1236771073
@@ -1063,7 +1165,7 @@ Burns said Feig just wrapped production on the Housemaid sequel, and there&#x201
 &#x201C;We&#x2019;re not going to spend a lot of money up front, but we&#x2019;ll pay significant money. But it&#x2019;s very likely that that product gets made, that movie or that television gets made. That's the fact, that we don&#x2019;t have any issue with our partners making a lot of money,&#x201D; Burns said.
 
 ============================================================
-[32] Avatar: The Last Airbender Creator Defends Korra From Hate: "Maybe Avatar Is Not For You"
+[34] Avatar: The Last Airbender Creator Defends Korra From Hate: "Maybe Avatar Is Not For You"
 Source: ComicBook.com | Status: expanded | Words: 613
 Published: 2026-12-07T19:22:11+00:00
 URL: https://comicbook.com/anime/news/avatar-the-last-airbender-creator-defends-korra-from-hate-maybe-avatar-is-not-for-you
@@ -1091,7 +1193,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] 'Alien 3': Renny Harlin Recalls Fox Wanting To Remove Sigourney Weaver Led To His Exit &#038; David Fincher's Hiring
+[35] 'Alien 3': Renny Harlin Recalls Fox Wanting To Remove Sigourney Weaver Led To His Exit &#038; David Fincher's Hiring
 Source: The Playlist | Status: summary_only | Words: 111
 Published: 2026-12-07T19:21:40+00:00
 URL: https://theplaylist.net/alien-3-renny-harlin-recalls-fox-wanting-to-remove-sigourney-weaver-led-to-his-exit-david-finchers-hiring-20261207
@@ -1103,7 +1205,7 @@ CONTENT / EXTRACTED DETAILS:
 We've known for a while that 20th Century Fox and " Alien " franchise producers had knives out for Sigourney Weaver , despite the massive success of the first two films and the Best Actress Oscar nomination she earned for her maternal action role in James Cameron 's " Aliens ." On " Alien 3 ," they attempted to find ways to get rid of Weaver and Ellen Ripley; ultimately, that didn't happen, and she came back for one more with a death scene at the end. Continue reading 'Alien 3': Renny Harlin Recalls Fox Wanting To Remove Sigourney Weaver Led To His Exit & David Fincher's Hiring at The Playlist.
 
 ============================================================
-[34] As 'The Diplomat' Leads 'The Pitt' and 'Slow Horses' in Golden Globes Nominations, Is It the Drama to Beat?
+[36] As 'The Diplomat' Leads 'The Pitt' and 'Slow Horses' in Golden Globes Nominations, Is It the Drama to Beat?
 Source: Variety | Status: expanded | Words: 761
 Published: 2026-12-07T19:18:50+00:00
 URL: https://variety.com/2026/tv/news/the-diplomat-leads-golden-globes-drama-noms-frontrunner-1236967916
@@ -1133,7 +1235,7 @@ Meanwhile, the Globes got the first bite at the return of &#x201C;Ted Lasso,&#x2
 Netflix led all TV nominees with 19, followed by HBO Max (17) and Apple TV (16). Not a single broadcast network nomination was to be had.
 
 ============================================================
-[35] 'Furious' Star Emmy Rossum on Her Second Golden Globes Nod, 22 Years Later: "This Nomination Belongs to All of Us"
+[37] 'Furious' Star Emmy Rossum on Her Second Golden Globes Nod, 22 Years Later: "This Nomination Belongs to All of Us"
 Source: The Hollywood Reporter | Status: expanded | Words: 766
 Published: 2026-12-07T19:12:41+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/furious-emmy-rossum-golden-globes-nomination-1236770994
@@ -1169,7 +1271,7 @@ How are you going to celebrate your nomination today?
 Probably actually start work on Furious season two episode one, which I have ready to go. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
 
 ============================================================
-[36] Charter CEO Says Company Is "Not Here To Save Video", Urges TV Programmers To Help With Pivot To Internet
+[38] Charter CEO Says Company Is "Not Here To Save Video", Urges TV Programmers To Help With Pivot To Internet
 Source: Deadline | Status: summary_only | Words: 56
 Published: 2026-12-07T19:10:54+00:00
 URL: https://deadline.com/2026/12/chris-winfrey-ceo-spectrum-parent-charter-1237242955
@@ -1181,7 +1283,7 @@ CONTENT / EXTRACTED DETAILS:
 Charter Communications CEO Chris Winfrey says the company is now emphasizing Spectrum internet service over its pay-TV systems despite its deep roots as a top cable operator. The strategy is "pivoting a little bit" from the initial push to integrate streaming into TV packages, and Charter is now actively encouraging TV programmers to help the […]
 
 ============================================================
-[37] Marvel's New Dark Avengers Are More Terrifying Than the Originals, and Their Power Is Truly Horrifying
+[39] Marvel's New Dark Avengers Are More Terrifying Than the Originals, and Their Power Is Truly Horrifying
 Source: ComicBook.com | Status: expanded | Words: 930
 Published: 2026-12-07T19:10:00+00:00
 URL: https://comicbook.com/comics/feature/marvels-new-dark-avengers-are-more-terrifying-than-the-originals-and-their-power-is-truly-horrifying
@@ -1215,7 +1317,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] Pushing Daisies Was My Fav Series With Chi McBride. Its Creator Shared Memories Of The Late Actor
+[40] Pushing Daisies Was My Fav Series With Chi McBride. Its Creator Shared Memories Of The Late Actor
 Source: CinemaBlend | Status: expanded | Words: 224
 Published: 2026-12-07T19:04:13+00:00
 URL: https://www.cinemablend.com/television/pushing-daisies-my-favorite-series-chi-mcbride-bryan-fuller-creator-shared-memories-late-actor
@@ -1231,7 +1333,7 @@ Fuller was hardly the only famous person to pay tribute to Chi McBride , but his
 Pushing Daisies , about a piemaker who could wake the dead with touch , and put them back to sleep just as quickly, was a high-concept fantasy series. It starred Lee Pace, who also went on to make his mark in shows like Foundations and movies like The Hobbit and many of its LOTR sequels. I’ve watched it a few times since its original release on ABC, and I never got over the story between Ned and his childhood crush Chuck, whom he brought back to life. As such, he can never touch her. It’s hopelessly romantic.
 
 ============================================================
-[39] The Black List 2026: Golden Globe Nominees Riz Ahmed, Hannah Einbinder, Andrew Garfield, Javier Bardem, Carrie Coon &#038; Ayo Edebiri Among Presenters For Tuesday Drop - Watch Teaser Video
+[41] The Black List 2026: Golden Globe Nominees Riz Ahmed, Hannah Einbinder, Andrew Garfield, Javier Bardem, Carrie Coon &#038; Ayo Edebiri Among Presenters For Tuesday Drop - Watch Teaser Video
 Source: Deadline | Status: expanded | Words: 532
 Published: 2026-12-07T19:01:00+00:00
 URL: https://deadline.com/2026/12/black-list-2026-presenters-list-1237242974
@@ -1259,7 +1361,7 @@ As 14th helmer DuVernay states in the teaser: "Congratulations to you on your wa
 The 2026 Black List unveiling starts December 8 at 10 a.m. PT.
 
 ============================================================
-[40] 'Sheriff Country' Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS
+[42] 'Sheriff Country' Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS
 Source: Variety | Status: expanded | Words: 468
 Published: 2026-12-07T19:00:00+00:00
 URL: https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850
@@ -1289,7 +1391,7 @@ In "Strike Force," "A battle-tested DEA agent (Soffer) returns home to Kansas Ci
 Bruckheimer and Reed are also executive producers on "Strike Force" along with Matt Olmstead and Soffer. CBS Studios will produce. Both shows are distributed by Skydance Global Content Sales.
 
 ============================================================
-[41] 'Harry Potter' Showrunner Francesca Gardiner Says HBO Can’t Guarantee A New Season Every Year: "It May Kill Us"
+[43] 'Harry Potter' Showrunner Francesca Gardiner Says HBO Can’t Guarantee A New Season Every Year: "It May Kill Us"
 Source: Deadline | Status: expanded | Words: 447
 Published: 2026-12-07T19:00:00+00:00
 URL: https://deadline.com/2026/12/harry-potter-francesca-gardiner-hbo-season-a-year-1237236835
@@ -1317,7 +1419,7 @@ Gardiner oversees Harry Potter alongside lead director Mark Mylod.
 The first two episodes of Harry Potter and the Philosopher&#x2019;s Stone premiere on HBO on Christmas Day. Deadline's full Harry Potter coverage is here .
 
 ============================================================
-[42] 'Sheriff Country' Spinoff 'Edgewater Medical,' Crime Drama 'Strike Force' Grab CBS Series Pickups
+[44] 'Sheriff Country' Spinoff 'Edgewater Medical,' Crime Drama 'Strike Force' Grab CBS Series Pickups
 Source: The Hollywood Reporter | Status: expanded | Words: 361
 Published: 2026-12-07T19:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958
@@ -1341,7 +1443,7 @@ Strike Force (a working title) will star Chicago PD alum Jesse Lee Soffer as a D
 Bruckheimer and KristieAnne Reed, CEO of Jerry Bruckheimer TV, are executive producers of both series. Fire Country and Sheriff Country EPs Matt Lopez, Max Thieriot, Joan Rater and Tony Phelan also exec produce Edgewater Medical , while Olmstead and Soffer are exec producers of Strike Force .
 
 ============================================================
-[43] Table for Four? For ‘The Invite,’ It Took About 11 Years
+[45] Table for Four? For ‘The Invite,’ It Took About 11 Years
 Source: The Hollywood Reporter | Status: expanded | Words: 1615
 Published: 2026-12-07T19:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/making-of-olivia-wilde-the-invite-1236766132
@@ -1397,7 +1499,7 @@ Wilde wanted audiences to experience the comedy together in a theater. That matt
 This story appeared in the Dec. 2 issue of The Hollywood Reporter magazine. Click here to subscribe .
 
 ============================================================
-[44] CBS Orders 'Sheriff Country' Spinoff 'Edgewater Medical' Starring Noah Reid &#038; 'Strike Force' Starring Jesse Lee Soffer For 2027-28 Season
+[46] CBS Orders 'Sheriff Country' Spinoff 'Edgewater Medical' Starring Noah Reid &#038; 'Strike Force' Starring Jesse Lee Soffer For 2027-28 Season
 Source: Deadline | Status: expanded | Words: 644
 Published: 2026-12-07T19:00:00+00:00
 URL: https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894
@@ -1431,7 +1533,7 @@ Bruckheimer, Reed, Olmstead and Soffer executive produce.
 Both series will be distributed by Skydance Global Content Sales.
 
 ============================================================
-[45] Two SNES Exclusive RPGs Officially Releasing on PS5 and Nintendo Switch Consoles This April
+[47] Two SNES Exclusive RPGs Officially Releasing on PS5 and Nintendo Switch Consoles This April
 Source: ComicBook.com | Status: expanded | Words: 499
 Published: 2026-12-07T18:59:55+00:00
 URL: https://comicbook.com/gaming/news/snes-nintendo-switch-2-ps5-pc-rpgs-exclusive-april-2027
@@ -1461,7 +1563,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] New 'Simpsons' Movie Unveils Title, Teaser Parodying 'Avengers: Endgame'
+[48] New 'Simpsons' Movie Unveils Title, Teaser Parodying 'Avengers: Endgame'
 Source: Deadline | Status: expanded | Words: 205
 Published: 2026-12-07T18:56:00+00:00
 URL: https://deadline.com/2026/12/new-the-simpsons-movie-unveils-trailer-title-1237242975
@@ -1479,7 +1581,7 @@ Today's teaser is a parody of another Disney property, the upcoming Avengers: Do
 The all-new animated comedy is directed by Rob Oliver and Mike B. Anderson; produced by James L. Brooks, Matt Groening, Matt Selman and Richard Sakai; and written by Brooks, Groening, Selman, Jessica Conrad, Tim Long and Michael Price. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[47] 'The White Lotus' Eyes All-Star Final Season With Returning Cast
+[49] 'The White Lotus' Eyes All-Star Final Season With Returning Cast
 Source: The Hollywood Reporter | Status: expanded | Words: 492
 Published: 2026-12-07T18:55:43+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/the-white-lotus-season-6-returning-cast-1236770961
@@ -1505,7 +1607,7 @@ Some potential surviving characters that might make sense to return for the fina
 The White Lotus season four will premiere on HBO during the first half of 2027.
 
 ============================================================
-[48] 'The Sopranos' Remastered: Now Streaming Globally In 4K Ultra HD On HBO Max
+[50] 'The Sopranos' Remastered: Now Streaming Globally In 4K Ultra HD On HBO Max
 Source: Deadline | Status: expanded | Words: 323
 Published: 2026-12-07T18:48:59+00:00
 URL: https://deadline.com/2026/12/the-sopranos-remastered-streaming-4k-ultra-hd-hbo-max-1237242954
@@ -1523,44 +1625,4 @@ The Sopranos creator and executive producer David Chase took part in the restora
 The Sopranos: The Complete Series &#x2013; Premium Limited Edition box set will also be available for purchase on December 15. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 The Sopranos follows James Gandolfini as Tony Soprano, an average, middle-aged husband and father…who just happens to be a mob boss. Suffering from anxiety attacks that land him in the office of a psychiatrist, he tries to come to terms with the professional and private strains that have brought him to the brink of a breakdown. The groundbreaking series has won 21 Emmy Awards out of 112 Emmy nominations. Widely credited with ushering in the Second Golden Age of TV as the era of prestige television, it became the first cable television series in history to win Outstanding Drama Series at the Emmy Awards. The series also won five Golden Globe Awards, including Best Television Series &#x2013; Drama.
-
-============================================================
-[49] ‘The Dreamed Adventure’ Trailer: Valeska Grisebach’s Cannes-Winning Crime Epic Arrives In March
-Source: The Playlist | Status: summary_only | Words: 109
-Published: 2026-12-07T18:46:23+00:00
-URL: https://theplaylist.net/the-dreamed-adventure-trailer-valeska-grisebach-20261207
-------------------------------------------------------------
-SUMMARY:
-Nine years after her acclaimed “ Western ,” German filmmaker Valeska Grisebach returns with another exploration of masculinity, borderland tensions, and uneasy cultural dynamics. Winner of the Jury Prize at Cannes earlier this year, “ The Dreamed Adventure ” applies her naturalistic approach to the conventions of the gangster movie, gradually building a sprawling crime epic from the minutiae of everyday life. Set in the Bulgarian hinterlands bordering Turkey and Greece, the film follows a fuel-smuggling operation and an archaeologist whose involvement forces her to confront the criminal underworld of her past. Continue reading ‘The Dreamed Adventure’ Trailer: Valeska Grisebach’s Cannes-Winning Crime Epic Arrives In March at The Playlist.
-
-CONTENT / EXTRACTED DETAILS:
-Nine years after her acclaimed “ Western ,” German filmmaker Valeska Grisebach returns with another exploration of masculinity, borderland tensions, and uneasy cultural dynamics. Winner of the Jury Prize at Cannes earlier this year, “ The Dreamed Adventure ” applies her naturalistic approach to the conventions of the gangster movie, gradually building a sprawling crime epic from the minutiae of everyday life. Set in the Bulgarian hinterlands bordering Turkey and Greece, the film follows a fuel-smuggling operation and an archaeologist whose involvement forces her to confront the criminal underworld of her past. Continue reading ‘The Dreamed Adventure’ Trailer: Valeska Grisebach’s Cannes-Winning Crime Epic Arrives In March at The Playlist.
-
-============================================================
-[50] Dave Franco, Alison Brie &#038; Jessica Rothe To Lead New Year's Horror Flick 'Resolution' For Universal, Blumhouse Atomic; Christopher Landon Helming
-Source: Deadline | Status: expanded | Words: 584
-Published: 2026-12-07T18:45:00+00:00
-URL: https://deadline.com/2026/12/dave-franco-alison-brie-jessica-rothe-resolution-movie-1237242878
-------------------------------------------------------------
-SUMMARY:
-EXCLUSIVE: After teaming on the acclaimed Neon body horror flick Together, Dave Franco and Alison Brie are reuniting on Resolution, a new horror film from Blumhouse Atomic and Universal Pictures where they'll star alongside the Happy Death Day franchise's Jessica Rothe. Plot details are being kept under wraps. While unconfirmed, we're told this is a […]
-
-CONTENT / EXTRACTED DETAILS:
-EXCLUSIVE: After teaming on the acclaimed Neon body horror flick Together , Dave Franco and Alison Brie are reuniting on Resolution , a new horror film from Blumhouse Atomic and Universal Pictures where they'll star alongside the Happy Death Day franchise's Jessica Rothe .
-
-Plot details are being kept under wraps. While unconfirmed, we're told this is a horror film revolving around New Year's resolutions.
-
-Christopher Landon , the filmmaker behind Happy Death Day and the recent Blumhouse/Uni thriller Drop , will direct from his own script, with the film to bow in theaters on January 28, 2028. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News 'Hoppers' Director Daniel Chong Talks Blending Chaos With Heart; Teases Pixar's 'Ghost Market' News Horror Box Office, Driven 50% By Blumhouse Atomic Movies, Hits Near $2.5 Billion YTD
-
-Jason Blum is producing for Blumhouse, alongside Cobra Kai 's Josh Heald, Jon Hurwitz and Hayden Schlossberg for Counterbalance Entertainment, Steven Schneider and Roy Lee for Spooky Pictures, and Franco. Bea Sequeira is executive producing. Executive Vice President of Production Development Jay Polidoro and Creative Executive of Production Development Christina Hoffrogge will oversee the project for Universal. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
-
-Landon's most recent film Drop is a tech thriller following a widowed mother (Meghann Fahy) who, while out on her first date in years, begins receiving a series of threatening messages from an anonymous texter, ultimately leading her to suspect the charming man (Brandon Sklenar) across the table. The film was critically acclaimed and grossed over $28M worldwide. Also known for work on multiple Paranormal Activity films, Universal's Freaky and more, he is repped by WME, Mosaic, and Goodman, Genow, Schenkman.
-
-Franco's last film with Brie was a big success: Starring the real-life married couple as a codependent couple in a moment of crisis, it drew critical raves out of Sundance and went on to gross over $34 million worldwide. Coming off films like the Sundance comedy Idiots and DreamWorks/Uni's Forgotten Island , Franco most recently signed on to lead Lionsgate's horror film Mommy&#x2019;s Home opposite Willa Fitzgerald, as we first reported. Also expected to appear in the second season of Apple's The Studio , reprising as a heightened version of himself, he is repped by WME, Anonymous Content and Toczek Suddleson. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
-
-Coming off Amazon MGM's Masters of the Universe , Brie will next be seen starring in Gregg Araki's The Decline of F*cking Western Civilization . She is repped by Rise Management, WME and Sloane, Offer, Weber & Dern.
-
-Rothe just sold original horror pitch The Woman in the Barn to Blumhouse Atomic and will soon be seen in River , their buzzy slasher out via Uni on January 15. Upcoming, she'll also be seen starring in Adam Rehmeier's horror thriller Seeker . She is repped by UTA, Brillstein Entertainment Partners and Sloane, Offer Weber & Dern.
-
-Heald, Hurwitz and Schlossberg are repped by CAA. Hurwitz and Schlossberg are also repped by Adam Kaller and Duncan Hedges at HJTH; Heald by Howard Abramson.
 
