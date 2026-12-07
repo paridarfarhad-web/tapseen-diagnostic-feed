@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-07T03:45:09.069Z"
+    "updated_at": "2026-12-07T03:51:08.581Z"
   },
   "articles": [
+    {
+      "id": "c3f183b7-6787-4480-9ab6-049aa68cce8a",
+      "title": "'Possible Love' Wins Best Film From The Los Angeles Film Critics Association",
+      "summary": "A long week of award season precursors is almost at an end. After \"You Can See Everything\" took the NYFCC top prize, and the National Board of Review surprised with \"Project Hail Mary,\" the West Coast critics finally had their say. And, in a delightful surprise, the Los Angeles Film Critics Association selected Lee Chang-dong 's \"Possible Love\" as their Best Film of 2026. \"You Can See Everything\" was the runner-up. Continue reading 'Possible Love' Wins Best Film From The Los Angeles Film Critics Association at The Playlist.",
+      "content": "A long week of award season precursors is almost at an end. After \"You Can See Everything\" took the NYFCC top prize, and the National Board of Review surprised with \"Project Hail Mary,\" the West Coast critics finally had their say. And, in a delightful surprise, the Los Angeles Film Critics Association selected Lee Chang-dong 's \"Possible Love\" as their Best Film of 2026. \"You Can See Everything\" was the runner-up. Continue reading 'Possible Love' Wins Best Film From The Los Angeles Film Critics Association at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/possible-love-wins-best-film-from-the-los-angeles-film-critics-association-20261206",
+      "published_at": "2026-12-07T03:49:06+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/06223824/PossibleLove1-1024x597.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 88,
+      "extracted_at": "2026-12-07T03:50:56.938503+00:00",
+      "updated_at": "2026-12-07T03:50:56.938503+00:00"
+    },
     {
       "id": "1fa6c349-3e72-4a0a-8135-71887581a6ae",
       "title": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
@@ -742,21 +757,6 @@
       "word_count": 97,
       "extracted_at": "2026-12-06T21:20:39.433193+00:00",
       "updated_at": "2026-12-06T21:20:39.433193+00:00"
-    },
-    {
-      "id": "8f281e87-1890-4f06-ab2d-56163acc30b7",
-      "title": "Chris Hemsworth’s Red Carpet Gatecrasher Has Been Charged But It Likely Won't Be Enough to Stop This “Serial Pest”",
-      "summary": "During a recent red-carpet event for some Avengers: Doomsday promotion, which lands in theaters on December 18th, Chris Hemsworth, who plays Thor in the upcoming Marvel movie, was rushed by a known industry gatecrasher who has already done this sort of thing more than once. But now Johnson Wen, an Australian social media influencer and […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google During a recent red-carpet event for some Avengers: Doomsday promotion , which lands in theaters on December 18th, Chris Hemsworth, who plays Thor in the upcoming Marvel movie , was rushed by a known industry gatecrasher who has already done this sort of thing more than once. But now Johnson Wen, an Australian social media influencer and \"professional prankster\", has been charged with being a public nuisance and is due to appear in court next month, according to the Australian publication The Courier .\n\nHemsworth was attending an event on the Australian Gold Coast and speaking to 10 News about the upcoming Marvel movie when Wen tried to jump over a velvet rope barrier to reach him. The actor then dodged out of the way as event security handled the gatecrasher and dragged him off the red carpet. He then guided journalist Angela Bishop, who was interviewing him, away from the chaos and asked if she was alright as Wen was removed from the scene. “Thank you for saving my life just now. I'm a bit shaky.” Bishop can be heard saying. Hemsworth responded casually, saying, “I don’t think I did much. I thought I was getting a cuddle and then it was chaos. Are you alright?”\n\nA man lunged at Chris Hemsworth on the red carpet of the ‘AVENGERS: DOOMSDAY’ event on the Gold Coast. pic.twitter.com/zc62W3FVTJ\n\nJust last year, during the promotion for Wicked For Good , Wen jumped the barrier and attempted to wrap his arms around Ariana Grande at an event in Singapore, leading to some famous pictures of her co-star, Cynthia Erivo, pulling her out of his reach. Wen received jail time for that incident, finding himself behind bars for nine days after pleading guilty to charges of being a public nuisance—the same charge he's officially received for attempting to do the same thing to Hemsworth. Wen has also pulled this same tactic when he rushed both The Weeknd and The Chainsmokers on stage during their respective concerts, as well as running onto the field at the 2023 FIFA Women's World Cup final. More recently, he snuck on stage with Katy Perry at a concert in Sydney and put his arms around her before security escorted him away.\n\nAbout this most recent incident, Queensland Police reported to LADbible, \"A 27-year-old male has been charged with public nuisance following an incident at a shopping centre in Broadbeach Waters tonight, 4 December. He was also issued a move-on direction from the shopping centre. The man is due to appear before Southport Magistrates Court on 4 January 2027.\" It seems that Hemsworth is just the most recent in a long trend for Wen, who told the judge who sentenced him in Singapore that he would \"stop getting in trouble\" and no longer attempt to rush celebrities at their events. That, however, does not seem to be the case. Maybe it's time to stop letting this guy into events.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/chris-hemsworths-red-carpet-gatecrasher-has-been-charged-but-it-likely-wont-be-enough-to-stop-this-serial-pest",
-      "published_at": "2026-12-06T21:13:01+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 547,
-      "extracted_at": "2026-12-06T21:14:38.283099+00:00",
-      "updated_at": "2026-12-06T21:14:38.283099+00:00"
     }
   ]
 }
