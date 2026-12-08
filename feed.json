@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-08T14:31:01.059Z"
+    "updated_at": "2026-12-08T14:36:57.562Z"
   },
   "articles": [
+    {
+      "id": "d47665ef-cea9-41e7-8375-ba3f61cf76c9",
+      "title": "'Winter Games': Zac Efron &#038; Michelle Randolph To Lead Netflix's Olympics Rom-Com",
+      "summary": "Yesterday, it was announced by Netflix that the streaming service has snagged the gestating Olympics-set romantic comedy \" Winter Games ,\" which is now set to co-star Zac Efron (\"Baywatch,\" \"The Iron Claw\") and \" Landman \" breakout Michelle Randolph (\"Scream 7,\" \"1923\") as the would-be couple about to fall in love. The main gist of the film is that we'll see two Olympians, one a skier and the other a hockey player, who end up having their big meet-cute at the games. Continue reading 'Winter Games': Zac Efron & Michelle Randolph To Lead Netflix's Olympics Rom-Com at The Playlist.",
+      "content": "Yesterday, it was announced by Netflix that the streaming service has snagged the gestating Olympics-set romantic comedy \" Winter Games ,\" which is now set to co-star Zac Efron (\"Baywatch,\" \"The Iron Claw\") and \" Landman \" breakout Michelle Randolph (\"Scream 7,\" \"1923\") as the would-be couple about to fall in love. The main gist of the film is that we'll see two Olympians, one a skier and the other a hockey player, who end up having their big meet-cute at the games. Continue reading 'Winter Games': Zac Efron & Michelle Randolph To Lead Netflix's Olympics Rom-Com at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/winter-games-zac-efron-michelle-randolph-netflix-rom-com-20261208",
+      "published_at": "2026-12-08T14:32:31+00:00",
+      "image_url": "https://www.youtube.com/embed/Ks_HSj1UqKI",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 100,
+      "extracted_at": "2026-12-08T14:34:44.784176+00:00",
+      "updated_at": "2026-12-08T14:34:44.784176+00:00"
+    },
+    {
+      "id": "0715c599-5369-46f8-8bda-073e1c05ea9b",
+      "title": "AOC To Run For Senate In 2028, Not The White House",
+      "summary": "Alexandria Ocasio-Cortez said that she plans to run for the U.S. Senate in 2028, bypassing a bid for the White House even though Democrats face the widest open race in a generation. Ocasio-Cortez's announcement on Tuesday came two days after Sen. Chuck Schumer (D-NY) said that he would not run for reelection, ending his career […]",
+      "content": "Alexandria Ocasio-Cortez said that she plans to run for the U.S. Senate in 2028, bypassing a bid for the White House even though Democrats face the widest open race in a generation.\n\nOcasio-Cortez's announcement on Tuesday came two days after Sen. Chuck Schumer (D-NY) said that he would not run for reelection, ending his career in elective office after the next Congress, in which he will serve as majority leader.\n\n\"I do not take a single measure of support for granted,\" Ocasio-Cortez said in a video posted on social media. \"The public trust is sacred, and should always be earned from the people, never ordained by the establishment.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nOcasio-Cortez quickly become a star of the progressive left after she defeated a long-time incumbent, Joe Crowley, in the Democratic primary in 2018, all but guaranteeing that she would be elected to Congress that November. Her decision to run for Senate — and not the White House — may entice more candidates on the left to get into the presidential race, in what is expected to be a crowded field. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/aoc-senate-2028-1237244116",
+      "published_at": "2026-12-08T14:30:52+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2022/09/GettyImages-1241179552.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 250,
+      "extracted_at": "2026-12-08T14:32:42.624202+00:00",
+      "updated_at": "2026-12-08T14:32:42.624202+00:00"
+    },
     {
       "id": "40090c9a-988f-4e69-9d47-b4a6e450468b",
       "title": "Mariana Rondón &#038; Marité Ugás To Write &#038; Direct Feature Adaptation Of Gabi Martínez’s Novel ‘Gritadero’",
@@ -22,6 +52,21 @@
       "word_count": 446,
       "extracted_at": "2026-12-08T14:30:43.587841+00:00",
       "updated_at": "2026-12-08T14:30:43.587841+00:00"
+    },
+    {
+      "id": "1eb8ce42-ecee-4fea-a26a-f4a58c1b5b3e",
+      "title": "'East of Eden': Zoe Kazan On Seeing Cathy From Different Perspectives, The \"Genius\" Of Florence Pugh &#038; Embracing The Showrunner \"Challenge\" [Interview]",
+      "summary": "Zoe Kazan is finally receiving her flowers for \"East of Eden,\" and they are beyond deserved. As the creator, showrunner, and writer (along with Alexander Chee for one episode), she shepherded an adaptation of a classic John Steinbeck novel in a manner many didn't expect. Starring Florence Pugh, Christopher Abbott, Mike Faist, and Hoon Lee, among others, the limited series was not only a streaming hit for Netflix, but also earned significant critical acclaim. Continue reading 'East of Eden': Zoe Kazan On Seeing Cathy From Different Perspectives, The \"Genius\" Of Florence Pugh & Embracing The Showrunner \"Challenge\" [Interview] at The Playlist.",
+      "content": "Zoe Kazan is finally receiving her flowers for \"East of Eden,\" and they are beyond deserved. As the creator, showrunner, and writer (along with Alexander Chee for one episode), she shepherded an adaptation of a classic John Steinbeck novel in a manner many didn't expect. Starring Florence Pugh, Christopher Abbott, Mike Faist, and Hoon Lee, among others, the limited series was not only a streaming hit for Netflix, but also earned significant critical acclaim. Continue reading 'East of Eden': Zoe Kazan On Seeing Cathy From Different Perspectives, The \"Genius\" Of Florence Pugh & Embracing The Showrunner \"Challenge\" [Interview] at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/east-of-eden-zoe-kazan-interview-20261208",
+      "published_at": "2026-12-08T14:30:00+00:00",
+      "image_url": "https://www.youtube.com/embed/M9NWvGZViCg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 101,
+      "extracted_at": "2026-12-08T14:36:43.005047+00:00",
+      "updated_at": "2026-12-08T14:36:43.005047+00:00"
     },
     {
       "id": "68abdf06-146e-4710-8c32-42c1e5821afc",
@@ -712,51 +757,6 @@
       "word_count": 404,
       "extracted_at": "2026-12-08T11:54:36.518301+00:00",
       "updated_at": "2026-12-08T11:54:36.518301+00:00"
-    },
-    {
-      "id": "cff525ad-3711-4c4f-bce0-67fe4f52a358",
-      "title": "Doomsday Twist Convinced Robert Downey Jr. to Make MCU Return Despite Worry About Ruining Endgame",
-      "summary": "Robert Downey Jr. confirms that \"tainting\" Avengers: Endgame was his biggest worry about making an MCU return. After the 2019 event movie marked the conclusion of Tony Stark's arc across the entire Marvel Cinematic Universe, it seemed like the Oscar-winner was going to ride off into the sunset from the role of Iron Man. Thus, […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Robert Downey Jr. confirms that \"tainting\" Avengers: Endgame was his biggest worry about making an MCU return. After the 2019 event movie marked the conclusion of Tony Stark's arc across the entire Marvel Cinematic Universe, it seemed like the Oscar-winner was going to ride off into the sunset from the role of Iron Man. Thus when his casting as Dr. Doom for Avengers: Doomsday was confirmed, it set up a chain of chatter about why RDJ would already go back into the fold of the franchise that made him a global superstar despite having the perfect conclusion.\n\nSpeaking at a virtual press conference for Avengers: Doomsday , Downey confirmed that he had the same conversation with himself. \"I think we were all feeling that Infinity War and Endgame had been so special to us and so we didn't want to taint that. And so we took our time (getting him back into the MCU),\" Downey said. \"And then when this came back around, it was so left field. I was like, 'Oh, that's right. That's what the MCU does at their best; they do the unexpected, you know?'\"\n\nThough Downey was mum on larger storybeat details and how those twists helped him in getting, the twist of the famous face that launched the entire franchise also being the one that would destroy the entire concept of the multiverse is certainly an intriguing one. Downey's co-star Pedro Pascal opened up about his cating as Doctor Doom, too, noting that fans have been asking for years who would take on the part opposite him on screen as the MCU's Reed Richards, adding: \"Everyone has been asking, when will this character exist and who will play him? And this is the only answer.\n\nDowney added, \"When I said yes, I knew that we'd wind up somewhere like here at some point where we get to have our class reunion and we got new players, and we have new combinations of people; it's a mutual admiration society. And I just want to get to the point where we got a bigger band back together and started anew.\"\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/doomsday-twist-convinced-robert-downey-jr-to-make-mcu-return-despite-worry-about-ruining-endgame",
-      "published_at": "2026-12-08T11:48:37+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 411,
-      "extracted_at": "2026-12-08T12:00:35.971363+00:00",
-      "updated_at": "2026-12-08T12:00:35.971363+00:00"
-    },
-    {
-      "id": "35d4e8ea-cba9-4dd4-98fe-47cf82dc8a34",
-      "title": "BBC Boss Matt Brittin To Address Staff Amid Anxiety Over Funding \"Horror Show\"",
-      "summary": "EXCLUSIVE: Matt Brittin, the BBC's director general, will attempt to calm internal jitters about the broadcaster's future during an all-staff address this week. At a perilous moment for the BBC, Brittin will field questions from employees during his monthly town hall meeting on Wednesday. The Q&#38;A will indicate the level of anxiety among staff amid […]",
-      "content": "EXCLUSIVE : Matt Brittin , the BBC 's director general, will attempt to calm internal jitters about the broadcaster's future during an all-staff address this week.\n\nAt a perilous moment for the BBC, Brittin will field questions from employees during his monthly town hall meeting on Wednesday. The Q&A will indicate the level of anxiety among staff amid continued uncertainty over the BBC's funding, which a senior insider described as a \"horror show.\"\n\nIt&#x2019;s been a year since the government's BBC charter renewal consultation, and there have been months of private talks between ministers and BBC negotiators. With only eight days of Parliament left in 2026, Labour still has not made a decision about how the BBC will collect its revenue from 2028. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Teen Social Media Ban Coming To UK In May As Government Says Tech Giants Can Avoid Ban If They Remove \"Harmful Features\" News How AI Slop & Content Creators Are Fueling A Backlash Against BBC Funding\n\nOn Tuesday, Lisa Nandy confirmed in TV interviews that the household levy is back on the table, despite the culture secretary previously ruling out the funding mechanism. Ministers are also still examining extending the licence fee to audiences who watch on-demand content on commercial streaming services but not the BBC, dubbed the &#x201C;Netflix tax.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nWhen he speaks to staff, Brittin will likely echo comments he has made in recent days. He has said that the funding crunch is a moment of \"genuine jeopardy\" for the BBC, but a sustainable financial deal will \"act as a disinfectant for misinformation\" and support the creative economy, national security, and democracy.\n\nBBC insiders have said the vacuum of information, coupled with an enormous public backlash against funding proposals, has contributed to unease among the workforce.\n\n\"People are genuinely worrying about what happens come next Christmas when the charter expires,\" one employee told Deadline. A senior insider added: \"The real horror show for the BBC is that it&#x2019;s becoming obvious the &#xA3;3.9 billion is at the very upper reach of what it&#x2019;s going to get in the future.\"\n\nNandy, the culture secretary, told BBC Breakfast on Tuesday that the government wants to put the broadcaster on a \"firm financial footing\" and will confirm its plans before the end of the year. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"We don&#x2019;t want to hand out grants to the BBC from the general pot that comes into government of people&#x2019;s money,\" she said. &#x201C;That doesn&#x2019;t mean that you can&#x2019;t raise money through other means, including asking every household to pay a licence or more households to pay a licence. And indeed there are good arguments for doing both of those things.\n\n&#x201C;I make no apology for the fact that we&#x2019;ve taken the time to carefully consider this, to make sure that we get it right, because the future of our national broadcaster is too important.&#x201D;\n\nThe BBC has been advocating for a household levy, but it was taken off the table until last week, when Prime Minister Andy Burnham became involved in plans for the corporation's future. Nandy has previously been dismissive of the household levy.\n\nIn July, she said: \"The director-general&#x2019;s view is that a household levy is much simpler, and it is much simpler, but it is also potentially more regressive. At a time when the cost of living is biting for a lot of people, I think a new tax on households is too challenging to ask most families to accept, so we are looking at a range of options for how we could potentially expand the scope.\"",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/bbc-matt-brittin-address-staff-anxiety-over-funding-1237244024",
-      "published_at": "2026-12-08T11:23:26+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/09/GettyImages-2276303003-12.00.11.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 683,
-      "extracted_at": "2026-12-08T11:24:35.165475+00:00",
-      "updated_at": "2026-12-08T11:24:35.165475+00:00"
-    },
-    {
-      "id": "5e7921d3-bed1-4a97-9061-e10748e12137",
-      "title": "Avengers: Doomsday: Anthony Mackie Reveals Sam Wilson’s True Feelings About Steve Rogers Being Back",
-      "summary": "A little over one week before Avengers: Doomsday, Sam Wilson/Captain America star Anthony Mackie has shared his thoughts on Steve Rogers' return and what he really thinks that means for Sam. From the moment Steve handed Sam the iconic Captain America shield at the end of Avengers: Endgame, Sam has been the MCU's Captain America—although […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google A little over one week before Avengers: Doomsday , Sam Wilson/Captain America star Anthony Mackie has shared his thoughts on Steve Rogers' return and what he really thinks that means for Sam. From the moment Steve handed Sam the iconic Captain America shield at the end of Avengers: Endgame , Sam has been the MCU's Captain America—although that hasn't come without its bumps in the road. The Falcon and the Winter Soldier series (which, notably, still called him Falcon in the title) dealt with that head on, with Sam exploring what it means to be Captain America as a Black man and facing rejection and delegitimization in that role from the government down.\n\nBy the end of The Falcon and the Winter Soldier , Sam had fully accepted that title, and Captain America: Brave New World saw him fully embody the role of Captain America while still addressing the complexities of that role. It is with that back drop that Doomsday becomes the first Avengers movie in which Sam is fully Captain America—and, controversially, the movie is not only bringing Steve Rogers back but also included a joke in one teaser that already seemed to undermine, or at the very least poke some fun at, Sam being Cap. Now, during the Doomsday Virtual Press Conference, Mackie has provided additional insight into what Steve's return means for Sam. Check out his comments below.\n\nDespite the complicated history with Sam being Captain America thus far, during the Doomsday Virtual Press Conference this morning, Mackie revealed that Sam is nevertheless \"excited\" for Steve's return in the movie. Additionally, Mackie shared that all these characters experience wins together in Doomsday and that they're very happy to have Steve back (even though Steve didn't have to wear a costume). This is good to hear for myriad reasons, as it suggests that, despite that one controversial moment in the teaser in which Scott Lang gets confused over who to call Cap, Doomsday will rightly acknowledge that Sam is now the one and only Captain America.\n\nThere are some interesting points to be made about this update even outside of what it means for Sam's status as Cap, though, including the confirmation that they have wins together. Thus far, the Doomsday trailers have seemed pretty doom and gloom—pun intended—so it's good to know that the Avengers will, apparently, have at least some victories in the movie. Moreover, the notion that they are happy as a group suggests that there might be a greater sense of coming together than some are currently thinking, particularly when it comes to Sam's Avengers and Bucky's New Avengers. Given that, at the same event, Sebastian Stan mentioned Bucky missing an old friend, which presumably means Sam, this may signal that schism becoming resolved in Doomsday .\n\nDo these comments have you feeling differently about Steve Rogers' return? Share your thoughts in the comments down below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/avengers-doomsday-anthony-mackie-reveals-sam-wilsons-true-feelings-about-steve-rogers-being-back",
-      "published_at": "2026-12-08T11:22:01+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 541,
-      "extracted_at": "2026-12-08T11:22:35.38506+00:00",
-      "updated_at": "2026-12-08T11:22:35.38506+00:00"
     }
   ]
 }
