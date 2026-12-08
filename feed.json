@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-08T15:24:58.514Z"
+    "updated_at": "2026-12-08T15:31:05.072Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 675,
       "extracted_at": "2026-12-08T15:24:45.388836+00:00",
       "updated_at": "2026-12-08T15:24:45.388836+00:00"
+    },
+    {
+      "id": "2a980179-1cca-4ecc-b0c2-bdd6d412d6db",
+      "title": "Move Over Rudy, People Have Some Big Feelings About David Corenswet’s Football Biopic Mr. Irrelevant",
+      "summary": "The upcoming football drama is getting some seriously emotional responses.",
+      "content": "I've always had a soft spot for a good underdog sports movie . There's something about watching someone defy the odds that gets me every time, and few movies have done that better than Rudy . But David Corenswet's upcoming football biopic, Mr. Irrelevant , is apparently giving the best sports movies (even that 1993 classic) some serious competition. The film doesn't arrive on the 2026 movie calendar until Christmas Day, but early reactions are already pouring in, and people seem to be having a pretty difficult time keeping it together.\n\nThat's some pretty serious praise, especially considering how many great sports movies we've gotten over the years. I'm not ready to put Mr. Irrelevant alongside Remember the Titans , Rudy or Miracle before seeing it myself, but Kennedy certainly isn't alone in his enthusiasm. What really caught my attention about these early reactions is just how emotional everybody seems to be getting.\n\nLeishman reshared the post, revealing she had been talking about Mr. Irrelevant . Awards Radar's Joey Magidson had a similarly emotional response , describing how hard the film made him cry. He wrote:\n\nThat is a lot of folks shedding a lot of tears. I'm not sure I'm emotionally ready for this flick, but I still can't wait to check it out.\n\nApparently, the tears aren't limited to movie critics. Pittsburgh Steelers defensive tackle Cam Heyward also weighed in after seeing the film; in the post below, he admitted he cried too many times:\n\nHeyward has spent years playing professional football, so he has a pretty good understanding of what athletes endure to make it in the NFL. If the movie hit him in the feels that hard, I'm even more curious about what Levine has put together.\n\nCorenswet certainly put in the physical preparation. The actor previously admitted that playing Superman didn't prepare him for the sprinting required to portray an NFL running back. I think that's another reason I'm interested in seeing this film. After watching Corenswet step into one of the most recognizable superhero roles imaginable, I'm curious how he'll handle portraying someone whose extraordinary accomplishments happened in real life.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/people-have-big-feelings-david-corenswet-football-biopic-mr-irrelevant",
+      "published_at": "2026-12-08T15:23:52+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/5PQPuBdQWY3xqjigHRGAvL-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 356,
+      "extracted_at": "2026-12-08T15:30:45.153956+00:00",
+      "updated_at": "2026-12-08T15:30:45.153956+00:00"
     },
     {
       "id": "afa66e3b-8bf0-47ca-a3e1-313a19fb9521",
@@ -742,21 +757,6 @@
       "word_count": 309,
       "extracted_at": "2026-12-08T13:50:41.488624+00:00",
       "updated_at": "2026-12-08T13:50:41.488624+00:00"
-    },
-    {
-      "id": "7e9de2a2-f2bd-4885-a787-c18de282c0b2",
-      "title": "Sofia Franklyn’s ‘Daddy Issues’ to Become Netflix Movie in Michael De Luca and Pam Abdy’s First Deal at Streamer",
-      "summary": "Sofia Franklyn's bestselling memoir, \"Daddy Issues,\" is being turned into a movie at Netflix in former Warner Bros. film chiefs Michael De Luca and Pam Abdy's first deal at the streamer. The $2 million acquisition is believed to be one of Netflix's biggest bids for a book and comes just one day after De Luca […]",
-      "content": "Sofia Franklyn 's bestselling memoir, \"Daddy Issues,\" is getting the film treatment at Netflix in former Warner Bros. film chiefs Michael De Luca and Pam Abdy 's first deal at the streamer.\n\nThe $2 million acquisition is believed to be one of the biggest Netflix has made for a book and comes just one day after De Luca and Abdy officially started their new roles as the execs behind a new Netflix production banner.\n\nPublished Nov. 10, \"Daddy Issues\" tells Franklyn's side of the story regarding her departure from the ever popular \"Call Her Daddy\" podcast, now solely hosted by Alex Cooper. It debuted at the top of the New York Times' nonfiction bestseller list. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nDeadline Hollywood was first to report the news.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627",
-      "published_at": "2026-12-08T13:29:26+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/sofia-franklyn.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 144,
-      "extracted_at": "2026-12-08T13:46:40.97487+00:00",
-      "updated_at": "2026-12-08T13:46:40.97487+00:00"
     }
   ]
 }
