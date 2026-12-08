@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-08T18:41:13.524Z"
+    "updated_at": "2026-12-08T18:47:07.896Z"
   },
   "articles": [
+    {
+      "id": "34fe5080-0572-4f12-bb0c-e69084bcf60d",
+      "title": "More Taylor Swift Tea Could Be Spilled Thanks To Blake Lively And An (Alleged) New Cover Story",
+      "summary": "Will we ever learn about the reported bad blood between them?",
+      "content": "Ever since the legal battle involving It Ends with Us began, there have been questions about Taylor Swift and Blake Lively ’s friendship. As the pop star got looped into the situation involving the Gossip Girl actress and Justin Baldoni, it became clear that the two women were probably not as close as they once were. Now, right on the heels of one Vanity Fair expose about Taylor Swift, there are rumors that Lively could speak to the publication and reveal more tea about the singer.\n\nOf course, this report comes on the heels of Vanity Fair publishing an expose about Taylor Swift. That story involved interviews from people who knew the pop star when she was younger , and it did not paint her in a particularly bright light. However, it also received quite a lot of backlash. Overall, that piece took the internet by storm, and another source alleged that Lively doing an interview would too, especially if she talks about her relationship with Swift:\n\nThere’s no doubt in my mind that an interview like this would go viral. Up to this point, there are a lot of rumors and allegations surrounding Swift and Lively’s friendship or lack thereof , but nothing is really confirmed.\n\nTo reiterate, this is all rumored. However, if it were to happen, it would most certainly be the talk of the town. The drama surrounding It Ends with Us was major news for a very long time, and anytime Taylor Swift is involved in anything, really, it becomes a big deal. To further prove that this kind of story would blow up, fans on Reddit are already coming to Swift’s defense, writing things like “The Swifties will destroy her if she brings up Taylor.” Again, we don’t even know if this piece is going to happen.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/more-taylor-swift-tea-could-spilled-blake-lively-alleged-cover-story",
+      "published_at": "2026-12-08T18:43:21+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/icJPbjBQnyczqhjKUR3D9m-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 303,
+      "extracted_at": "2026-12-08T18:46:54.643287+00:00",
+      "updated_at": "2026-12-08T18:46:54.643287+00:00"
+    },
     {
       "id": "e6b76cf3-3bfd-4174-acd1-7492b8550d80",
       "title": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
@@ -69,21 +84,6 @@
       "updated_at": "2026-12-08T18:30:54.686201+00:00"
     },
     {
-      "id": "af7d33d8-1c50-4c5f-b74e-7f09869e2437",
-      "title": "Alden Ehrenreich Joins Meryl Streep In 'The Corrections' At Netflix",
-      "summary": "Alden Ehrenreich is joining the Netflix series The Corrections, Netflix's series adaptation of Jonathan Franzen’s National Book Award winner from Paramount Television Studios. He joins previously announced cast members Meryl Streep and Kevin Kline. The Corrections is a comic portrait of a Midwestern family whose three unmoored adult siblings desperately resist their mother’s wish for […]",
-      "content": "Alden Ehrenreich is joining the Netflix series The Corrections , Netflix's series adaptation of Jonathan Franzen&#x2019;s National Book Award winner from Paramount Television Studios. He joins previously announced cast members Meryl Streep and Kevin Kline.\n\nThe Corrections is a comic portrait of a Midwestern family whose three unmoored adult siblings desperately resist their mother&#x2019;s wish for one last Christmas together &#x2014; each undone by the delusional ambitions that were supposed to save them from becoming their parents.\n\nEhrenreich will play Chip Lambert, a disgraced college professor in flight from his judgmental and demanding parents. The prodigal son of the Lambert family, beset with shame and financially indebted to his sister, Chip seeks redemption in ever more desperate schemes. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News 'Hoppers' Director Daniel Chong Talks Blending Chaos With Heart; Teases Pixar's 'Ghost Market' Casting Kevin Kline Joins Meryl Streep In Netflix's 'The Corrections'\n\nFranzen adapted his book for Netflix and exec produces the limited drama alongside American Fiction &#x2018;s Cord Jefferson, who also directs all episodes. Other exec producers include Mark Roybal ( Task , Mare of Easttown ) and Paul Lee ( Task , The Summer I Turned Pretty ) for wiip; Nicole Clemens ( Sexy Beast , Shantaram ); Amy Sayres and Streep. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nEhrenreich is currently filming Miami Vice '85 opposite Michael B. Jordan and Austin Butler. Next up, Ehrenreich will be seen opposite Helen Mirren in Anton Corbijn&#x2019;s A Talent for Murder , which will have its world premiere at the 2026 Toronto Film Festival. He will also star opposite Daisy Ridley in The Last Resort , which will be released theatrically in 2027. Over the summer he won a Tony Award for his performance in the Broadway play Becky Shaw.\n\nHe is repped by CAA, Linden Entertainment and Jackoway Austen Tyerman Wertheimer Mandelbaum Morris Bernstein Trainer and Klein.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/alden-ehrenreich-meryl-streep-the-corrections-1237243831",
-      "published_at": "2026-12-08T18:30:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Alden-Ehrenreich-and-Meryl-Streep.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 375,
-      "extracted_at": "2026-12-08T18:30:55.194053+00:00",
-      "updated_at": "2026-12-08T18:30:55.194053+00:00"
-    },
-    {
       "id": "5878a6f3-900b-4df5-a4db-bb5f1173b8b8",
       "title": "When ‘The X-Files’ Scared Up Big Wins at the Globes",
       "summary": "The show starring David Duchovny and Gillian Anderson won three best drama Golden Globe awards.",
@@ -97,6 +97,21 @@
       "word_count": 310,
       "extracted_at": "2026-12-08T18:30:55.301537+00:00",
       "updated_at": "2026-12-08T18:30:55.301537+00:00"
+    },
+    {
+      "id": "af7d33d8-1c50-4c5f-b74e-7f09869e2437",
+      "title": "Alden Ehrenreich Joins Meryl Streep In 'The Corrections' At Netflix",
+      "summary": "EXCLUSIVE: Alden Ehrenreich is joining the Netflix series The Corrections, Netflix's series adaptation of Jonathan Franzen’s National Book Award winner from Paramount Television Studios. He joins previously announced cast members Meryl Streep and Kevin Kline. The Corrections is a comic portrait of a Midwestern family whose three unmoored adult siblings desperately resist their mother’s wish […]",
+      "content": "Alden Ehrenreich is joining the Netflix series The Corrections , Netflix's series adaptation of Jonathan Franzen&#x2019;s National Book Award winner from Paramount Television Studios. He joins previously announced cast members Meryl Streep and Kevin Kline.\n\nThe Corrections is a comic portrait of a Midwestern family whose three unmoored adult siblings desperately resist their mother&#x2019;s wish for one last Christmas together &#x2014; each undone by the delusional ambitions that were supposed to save them from becoming their parents.\n\nEhrenreich will play Chip Lambert, a disgraced college professor in flight from his judgmental and demanding parents. The prodigal son of the Lambert family, beset with shame and financially indebted to his sister, Chip seeks redemption in ever more desperate schemes. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News 'Hoppers' Director Daniel Chong Talks Blending Chaos With Heart; Teases Pixar's 'Ghost Market' Casting Kevin Kline Joins Meryl Streep In Netflix's 'The Corrections'\n\nFranzen adapted his book for Netflix and exec produces the limited drama alongside American Fiction &#x2018;s Cord Jefferson, who also directs all episodes. Other exec producers include Mark Roybal ( Task , Mare of Easttown ) and Paul Lee ( Task , The Summer I Turned Pretty ) for wiip; Nicole Clemens ( Sexy Beast , Shantaram ); Amy Sayres and Streep. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nEhrenreich is currently filming Miami Vice '85 opposite Michael B. Jordan and Austin Butler. Next up, Ehrenreich will be seen opposite Helen Mirren in Anton Corbijn&#x2019;s A Talent for Murder , which will have its world premiere at the 2026 Toronto Film Festival. He will also star opposite Daisy Ridley in The Last Resort , which will be released theatrically in 2027. Over the summer he won a Tony Award for his performance in the Broadway play Becky Shaw.\n\nHe is repped by CAA, Linden Entertainment and Jackoway Austen Tyerman Wertheimer Mandelbaum Morris Bernstein Trainer and Klein.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/alden-ehrenreich-meryl-streep-the-corrections-1237243831",
+      "published_at": "2026-12-08T18:30:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Alden-Ehrenreich-and-Meryl-Streep.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 375,
+      "extracted_at": "2026-12-08T18:46:55.043085+00:00",
+      "updated_at": "2026-12-08T18:46:55.043085+00:00"
     },
     {
       "id": "540d2132-3785-4712-888f-ed4eb4bbbe57",
@@ -742,21 +757,6 @@
       "word_count": 350,
       "extracted_at": "2026-12-08T17:14:55.026368+00:00",
       "updated_at": "2026-12-08T17:14:55.026368+00:00"
-    },
-    {
-      "id": "09ca0473-efa3-4e18-be79-a491e23a4342",
-      "title": "Avengers: Doomsday Will Reveal a Black Panther Character's Major Evolution From the Last 2 Movies",
-      "summary": "Marvel Studios Avengers: Doomsday is about to hit theaters and forever change the Marvel Cinematic Universe franchise. The film will bring together the biggest collection of Marvel movie characters (and actors) ever seen, for a story about the Marvel Multiverse's collapse, and the one strongman figure (Doom) who steps up, claiming he will fix it. Every corner […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday is about to hit theaters and forever change the Marvel Cinematic Universe franchise. The film will bring together the biggest collection of Marvel movie characters (and actors) ever seen, for a story about the Marvel Multiverse's collapse, and the one strongman figure (Doom) who steps up, claiming he will fix it. Every corner of Earth-616 will be trying to fend off the multiversal incursions Doom is causing, including the kingdom of Wakanda, led by King M'Baku (Wilson Duke) and Shuri, the Black Panther (Letitia Wright), which will be in alliance with King Namor (Tenoch Huerta) and his undersea kingdom of Talokan.\n\nDuring a press conference for Avengers: Doomsday that ComicBook attended, Letitia Wright spoke about where we find Shuri in her role as Black Panther, and how far she's come since the events of Wakanda Forever . And apparently there's been some significant evolution with the character in the years since.\n\n\"We find Shuri in a very beautiful place. We see the results of all that she went through in Wakanda Forever ,\" Wright said. \"And that type of education, that type of life experience needs to settle somewhere. And the result of it, you need to see it. And I think this is the perfect time to see how much she's grown, how much she's developed, how much of a leader she is.\"\n\nDoomsday will need to say a lot about Shuri in very little screen time. By all indications (so far), Shuri will be part of the team that goes from Earth-616 over to Earth-10005 to face the X-Men, while others like M'Baku, Sue and Johnny Storm, Ben Grimm, Namor, and some of the Thunderbolts hang back to defend the 616 reality. However it plays out, Shuri has been conspicuously absent from the trailers, TV spots, and clips for Avengers: Doomsday , but according to Wright, not only will Shuri be there, but she will be completing an entire arc that started all the way back in Black Panther (2019). And for Letitia Wright, it's a chance to fully step into the character of Shuri.\n\n\"We're experiencing this young girl that we knew from the very beginning and loved so much her quirkiness, her funniness, her silliness – but also her intelligence – transform into a womanhood journey,\" Wright continued. \"And I like that. I like having a beautiful arc like that. She doesn't remain the same. And I'm excited for people to see that strength. I feel like it's life imitating art. I too had to go through so many things, so many losses, and so many things in life that taught me, made me a better woman. And I feel like I was able to give that and extend that to Shuri.\"\n\nDuring the press conference for Avengers: Doomsday , there was one character pairing that definitely got brought up: Reed Richards and Shuri being two of the biggest geniuses in the MCU franchise. The two will meet as respective leaders of Earth-828 and Earth-616, working cooperatively to stop the incursions that are collapsing the multiverse. But geniuses can often have trouble working with one another, so will Reed and Shuri even get along?\n\n\"I think Shuri would challenge any suggestions from Reed [Richards],\" Wright teased while talking with Reed Richards actor, Pedro Pascal. \"But I think she's wise enough that, you know, age and experience is much more of the thing that she needs to incorporate and to listen to. I think she's calming down on just being so witty without understanding; I think she's heeding the advice of the more mature fellows in her group. So I think she would listen.\n\n\"Respecting your elders,\" Pascal said, describing the bond between Reed and Shuri. \"And the elder always honoring brilliance and curiosity and making space and creating as much space as possible for that to be taken up by someone as brilliant as you. I think we would make a great team.\"\n\nWright had to agree: \"I think we make a great team.\"\n\nAvengers: Doomsday will be in theaters on December 18th.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/avengers-doomsday-will-reveal-a-black-panther-characters-major-evolution-from-the-last-2-movies",
-      "published_at": "2026-12-08T17:11:25+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 737,
-      "extracted_at": "2026-12-08T17:12:50.190541+00:00",
-      "updated_at": "2026-12-08T17:12:50.190541+00:00"
     }
   ]
 }
