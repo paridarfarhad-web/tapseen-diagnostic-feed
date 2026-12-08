@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-08T18:55:08.527Z"
+    "updated_at": "2026-12-08T18:59:08.108Z"
   },
   "articles": [
+    {
+      "id": "ff565b96-6308-4075-a234-9bcfec30045d",
+      "title": "Ynon Kreiz Says Skydance \"Can Compete With YouTube\" in Viewers",
+      "summary": "And David Ellison declares: \"AI enhances the value of IP.\"",
+      "content": "YouTube is in Ynon Kreiz 's crosshairs.\n\nSpeaking on Tuesday at the UBS Global Media and Communications Conference, Kreiz called out the user-generated tube site &#x2014; several times. Skydance , which is the combination of Paramount, Skydance and now Warner Bros. Discovery, has the second-largest audience in the industry, if you combine Paramount and Warner Bros. Discovery's numbers from Nielsen's latest The Gauge report. The only platform with more engagement is the very one Kreiz aims to swap places with.\n\n\"We believe we can compete with YouTube in terms of eyeballs,\" the Skydance co-CEO said bluntly.\n\nThat blunt demeanor is exactly what the other Skydance co-CEO David Ellison brought Kreiz in for. Ellison fancies himself a creative; Kreiz is a no-nonsense businessman. The former chairman and CEO of Mattel told UBS' John Hodulik (again, several times) that his plan to cut $6 billion in non-content costs is no big deal, basically.\n\nSkydance plans to spend $30 billion on content in the coming year. Ellison's and Kreiz's pledge to the creative community is 30 theatrical releases annually and an eye-popping amount of TV.\n\nEllison says Skydance won't be as robotic as his counterpart. He doesn't want to make one-off movies: The mogul is looking for five-film, 10-year deals with the industry's top filmmakers. If those directors happen to like AI , cool, so does Ellison. If they don't, well, that's fine too.\n\nEllison on Tuesday declared \"the controllability problem\" surrounding AI to be \"solved.\"\n\n\"We think these are tools for artists, where our job is to build the tool and put them in the artist&#x2019;s hands,\" he said. \"If they want to dial that knob to '100,' they can. If they want to use 10 percent of it, they can. We think that should be the the artist&#x2019;s decision.&#x201D;\n\nThat said, the potential to use AI as a cost-cutting filmmaker tool is massive, Ellison said.\n\n\"When James Cameron made the first Terminator movie in 1983, it was made for $4 million and change. If you want to shoot that same movie today, it's $70 million,\" he said. \"If you ask a room full of studio executives, 'How many first-time filmmakers with an original idea starring a bodybuilder who is not Arnold Schwarzenegger yet are you going to give $70 million to?' I mean, I ask this room: 'How many of you would raise your hands in that situation?'\"\n\nAs Ellison intended, hands did not shoot up.\n\n\"That's the answer,\" Ellison said. \"I don't think it's going to cost $4 million again, but it could cost $10 (million), and that will be a really powerful unlock to the creative community, and new voices and artists that can actually come forward and tell their stories. And so, do you think AI sort of enhances the value of IP? Absolutely, AI enhances the value of IP.\"",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/ynon-kreiz-skydance-vs-youtube-david-ellison-talks-ai-1236772112",
+      "published_at": "2026-12-08T18:58:15+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 472,
+      "extracted_at": "2026-12-08T18:58:55.572082+00:00",
+      "updated_at": "2026-12-08T18:58:55.572082+00:00"
+    },
     {
       "id": "fd36223f-58cb-4218-a1ca-b7b67bf00037",
       "title": "Vevo Music Video Service To Shut Down In Early 2027",
@@ -742,21 +757,6 @@
       "word_count": 1484,
       "extracted_at": "2026-12-08T17:28:50.657074+00:00",
       "updated_at": "2026-12-08T17:28:50.657074+00:00"
-    },
-    {
-      "id": "1b526637-0db2-423e-9dc7-6a5f13fe6b28",
-      "title": "‘Painter’ Trailer: Amber Midthunder &#038; Walton Goggins Star In Action Thriller From ‘John Wick’ Creator &#038; James Cameron",
-      "summary": "After kicking plenty of ass in “ Prey ,” Amber Midthunder is getting another shot at leading her own action movie. The actress stars opposite Walton Goggins in “ Painter ,” an espionage thriller written by “ John Wick ” creator Derek Kolstad and executive produced by James Cameron . The film comes from veteran stunt coordinator Garrett Warren , a longtime Cameron collaborator making the jump to directing. Continue reading ‘Painter’ Trailer: Amber Midthunder & Walton Goggins Star In Action Thriller From ‘John Wick’ Creator & James Cameron at The Playlist.",
-      "content": "After kicking plenty of ass in “ Prey ,” Amber Midthunder is getting another shot at leading her own action movie. The actress stars opposite Walton Goggins in “ Painter ,” an espionage thriller written by “ John Wick ” creator Derek Kolstad and executive produced by James Cameron . The film comes from veteran stunt coordinator Garrett Warren , a longtime Cameron collaborator making the jump to directing. Continue reading ‘Painter’ Trailer: Amber Midthunder & Walton Goggins Star In Action Thriller From ‘John Wick’ Creator & James Cameron at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/painter-trailer-amber-midthunder-walton-goggins-20261208",
-      "published_at": "2026-12-08T17:25:01+00:00",
-      "image_url": "https://www.youtube.com/embed/Dp2OqbNz9yQ",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 92,
-      "extracted_at": "2026-12-08T17:26:52.16865+00:00",
-      "updated_at": "2026-12-08T17:26:52.16865+00:00"
     }
   ]
 }
