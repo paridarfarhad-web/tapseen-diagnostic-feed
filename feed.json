@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-08T19:31:12.738Z"
+    "updated_at": "2026-12-08T19:39:11.065Z"
   },
   "articles": [
+    {
+      "id": "748b1597-0392-41c6-b3b2-9f260b4aee2e",
+      "title": "New York Times \"Uniquely Positioned\" To Drive Letterboxd Growth, CEO Says, After $330 Million Acquisition",
+      "summary": "New York Times president and chief executive Meredith Kopit Levien sees the company’s deal for popular cinephile social platform Letterboxd driving subscribers, revenue and profit as its newest “quality” vertical after great success with sports, games, recipes and shopping. “Our essential subscription strategy is about building products that are so good, so differentiated that people […]",
+      "content": "New York Times president and chief executive Meredith Kopit Levien sees the company&#x2019;s deal for popular cinephile social platform Letterboxd driving subscribers, revenue and profit as its newest &#x201C;quality&#x201D; vertical after great success with sports, games, recipes and shopping.\n\n&#x201C;Our essential subscription strategy is about building products that are so good, so differentiated that people seek them out by name, build direct relationships and make real room for them in their lives — and Letterboxd certainly does that,&#x201D; she said at the UBS media conference in NYC a day after the company announced its $330 million cash purchase of the fast-growing New Zealand-based global platform. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News New York Times Clinches Deal to Acquire Letterboxd For $330 Million News Trump's \"Noisy Name-Calling\" Mocked By NYT After Bored POTUS Starts Thanksgiving Ranting Against Reporter's Nvidia Dispatch\n\nLetterboxd &#x201C;is known for its trustworthiness, and its quality, one that leaves users feeling nourished,&#x201D; she said. It's also \"a product and a business that has already had real success&#x201D; and the Times &#x201C;is uniquely well positioned to throw gas on that fire.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nPart of an expansion will likely include video, which she said is a focus of the company across its offerings.\n\nThe CEO also weighed in on the NYT&#x2019;s lawsuit late Monday against the AI division of Elon Musk&#x2019;s SpaceX for unauthorized use of its articles.\n\nIt has previously sued OpenAI for the same reason and that case is moving forward.\n\n&#x201C;The stakes are really, really high here, not just for the Times and journalism but for society generally, and we are not letting anyone off the hook. If you want to use our copyrighted works, you have to pay us for it.&#x201D;\n\nShe said it&#x2019;s hard to &#x201C;overstate the enormity of our investment in reporting,&#x201D; which is &#x201C;why this matters so much &#x2026; We are going to enforce our rights. The law is on our side here.&#x201D;\n\nSpaceX has copied millions of works and used it &#x201C;to build a substitute product. We feel really confident we have strong claims here, as in the other suits.&#x201D;",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/new-york-times-letterboxd-growth-1237244187",
+      "published_at": "2026-12-08T19:37:03+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2022/08/letterboxd-logo-v-neg-rgb-1000px.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 416,
+      "extracted_at": "2026-12-08T19:38:56.995033+00:00",
+      "updated_at": "2026-12-08T19:38:56.995033+00:00"
+    },
     {
       "id": "1a76d3e0-40f8-4064-96f6-9a0584292ea3",
       "title": "White House Communications Director Steven Cheung To Depart",
@@ -742,21 +757,6 @@
       "word_count": 367,
       "extracted_at": "2026-12-08T18:00:59.293364+00:00",
       "updated_at": "2026-12-08T18:00:59.293364+00:00"
-    },
-    {
-      "id": "00cc0809-0839-4a4b-9aee-880e29cbb8ca",
-      "title": "‘GTA 6’: Jason and Lucia Actors Manni Perez, Dylan Rourke Sign With UTA (EXCLUSIVE)",
-      "summary": "Everyone's new favorite crime duo is reuniting outside Vice City: Manni L. Perez and Dylan Rourke, who star as Lucia Caminos and Jason Duval, in Rockstar Games’ “Grand Theft Auto VI” have both signed with talent agency UTA. UTA will represent the actors, who did the voice and motion-capture acting for the Bonnie-and-Clyde-style pair at […]",
-      "content": "Everyone's new favorite crime duo is reuniting outside Vice City: Manni L. Perez and Dylan Rourke , who star as Lucia Caminos and Jason Duval, in Rockstar Games&#x2019; &#x201C; Grand Theft Auto VI&#x201D; have both signed with talent agency UTA.\n\nUTA will represent the actors, who did the voice and motion-capture acting for the Bonnie-and-Clyde-style pair at the center of the &#x201C; GTA 6 \"storyline, in all areas, expanding their footprint across film, television, speaking engagements, endorsements, personal appearances, and more. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nSince its release on Nov. 19, &#x201C;GTA 6&#8243; has become the biggest entertainment release (across film, TV and video games) of all time with a record $3.79 billion in first day sales , as reported by Rockstar Games parent company Take-Two Interactive.\n\nA New York native of Dominican and Puerto Rican descent, Perez studied acting at NYU&#x2019;s Tisch School of the Arts. Her television credits include &#x201C;Law & Order: Special Victims Unit,&#x201D; &#x201C;The Blacklist,&#x201D; &#x201C;Jessica Jones&#x201D; and &#x201C;Chicago P.D.&#x201D; She previously voiced a blackjack dealer in Grand Theft Auto Online.\n\nRourke has appeared in &#x201C;Grey&#x2019;s Anatomy,&#x201D; &#x201C;Modern Family,&#x201D; &#x201C;Station 19&#8243; and &#x201C;9-1-1: Lone Star,&#x201D; as well as the films &#x201C;Send It!&#x201D; and &#x201C;Bury the Bride.&#x201D; Onstage, he played Happy Loman in Ruskin Theatre&#x2019;s 70th-anniversary revival of Arthur Miller&#x2019;s &#x201C;Death of a Salesman.&#x201D;\n\nThe first trailer for &#x201C;GTA 6,&#x201D; a game that was in the works for more than a decade, drew more than 93 million YouTube views in its first 24 hours, setting a record for a nonmusic video debut on the platform. Its extended preview video on Netflix&#x2019;s global film chart with 31.1 million views in four days when it debuted in August. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe game is currently with the original &#x201C;The Legend of Zelda: Ocarina of Time&#x201D; for the tied for the highest-rated video game ever on Metacritic, with a score of 99. &#x201C;GTA 6&#8243; is also nominated in eight categories at Thursday's 2026 Game Awards, including Game of the Year and Best Performance for Perez&#x2019;s portrayal of Lucia.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/GTA-6-actors-Jason-Lucia.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 373,
-      "extracted_at": "2026-12-08T18:12:56.3309+00:00",
-      "updated_at": "2026-12-08T18:12:56.3309+00:00"
     }
   ]
 }
