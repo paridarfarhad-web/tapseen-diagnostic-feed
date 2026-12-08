@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-08T19:17:11.250Z"
+    "updated_at": "2026-12-08T19:21:11.498Z"
   },
   "articles": [
+    {
+      "id": "cc59a648-c345-4a7c-af1d-94c1754c8cb5",
+      "title": "Streaming Users Are Really Settling Into Their Subscription Choices",
+      "summary": "New data from Antenna finds that premium-streaming signups are down 9 percent this fall, when churn has hit a three-year low.",
+      "content": "It seems we're all finally settling into our self-created, a la carte streaming-subscriptions bundle &#x2014; at least when it comes to the premium-TV apps.\n\nOn Tuesday, the subscription-economy-focused research company Antenna found that \"streamers are adding fewer new subscribers this fall but keeping more of the ones they have.\" The data particulars: premium SVOD signups have declined 9 percent year-over-year in September (-8 percent) and October (-10 percent). Meanwhile, premium SVOD churn fell to 4.3 percent in October, the lowest for the month in three years. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nThe fall (September-December) is an especially crucial time in a streaming platform's year: In 2025, 40 percent of streaming's gross adds came during the time period, more than any other four-month stretch. Why? Simple: Black Friday Week (drove 12.3 million signups in 2025, 2.8x the full-year average; Antenna will release its Black Friday Week '26 data next week) and NFL football (exclusive NFL games bring in the most signups of any kind of content).\n\nApple TV is a bit of an outlier worth discussing. Antenna estimates Ted Lasso season four drove 1.2 million signups to the service in its first 14 days and 3.5 million in three months. Given its August premiere, quite a few of the Lasso signups came in the fall. Brothers , the meta comedy series starring Matthew McConaughey and Woody Harrelson (Sept. 24), drove 509,000 Apple TV signups in its first two weeks, more than any other new series so far this season.\n\nAntenna lumps together Apple TV, Paramount+, HBO Max , Netflix , Peacock, Starz, Disney+, Hulu and Fox One as the industry's \"premium\" SVOD platforms. Fox One (+36 percent, which is not unexpected from a new service with a small user base) and Paramount+ (+8 percent) were the only to grow their signups from the prior-year period in September/October 2026. Netflix (-27 percent) and HBO Max (-19 percent) had the largest declines &#x2014; both services are considered mature in terms of their total addressable market.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/streaming-subscription-signups-churn-fall-2026-data-update-1236771905",
+      "published_at": "2026-12-08T19:19:38+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 348,
+      "extracted_at": "2026-12-08T19:20:56.342312+00:00",
+      "updated_at": "2026-12-08T19:20:56.342312+00:00"
+    },
     {
       "id": "fbc3d7c5-947b-4592-9c90-cce95461461f",
       "title": "'Wicker': Read The Screenplay That Weaves An Unconventional Love Story Into A Satire On Sex And Marriage",
@@ -100,8 +115,8 @@
     },
     {
       "id": "fd36223f-58cb-4218-a1ca-b7b67bf00037",
-      "title": "Vevo Music Video Service To Shut Down In Early 2027",
-      "summary": "Digital music video company Vevo will be ceasing its operations in early 2027, its board of directors announced Tuesday in a press release. \"Vevo will wind down operations, with a phased transition of sales and video operations taking place through the first quarter of 2027,\" it said. “Sony Music and Universal Music Group will each […]",
+      "title": "Vevo Music Video Service To Shut Down In Early 2027 After 17 Years",
+      "summary": "Digital music video company Vevo will be ceasing operations early next year, its board of directors said Tuesday. \"Vevo will wind down operations, with a phased transition of sales and video operations taking place through the first quarter of 2027,\" it said. “Sony Music and Universal Music Group will each work separately with Vevo and […]",
       "content": "Digital music video company Vevo will be ceasing its operations in early 2027, its board of directors announced Tuesday in a press release.\n\n\"Vevo will wind down operations, with a phased transition of sales and video operations taking place through the first quarter of 2027,\" it said.\n\n&#x201C;Sony Music and Universal Music Group will each work separately with Vevo and YouTube throughout the process to ensure a smooth transition for artists, fans, advertisers and labels,\" the release said.\n\nThe release confirmed that videos will continue to be available on official YouTube channels. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Teen Social Media Ban Coming To UK In May As Government Says Tech Giants Can Avoid Ban If They Remove \"Harmful Features\" News How AI Slop & Content Creators Are Fueling A Backlash Against BBC Funding\n\nVevo, which launched 17 years ago to this day (December 8), focused in recent years on selling advertising against official music videos on YouTube and other platforms, and original programming, including live performance videos shot exclusively for Vevo. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n&#x201C;Vevo was created when the digital music video landscape was just beginning to take shape,\" said Alan Price, Vevo CEO. \"We helped establish a premium, accessible home for music videos and showed the value of investing in the format and its global audience.\n\n&#x201C;We are proud of what Vevo has built alongside artists, labels, partners, and fans. The Board and I are grateful to everyone who contributed to that work over the past 17 years. We are committed to supporting Vevo&#x2019;s employees and all of our partners through this transition,&#x201D; added Price.\n\nVevo is estimated to employ around 400 staff.\n\nUniversal Music Group is a co-owner of Vevo alongside Sony Music Entertainment.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/vevo-music-video-service-shutting-down-1237244369",
@@ -110,8 +125,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 353,
-      "extracted_at": "2026-12-08T18:54:55.926897+00:00",
-      "updated_at": "2026-12-08T18:54:55.926897+00:00"
+      "extracted_at": "2026-12-08T19:18:56.968178+00:00",
+      "updated_at": "2026-12-08T19:18:56.968178+00:00"
     },
     {
       "id": "32345f15-ba22-467a-8639-f3dbe71a1052",
@@ -742,21 +757,6 @@
       "word_count": 278,
       "extracted_at": "2026-12-08T17:38:51.533469+00:00",
       "updated_at": "2026-12-08T17:38:51.533469+00:00"
-    },
-    {
-      "id": "6eb98c51-ded0-4ee9-b3ce-5ed9907cd85a",
-      "title": "New Ghost of Tsushima Anime Confirms 2028 Release With First Look Trailer - Watch Now",
-      "summary": "©GoTLAC / ™SIE Ghost of Tsushima is readying to make its official anime debut, and now it has dropped the first look at the new series in motion with its first trailer. Ghost of Tsushima has been a breakout video game franchise hit with Sony Interactive Entertainment, and it's been such a hit that the franchise is coming […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Ghost of Tsushima is readying to make its official anime debut, and now it has dropped the first look at the new series in motion with its first trailer. Ghost of Tsushima has been a breakout video game franchise hit with Sony Interactive Entertainment, and it's been such a hit that the franchise is coming out with all sorts of new projects. The most interesting of which is a new anime series in development for the past year or so now , and it looks like it's going to be worth the wait.\n\nGhost of Tsushima Legends was first announced to be in the works in 2025 as a big collaboration between HAYATE and many of Sony Group Corporation and Sony Pictures Entertainment's various divisions across Crunchyroll, Aniplex, Sony Music, and PlayStation Productions for its new effort. Confirming that it's set to release sometime in 2028 with Crunchyroll, you can check out the first look trailer for the new anime below revealing one of the first key members of the cast making their debut.\n\nGhost of Tsushima Legends is currently scheduled for a release sometime in 2028, but concrete release date has been announced as of this time. It will be exclusively streaming with Crunchyroll when it hits, and this new trailer confirms that Kappei Yamaguchi will be joining the Japanese voice cast alongside Mayumi Saco and Shinya Fukumatsu in currently unconfirmed roles. But with it being so far off from the time of this writing , it's likely going to be a while before we get more concrete information about it as well.\n\nThe first members of the production staff have been revealed for Ghost of Tsushima Legends , however, as Takanobu Mizuno will be directing the new anime for Kamikaze Douga with Satoshi Maejima and Gen Urobuchi writing the scripts. Takashi Okazaki will be handling the character designs with HAYATE overseeing its production in collaboration with Aniplex and Sony Music overseeing the music. And as a major collabortation between all of these Sony companies, fans familiar with the game will be able to jump right in too.\n\nGhost of Tsushima Legends will be based on the online multiplayer mode of the Ghost of Tsushima game of the same name , \"A massive army of the Mongol Empire led by Khotun Khan invaded Tsushima late in the 13th century,\" the story synopsis teases. \"The samurai stood bravely against the Great Yuan dynasty’s army and their demonic oni before the island was devastated. Amid the corpses of the fallen samurai, the Ghost rises from the Underworld. A mysterious storyteller brings to life the epic tale of the legendary Ghost of Tsushima.\"\n\nThis first look trailer for the new series teases that it's going to have a rather unique look compared to other anime projects, but it's unfortunately not yet enough to truly judge whether or not it's going to hit the mark when it lands. But with so many cool video game anime releases in the last few years , there's a lot of hope that this one also follows in those same steps. How are you liking the look of Ghost of Tsushima Legends so far? Let us know your thoughts in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/anime/news/new-ghost-of-tsushima-anime-confirms-2028-release-with-first-look-trailer-watch-now",
-      "published_at": "2026-12-08T17:37:30+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 593,
-      "extracted_at": "2026-12-08T17:38:52.00907+00:00",
-      "updated_at": "2026-12-08T17:38:52.00907+00:00"
     }
   ]
 }
