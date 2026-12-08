@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-08T11:00:55.844Z"
+    "updated_at": "2026-12-08T11:18:49.337Z"
   },
   "articles": [
+    {
+      "id": "44da4e47-5a42-4b47-889b-df7835bf5101",
+      "title": "Zelda Perkins, The Harvey Weinstein Victim &#038; Campaigner, Says Channel 4 &#038; ITN Were \"Dishonest\" About NDAs",
+      "summary": "Zelda Perkins, a Harvey Weinstein victim who is a world-leading campaigner on banning non-disclosure agreements (NDA), has said bosses at Channel 4 and ITN were previously \"dishonest\" about NDA use. Perkins was the first person to appear in front of the influential Digital, Culture, Media &#38; Sport Committee's inquiry into NDAs, which was sparked by […]",
+      "content": "Zelda Perkins , a Harvey Weinstein victim who is a world-leading campaigner on banning non-disclosure agreements (NDA), has said bosses at Channel 4 and ITN were previously \"dishonest\" about NDA use.\n\nPerkins was the first person to appear in front of the influential Digital, Culture, Media & Sport Committee's inquiry into NDAs , which was sparked by Russell Brand's prison sentence and the allegations against David Walliams (which Walliams denies).\n\nShe criticized Channel 4 and Channel 4 News maker ITN's previous lack of action on NDAs and also called out audio studio Global for use of confidentality clauses. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Inside The Huw Edwards Scandal: How Documentary On Disgraced BBC Presenter Became A Channel 4 Nightmare Documentary Channel 4 Pulls Huw Edwards Documentary After Fierce Backlash\n\nPerkins accused ex-ITN bosses Deborah Turness and Rachel Corp, and former Channel 4 chief Alex Mahon, of being \"dishonest about the use of NDAs.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nShe said when she challenged Mahon, Mahon responded by saying: \"Well of course we have to have a choice of using confidentiality clauses when we believe it is appropriate.&#x201D;\n\n\"This is a real problem,\" Perkins told the comittee. \"This is in the public domain.\"\n\nPerkins referenced Deadline's report from last year that found Channel 4 had paid out nearly &#xA3;5M ($6.5M) to ex-employees to prevent complaints escalating, but in doing so, stipulated that they do not discuss matters relating to the company. This came despite Channel 4 repeatedly saying that it never used NDAs to cover up wrongdoing. At the time, Perkins accused Channel 4 of \"playing legal God\" in what it allows former employees to express about the broadcaster.\n\nPerkins was criticizing the former leadership at both Channel 4 and ITN and both organizations now have new chief executives. With the UK bringing in new laws preventing NDAs from covering up harassment or discrimination, new Channel 4 boss Priya Dogra recently said the network uses confidentality clauses in a limited way with \"pretty large caveats.\" Last month, Deadline revealed that Channel 4 News boss Esme Wren had emailed staff telling them her division no longer engages in the practice. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nGlobal confidentiality clauses \"insane and improper\"\n\nTurning to Global, Perkins, who broke her NDA in 2017 to say she was abused by Weinstein and has since become a top campaigner, said she has seen confidentiality clauses used by the LBC and News Agents network that are \"insane and improper.\"\n\nShe claimed she has seen Global contracts that have separate confidentiality agreements, which say you \"can&#x2019;t speak about anything forever and that will also continue to your personal representatives in the event of your death.\"\n\nSangita Myska, a high-profile ex-LBC presenter, has previously said \"extremely onerous and lasting contractual restrictions\" prevented her from discussing the circumstances of her exit from the radio station in 2024.\n\nDeadline has reached out to Channel 4, ITN and Global for comment.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/zelda-perkins-channel-4-itn-dishonest-ndas-1237244044",
+      "published_at": "2026-12-08T11:18:27+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Investitures-2026-1000.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 571,
+      "extracted_at": "2026-12-08T11:18:35.578281+00:00",
+      "updated_at": "2026-12-08T11:18:35.578281+00:00"
+    },
     {
       "id": "ed0ad0d3-aa94-4cd7-8dee-9afc28326aac",
       "title": "Disney+ UK Shows To Be Preserved By BFI",
@@ -742,21 +757,6 @@
       "word_count": 612,
       "extracted_at": "2026-12-08T01:17:54.557737+00:00",
       "updated_at": "2026-12-08T01:17:54.557737+00:00"
-    },
-    {
-      "id": "f16122e1-93d7-4361-8347-95a87f124379",
-      "title": "Sorry Will Ferrell, Elf Star Says One Of The Movie’s Best Scenes Could Have Been ‘Really Creepy’",
-      "summary": "Singing aloud for all to hear.... even in the bathroom.",
-      "content": "With the holiday season upon us, Will Ferrell is once again venturing “through the sea of swirly twirly gum drops” and into fans' homes. One of the best films of the 2000s , Jon Favreau's Elf is still a beloved classic, in great part due to Ferrell’s wholesome portrayal of Buddy, a human raised by one of Santa’s elves. Over the years some wild Elf stories have come down the pipeline , and that continues to be the case. Interestingly enough, one star from the 2003 holiday movie said one of the most hilarious scenes could have been “really creepy.”\n\nThis particular scene finds Jovie ( Zooey Deschanel ) singing “Baby, It’s Cold Outside” while in the shower, only to understandable freak out when she hears Buddy singing along. What we have is set of early ‘00s movie hijinks, with Ferrell's Buddy covering his eyes and running into the stall doors.\n\nNow, I’d be the first to admit that some movies from the early aughts haven’t aged well. That includes some aspects of Love Actually , another beloved Christmas movie. Yet in Elf ’s case, the scene doesn’t feel creepy, and that’s thanks to Buddy's wholesomeness. He doesn’t look in the shower or make a crude comment, as he just wants to “sing loud for all to hear.” His behavior is largely childlike throughout the movie, which the actor nails to candy cane perfection.\n\nI certainly agree with Richter about it being \"sweet,\" though it may have been very different if the movie had gone down the darker path that was originally intended. Luckily, instead of being a cringey moment, it has remained a popular part of the movie and speaks to the fish-out-of water nature of the story. Funny enough, two of Ferrell’s kids recreated it , and the video of that went viral.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/elf-andy-richter-talks-will-ferrell-shower-scene-almost-being-really-creepy",
-      "published_at": "2026-12-08T01:15:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/2xxN8xb3ke3LrUmqMEfExN-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 305,
-      "extracted_at": "2026-12-08T01:21:54.456779+00:00",
-      "updated_at": "2026-12-08T01:21:54.456779+00:00"
     }
   ]
 }
