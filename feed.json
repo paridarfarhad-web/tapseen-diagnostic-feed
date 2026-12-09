@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T15:06:07.161Z"
+    "updated_at": "2026-12-09T15:08:08.183Z"
   },
   "articles": [
+    {
+      "id": "34448d5f-16cc-424b-86e0-76aa31983562",
+      "title": "Glasgow Film Festival To Open With Tom Nicoll's 'Salvation'; 'Barbie' Star Sharon Rooney's 'Fight Me' Set For World Premiere",
+      "summary": "The Glasgow Film Festival has announced that its opening night film for the 2027 edition will be the UK premiere of Salvation, the debut feature from Glasgow writer-director Tom Nicoll. The darkly comic thriller, which had its world premiere at the Toronto Film Festival in September, follows a tenacious aspiring guru who goes to extreme […]",
+      "content": "The Glasgow Film Festival has announced that its opening night film for the 2027 edition will be the UK premiere of Salvation , the debut feature from Glasgow writer-director Tom Nicoll.\n\nThe darkly comic thriller, which had its world premiere at the Toronto Film Festival in September, follows a tenacious aspiring guru who goes to extreme measures to pay off the debts he&#x2019;s accrued from trying, and failing, to set up an online life-coaching business in a post-industrial Scottish town.\n\nTouching on the world of the male influencer culture and how it might be affecting the young men who come into its orbit, the film blends mounting tension, dark comedy and a forensic focus on its protagonist to explore the very modern story of a delusional life coach spiralling out of control. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories Festivals French Drama 'A Place For Her' Wins Audience Award At Glasgow Film Festival As Event Wraps With James McAvoy's 'California Schemin' Festivals Ashland Hill, Goldfinch & Media Finance Capital Execs Assess State Of Indie Film Financing: \"We're In A Period Of Morphing\" -- Glasgow Film Festival\n\nSalvation shot in just 19 days at locations across Greenock and Glasgow. The film stars Liam Harkins, Stephen McMillan, Kathleen McDermott and Conor McCarron. It was produced by Dom Riley, Nicoll, Scott Trotter and Sophie Chater and exec produced by Kieran Hannigan for Screen Scotland and Catherine Bray through Scottish production company Lane Films. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nGFF will also host the world premiere of Glasgow-shot black comedy Fight Me , which stars Barbie &#x2019;s Sharon Rooney. It will be the festival&#x2019;s first Lord Provost of Glasgow Gala, a new civic partnership that celebrates the city&#x2019;s creativity and screen talent, in recognition of cinema&#x2019;s important role in the cultural life of Glasgow.\n\nFight Me is the debut feature from Glasgow writer-director Sarah Grant and stars Rooney, Chris Jenks, Peter Mullan and Jane McCarry, with the narration from comedy legend Dawn French.\n\nIt follows Terry, a woman with no life beyond the period romance books she reads. She is forced into the real world when a glib comment at work causes her to punch the office misogynist, Kier, in the face. While everything in her screams to apologise and restore the office status quo, she can&#x2019;t help but notice that things are better for everyone after the punch. The film was produced by Karen Kelly and Penny Cobham. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nFurther films included at GFF this year include Strong Son , Ian Bawa&#x2019;s drama following a bodybuilder who returns home to care for his ageing father, and Ladies and Gentlemen, Brian Mulroney , Matthew Rankin&#x2019;s inventive archival collage exploring the rise and political legacy of Canada&#x2019;s former prime minister. Both films are part of GFF&#x2019;s Country Focus strand dubbed Great Takes: Canadian Cinema.\n\nGFF&#x2019;s retrospective strand includes Citizenfour , Death Watch , Minority Report and Peeping Tom .\n\nThe Glasgow Film Festival takes place February 24 &#x2013; March 7, 2027.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/glasgow-film-festival-salvation-barbie-sharon-rooney-1237245404",
+      "published_at": "2026-12-09T15:07:25+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Salvation-Film.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 579,
+      "extracted_at": "2026-12-09T15:07:51.114968+00:00",
+      "updated_at": "2026-12-09T15:07:51.114968+00:00"
+    },
     {
       "id": "e37f7213-7e3f-449d-b487-e1384d5b4e10",
       "title": "UK's Film &#038; TV Charity Boss Marcus Ryder Exiting After Three Years",
@@ -742,21 +757,6 @@
       "word_count": 199,
       "extracted_at": "2026-12-09T14:03:47.087208+00:00",
       "updated_at": "2026-12-09T14:03:47.087208+00:00"
-    },
-    {
-      "id": "d8772a60-153b-4f5a-afe2-43b644fe4d69",
-      "title": "‘Light Pillar’ Exclusive Trailer: Xu Zao’s Animated Sci-Fi Debut Dreams Of The Moon &#038; Mourns Cinema",
-      "summary": "A love story set against the death of a movie studio, “ Light Pillar ,” the feature debut of acclaimed Chinese animator Xu Zao , imagines a future where humanity can travel to the moon, but the physical spaces where filmmakers once dreamed up such possibilities are disappearing. Blending hand-drawn animation and live action, the formally adventurous science-fiction romance premiered in the Perspectives section of the 2026 Berlin International Film Festival. Continue reading ‘Light Pillar’ Exclusive Trailer: Xu Zao’s Animated Sci-Fi Debut Dreams Of The Moon & Mourns Cinema at The Playlist.",
-      "content": "A love story set against the death of a movie studio, “ Light Pillar ,” the feature debut of acclaimed Chinese animator Xu Zao , imagines a future where humanity can travel to the moon, but the physical spaces where filmmakers once dreamed up such possibilities are disappearing. Blending hand-drawn animation and live action, the formally adventurous science-fiction romance premiered in the Perspectives section of the 2026 Berlin International Film Festival. Continue reading ‘Light Pillar’ Exclusive Trailer: Xu Zao’s Animated Sci-Fi Debut Dreams Of The Moon & Mourns Cinema at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/light-pillar-exclusive-trailer-xu-zao-animated-sci-fi-20261209",
-      "published_at": "2026-12-09T13:55:00+00:00",
-      "image_url": "https://www.youtube.com/embed/vtJ1mgsXNZI",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 92,
-      "extracted_at": "2026-12-09T13:55:46.964903+00:00",
-      "updated_at": "2026-12-09T13:55:46.964903+00:00"
     }
   ]
 }
