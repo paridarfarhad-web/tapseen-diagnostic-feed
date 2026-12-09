@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T00:29:24.463Z"
+    "updated_at": "2026-12-09T00:35:27.741Z"
   },
   "articles": [
+    {
+      "id": "93082e2c-fe5b-4c49-85c9-b524e74664fb",
+      "title": "'Scream 8' Moving Forward with Star Isabel May and Directors Vanessa and Joseph Winter",
+      "summary": "Spyglasses's most recent entry grossed $207 million globally.",
+      "content": "Spyglass has dialed up a pair of directors for its next Scream movie.\n\nVanessa and Joseph Winter will direct Scream 8 , with Isabel May returning to star after joining the franchise with this year's Scream VII as Tatum Evans, the daughter of Neve Campbell's Sydney Prescott. Campbell has said she'll return for the film as well.\n\nParamount released Scream VII in February and it now stands as the 30-year-old franchise's highest grossing entry with $207 million globally. Original Scream scribe Kevin Williamson made his directorial debut with the project, which also brought back original star Mathew Lillard alongside Courteney Cox, reprising her role as Gale Weathers. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Movies Kevin Williamson Says He Won't Return to Direct 'Scream 8' TV How '1923' Paved the Path to Next 'Yellowstone' Prequel Series '1944'\n\nRecent Scream mainstay Guy Busick will pen the new script after writing Scream (2022), Scream VI (2023) and Scream 7 . He'll work from an earlier draft by Nora and Lilla Zuckerman.\n\nMarried filmmkaking duo the Winters are behind the horror comedy Deadstream , which bowed at South by Southwest in 2022, and directed a segment of the horror anthology film V/H/S/99 . They are also attached to direct Amityville as well as a feature called Future Me , based on a viral Reddit short story. They are repped by WME, TFC Management and Hansen Jacobson.\n\nMay will next be seen in Paramount's inspirational football drama Mr. Irrelevant , which bows at Christmas. She broke out as one of the stars of Taylor Sheridan's 1883 . She is repped by CAA and Felker McGinnis.\n\nVariety was first to report the news.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/scream-8-moving-forward-with-star-isabel-may-1236772490",
+      "published_at": "2026-12-09T00:34:06+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 294,
+      "extracted_at": "2026-12-09T00:35:10.641152+00:00",
+      "updated_at": "2026-12-09T00:35:10.641152+00:00"
+    },
     {
       "id": "837f7538-c527-4486-8e75-6ab23adf39d8",
       "title": "Ant-Man &#038; Mr. Fantastic Show Off Their Powers in New Doomsday Character Teaser Video",
@@ -742,21 +757,6 @@
       "word_count": 1600,
       "extracted_at": "2026-12-08T21:03:01.670306+00:00",
       "updated_at": "2026-12-08T21:03:01.670306+00:00"
-    },
-    {
-      "id": "3a266c81-3e66-4055-9882-b9814ee0cc78",
-      "title": "Steam's Best New Feature Is One That Not Enough Users Are Taking Advantage Of",
-      "summary": "For PC gaming, Steam is the most-used service for buying new games. The platform has been around for over 20 years, and almost every PC release comes to its storefront. However, this can be a double-edged sword; as the number of titles increases, there is more to sort through before you can find something that […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google For PC gaming, Steam is the most-used service for buying new games. The platform has been around for over 20 years, and almost every PC release comes to its storefront. However, this can be a double-edged sword; as the number of titles increases, there is more to sort through before you can find something that you want to purchase. To help with this issue, Valve launched a new way to discover new releases through the \"Personal Calendar.\"\n\nAfter being tested within the distributor's testing platform, Steam Labs, for a year, the feature officially launched at the end of October. In the blog post that came out on the release day, Valve stated that the Personal Calendar was designed as \"another way to see recommended games\" for users based on what their algorithm finds to be what you'd \"most likely be interested in.\" After using it myself for over a month, I must recommend trying it out if you use Steam's store.\n\nThe Personal Calendar works by showing users a weekly calendar on the storefront's homepage that lists 1-2 games that will be released each day. You can expand this list by pressing the \"Explore More\" option above the 5-day preview, where you can see more suggestions for the week. There is also an option to see what will be released a few weeks after the current one, along with the previous month's launches that you may have missed.\n\nOne of the most important things about the Personal Calendar is that the listings for each user are specific to what they play commonly. Steam gathers this data based on the games you play most often on your account and the amount of time you play them. From Valve's own words, \"a few minutes\" of playing something will not be applied to your calendar, meaning that a demo you only played once and disliked will not cause more like it to be recommended to you. This lenience is great compared to how other algorithms base their suggestion models on the latest things you have checked out.\n\nThe feature is also limited to what will be released within two months from the current week. This is so that games that won't be out for another few months or years will not overshadow ones that are soon to be launched. Valve has admitted that it does cause the rotation of suggestions not to change often; however, it can bring more chances to a release that players are on the fence about, as it won't disappear from their suggestions until the turn of the week.\n\nWith the feature being focused on personalizing suggestions on play habits, it allows users to discover games close to what they were already playing. This is especially good for gamers with specific tastes, as it can be hard to come across something new in the blue ocean of new releases launching on Steam daily. I am within that party, as my favorite genres are horror co-op and mystery visual novels . Before now, I used to spend more time searching online for new games to later try finding on Steam, but with the calendar, it allows me to discover them much more quickly.\n\nOutside of niche genres, it is also a great way for smaller teams to be discovered by players, as it pushes out indie titles alongside AAA. The old Discovery Queue was not very personalized and seemed to have a heavier bias towards larger games, as the old system was based on pushing titles that got higher User Reviews. The Personal Calendar tries, and I truly believe it does, to fix the issue that some players have been having in discovering more games that fit within their tastes.\n\nThis year alone, I have been finding myself adding more new titles to fill my endless wish list, primarily because the calendar is sending me suggestions fitting my niches. I would say that the calendar is not perfect, with some recommendations it shares being ones that I'd never consider buying, but it's a feature that brings more relevant games to me than previous ones on the platform.\n\nAnd with the Steam Winter Sale being around the corner, I would highly suggest checking out your own Personal Calendars to see what may be coming out when all of the sales drop. You may just find the next game that you won't put down until the Holidays end.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/feature/steams-best-new-feature-calendar",
-      "published_at": "2026-12-08T21:00:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 794,
-      "extracted_at": "2026-12-08T21:01:01.35662+00:00",
-      "updated_at": "2026-12-08T21:01:01.35662+00:00"
     }
   ]
 }
