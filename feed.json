@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T14:34:03.745Z"
+    "updated_at": "2026-12-09T14:42:07.247Z"
   },
   "articles": [
+    {
+      "id": "5d9bf773-9ab1-4bba-8395-bc0d973f2534",
+      "title": "'The Wanted Man' Trailer: Hugh Laurie Plays A Crime Boss In Apple TV Crime Drama Series From 'Hijack' Creator George Kay",
+      "summary": "Hugh Laurie of \" House \" and \" Avenue 5 \" is continuing his streak of being prolific on the small screen with the new Apple TV series \" The Wanted Man ,\" which hails from George Kay , the creator of the Idris Elba -led thriller series \" Hijack ,\" and sees the British actor playing an imprisoned crime boss facing betrayal. Continue reading 'The Wanted Man' Trailer: Hugh Laurie Plays A Crime Boss In Apple TV Crime Drama Series From 'Hijack' Creator George Kay at The Playlist.",
+      "content": "Hugh Laurie of \" House \" and \" Avenue 5 \" is continuing his streak of being prolific on the small screen with the new Apple TV series \" The Wanted Man ,\" which hails from George Kay , the creator of the Idris Elba -led thriller series \" Hijack ,\" and sees the British actor playing an imprisoned crime boss facing betrayal. Continue reading 'The Wanted Man' Trailer: Hugh Laurie Plays A Crime Boss In Apple TV Crime Drama Series From 'Hijack' Creator George Kay at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/the-wanted-man-trailer-hugh-laurie-apple-tv-20261209",
+      "published_at": "2026-12-09T14:41:36+00:00",
+      "image_url": "https://www.youtube.com/embed/70C764ig6I8",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 89,
+      "extracted_at": "2026-12-09T14:41:54.050601+00:00",
+      "updated_at": "2026-12-09T14:41:54.050601+00:00"
+    },
     {
       "id": "486eb422-b965-4984-b15c-10bfa1777143",
       "title": "The Partnership: Mike Leigh And Marion Bailey On ‘Tender Loving Care’, The Six Films They Made Together &#038; The Possibility Of One More…",
@@ -742,21 +757,6 @@
       "word_count": 927,
       "extracted_at": "2026-12-09T12:01:42.819155+00:00",
       "updated_at": "2026-12-09T12:01:42.819155+00:00"
-    },
-    {
-      "id": "051844a7-c3e8-4e2f-b6d6-4ae1a670cadf",
-      "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
-      "summary": "Music and audio streaming giant Spotify is cutting 400 employees, or approximately 5% of its headcount, as the company looks to \"better align operations with its strategic priorities.\" The company, which made the disclosure in an SEC filing Wednesday, said it also \"intends to propose further organizational changes in certain jurisdictions,\" which are subject to […]",
-      "content": "Music and audio streaming giant Spotify is cutting 400 employees, or approximately 5% of its headcount, as the company looks to \"better align operations with its strategic priorities.\"\n\nThe company, which made the disclosure in an SEC filing Wednesday, said it also \"intends to propose further organizational changes in certain jurisdictions,\" which are subject to consultation with works councils, and could \"affect up to approximately 250 additional roles in 2027.\" \"The outcome, timing, and associated costs of these proposals cannot yet be determined,\" the company said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nSpotify estimates that it will incur approximately &#x20AC;40million-&#x20AC;45 million in charges in the fourth quarter of 2026, primarily consisting of severance-related payments, partially offset by forfeitures of equity awards by departing employees.\n\nSpotify said it expects to reinvest part of the resulting savings in its business, including talent, in 2027. The company expects the layoff-related charges to reduce its operating income for the fourth quarter of 2026 by approximately &#x20AC;40 million&#x2013;&#x20AC;45 million. Its previous guidance of &#x20AC;820 million in operating in come for the quarter (provided on Oct. 22) did not reflect these charges.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849",
-      "published_at": "2026-12-09T11:56:52+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2023/04/Spotify.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 201,
-      "extracted_at": "2026-12-09T11:57:41.850795+00:00",
-      "updated_at": "2026-12-09T11:57:41.850795+00:00"
     }
   ]
 }
