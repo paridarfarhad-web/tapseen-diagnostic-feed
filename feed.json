@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T23:08:26.939Z"
+    "updated_at": "2026-12-09T23:10:35.088Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 351,
       "extracted_at": "2026-12-09T23:08:12.132477+00:00",
       "updated_at": "2026-12-09T23:08:12.132477+00:00"
+    },
+    {
+      "id": "eab46230-aecb-4f18-9d8b-4f6397485ec4",
+      "title": "I’ve Been Dying To Know How The Odyssey Pulled Off THAT Circe Scene, And I Finally Have The Answer",
+      "summary": "I can't be the only one who's been looking for details.",
+      "content": "The Odyssey is cinematic achievement on multiple levels, as Christopher Nolan truly pulled out all the stops for his epic book-to-screen adaption of Homer’s epic poem. From the fight with the Cyclops in the cave to the battle with the Laestrygonians, there are so many incredible scenes to take in. A portion of the film that’s really stuck with me since my viewing is that wild sequence involving Samantha Morton’s Circe. I’ve been eager to know how the creative team pulled it off, and they’ve finally lifted the veil, so to speak.\n\nI left the theater wondering how much of the scene was done digitally and how much was practically. The maestro himself, Nolan, divulged some details during an awards season conversation with Steven Spielberg at the DGA Theater (which was shared to YouTube ). Nolan revealed that he and the VFX team initially had a difficult time deciding how to proceed with the sequence, given they wanted to bring something new to it. That eureka moment eventually came, as the filmmaker explained:\n\nOf course, that sculpting approach is easier said than done, though, as the crew had to find a way to make the scene feel tangible. I thought they brilliantly pulled it off on screen, but I wondered whether the actual pig transformations were done by way of CGI or some mixture of it. As it turns out, a lot of it was done practically and, now that I know about it, I’m even more impressed with this scene:\n\nNow, if this isn’t craftsmanship, then I just don’t know what is. And, fortunately for us, Universal Pictures just released a behind-the-scenes featurette that sheds light on those collapsing heads and techniques used in this 2026 movie schedule entry. Get some further insight into the making of The Odyssey ’s biggest scenes by checking out this video:\n\nI would be remiss if I also didn’t give Samantha Morton her flowers for the masterful way she plays the scene. Her hauntingly subtle presence and physicality are just downright impeccable, and the cast and crew definitely took notice. In fact, she got the first standing ovation on a Nolan set since Heath Ledger on The Dark Knight. She’s also since been nominated for the Golden Globe for Best Supporting Female Actress in a Motion Picture. She’s a true icon, and I love that she’s been getting so much praise this year.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/how-the-odyssey-pulled-off-that-circe-scene-samantha-morton",
+      "published_at": "2026-12-09T23:06:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/7Ns5AVveEByUwDhkKg2Z2A-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 400,
+      "extracted_at": "2026-12-09T23:10:12.109249+00:00",
+      "updated_at": "2026-12-09T23:10:12.109249+00:00"
     },
     {
       "id": "2e31c24c-ef9e-4e5e-9b85-1fc22457f617",
@@ -742,21 +757,6 @@
       "word_count": 359,
       "extracted_at": "2026-12-09T20:42:05.913326+00:00",
       "updated_at": "2026-12-09T20:42:05.913326+00:00"
-    },
-    {
-      "id": "13cccd8e-071a-4106-bd40-2059a26a02db",
-      "title": "Taylor Sheridan Drops Out of Congressional Hearing on Federal Film and TV Tax Credit",
-      "summary": "As of Wednesday, his name was also no longer listed on the website of the House of Representative’s Ways &#38; Means Committee.",
-      "content": "Mega-producer Taylor Sheridan has appeared to drop out of Thursday&#x2019;s hearing in Congress on the federal film and television tax credit legislation. As of Wednesday, his name was also no longer listed on the website of the House of Representative&#x2019;s Ways & Means Committee, which is hosting the gathering.\n\nSheridan&#x2019;s departure leaves Ron Howard, Jeremy Renner and Sean Astin as the industry&#x2019;s sole A-listers to appear, alongside Missouri Film Office director Andrea Sporcic Klund, IATSE Local 478 actor and president Brooke Yeaton and Cato Institute director of tax policy Adam Michel. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nTHR has reached out to Sheridan&#x2019;s press representative for comment.\n\nThe news arrives as the Motion Picture, Television, and Entertainment Revitalization Act appears increasingly unlikely to pass in 2026, even as advocates are scrambling at the last minute to find a legislative vehicle to push it through.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/taylor-sheridan-congress-hearing-federal-tax-credit-1236773135",
-      "published_at": "2026-12-09T20:37:42+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 159,
-      "extracted_at": "2026-12-09T20:38:05.743648+00:00",
-      "updated_at": "2026-12-09T20:38:05.743648+00:00"
     }
   ]
 }
