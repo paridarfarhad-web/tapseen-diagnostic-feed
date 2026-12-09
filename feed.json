@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T15:56:09.837Z"
+    "updated_at": "2026-12-09T16:00:06.293Z"
   },
   "articles": [
+    {
+      "id": "d75d27b1-2722-42a1-aafa-83588af3a579",
+      "title": "‘The Spiral’ Trailer: Italy’s Oscar Entry Is A Twisted Horror Fable From Paolo Strippoli",
+      "summary": "It’s been a particularly good year for horror, and even Italy’s Oscar submission is getting in on the action. “ The Spiral ,” the country’s official entry for Best International Feature Film at the 99th Academy Awards, is a twisted Faustian horror fable from director Paolo Strippoli (“ The Holy Boy ,” “ Flowing ”). Written by Strippoli and Salvatore De Chirico , the film stars Jasmine Trinca , Romana Maggiora Vergano , Adriano Giannini , and Valeria Bruni Tedeschi . Continue reading ‘The Spiral’ Trailer: Italy’s Oscar Entry Is A Twisted Horror Fable From Paolo Strippoli at The Playlist.",
+      "content": "It’s been a particularly good year for horror, and even Italy’s Oscar submission is getting in on the action. “ The Spiral ,” the country’s official entry for Best International Feature Film at the 99th Academy Awards, is a twisted Faustian horror fable from director Paolo Strippoli (“ The Holy Boy ,” “ Flowing ”). Written by Strippoli and Salvatore De Chirico , the film stars Jasmine Trinca , Romana Maggiora Vergano , Adriano Giannini , and Valeria Bruni Tedeschi . Continue reading ‘The Spiral’ Trailer: Italy’s Oscar Entry Is A Twisted Horror Fable From Paolo Strippoli at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/the-spiral-trailer-paolo-strippoli-italian-horror-20261209",
+      "published_at": "2026-12-09T15:59:19+00:00",
+      "image_url": "https://www.youtube.com/embed/DC8LYmFn3TY",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 100,
+      "extracted_at": "2026-12-09T15:59:52.620146+00:00",
+      "updated_at": "2026-12-09T15:59:52.620146+00:00"
+    },
     {
       "id": "5fd40e48-1964-484c-bbd9-97c90fb20dbf",
       "title": "Russo Brothers Address 'Avengers: Doomsday' Spoilers &#038; Ask Fans To \"Keep What You See To Yourself\"",
@@ -742,21 +757,6 @@
       "word_count": 1061,
       "extracted_at": "2026-12-09T14:07:48.34796+00:00",
       "updated_at": "2026-12-09T14:07:48.34796+00:00"
-    },
-    {
-      "id": "0b7e7120-0dc5-48bc-9983-ad804a89fa30",
-      "title": "'Barry' Star Sarah Goldberg Tapped For Supernatural Liminal-Space Christmas Eve Horror Movie 'Contact'",
-      "summary": "\" Barry \" actress Sarah Goldberg ended up landing a Primetime Emmy nomination for her performance on the comedic genre-bending HBO series co-starring with Bill Hader , about a hitman attending an acting class, but she is now set to lead a gestating supernatural horror film titled \" Contact .\" As pointed out in the report from Deadline, the genre-bending and ambitious horror film hails from Ethan Evans , who will be making their feature directorial debut and co-wrote the script with Jess Bartlett , as production is already underway in London, England. Continue reading 'Barry' Star Sarah Goldberg Tapped For Supernatural Liminal-Space Christmas Eve Horror Movie 'Contact' at The Playlist.",
-      "content": "\" Barry \" actress Sarah Goldberg ended up landing a Primetime Emmy nomination for her performance on the comedic genre-bending HBO series co-starring with Bill Hader , about a hitman attending an acting class, but she is now set to lead a gestating supernatural horror film titled \" Contact .\" As pointed out in the report from Deadline, the genre-bending and ambitious horror film hails from Ethan Evans , who will be making their feature directorial debut and co-wrote the script with Jess Bartlett , as production is already underway in London, England. Continue reading 'Barry' Star Sarah Goldberg Tapped For Supernatural Liminal-Space Christmas Eve Horror Movie 'Contact' at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/sarah-goldberg-contact-obsession-producers-20261209",
-      "published_at": "2026-12-09T14:04:38+00:00",
-      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/09041648/SARAH-GOLDBERG_CONTACT_SUPERNATURAL-HORROR-FILM_-1024x635.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 111,
-      "extracted_at": "2026-12-09T14:05:51.890273+00:00",
-      "updated_at": "2026-12-09T14:05:51.890273+00:00"
     }
   ]
 }
