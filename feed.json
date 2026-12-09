@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T13:01:59.541Z"
+    "updated_at": "2026-12-09T13:06:08.365Z"
   },
   "articles": [
     {
@@ -67,6 +67,21 @@
       "word_count": 704,
       "extracted_at": "2026-12-09T13:01:46.807264+00:00",
       "updated_at": "2026-12-09T13:01:46.807264+00:00"
+    },
+    {
+      "id": "b25c13f6-7204-4623-b7b2-ead9d9405c0c",
+      "title": "‘Fight For ’84’ Teaser Trailer: Jamie Foxx Rebuilds America’s Olympic Boxing Team In Netflix’s New Sports Drama",
+      "summary": "Jamie Foxx is getting back in the ring. Having played Muhammad Ali ’s trainer in Michael Mann ’s “ Ali ,” the Oscar-winning actor returns to the world of boxing in Netflix ’s “ Fight for ’84 ,” a true-life sports drama about one of the most remarkable comebacks in American Olympic history. Directed by Colombian filmmaker Andrés Baiz (“ Griselda ,” “ Narcos ”), who is making his English-language feature debut, the film chronicles the rebuilding of the U.S. Continue reading ‘Fight For ’84’ Teaser Trailer: Jamie Foxx Rebuilds America’s Olympic Boxing Team In Netflix’s New Sports Drama at The Playlist.",
+      "content": "Jamie Foxx is getting back in the ring. Having played Muhammad Ali ’s trainer in Michael Mann ’s “ Ali ,” the Oscar-winning actor returns to the world of boxing in Netflix ’s “ Fight for ’84 ,” a true-life sports drama about one of the most remarkable comebacks in American Olympic history. Directed by Colombian filmmaker Andrés Baiz (“ Griselda ,” “ Narcos ”), who is making his English-language feature debut, the film chronicles the rebuilding of the U.S. Continue reading ‘Fight For ’84’ Teaser Trailer: Jamie Foxx Rebuilds America’s Olympic Boxing Team In Netflix’s New Sports Drama at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/fight-for-84-teaser-trailer-jamie-foxx-netflix-20261209",
+      "published_at": "2026-12-09T13:00:00+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/08203349/EN-US_FF84_Teaser_Jamie_Vertical_27x40_RGB_PRE-1024x641.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 102,
+      "extracted_at": "2026-12-09T13:05:45.49017+00:00",
+      "updated_at": "2026-12-09T13:05:45.49017+00:00"
     },
     {
       "id": "9c60e733-e16f-4146-939b-6dcbdb2aca2d",
@@ -742,21 +757,6 @@
       "word_count": 606,
       "extracted_at": "2026-12-09T03:11:17.001699+00:00",
       "updated_at": "2026-12-09T03:11:17.001699+00:00"
-    },
-    {
-      "id": "b185b1d2-76de-4375-86bc-3644e290a658",
-      "title": "Kaitlan Collins Says 'The Real Housewives' Help To Not Take Donald Trump's Insults Personally",
-      "summary": "Kaitlan Collins is CNN's Chief White House Correspondent and is frequently in Donald Trump's presence. The President of the United States doesn't take kindly to Collins' pressing questions and has launched a variety of insults her way over the years. In a new interview, the CNN anchor revealed that Bravo's franchise, The Real Housewives, keeps her […]",
-      "content": "Kaitlan Collins is CNN's Chief White House Correspondent and is frequently in Donald Trump 's presence.\n\nThe President of the United States doesn't take kindly to Collins' pressing questions and has launched a variety of insults her way over the years.\n\nIn a new interview, the CNN anchor revealed that Bravo's franchise,&#xA0; The Real Housewives , keeps her calm during these tense moments.\n\n\"I've watched so much Real Housewives . I feel like I know how to not take the bait,\" Collins said on the Pretty Tough podcast. \"I've seen enough of the dinners, the reunions…\" Related Stories News White House Communications Director Steven Cheung To Depart News The Kennedy Center Honors At The Capital One Arena: A Big Break With Tradition, But Plenty Of Flashbacks To The 1980s\n\nShe continued, \"And I think, if you're a person who's watching an interaction between two people and one person is having this highly charged, emotional, outsized reaction and the other person is kind of calmly sticking to the point. I think I would personally, logically say, 'Okay, well, I want to know the answer to that question, too.' And so, I just always try to stick with the question and keep going back to that because I was there to ask the question for a reason. I thought I put a lot of thought into it and I want to figure out what the answer is. I think it's just better to not even respond to the attacks.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nCollins is a huge Bravo fan and has said so while appearing as a guest on Andy Cohen's&#xA0;late-night show, Watch What Happens Li ve. She is also friendly with Southern Charm star Shep Rose.\n\nWatch Kaitlan Collins' full interview in the video below.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/kaitlan-collins-the-real-housewives-donald-trump-insults-1237245085",
-      "published_at": "2026-12-09T02:46:31+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/kaitlan-collins-donald-trump-real-housewives.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 362,
-      "extracted_at": "2026-12-09T02:47:15.965141+00:00",
-      "updated_at": "2026-12-09T02:47:15.965141+00:00"
     }
   ]
 }
