@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T12:49:58.425Z"
+    "updated_at": "2026-12-09T12:57:58.403Z"
   },
   "articles": [
+    {
+      "id": "9c60e733-e16f-4146-939b-6dcbdb2aca2d",
+      "title": "Spotify Cuts 400 Staffers In Restructuring Move",
+      "summary": "The audio giant says it is facing \"its biggest shift since piracy and the move to mobile.\"",
+      "content": "Spotify is wrapping up its year with significant cuts totaling 400 employees (about 5 percent of staff) as the audio platform's chiefs say that they are weathering a major shift in the industry.\n\nOur industry is going through its biggest shift since piracy and the move to mobile. Each of those shifts created an opportunity for Spotify, and we led through both by being deliberate about where we were headed and disciplined about how we got there,\" Spotify CEOs Alex Norstr&#xF6;m and Gustav S&#xF6;derstr&#xF6;m wrote in a memo to staff on Monday. \"So is this one, and we intend to lead again.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/spotify-layoffs-400-employees-1236772810",
+      "published_at": "2026-12-09T12:56:59+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 123,
+      "extracted_at": "2026-12-09T12:57:44.46777+00:00",
+      "updated_at": "2026-12-09T12:57:44.46777+00:00"
+    },
     {
       "id": "378c9f98-4a95-4146-ab5b-fa38ce816fac",
       "title": "Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
@@ -742,21 +757,6 @@
       "word_count": 367,
       "extracted_at": "2026-12-09T01:49:14.699265+00:00",
       "updated_at": "2026-12-09T01:49:14.699265+00:00"
-    },
-    {
-      "id": "74c369cb-b4a8-4268-bf77-0c7af89654a3",
-      "title": "Will Robert Pattinson’s Batman Join the Main DCU? New Report Reveals Even James Gunn Considered It",
-      "summary": "Image Courtesy of Warner Bros. Skydance has just signed Matt Reeves to return to Warner Bros. Pictures on a three-year first-look deal. This is huge news, and it revealed a lot of behind-the-scenes problems between The Batman director and former DCU co-heads James Gunn and Peter Safran. Reeves took a break in the middle of finishing up The Batman Part […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Skydance has just signed Matt Reeves to return to Warner Bros. Pictures on a three-year first-look deal. This is huge news, and it revealed a lot of behind-the-scenes problems between The Batman director and former DCU co-heads James Gunn and Peter Safran. Reeves took a break in the middle of finishing up The Batman Part II for personal family reasons, and James Gunn remained supportive of the director during his absence. Now, it appears there was a lot of turmoil behind the scenes, as the latest reports indicate that Reeves' dissatisfaction with the direction of the DCU caused him to leave after his last deal lapsed. Now that Gunn is gone, Reeves is back.\n\nAccording to The Hollywood Reporter , Skydance signed Reeves and his company , 6th & Idaho, to the new deal, one of the first agreements at Warner Bros. since Skydance took over the studio. The report also revealed that when James Gunn and Peter Safran took over the DCU, they considered taking Robert Pattinson's Batman from Reeves and putting him in the DCU.\n\nMatt Reeves joined Warner Bros. in 2022 after leaving a deal at Netflix, and largely because of the success he had with the studio on The Batman , with Robert Pattinson taking on the role of the Caped Crusader. This was separate from the DCEU that Zack Snyder previously started. That movie nabbed three Oscar nominations and made over $770 million worldwide. Reeves then started his big plans for the Batman world at Warner Bros., and he made the HBO miniseries The Penguin , which won nine Emmys in 24 nominations. Despite Reeves' Batman world being a huge success, James Gunn wanted to make big changes when he took over the DCU.\n\nWhile Reeves' movies were not in the DCEU or the later DCU, Gunn needed his own Batman for his new world, and THR reported that he considered taking Pattinson for his world. The site indicated it was a battle between Gunn and Reeves, and this caused Reeves to leave Warner Bros. when their initial film deal expired in 2025. However, Reeves had been in the process of making The Batman Part II , and it still needed to be finished. That is when Reeves left for personal reasons, and Steven Soderbergh was brought in to help finish things. Gunn made it sound like their relationship was still strong, but Reeves remained silent.\n\nReeves also produced Clayface , which was released this year and was a box office success, making over $135 million worldwide so far with a much smaller budget than other superhero releases. According to THR , when Gunn and Safran were fired from their positions at Warner Bros. and Jeremy Latcham took over DCU, it opened the door for Reeves to return. Reeves will finish working on The Batman Part II for post-production, and it is set for a February 18, 2028 release. However, don't expect Robert Pattinson to return if Reeves wants to make more movies in this world. With Pattinson taking on the role of the new James Bond, that ship has sailed.\n\nWhat are your thoughts on Matt Reeves signing back on to remain at Warner Bros.? Let us know what you want to see from him next in the comments below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/will-robert-pattinsons-batman-join-the-main-dcu-new-report-reveals-even-james-gunn-considered-it",
-      "published_at": "2026-12-09T01:41:03+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 604,
-      "extracted_at": "2026-12-09T01:41:15.029885+00:00",
-      "updated_at": "2026-12-09T01:41:15.029885+00:00"
     }
   ]
 }
