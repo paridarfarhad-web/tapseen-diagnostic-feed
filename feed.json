@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T15:02:05.993Z"
+    "updated_at": "2026-12-09T15:06:07.161Z"
   },
   "articles": [
+    {
+      "id": "e37f7213-7e3f-449d-b487-e1384d5b4e10",
+      "title": "UK's Film &#038; TV Charity Boss Marcus Ryder Exiting After Three Years",
+      "summary": "The UK's Film and TV Charity (FTVC) boss Marcus Ryder is leaving after three years with immediate effect. In a statement on LinkedIn, the charity thanked Ryder for being a \"a renowned thought leader and champion for those who work behind the scenes across film, TV and cinema.\" \"Throughout his tenure, the Charity significantly broadened […]",
+      "content": "The UK's Film and TV Charity (FTVC) boss Marcus Ryder is leaving after three years with immediate effect.\n\nIn a statement on LinkedIn, the charity thanked Ryder for being a \"a renowned thought leader and champion for those who work behind the scenes across film, TV and cinema.\" \"Throughout his tenure, the Charity significantly broadened its reach, engaging with and supporting a wider and more diverse range of people across the industry,\" it added.\n\nRyder is \"stepping down from his position today\" and the board will announce an interim replacement early next year, the FTVC said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"As ever, the dedicated team at the Film and TV Charity remain focused on supporting those beneficiaries who rely upon so many of the Charity's vital services, especially at this time of year,\" it added. \"The Board of Trustees would like to thank Marcus for his contribution.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nRyder joined three years ago, replacing Alex Pumfrey, who moved to ITV.\n\nHe worked on improving the situation with poor mental health in the industry and appointed an anti-racism wellbeing advisor. Last year, in an awkward moment for the charity , the FTVC led on the recruitment of an industry anti-bullying tsar whose role was scaled back after she herself was the subject of multiple misconduct complaints.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/film-tv-charity-marcus-ryder-exiting-three-years-1237245461",
+      "published_at": "2026-12-09T15:05:43+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2023/07/Marcus-Image-e1690388108180.jpeg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 282,
+      "extracted_at": "2026-12-09T15:05:52.432685+00:00",
+      "updated_at": "2026-12-09T15:05:52.432685+00:00"
+    },
+    {
+      "id": "9ebd7649-1279-4de9-addc-4887d52d7e6e",
+      "title": "Jesse Eisenberg Didn’t Mince Words When Asked About Lex Luthor: ‘People Sent Me Death Threats’",
+      "summary": "Eisenberg got real with Andrew Garfield about the DC backlash.",
+      "content": "The superhero genre has been dominating the entertainment industry for years, with multiple shared universes competing at the box office. The former DCEU (which is streaming with a HBO Max subscription ) ended with Aquaman 2 , but started with Zack Snyder's trilogy of movies that featured Jesse Eisenberg as Lex Luthor . The Oscar-nominated actor recently refused to talk about his time in that role, citing death threats from fans.\n\nNow that's how you set boundaries. While comic book actors are constantly asked about their time in superhero projects, it sounds like Jesse Eisenberg isn't willing to go back and speak about his tenure playing Lex Luthor. Namely because of the toxic hate he experienced, including death threats that came due to his interpretation of the Superman villain.\n\nThis conversation happened as he was talking with his Social Network co-star Andrew Garfield during Actors on Actors. They were asked to compare their time as Lex Luthor and Spider-Man, which is when Eisenberg put his foot down and set that boundary. His comments illustrate how toxic fans can be, especially for beloved franchises like DC comics and Star Wars . The Zombieland actor has previously gone on the record saying that his career suffered as a result of the backlash surrounding his Lex. So who can blame him for not wanting to look back at that time? Especially since he's supposed to be promoting his new movie The Debut , which directed, wrote, produced, and acted in.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/jesse-eisenberg-didnt-mince-words-asked-lex-luthor-death-threats-dc",
+      "published_at": "2026-12-09T15:01:01+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LHzyvRMukaoKcdKBxPfzXb-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 247,
+      "extracted_at": "2026-12-09T15:03:49.723317+00:00",
+      "updated_at": "2026-12-09T15:03:49.723317+00:00"
+    },
     {
       "id": "7e28b0aa-5689-4a53-b43e-28901e697222",
       "title": "Penn Badgley, Meghann Fahy's Engagement Turns Into War in 'You Deserve Each Other‘ Trailer",
@@ -727,36 +757,6 @@
       "word_count": 92,
       "extracted_at": "2026-12-09T13:55:46.964903+00:00",
       "updated_at": "2026-12-09T13:55:46.964903+00:00"
-    },
-    {
-      "id": "b30cbf93-8bc2-4ed4-9bf2-991e70eea104",
-      "title": "‘Slayground’ Trailer: Jeremy Saulnier Channels Old-School Action Thrillers For His A24 Halloween Nightmare",
-      "summary": "One of the most closely guarded cinematic secrets of the past year—and one of our most anticipated films of 2027—is finally arriving in January. Following the success of “ Rebel Ridge ,” filmmaker Jeremy Saulnier is returning to bloodier territory with “Slayground,” his Halloween-set action thriller for A24 . But despite the grisly horror imagery, Saulnier’s cinematic touchstones might surprise you. READ MORE: The 150 Most Anticipated Films Of 2027 Speaking to Esquire earlier this week, Saulnier cited “ The Fugitive ,” “ Beverly Hills Cop ,” and “ Raiders of the Lost Ark ” as examples of the kind of tactile, human-scale action filmmaking he misses in contemporary blockbusters. Continue reading ‘Slayground’ Trailer: Jeremy Saulnier Channels Old-School Action Thrillers For His A24 Halloween Nightmare at The Playlist.",
-      "content": "One of the most closely guarded cinematic secrets of the past year—and one of our most anticipated films of 2027—is finally arriving in January. Following the success of “ Rebel Ridge ,” filmmaker Jeremy Saulnier is returning to bloodier territory with “Slayground,” his Halloween-set action thriller for A24 . But despite the grisly horror imagery, Saulnier’s cinematic touchstones might surprise you. READ MORE: The 150 Most Anticipated Films Of 2027 Speaking to Esquire earlier this week, Saulnier cited “ The Fugitive ,” “ Beverly Hills Cop ,” and “ Raiders of the Lost Ark ” as examples of the kind of tactile, human-scale action filmmaking he misses in contemporary blockbusters. Continue reading ‘Slayground’ Trailer: Jeremy Saulnier Channels Old-School Action Thrillers For His A24 Halloween Nightmare at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/slayground-trailer-jeremy-saulnier-a24-action-thriller-20261209",
-      "published_at": "2026-12-09T13:45:00+00:00",
-      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/08161842/slayground-trailer-1024x597.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 128,
-      "extracted_at": "2026-12-09T13:51:47.302796+00:00",
-      "updated_at": "2026-12-09T13:51:47.302796+00:00"
-    },
-    {
-      "id": "35c76e21-e574-41f0-a281-1fbf26d33e98",
-      "title": "'Bosch: Start Of Watch' Trailer: Prequel Series Premiering In January Explores Harry's Days As L.A. Beat Cop In 1992",
-      "summary": "Based on Michael Connelly 's best-selling \" Bosch \" book series that also spawned Prime Video 's hit franchise led by Titus Welliver , we now see Cameron Monaghan starring in \" Bosch: Star of Watch \" as rookie cop Harry Bosch, who will later become a tough-as-nails homicide detective, taking down a slew of killers. He'll be seen alongside Omari Hardwick (\"Star Trek: Section 31,\" \"Army of the Dead\") in the role of veteran officer Eli Bridges in the eight-episode drama series, where he's tasked with schooling Bosch on how the LAPD operates. Continue reading 'Bosch: Start Of Watch' Trailer: Prequel Series Premiering In January Explores Harry's Days As L.A. Beat Cop In 1992 at The Playlist.",
-      "content": "Based on Michael Connelly 's best-selling \" Bosch \" book series that also spawned Prime Video 's hit franchise led by Titus Welliver , we now see Cameron Monaghan starring in \" Bosch: Star of Watch \" as rookie cop Harry Bosch, who will later become a tough-as-nails homicide detective, taking down a slew of killers. He'll be seen alongside Omari Hardwick (\"Star Trek: Section 31,\" \"Army of the Dead\") in the role of veteran officer Eli Bridges in the eight-episode drama series, where he's tasked with schooling Bosch on how the LAPD operates. Continue reading 'Bosch: Start Of Watch' Trailer: Prequel Series Premiering In January Explores Harry's Days As L.A. Beat Cop In 1992 at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/bosch-start-of-watch-trailer-20261209",
-      "published_at": "2026-12-09T13:43:49+00:00",
-      "image_url": "https://www.youtube.com/embed/Q_4rKPUNHVI",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 118,
-      "extracted_at": "2026-12-09T13:45:46.591837+00:00",
-      "updated_at": "2026-12-09T13:45:46.591837+00:00"
     }
   ]
 }
