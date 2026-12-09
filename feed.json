@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T00:43:24.273Z"
+    "updated_at": "2026-12-09T00:47:29.617Z"
   },
   "articles": [
+    {
+      "id": "9e2bb2e6-8008-4c3a-9645-11a553e059c0",
+      "title": "Doc Talk Podcast: Oscar-Contending Directors Ava DuVernay Of ‘14th’ And Pete Muller Of ‘Bucks Harbor’",
+      "summary": "In 2008, a young director with a bright future made her feature directorial debut with the documentary This Is the Life. That filmmaker: Ava DuVernay. In the years since, DuVernay has established herself as a leading figure in Hollywood, with fiction and nonfiction films and television series from Selma to Queen Sugar, When They See […]",
+      "content": "In 2008, a young director with a bright future made her feature directorial debut with the documentary This Is the Life . That filmmaker: Ava DuVernay .\n\nIn the years since, DuVernay has established herself as a leading figure in Hollywood, with fiction and nonfiction films and television series from Selma to Queen Sugar , When They See Us , and the Oscar-nominated documentary 13 th . She is back in Oscar contention this year with 14 th , her examination of the rights established under the 14 th Amendment to the Constitution and the very real threats to them in the current moment.\n\nIn the latest edition of Deadline&#x2019;s Doc Talk podcast, we are joined by DuVernay as well as by a filmmaker making his directorial debut, Pete Muller , whose Bucks Harbor has won multiple awards beginning at the Berlin Film Festival. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nOn the pod, DuVernay explores why the 14 th Amendment is vital and how it has come under attack not simply from the Trump administration but by conservatives for more than a century. Hint: it has much to do with how the amendment laid the groundwork for a multiracial democracy, from birthright citizenship to the equal protection of the law. (DuVernay also weighs in on the Nvidia scandal and CEO Jensen Huang and what that has to say about the state of our politics.)\n\nMuller, a Massachusetts native, traveled further north in New England to make his documentary set in a hardscrabble fishing village in Maine. He foregrounds some unforgettable people including David Cale, David&#x2019;s mother Vicki Patchell, the Murphy family and Wayne Robinson &#x2013; a man crusty of appearance on the outside, a hard shell over old wounds. The director offers a subtle and revealing examination of masculinity and what boys are taught growing up that may not serve them &#x2013; or people around them &#x2013; into adulthood.\n\nThat&#x2019;s on the new episode of Doc Talk hosted by Oscar winner John Ridley ( 12 Years a Slave , Shirley ) and Matt Carey, Deadline&#x2019;s senior documentary editor. The pod is a production of Deadline and Ridley&#x2019;s N&#x14D; Studios. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nListen to the episode above or on major podcast platforms including Spotify , iHeart and Apple .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/ava-duvernay-14th-pete-muller-bucks-harbor-interviews-1237245006",
+      "published_at": "2026-12-09T00:46:29+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Ava-DuVernay-Pete-Muller-1500.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 464,
+      "extracted_at": "2026-12-09T00:47:12.036328+00:00",
+      "updated_at": "2026-12-09T00:47:12.036328+00:00"
+    },
     {
       "id": "5848f923-348b-439d-8238-47e4b782312b",
       "title": "Easy Glitch to Get Randy’s Cars in GTA 6 Without Alerting the Police (or Having to Drive)",
@@ -742,21 +757,6 @@
       "word_count": 3254,
       "extracted_at": "2026-12-08T21:17:01.126975+00:00",
       "updated_at": "2026-12-08T21:17:01.126975+00:00"
-    },
-    {
-      "id": "eb10ec2d-4166-4444-ae05-782a2de9ed70",
-      "title": "Zack Snyder, Elijah Wood And More Pay Tribute To Frank Miller After His Death At 69",
-      "summary": "We've lost a pop culture icon.",
-      "content": "Throughout the history of comic books, there have been plenty of writers, artists and editors who have left their mark on the medium, and Frank Miller is definitely one of them. Sadly, it was announced earlier today that Miller died at the age of 69. Needless to say, this is a major blow for the comic book community and the entertainment industry at large. There’s since been an outpouring of tributes in Miller’s honor on social media, and Zack Snyder and Elijah Wood are among those who’ve reached out.\n\nWood has an interesting connection to Miller, given he plays the role of cannibalistic serial killer Kevin in the 2005 film adaptation of Sin City . Upon hearing the news of the comic book icon’s passing, Wood took to X to share a black-and-white throwback photo of a young Miller sitting in a studio. Along with that, the Lord of the Rings star shared a brief, but poignant, message:\n\nMore than a few actors were fans of the late graphic novel savant’s work. One such person who had an appreciation for Miller was Joe Manganiello . DC’s former Deathstroke actor shared a tribute of his own on Instagram, and it includes a photo of him and Miller after the latter signed some DKR art. Manganiello also included a message with some high praise, and the post can be seen down below:\n\nSomeone who was able to work with Miller quite closely was filmmaker Robert Rodriguez. A legend in his own right, Rodriguez co-directed 2005’s Sin City and the 2014 sequel, Sin City: A Dame to Kill For alongside Miller. After Miller’s death, Rodriguez posted some throwback photos to X and dropped a lovely statement, part of which can be read below:\n\nNaturally, members of the comic book community are also processing Miller’s passing. One such person is Rob Liefeld, who’s best known for creating Marvel’s Deadpool . Liefeld shared his condolences on Instagram by penning a lengthy statement and sharing a few photos:\n\nComics scribe Brian Michael Bendis also paid tribute to Miller (who was a good friend of his) by sharing a few posts on IG. One of those tributes included an image of Miller singing something for a young fan. Take a look:\n\nWhile Miller made contributions to a number of famous comics characters, he’s particularly famous for revamping Daredevil during late ‘70s/early ‘80s. Few people know that better than Steven DeKnight, who served as showrunner on the first season of Netflix’s Daredevil (which is streamable with a Disney+ subscription ). DeKnight shared a brief tribute to Miller on X :\n\nNews of Miller’s death was confirmed by his family, who confirmed that he passed away in New York due to atherosclerotic cardiovascular disease. Born in Maryland and raised in Vermont, Miller broke into comics after he moved to New York and made a call to comic book artist Neal Adams. It was at Adams’ suggestion that Miller would eventually have his work published at Western Publishing in the mid ‘70s. From there, he parlayed that notoriety into a job at DC Comics, where he worked on some war comics.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/zack-snyder-elijah-wood-more-pay-tribute-frank-miller-after-death",
-      "published_at": "2026-12-08T21:09:16+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/DLtJBrTHoUKXf79M9fTPAJ-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 521,
-      "extracted_at": "2026-12-08T21:13:01.186204+00:00",
-      "updated_at": "2026-12-08T21:13:01.186204+00:00"
     }
   ]
 }
