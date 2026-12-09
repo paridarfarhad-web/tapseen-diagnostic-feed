@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-09T21:30:27.694Z"
+    "updated_at": "2026-12-09T21:32:30.934Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 541,
       "extracted_at": "2026-12-09T21:30:09.41761+00:00",
       "updated_at": "2026-12-09T21:30:09.41761+00:00"
+    },
+    {
+      "id": "b20d028f-dde3-44b4-809c-d4c99d37d127",
+      "title": "The Arena And Entertainment 360 Team On Sci Fi Spec 'Blowback' From Adam Mason And Simon Boyes",
+      "summary": "EXCLUSIVE: The Arena has preemptively acquired the rights to the spec Blowback, an action sci-fi feature film from writers Adam Mason and Simon Boyes. Entertainment 360’s Guymon Casady and Geoff Shaevitz will produce alongside The Arena who will also finance. While the logline is being kept under wraps, the film draws inspiration from the relentless […]",
+      "content": "EXCLUSIVE: The Arena has preemptively acquired the rights to the spec Blowback , an action sci-fi feature film from writers Adam Mason and Simon Boyes. Entertainment 360 &#x2019;s Guymon Casady and Geoff Shaevitz will produce alongside The Arena who will also finance.\n\nWhile the logline is being kept under wraps, the film draws inspiration from the relentless action of James Cameron&#x2019;s The Terminator and the creeping paranoia of Invasion of the Body Snatchers . Zach Hamby and Sajan Alagiri will oversee for The Arena.\n\nMason and Boyes most recently penned the original action film Barracuda , directed by Neil Burger, starring Anthony Mackie, and produced by Robert Zemeckis&#x2019;s ImageMovers. Their previous credits include the Michael Bay-produced Songbird . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Entertainment 360 Acquires Max Stein's Brigade Agencies Tony Lipp And Dara Gordon Join Entertainment 360 As Partners\n\nBlowback is the newest title in The Arena&#x2019;s rapidly growing film slate which includesa Keanu Reeves-led adaptation of Oliver Lowe&#x2019;s upcoming novel Kill Current . The Arena is financing and producing the film alongside Reeves, with Alexandra Grant, of Reeves&#x2019; Two Dragonflies banner, also producing. The Arena is also developing feature film adaptations of beloved video games Samurai Spirits , with Laeta Kalogridis set to write the screenplay, and Metal Slug, with James Morosini set to write. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nEntertainment 360 has produced a wide variety of acclaimed projects, including Game of Thrones, Ripley, and Apple TV hit comedy Stick.\n\nMason and Boyes are represented by Entertainment 360 and Hansen, Jacobson, Teller, Hoberman, Newman, Warren, Richman, Rush, Kaller, Meigs & Fox.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/the-arena-entertainment-360-blowback-adam-mason-simon-boyes-1237245887",
+      "published_at": "2026-12-09T21:30:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-Arena-Entertainment-360.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 329,
+      "extracted_at": "2026-12-09T21:32:08.862028+00:00",
+      "updated_at": "2026-12-09T21:32:08.862028+00:00"
     },
     {
       "id": "44cb183c-cc95-4a36-906f-719bbeaedc43",
@@ -742,21 +757,6 @@
       "word_count": 28,
       "extracted_at": "2026-12-09T19:30:18.373622+00:00",
       "updated_at": "2026-12-09T19:30:18.373622+00:00"
-    },
-    {
-      "id": "4c439f64-7554-4029-ae6f-a94362cbf235",
-      "title": "Anne Hathaway on Making 'The Odyssey': “I’ve Never Been So Vulnerable Before”",
-      "summary": "'Interstellar' and 'The Dark Knight Rises' were almost bucolic compared to the rigors Christopher Nolan forced her to endure in Ancient Greece.",
-      "content": "'Interstellar' and 'The Dark Knight Rises' were almost bucolic compared to the rigors Christopher Nolan forced her to endure in Ancient Greece.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-features/anne-hathaway-interview-the-odyssey-1236766224",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2026-12-09T19:30:30.407006+00:00",
-      "updated_at": "2026-12-09T19:30:30.407006+00:00"
     }
   ]
 }
