@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T18:52:34.712Z"
+    "updated_at": "2026-12-10T18:56:29.660Z"
   },
   "articles": [
     {
@@ -52,6 +52,21 @@
       "word_count": 563,
       "extracted_at": "2026-12-10T18:46:11.805133+00:00",
       "updated_at": "2026-12-10T18:46:11.805133+00:00"
+    },
+    {
+      "id": "f71cd5a3-eb8c-4ca9-8d14-a80bd8fe67bf",
+      "title": "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
+      "summary": "Netflix‘s The Corrections has rounded out its core cast with another high-profile hire. Sarah Pidgeon, coming off an Emmy nomination for her breakout role in FX's Love Story: John F. Kennedy Jr. &#38; Carolyn Bessette, is set to star opposite Meryl Streep, Kevin Kline, Ebon Moss-Bachrach and Alden Ehrenreich in the limited drama from Paramount […]",
+      "content": "Netflix &#x2018;s The Correction s has rounded out its core cast with another high-profile hire. Sarah Pidgeon , coming off an Emmy nomination for her breakout role in FX's Love Story: John F. Kennedy Jr. & Carolyn Bessette , is set to star opposite Meryl Streep, Kevin Kline, Ebon Moss-Bachrach and Alden Ehrenreich in the limited drama from Paramount Television Studios.\n\nBased on Jonathan Franzen&#x2019;s bestselling 2001 novel, The Corrections is a sharply comic portrait of a Midwestern family whose three unmoored adult siblings (Moss-Bachrach, Pidgeon, Ehrenreich) desperately resist their mother&#x2019;s (Streep) wish for one last Christmas together &#x2013; each undone by the delusional ambitions that were supposed to save them from becoming their parents. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nPidgeon will play Denise Lambert, a young celebrity chef with a very complicated private life. Iron-willed but prone to self-sabotage, Denise struggles to run a popular restaurant while trying to be a model daughter for her parents. Kline plays the father. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nFranzen penned the adaptation and and executive produces alongside Cord Jefferson, who also directs all episodes. Mark Roybal and Paul Lee executive produce for wiip, alongside Nicole Clemens; Amy Sayres and Streep.\n\nPidgeon is already in the Netflix fold; she plays a lead opposite Aaron Taylor-Johnson in the streamer's upcoming limited series Enigma Variations . She is repped by Gersh, Anonymous Content and Jackoway Austen Tyerman.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948",
+      "published_at": "2026-12-10T18:45:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Sarah-Pidgeon.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 294,
+      "extracted_at": "2026-12-10T18:56:13.892354+00:00",
+      "updated_at": "2026-12-10T18:56:13.892354+00:00"
     },
     {
       "id": "1c3eb347-5406-4d1a-a824-6cfbd1f4357b",
@@ -220,7 +235,7 @@
     },
     {
       "id": "4c322898-f0a7-44dd-9328-208a5dcd597f",
-      "title": "James Cameron Inks Film, TV Deal with Skydance, Where He Will Direct Two Tentpole Movies",
+      "title": "James Cameron Inks Film, TV Deal With Skydance, Where He Will Direct Two Tentpole Movies",
       "summary": "His next original properties will bow at Skydance, where he will also develop and produce films for other creatives to direct.",
       "content": "James Cameron and his Lightstorrm banner are headed to Skydance in a sweeping film and TV deal that will see him direct two theatrical tentpoles.\n\nSkydance CEO David Ellison shared the news on social media, posting a photo with Cameron with the caption, \"Incredibly excited to welcome my good friend and visionary filmmaker James Cameron to the Skydance family. Holidays came early.\"\n\nCameron is arguably the biggest filmmaker in the world thanks to his Avatar trilogy, which has grossed $6.7 billion worldwide. He created the Terminator franchise and helmed oversized hits like Titanic . In total, his movies have topped $10.3 billion worldwide. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nEllison and Cameron worked together on Terminator: Dark Fate , which saw Cameron return to the franchise as a writer and producer, and more recently on Billie Eilish &#x2013; Hit Me Hard and Soft: The Tour (Live in 3D) , which Cameron co-directed.",
       "source": "The Hollywood Reporter",
@@ -230,8 +245,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 167,
-      "extracted_at": "2026-12-10T18:52:15.754053+00:00",
-      "updated_at": "2026-12-10T18:52:15.754053+00:00"
+      "extracted_at": "2026-12-10T18:56:16.663135+00:00",
+      "updated_at": "2026-12-10T18:56:16.663135+00:00"
     },
     {
       "id": "78267835-5e48-4481-8c96-391b7b31e6cd",
@@ -742,21 +757,6 @@
       "word_count": 897,
       "extracted_at": "2026-12-10T17:32:09.749307+00:00",
       "updated_at": "2026-12-10T17:32:09.749307+00:00"
-    },
-    {
-      "id": "da09ff63-a9ec-4c40-bf6c-a895bd6f9422",
-      "title": "'The Spot' Trailer: Claire Danes, Ewan McGregor Are Suspected of Hit and Run in Hulu Drama Series",
-      "summary": "Hulu has released the trailer for the upcoming drama series \"The Spot\" starring Claire Danes and Ewan McGregor. The official logline for the show states that it follows \"a successful surgeon (Danes) and her schoolteacher husband (McGregor) who begin to suspect she might be responsible for a child’s hit-and-run death. Their quest for truth spirals […]",
-      "content": "Hulu has released the trailer for the upcoming drama series \" The Spot \" starring Claire Danes and Ewan McGregor.\n\nThe official logline for the show states that it follows \"a successful surgeon (Danes) and her schoolteacher husband (McGregor) who begin to suspect she might be responsible for a child&#x2019;s hit-and-run death. Their quest for truth spirals into a web of mounting suspicion and dark secrets, testing their resolve and their relationship as they confront the possibility of hidden guilt and betrayal.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories 'The Grand Tour' Renewed for Season 2 With Hosts Francis Bourgeois, Thomas Holland and James Engelsman 'Chainsaw Man' Creator's Early Work Became Prime Video's Emmy-Nominated 'Tatsuki Fujimoto 17-26' by Letting Seven Directors 'Go All Out'\n\nCheck out the full trailer below.\n\nThe series will premiere on Hulu on Jan. 13, 2027. New episodes will then drop on Wednesday weekly thereafter, with the season finale set for March 3.\n\nAlong with Danes and McGregor, the cast includes Daveed Diggs, Michael Patrick Thornton, and Macon Blair.\n\nEd Solomon serves as writer, executive producer and showrunner on the series, serving as his TV follow-up to co-creating and writing the HBO Max limited series &#x201C;Full Circle&#x201D; with Steven Soderbergh. Robin Sweet and Ariel Kleiman also executive producers, with Kleiman also directing the series. A24 serves as the lead studio, with 20th Television co-producing.\n\nDanes previously worked with Solomon on \"Full Circle,\" which aired on HBO Max in 2023. She is also currently prepping Season 2 of the hit Netflix series \"The Beast in Me.\" Her other recent TV roles include \"Fleishman Is in Trouble,\" \"The Essex Serpent,\" and her award-winning turn in \"Homeland.\" In TV, McGregor most recently starred in the Paramount+ limited drama \"A Gentleman in Moscow.\"",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434",
-      "published_at": "2026-12-10T17:30:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/The-Spot-hulu.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 309,
-      "extracted_at": "2026-12-10T17:32:10.692646+00:00",
-      "updated_at": "2026-12-10T17:32:10.692646+00:00"
     }
   ]
 }
