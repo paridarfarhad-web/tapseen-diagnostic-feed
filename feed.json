@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T16:06:20.164Z"
+    "updated_at": "2026-12-10T16:10:28.550Z"
   },
   "articles": [
+    {
+      "id": "b47d289a-12dc-46bc-aed0-868cff39c94c",
+      "title": "Eamonn Holmes, Host of U.K.'s 'GMTV' and 'This Morning,' Dies at 67",
+      "summary": "Eamonn Holmes, who was one of the U.K.'s best-known breakfast and daytime TV hosts in the U.K. from the 1990s to the 2010s, has died. He was 67. In a statement, Holmes' family said: \"It is with profound sadness that we confirm the passing of our much-loved father and brother, broadcaster Eamonn Holmes.\" Born in […]",
+      "content": "Eamonn Holmes, who was one of the U.K.'s best-known breakfast and daytime TV hosts in the U.K. from the 1990s to the 2010s, has died. He was 67.\n\nIn a statement, Holmes' family said: \"It is with profound sadness that we confirm the passing of our much-loved father and brother, broadcaster Eamonn Holmes.\"\n\nBorn in Belfast, Holmes became a regular face on British TV when he co-presented ITV 's GMTV from 1993 to 2005. He then co-hosted \"This Morning\" from 2006 to 2021 with then-partner Ruth Langsford, while also presenting \"Sunrise\" on Sky News from 2005 to 2016. For 15 years until their split in 2024, Holmes and Langsford were one of the U.K.'s most recognizable TV couples. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Korea Box Office: Mystery Thriller 'White Blast' Opens at No. 1, Ending Five-Week 'Chiikawa' Reign\n\nFrom 2022, Holmes served as anchor on the GB News' breakfast show. In April of this year, it was announced that Holmes had suffered a stroke and was recovering in hospital, while he had also previously spoken of various health issues.\n\n\"His broadcasting career spanned more than four-and-a-half decades, beginning as a farming correspondent at Ulster Television before going on to work with every major U.K. television broadcaster, including ITV, Sky News, the BBC, Channel 4, Channel 5 and, latterly, GB News,\" continued the statement from Holmes' family. \"His natural curiosity, wealth of knowledge and ability to think on his feet made him particularly gifted in the world of live television. Whilst millions of viewers will remember him for his warmth and personality on screen, to us he will always be Dad, Papa and our brother Eamonn.\"\n\nHolmes was made an OBE for services to broadcasting in 2018.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/global/eamonn-holmes-dead-uk-tv-host-was-67-1236971350",
+      "published_at": "2026-12-10T16:08:16+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/TRIC-Christmas-Lunch-2021-Arrivals-1000.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 304,
+      "extracted_at": "2026-12-10T16:10:08.812922+00:00",
+      "updated_at": "2026-12-10T16:10:08.812922+00:00"
+    },
     {
       "id": "282bf9b5-6a01-4052-a885-72ccc0f2e777",
       "title": "‘Heated Rivalry’ Movie About Kip and Scott Set for 2027 Theatrical Release",
@@ -742,21 +757,6 @@
       "word_count": 187,
       "extracted_at": "2026-12-10T14:25:58.521085+00:00",
       "updated_at": "2026-12-10T14:25:58.521085+00:00"
-    },
-    {
-      "id": "5db3b49f-a29e-4627-a73b-3effb76651e2",
-      "title": "‘The Land Of Nod’ Teaser Trailer: ‘Skinamarink’ Director Kyle Edward Ball Returns With New A24 Nightmare",
-      "summary": "Few horror filmmakers have made such an impression with so little as Kyle Edward Ball . Made for just $15,000, his polarizing experimental horror debut, “ Skinamarink ,” became a viral sensation, grossing more than $2 million and demonstrating just how effectively darkness, negative space, and unsettling sound design could terrorize audiences. Now, Ball returns with “ The Land of Nod ,” his sophomore feature for A24 . Continue reading ‘The Land Of Nod’ Teaser Trailer: ‘Skinamarink’ Director Kyle Edward Ball Returns With New A24 Nightmare at The Playlist.",
-      "content": "Few horror filmmakers have made such an impression with so little as Kyle Edward Ball . Made for just $15,000, his polarizing experimental horror debut, “ Skinamarink ,” became a viral sensation, grossing more than $2 million and demonstrating just how effectively darkness, negative space, and unsettling sound design could terrorize audiences. Now, Ball returns with “ The Land of Nod ,” his sophomore feature for A24 . Continue reading ‘The Land Of Nod’ Teaser Trailer: ‘Skinamarink’ Director Kyle Edward Ball Returns With New A24 Nightmare at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/the-land-of-nod-teaser-trailer-kyle-edward-ball-a24-horror-20261210",
-      "published_at": "2026-12-10T14:13:21+00:00",
-      "image_url": "https://www.youtube.com/embed/h5yNXyg_wU4",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 89,
-      "extracted_at": "2026-12-10T14:13:59.086113+00:00",
-      "updated_at": "2026-12-10T14:13:59.086113+00:00"
     }
   ]
 }
