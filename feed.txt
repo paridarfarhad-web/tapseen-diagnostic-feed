@@ -1,9 +1,35 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-10T19:38:28.232Z
+Last Updated: 2026-12-10T19:40:32.524Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Avatar Franchise's Future Just Got Complicated Thanks to James Cameron's New Deal
+[1] Tim Roth-Voiced Sundance-Bound Animation ‘Unknownia’ Sets International Sales
+Source: Deadline | Status: expanded | Words: 364
+Published: 2026-12-10T19:40:03+00:00
+URL: https://deadline.com/2026/12/tim-roth-unknownia-sales-match-factory-1237247022
+------------------------------------------------------------
+SUMMARY:
+The Match Factory has boarded international sales on American filmmaker and graphic novelist Dash Shaw’s animated feature Unknownia ahead of its world premiere in Sundance. The picture follows youthful heroine Rory who sets off on a mission to rescue her father when he disappears on a perilous treasure-hunting quest. Along the way, she learns about […]
+
+CONTENT / EXTRACTED DETAILS:
+The Match Factory has boarded international sales on American filmmaker and graphic novelist Dash Shaw&#x2019;s animated feature Unknownia ahead of its world premiere in Sundance .
+
+The picture follows youthful heroine Rory who sets off on a mission to rescue her father when he disappears on a perilous treasure-hunting quest. Along the way, she learns about a magical soil that nurtures radical transformations.
+
+Shaw was previously at Sundance in 2021 with Cryptozoo on which The Match Factory also handled sales. Shaw won the festival&#x2019;s Next Innovator Award for the film. Related Stories News River Gallo's 'Superfake' Sets Cast & Unveils First-Look Documentary Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletubbies
+
+The new title features Tim Roth, Barbara Sukowa, Angeliki Papoulia, Joanna Kulig, Larry Fessenden, Robbie Crandall in the voice cast, with newcomer Sabrina Sickler in the main role of Rory. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Written by Shaw, the project reunites him with longtime collaborator Jane Samborski, as the animation director, with original music by Heather McIntosh.
+
+The film is produced by Kyle Martin, Emily Wolver, Gabrielle Nadig, and Dennis Masel. Dave Liu, Jedrzej Sablinska, Julia Boguslawska, Robina Riccitiello, Josh Peters, Bill Way, and Elliott Whitton serve as executive producers.
+
+Unknownia is Shaw&#x2019;s third animated feature after My Entire High School Sinking into the Sea (2016) and Cryptozoo.
+
+His 2024 graphic novel, Blurry , was named a graphic novel of the year by The New York Times, The Washington Post, Forbes. He&#x2019;s also the cartoonist of Discipline , Bottomless Belly Button , BodyWorld , and others. His most recent book, Like Swimmers , a pandemic murder mystery set in Richmond, Virginia, came out earlier this year from New York Review Comics, NYRB's graphic novel line.
+
+============================================================
+[2] Avatar Franchise's Future Just Got Complicated Thanks to James Cameron's New Deal
 Source: ComicBook.com | Status: expanded | Words: 643
 Published: 2026-12-10T19:36:45+00:00
 URL: https://comicbook.com/movies/news/avatar-franchises-future-just-got-complicated-thanks-to-james-camerons-new-deal
@@ -31,7 +57,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[2] ‘Tuner’: Read The Screenplay That Strikes A Chord Between Music And Crime
+[3] ‘Tuner’: Read The Screenplay That Strikes A Chord Between Music And Crime
 Source: Deadline | Status: expanded | Words: 636
 Published: 2026-12-10T19:30:00+00:00
 URL: https://deadline.com/2026/12/tuner-script-daniel-roher-robert-ramsay-read-the-screenplay-1237246328
@@ -67,7 +93,7 @@ Beneath the conventions of the heist genre, the screenplay is ultimately a story
 &#x201C;Everyone has faced moments of doubt, burnout, or reinvention,&#x201D; Roher says. &#x201C; Tuner is about the human experience of grappling with change, grief, and the hope of renewal. It&#x2019;s about the invisible battles we fight and the unexpected ways we move forward.&#x201D;
 
 ============================================================
-[3] ‘The Way Home’ Team Set to Adapt ‘The Summer We Met’ Novel for Hallmark+ (EXCLUSIVE)
+[4] ‘The Way Home’ Team Set to Adapt ‘The Summer We Met’ Novel for Hallmark+ (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 513
 Published: 2026-12-10T19:30:00+00:00
 URL: https://variety.com/2026/tv/news/the-way-home-team-adapt-the-summer-we-met-hallmark-plus-1236970919
@@ -93,7 +119,7 @@ Conkie and Clarke previously co-showran "The Way Home," which aired on Hallmark 
 "The Summer We Met "is produced by Lionsgate Canada.
 
 ============================================================
-[4] Why Newsletter Subscriptions Could Become a Legal Headache for Hollywood and Media
+[5] Why Newsletter Subscriptions Could Become a Legal Headache for Hollywood and Media
 Source: The Hollywood Reporter | Status: expanded | Words: 673
 Published: 2026-12-10T19:28:35+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/newsletter-subscriptions-legal-issues-media-1236774109
@@ -123,7 +149,7 @@ With Wednesday's decision, "companies are on notice that they disclose the video
 Still, Wednesday's decision doesn't mean that every publisher mixing videos with newsletters, podcasts and other services is suddenly exposed to liability. The court may have eliminated their most commonly used defense, but they could argue that they don't qualify as video service providers or that they didn't knowingly disclose information identifying readers' viewing history. The question now is how far lawyers representing consumers in these cases will push the ruling and which companies will decide it's safer to change their data practices before finding out in court.
 
 ============================================================
-[5] 'The Corrections': Actress Sarah Pidgeon The Latest To Join Netflix's Jonathan Franzen Adaptation
+[6] 'The Corrections': Actress Sarah Pidgeon The Latest To Join Netflix's Jonathan Franzen Adaptation
 Source: The Playlist | Status: summary_only | Words: 87
 Published: 2026-12-10T19:27:11+00:00
 URL: https://theplaylist.net/the-corrections-actress-sarah-pidgeon-netflix-jonathan-franzen-adaptation-20261210
@@ -135,7 +161,7 @@ CONTENT / EXTRACTED DETAILS:
 " The Corrections " cast sheet over at Netflix just keeps growing. Just 24 hours after Ebon Moss-Bachrach and Alden Ehrenreich joined the cast of the streamer's series adaptation of Jonathan Franzen 's 2001 novel, Variety reports that Sarah Pidegon has also been added to the ensemble. The role will be the actress's biggest role to date, after recently starring in the FX series " Love Story: John F. Continue reading 'The Corrections': Actress Sarah Pidgeon The Latest To Join Netflix's Jonathan Franzen Adaptation at The Playlist.
 
 ============================================================
-[6] Xbox Is Giving Away a Doctor Doom-Themed Xbox Series X That You Can Win - Here's How
+[7] Xbox Is Giving Away a Doctor Doom-Themed Xbox Series X That You Can Win - Here's How
 Source: ComicBook.com | Status: expanded | Words: 452
 Published: 2026-12-10T19:26:36+00:00
 URL: https://comicbook.com/gaming/news/xbox-is-giving-away-a-doctor-doom-themed-xbox-series-x-that-you-can-win-heres-how
@@ -163,7 +189,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] Dragon Ball Needs to Make the Most Out of Goku's Evil Doppelganger
+[8] Dragon Ball Needs to Make the Most Out of Goku's Evil Doppelganger
 Source: ComicBook.com | Status: expanded | Words: 611
 Published: 2026-12-10T19:23:00+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-needs-to-make-the-most-out-of-gokus-evil-doppelganger
@@ -189,7 +215,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] I Have Some Thoughts About Survivor Switching To 2-Hour Episodes, But So Does CBS’ Head Honcho
+[9] I Have Some Thoughts About Survivor Switching To 2-Hour Episodes, But So Does CBS’ Head Honcho
 Source: CinemaBlend | Status: expanded | Words: 217
 Published: 2026-12-10T19:19:43+00:00
 URL: https://www.cinemablend.com/television/i-have-thoughts-survivor-switching-2-hour-episodes-so-does-cbs-head-honcho-amy-reisenbach
@@ -205,7 +231,7 @@ There you have it. Clearly the CBS boss is happy about Survivor being expanded t
 Perhaps Season 52 will be the only season of the show that provides 2-hour long episodes ever week. Only time will tell, but smart money says fans will be making their voices known. There are plenty out there, with some complaining that the network was just trying to make extra money from advertisers. We'll just have to see how this experiment ultimately plays out, and if the next installment joins the ranks of the best Survivor seasons .
 
 ============================================================
-[9] MCU X-Men Star Reveals the Comics They're Reading to Prepare, Including 2 Favorite Writers
+[10] MCU X-Men Star Reveals the Comics They're Reading to Prepare, Including 2 Favorite Writers
 Source: ComicBook.com | Status: expanded | Words: 728
 Published: 2026-12-10T19:12:52+00:00
 URL: https://comicbook.com/movies/news/mcu-x-men-star-reveals-the-comics-theyre-reading-to-prepare-including-2-favorite-writers
@@ -235,7 +261,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] Rotterdam Unveils Opening &#038; Closing Films As Well As Raft Of High-Profile Returnees
+[11] Rotterdam Unveils Opening &#038; Closing Films As Well As Raft Of High-Profile Returnees
 Source: Deadline | Status: expanded | Words: 922
 Published: 2026-12-10T19:06:21+00:00
 URL: https://deadline.com/2026/12/rotterdam-2027-opening-closing-film-returnees-1237246943
@@ -281,7 +307,7 @@ Elsewhere, the Focus Programme 'What Is Cinema Again?' welcomes back Sophie Fien
 The complete IFFR lineup be revealed on December 16. The festival will run from January 28 to February 7.
 
 ============================================================
-[11] WWE Star Rhea Ripley Responds to GTA 6 Character Speculation
+[12] WWE Star Rhea Ripley Responds to GTA 6 Character Speculation
 Source: ComicBook.com | Status: expanded | Words: 492
 Published: 2026-12-10T19:06:03+00:00
 URL: https://comicbook.com/gaming/news/wwe-star-rhea-ripley-responds-to-gta-6-character-speculation
@@ -311,7 +337,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[12] Ben Whishaw Joins Zendaya in Alex Garland's New Sci-Fi Movie for A24 (Exclusive)
+[13] Ben Whishaw Joins Zendaya in Alex Garland's New Sci-Fi Movie for A24 (Exclusive)
 Source: The Hollywood Reporter | Status: expanded | Words: 347
 Published: 2026-12-10T19:05:37+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066
@@ -337,7 +363,7 @@ On the television side, the actor recently landed a Golden Globe nomination for 
 Whishaw is represented by Hamilton Hodell, CAA, CLD Communications and Peikoff Mahan.
 
 ============================================================
-[13] Taylor Swift Salutes Randy Newman at Society of Composers &#038; Lyricists Event: 'Every New Generation Born Creates Randy Newman Fans — Like Me'
+[14] Taylor Swift Salutes Randy Newman at Society of Composers &#038; Lyricists Event: 'Every New Generation Born Creates Randy Newman Fans — Like Me'
 Source: Variety | Status: expanded | Words: 821
 Published: 2026-12-10T19:03:27+00:00
 URL: https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546
@@ -379,7 +405,7 @@ Hagen's honor was accepted by his widow, Laura Hagen, and the Hamlisch honor was
 Irwin also spent a few minutes honoring the memory of Laurence Rosenthal, the two-time Oscar nominee and seven-time Emmy winner who died last week at the age of 100. In a memorable SCL event just three years ago, Rosenthal accepted a Lifetime Achievement Award, "lucid and erudite as ever," Irwin recalled.
 
 ============================================================
-[14] BioShock 1, 2, and Infinite Get Surprise Updates Bringing New Story Content, Achievements, and More
+[15] BioShock 1, 2, and Infinite Get Surprise Updates Bringing New Story Content, Achievements, and More
 Source: ComicBook.com | Status: expanded | Words: 354
 Published: 2026-12-10T19:03:14+00:00
 URL: https://comicbook.com/gaming/news/bioshock-1-2-infinite-legacy-edition-update
@@ -401,7 +427,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] Lena Dunham Exits ‘10 Things I Hate About You' Broadway Musical Creative Team
+[16] Lena Dunham Exits ‘10 Things I Hate About You' Broadway Musical Creative Team
 Source: The Hollywood Reporter | Status: expanded | Words: 270
 Published: 2026-12-10T19:01:57+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/arts/lena-dunham-exits-10-things-i-hate-about-you-broadway-1236774120
@@ -423,7 +449,7 @@ Jessia Huang, originally named as a co-writer of the book, will now take over th
 The plot is based on the 1999 Touchstone Film, which starred Heath Ledger and Julia Stiles. Casting for the Broadway production has not yet been announced nor has the theater.
 
 ============================================================
-[16] Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)
+[17] Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 733
 Published: 2026-12-10T19:00:00+00:00
 URL: https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066
@@ -457,7 +483,7 @@ Chapel Place Prods., launched in 2019 by Farrell and his sister Claudine, has be
 WGA winner and Emmy and Golden Globe nominee Boo Killebrew has worked on &#x201C;Margo&#x2019;s Got Money Troubles,&#x201D; &#x201C;Mrs. America,&#x201D; &#x201C;Fleishman Is in Trouble,&#x201D; &#x201C;Lessons in Chemistry&#x201D; and &#x201C;Physical,&#x201D; among other projects. As for Whitaker, besides the book awards, his works have also been selected for the &#x201C;Read With Jenna&#x201D; Book Club, Waterstones Thriller of the Month, Barnes & Noble Book Club, &#x201C;Good Morning America&#x201D; Book Club and BBC2&#x2019;s &#x201C;Between The Covers.&#x201D; Next up, his novel &#x201C;All the Colors of the Dark&#x201D; is in development at Universal Studio Group. He's repped by UTA and Cathryn Summerhayes at Curtis Brown.
 
 ============================================================
-[17] Sony Reuniting With JT Mollner As TriStar Pictures Snaps Up Spec 'Green Eyes'; Glen Powell Producing
+[18] Sony Reuniting With JT Mollner As TriStar Pictures Snaps Up Spec 'Green Eyes'; Glen Powell Producing
 Source: Deadline | Status: expanded | Words: 384
 Published: 2026-12-10T19:00:00+00:00
 URL: https://deadline.com/2026/12/glen-powell-producing-green-eyes-jt-mollner-1237246942
@@ -481,7 +507,7 @@ Roy Lee and Vertigo are repped by CAA and Goodman Genow. Schneider and Room 101 
 Next up for TriStar is The Nightingale , an adaptation of Kristin Hannah's bestseller marking Elle and Dakota Fanning's first on-screen collaboration as sisters, which releases next March.
 
 ============================================================
-[18] Something’s Not Right In the Desert in Midnight Fantastic Four #3 Preview [EXCLUSIVE]
+[19] Something’s Not Right In the Desert in Midnight Fantastic Four #3 Preview [EXCLUSIVE]
 Source: ComicBook.com | Status: expanded | Words: 545
 Published: 2026-12-10T19:00:00+00:00
 URL: https://comicbook.com/comics/news/somethings-not-right-in-the-desert-in-midnight-fantastic-four-3-preview-exclusive
@@ -509,7 +535,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[19] ‘Club Kid,’ ‘Late Fame,’ ‘The Only Living Pickpocket in New York’ and ‘The Devil Wears Prada 2’ Costumes Are Love Letters to The Big Apple
+[20] ‘Club Kid,’ ‘Late Fame,’ ‘The Only Living Pickpocket in New York’ and ‘The Devil Wears Prada 2’ Costumes Are Love Letters to The Big Apple
 Source: The Hollywood Reporter | Status: expanded | Words: 1111
 Published: 2026-12-10T19:00:00+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/style/club-kid-devil-wears-prada-2-nyc-costumes-1236773347
@@ -557,7 +583,7 @@ The Enthusiasm Society throws a poetry reading in Bushwick, which turns into Glo
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[20] Linden Entertainment Signs 'The Mummy: Book Of The Dead's Tara Emad
+[21] Linden Entertainment Signs 'The Mummy: Book Of The Dead's Tara Emad
 Source: Deadline | Status: expanded | Words: 346
 Published: 2026-12-10T18:58:23+00:00
 URL: https://deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952
@@ -577,7 +603,7 @@ On television, Emad was seen in the Netflix original comedy series Catalog and s
 Off-screen, since 2022, Emad is Chanel Beauty's first Middle Eastern brand ambassador while also being an ambassador for Cartier in the Middle East. Linden Entertainment will rep her alongside her longtime management company, MAD Solutions.
 
 ============================================================
-[21] Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”
+[22] Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”
 Source: The Hollywood Reporter | Status: expanded | Words: 484
 Published: 2026-12-10T18:51:47+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/edward-burns-backs-federal-film-tax-credit-1236774093
@@ -603,7 +629,7 @@ The director said his film, which bowed at the Tribeca Film Festival, is semi-au
 Burns added the prevalence of global tax credits, including in Ireland and Portugal , allows him to consider moving a script set in the U.S. to another country in search of a tax break. &#x201C;It&#x2019;s definitely something we&#x2019;re thinking about. Especially as we had a great experience in Ireland &#x2013; not just about tax incentives, we had great crews &#x2013; so we can see how we could easily transfer a story to here,&#x201D; Burns said of possibly shooting in Portugal in the future.
 
 ============================================================
-[22] ‘Digger’: Transforming Tom Cruise Into an Oil Tycoon Using Forehead and Cheek Pieces, False Teeth and a Silicone Belly
+[23] ‘Digger’: Transforming Tom Cruise Into an Oil Tycoon Using Forehead and Cheek Pieces, False Teeth and a Silicone Belly
 Source: The Hollywood Reporter | Status: expanded | Words: 1070
 Published: 2026-12-10T18:50:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/transforming-tom-cruise-prosthetic-digger-1236773408
@@ -643,7 +669,7 @@ Fortunately, Cruise's makeup held up for the entirety of his monologue, which he
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[23] 'Wild Horse Nine' Cinematographer Ben Davis Breaks Down the Film's Intimate and Emotional Ending
+[24] 'Wild Horse Nine' Cinematographer Ben Davis Breaks Down the Film's Intimate and Emotional Ending
 Source: Variety | Status: expanded | Words: 563
 Published: 2026-12-10T18:45:40+00:00
 URL: https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424
@@ -671,7 +697,7 @@ The sequence was filmed on location with a limited crew, which added to the inti
 Davis reflects on the emotional weight of the scene. &#x201C;We couldn&#x2019;t overshoot that climax because you&#x2019;re going to get that from an actor a couple of times. I didn&#x2019;t know what to expect &#x2014; what Sam was going to do there at the end. But it was a very intimate moment. That moment where John says, &#x2018;You know where I think it might have been?&#x2019; and then he takes off his hat and throws it away &#x2026; I was watching through the camera, and there were tears in my eyes as I watched it. It was really profound.&#x201D;
 
 ============================================================
-[24] Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’
+[25] Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’
 Source: Deadline | Status: expanded | Words: 294
 Published: 2026-12-10T18:45:00+00:00
 URL: https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948
@@ -691,7 +717,7 @@ Franzen penned the adaptation and and executive produces alongside Cord Jefferso
 Pidgeon is already in the Netflix fold; she plays a lead opposite Aaron Taylor-Johnson in the streamer's upcoming limited series Enigma Variations . She is repped by Gersh, Anonymous Content and Jackoway Austen Tyerman.
 
 ============================================================
-[25] Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a 'Best-Ever' Year That Stretched From the Super Bowl to an All-Requests Tour
+[26] Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a 'Best-Ever' Year That Stretched From the Super Bowl to an All-Requests Tour
 Source: Variety | Status: expanded | Words: 4565
 Published: 2026-12-10T18:44:38+00:00
 URL: https://variety.com/2026/music/news/brandi-carlile-interview-2026-recap-looking-out-foundation-1236971562
@@ -789,7 +815,7 @@ I was so overwhelmed with pride when I read ( Variety 's concert review from nig
 And I think that when I read that, I was like, "No, they're gonna get it. They're gonna get that we're doing our absolute best, and that really this is just something that we're doing as a love letter to our fans for tolerating all of our collaborations and our departures from ourselves or our high-and-mighty, lofty goals for ourselves. And we wanna just come back. We wanna come back to the Rialto (in Tucson) and Revolution Hall (in Portland) and do our best." And that's what it was. We made a lot of mistakes on that tour, and that was a fun thing to learn to accept too.
 
 ============================================================
-[26] One of 2025's Breakout Games Just Released on Xbox, And It's Free Through Game Pass
+[27] One of 2025's Breakout Games Just Released on Xbox, And It's Free Through Game Pass
 Source: ComicBook.com | Status: expanded | Words: 521
 Published: 2026-12-10T18:41:05+00:00
 URL: https://comicbook.com/gaming/news/xbox-games-new-release-schedule-1-game-pass
@@ -815,7 +841,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Daniel Radcliffe & Rupert Grint Wrote Letters To New Harry Potter Stars. Emma Watson Hasn’t ‘Reached Out’
+[28] Daniel Radcliffe & Rupert Grint Wrote Letters To New Harry Potter Stars. Emma Watson Hasn’t ‘Reached Out’
 Source: CinemaBlend | Status: expanded | Words: 320
 Published: 2026-12-10T18:38:50+00:00
 URL: https://www.cinemablend.com/television/daniel-radcliffe-rupert-grint-wrote-letters-new-harry-potter-stars-emma-watson-hasnt
@@ -835,7 +861,7 @@ Dominic McLaughlin didn't reveal what was in the letter, but getting encourageme
 While the cast of the Potter show are doing a job that'll last years, they're still just kids. Grint hopes that Stout and company are able to have fun and enjoy their time in Hogwarts, despite the pressure of this gig.
 
 ============================================================
-[28] Man of Tomorrow: David Corenswet Reveals Sequel's Big Changes From Superman "Just a Level Up"
+[29] Man of Tomorrow: David Corenswet Reveals Sequel's Big Changes From Superman "Just a Level Up"
 Source: ComicBook.com | Status: expanded | Words: 659
 Published: 2026-12-10T18:38:33+00:00
 URL: https://comicbook.com/movies/news/man-of-tomorrow-david-corenswet-reveals-sequels-big-changes-from-superman-just-a-level-up
@@ -865,7 +891,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] James Gray Made a Classical Film in 'Paper Tiger.' In 2026, That Feels Radical
+[30] James Gray Made a Classical Film in 'Paper Tiger.' In 2026, That Feels Radical
 Source: The Hollywood Reporter | Status: expanded | Words: 2135
 Published: 2026-12-10T18:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831
@@ -929,7 +955,7 @@ After lensing Armageddon Time on digital, Gray eagerly jumped back into shooting
 &#x201C;In the end, all you have at its core is: Are you expressing compassion and sympathy in some way? Because life is really, really hard &#x2014; it&#x2019;s hard for anybody,&#x201D; Gray says. &#x201C;When you feel it, nothing else really matters that much.&#x201D;
 
 ============================================================
-[30] Sarah Pidgeon Boards 'The Corrections' at Netflix
+[31] Sarah Pidgeon Boards 'The Corrections' at Netflix
 Source: The Hollywood Reporter | Status: expanded | Words: 356
 Published: 2026-12-10T18:30:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/sarah-pidgeon-the-corrections-series-netflix-1236774018
@@ -953,7 +979,7 @@ Pidgeon earned an Emmy nomination this year for playing Carolyn Bessette in FX's
 Pidgeon is repped by Gersh, Anonymous Content, Wolf Kasteler Public Relations and Jackoway Austen.
 
 ============================================================
-[31] ‘Dune: Part Three’ Cinematographer Linus Sandgren on Shooting With Different Formats, From Film to Imax
+[32] ‘Dune: Part Three’ Cinematographer Linus Sandgren on Shooting With Different Formats, From Film to Imax
 Source: The Hollywood Reporter | Status: expanded | Words: 759
 Published: 2026-12-10T18:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/dune-3-cinematography-film-imax-1236773351
@@ -985,7 +1011,7 @@ See more on the making of Dune: Part Three and other awards contenders at THR 's
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[32] 'Love Story' Star Sarah Pidgeon Joins 'The Corrections' Series at Netflix
+[33] 'Love Story' Star Sarah Pidgeon Joins 'The Corrections' Series at Netflix
 Source: Variety | Status: expanded | Words: 346
 Published: 2026-12-10T18:30:00+00:00
 URL: https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738
@@ -1009,7 +1035,7 @@ She is repped by Gersh, Anonymous Content, Wolf Kasteler Public Relations, and J
 Franzen will adapt his novel for the screen and executive produce, with Streep executive producing in addition to starring. Mark Roybal and Paul Lee executive produce for wiip, with Nicole Clemens and Amy Sayres executive producing as well. Cord Jefferson will executive produce and direct all episodes. Paramount Television Studios (soon to be Warner Bros. Television Studios) will produce.
 
 ============================================================
-[33] Robert Eggers Says 'Werwulf' is "the Darkest Film I Could Make," Script Made Both Himself and His Stars "Sick to Their Stomachs"
+[34] Robert Eggers Says 'Werwulf' is "the Darkest Film I Could Make," Script Made Both Himself and His Stars "Sick to Their Stomachs"
 Source: The Hollywood Reporter | Status: expanded | Words: 633
 Published: 2026-12-10T18:29:42+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/robert-eggers-werwulf-darkest-film-sick-to-their-stomachs-1236773653
@@ -1035,7 +1061,7 @@ Eggers has previously declared that he needs a break from dark material after th
 "I realize that I'm always sort of telling the same story over and over and over again. But that's not on purpose," he added. "I do need a break from the Robert Eggers house of horror. This is one of the things that I truly love and I grew up with the Universal horror movies and the Hammer horror movies so this is part of the fabric of who I am."
 
 ============================================================
-[34] Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special 'Open. Now.'
+[35] Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special 'Open. Now.'
 Source: Deadline | Status: expanded | Words: 404
 Published: 2026-12-10T18:26:50+00:00
 URL: https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915
@@ -1057,7 +1083,7 @@ Based in L.A., Ozel was a writer and actor on Hulu's comedy series Deli Boys , w
 Ozel is managed by Brandy Rivers and Michael Hepburn at Amplified and represented by Jillian Holch and Olivia Ghersen at Verve.
 
 ============================================================
-[35] Get Big or Die Trying: Europe's TV Giants Race to Merge, But Will Scale Be Enough?
+[36] Get Big or Die Trying: Europe's TV Giants Race to Merge, But Will Scale Be Enough?
 Source: The Hollywood Reporter | Status: expanded | Words: 1372
 Published: 2026-12-10T18:24:48+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/european-tv-mergers-streaming-threat-1236773816
@@ -1107,7 +1133,7 @@ Wieser urges European broadcasters to embrace a "refocusing of their efforts tow
 Georg Szalai in London contributed to this report.
 
 ============================================================
-[36] James Cameron Inks Film, TV Deal With Skydance, Where He Will Direct Two Tentpole Movies
+[37] James Cameron Inks Film, TV Deal With Skydance, Where He Will Direct Two Tentpole Movies
 Source: The Hollywood Reporter | Status: expanded | Words: 167
 Published: 2026-12-10T18:24:26+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070
@@ -1125,7 +1151,7 @@ Cameron is arguably the biggest filmmaker in the world thanks to his Avatar tril
 Ellison and Cameron worked together on Terminator: Dark Fate , which saw Cameron return to the franchise as a writer and producer, and more recently on Billie Eilish &#x2013; Hit Me Hard and Soft: The Tour (Live in 3D) , which Cameron co-directed.
 
 ============================================================
-[37] James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct 'Two Event-Scale Theatrical Tentpoles'
+[38] James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct 'Two Event-Scale Theatrical Tentpoles'
 Source: Variety | Status: expanded | Words: 344
 Published: 2026-12-10T18:22:58+00:00
 URL: https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532
@@ -1145,7 +1171,7 @@ As a filmmaker, Cameron remains in rarified air as the only director with three 
 Earlier this week, Skydance chiefs Josh Greenstein and Dana Goldberg inked an expansive first-look deal with Leonardo DiCaprio and his company Appian Way for for film and TV projects. Under their leadership, Greenstein and Goldberg have lured talent including &#x201C;Stranger Things&#x201D; creators Matt and Ross Duffer, Will Smith, James Mangold, Jon M. Chu, Issa Rae and Jessica Biel for various film and television deals. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[38] Lena Dunham Exits Broadway's ‘10 Things I Hate About You' Musical As Book Writer Citing Schedule Conflicts
+[39] Lena Dunham Exits Broadway's ‘10 Things I Hate About You' Musical As Book Writer Citing Schedule Conflicts
 Source: Deadline | Status: expanded | Words: 389
 Published: 2026-12-10T18:21:37+00:00
 URL: https://deadline.com/2026/12/lena-dunham-broadways-10-things-i-hate-about-you-1237246865
@@ -1169,7 +1195,7 @@ According to the official logline, 10 Things I Hate About You "takes us back to 
 A retelling of William Shakespeare&#x2019;s 1594 play The Taming of the Shrew , the 1999 film version of 10 Things I Hate About You starred Joseph Gordon-Levitt, Larisa Oleynik, Julia Stiles and Heath Ledger.
 
 ============================================================
-[39] 'Off Campus' Season Two First Look: Prime Video's Hit YA Series Returns In April 2027
+[40] 'Off Campus' Season Two First Look: Prime Video's Hit YA Series Returns In April 2027
 Source: The Playlist | Status: summary_only | Words: 130
 Published: 2026-12-10T18:20:59+00:00
 URL: https://theplaylist.net/off-campus-season-two-first-look-prime-videos-hit-ya-series-returns-in-april-2027-20261210
@@ -1181,7 +1207,7 @@ CONTENT / EXTRACTED DETAILS:
 Prime Video has a smash hit on its hands with " Off Campus ," and luckily for the streamer, a whole string of books by creator Elle Kennedy to adapt for subsequent seasons. That's one of the reasons the second season of the series comes so soon, next April, and already has new first-look pics for fans to peek at. READ MORE: A college hockey soap much like " Heated Rivalry ," which also a new season on the way, "Off Campus" centers on members of the fictional Briar University hockey team, the women in their lives, and the bonds they create as they navigate their complicated transition to adulthood. Continue reading 'Off Campus' Season Two First Look: Prime Video's Hit YA Series Returns In April 2027 at The Playlist.
 
 ============================================================
-[40] James Cameron &#038; Lightstorm Land Film &#038; TV Pact At Skydance
+[41] James Cameron &#038; Lightstorm Land Film &#038; TV Pact At Skydance
 Source: Deadline | Status: expanded | Words: 294
 Published: 2026-12-10T18:19:22+00:00
 URL: https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896
@@ -1199,7 +1225,7 @@ Both companies are also reinforcing their commitment to the theatrical experienc
 In television, the agreement marks Cameron's most significant commitment to series storytelling since he co-created Dark Angel , opening Skydance's premium series platforms to long-form storytelling from Lightstorm.
 
 ============================================================
-[41] 5 Supporting TV Show Characters That Should Have Their Own Spin-Offs (I Still Can’t Believe #1 Didn’t Happen)
+[42] 5 Supporting TV Show Characters That Should Have Their Own Spin-Offs (I Still Can’t Believe #1 Didn’t Happen)
 Source: ComicBook.com | Status: expanded | Words: 1211
 Published: 2026-12-10T18:19:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-supporting-tv-show-characters-that-should-have-their-own-spin-offs-i-still-cant-believe-1-didnt-happen
@@ -1237,7 +1263,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Molly Shannon Latest To Join Netflix's 'Non-Refundable'
+[43] Molly Shannon Latest To Join Netflix's 'Non-Refundable'
 Source: Deadline | Status: expanded | Words: 322
 Published: 2026-12-10T18:15:39+00:00
 URL: https://deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902
@@ -1257,7 +1283,7 @@ Based on a spec by David Bernstein, the film will be produced by Andrew Swett an
 Shannon&#x2019;s recent credits include Netflix&#x2019;s The Hawk opposite Will Ferrell, Hulu&#x2019;s Only Murders in the Building , for which she shared a SAG Award for Outstanding Performance by an Ensemble in a Comedy Series, HBO&#x2019;s The Other Two and The White Lotus . Additional film credits include Promising Young Woman and Other People , for which she won an Independent Spirit Award. She is repped by UTA, Framework Entertainment and Hansen, Jacobson, Teller.
 
 ============================================================
-[43] The Most Influential Shows of NBC's First 100 Years
+[44] The Most Influential Shows of NBC's First 100 Years
 Source: The Hollywood Reporter | Status: expanded | Words: 2685
 Published: 2026-12-10T18:15:00+00:00
 URL: https://www.hollywoodreporter.com/lists/most-influential-nbc-tv-shows-100th-anniversary
@@ -1319,7 +1345,7 @@ When Monday Night Football moved to ESPN in 2006, the NFL moved the Sunday night
 • The Macy's Thanksgiving Day Parade (1953-present), annually one of the biggest broadcast programs of the year. • Julia (1968-71), the first series starring a Black woman (Diahann Carroll) in a role that wasn't a servant or enslaved person. • Sanford & Son (1972-77), one of the biggest sitcom hits of its era. • The Rockford Files (1974-80), among the best private eye shows in a decade full of them. • Little House on the Prairie (1974-83), the show of many a Gen X-er's childhood. • Real People (1979-84), a reality TV progenitor. • St. Elsewhere (1982-88), a great medical drama with one of the all-time final scenes. • The Golden Girls (1985-92) (pictured above), which starred four comedic geniuses and had a writers room filled with future showrunners. • L.A. Law (1986-94), which expertly melded courtroom dramatics and soapy storylines (and was David E. Kelley's first TV job). • The Fresh Prince of Bel-Air (1990-96), which made Will Smith a crossover star. • Homicide: Life on the Street (1993-99), another excellent entry in NBC's line of form-breaking police dramas. It was based on a book by Baltimore Sun reporter — and future creator of The Wire — David Simon. • Freaks and Geeks (1999-2000), a top five one-and-done show that launched numerous careers. • Parks and Recreation (2009-15), which ditched some of the documentary rules of The Office but was just as funny (and sometimes more so). • This Is Us (2016-22), currently the last network show to receive a best drama series Emmy nomination.
 
 ============================================================
-[44] How ‘The Mosquito Bowl’ Sound Team Built an Immersive War Film From Scarce Firsthand Accounts
+[45] How ‘The Mosquito Bowl’ Sound Team Built an Immersive War Film From Scarce Firsthand Accounts
 Source: The Hollywood Reporter | Status: expanded | Words: 591
 Published: 2026-12-10T18:15:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/the-mosquito-bowl-sound-immersive-war-1236773348
@@ -1345,7 +1371,7 @@ Adds Stateman: "What I think Pete wanted to accomplish with the film was to say,
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[45] ‘KPop Demon Hunters’ Launches Pottery Barn Kids Collection Featuring Bedding, Backpacks and Derpy Tiger Decor
+[46] ‘KPop Demon Hunters’ Launches Pottery Barn Kids Collection Featuring Bedding, Backpacks and Derpy Tiger Decor
 Source: Variety | Status: expanded | Words: 394
 Published: 2026-12-10T18:07:16+00:00
 URL: https://variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507
@@ -1369,7 +1395,7 @@ The merchandising push is poised to continue for years to come. Netflix and Sony
 Shop the entire &#x201C;KPop Demon Hunters&#x201D; collection at Pottery Barn Kids.
 
 ============================================================
-[46] Heated Rivalry’s Christmas Movie Officially Started Filming, And Fan Reactions Are Making Me Laugh
+[47] Heated Rivalry’s Christmas Movie Officially Started Filming, And Fan Reactions Are Making Me Laugh
 Source: CinemaBlend | Status: expanded | Words: 219
 Published: 2026-12-10T18:00:22+00:00
 URL: https://www.cinemablend.com/streaming-news/heated-rivalrys-christmas-movie-started-filming-fan-reactions-making-me-laugh
@@ -1387,7 +1413,7 @@ Merry “Skipmas” indeed. Even the cast joined in on the hilarious reactions, 
 Heated Rivalry Presents…A Kingfisher Christmas is set to follow Scott Hunter (François Arnaud) and Skip (G.K.) as they get ready to spend their first holiday together as a couple. Of course, it’s not that simple, and Scott will have to deal with a winter storm that threatens to keep him away, while also navigating his new relationship. The script is inspired by the epilogue Game Changers author Rachel Reid wrote for fans years ago.
 
 ============================================================
-[47] ‘Clarissa’ Directors Chuko And Arie Esiri On Adapting Virginia Woolf For Nigeria To Create “African Modernistic Cinema”
+[48] ‘Clarissa’ Directors Chuko And Arie Esiri On Adapting Virginia Woolf For Nigeria To Create “African Modernistic Cinema”
 Source: Deadline | Status: expanded | Words: 4169
 Published: 2026-12-10T18:00:16+00:00
 URL: https://deadline.com/2026/12/clarissa-directors-chuko-and-arie-esiri-sophie-okonedo-1237246661
@@ -1539,7 +1565,7 @@ CHUKO: I would say something like, &#x201C;Clarissa is a film about memory.&#x20
 DEADLINE: Are you going to second that, Arie?
 
 ============================================================
-[48] Ezra Bridger’s Daring Escape Has Just Begun in Star Wars: Ahsoka — Escape From Thrawn #1 Preview [EXCLUSIVE]
+[49] Ezra Bridger’s Daring Escape Has Just Begun in Star Wars: Ahsoka — Escape From Thrawn #1 Preview [EXCLUSIVE]
 Source: ComicBook.com | Status: expanded | Words: 731
 Published: 2026-12-10T18:00:00+00:00
 URL: https://comicbook.com/comics/news/ezra-bridgers-daring-escape-has-just-begun-in-star-wars-ahsoka-escape-from-thrawn-1-preview-exclusive
@@ -1577,7 +1603,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[49] Mekki Leeper's 'New Money' Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot
+[50] Mekki Leeper's 'New Money' Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot
 Source: Deadline | Status: expanded | Words: 385
 Published: 2026-12-10T18:00:00+00:00
 URL: https://deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282
@@ -1595,32 +1621,4 @@ New Money is an ensemble workplace comedy set in the fast-paced and morally dubi
 The series is based on the pilot Fintech, which was self-financed, created, and directed by Leeper and subsequently shown to buyers with Rob Mac attached as an executive producer. Leeper, Mande and Mac exec produce alongside Jackie Cohn; Nick Frenkel of 3 Arts Entertainment; and Olivia Doud of Mosaic. New Money is produced by Amazon MGM Studios.
 
 Fox is repped by CAA, Elixr Global, and Cohen & Silver. Holmes is repped by CAA, Artists First, and Felker McGinnis & Ryan. Damiani is repped by Goodman Genow Schenkman. Kaly is repped by UTA, OPE Partners, and Schreck Rose Dapello. Thomas is repped by CAA, 3 Arts, and Ziffren Brittenham.
-
-============================================================
-[50] 'Einstein' Trailer: Matthew Gray Gubler &#038; Melissa Fumero Are An Unlikely Duo In New CBS Series
-Source: Deadline | Status: expanded | Words: 366
-Published: 2026-12-10T18:00:00+00:00
-URL: https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800
-------------------------------------------------------------
-SUMMARY:
-CBS has released the trailer for Einstein, the new series starring Matthew Gray Gubler and Melissa Fumero. Monk creator Andy Breckman is executive producer and showrunner of the comedy-drama, which premieres Friday, February 12 at 8 p.m. ET/PT on CBS and streams on Paramount+. Take a sneak peek at the unlikely duo in the video […]
-
-CONTENT / EXTRACTED DETAILS:
-CBS has released the trailer for Einstein , the new series starring Matthew Gray Gubler and Melissa Fumero .
-
-Monk creator Andy Breckman is executive producer and showrunner of the comedy-drama, which premieres Friday, February 12 at 8 p.m. ET/PT on CBS and streams on Paramount+.
-
-Take a sneak peek at the unlikely duo in the video posted above.
-
-Einstein stars Gubler as Lewis "Lew" Einstein, the brilliant but directionless great-grandson of Albert Einstein, who spends his days as a comfortably tenured professor until his reckless antics land him in trouble with the law.
-
-Lew is pressed into service helping a local police detective, Teri London (Fumero), solve her most puzzling cases. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
-
-Also starring in the series are Aunjanue Ellis-Taylor as Captain Marcia Frost, and Tony Shalhoub, who guest-stars in a recurring role as Lew&#x2019;s wayward con-man father, Jack.
-
-In a recent interview with Deadline , Matthew Gray Gubler talked about being an EP in the series, telling us, "I designed and animated the title sequence. Every episode has a lot of my drawings, that's how I solve clues in the show. And we have the greatest crew. I got to set that up and meet everybody and make sure that everyone was on the same page. I was doing 19-hour days because the minute I wrapped, I would go into the editing room."
-
-The Einstein star also praised Andy Breckman, calling him a "comedic genius" and adding, "He's so comedically gifted that I think people sometimes overlook the talent he has in just homing in on the human soul."
-
-Einstein is produced by CBS Studios. Andy Breckman, Randy Zisk, Michael Rauch, Tariq Jalil, Rose Hughes, Rodrigo Herrera Ibarguengoytia, and Laura Beetz serve as executive producers. Matthew Gray Gubler also serves as a Producer.
 
