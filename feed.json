@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T20:54:39.222Z"
+    "updated_at": "2026-12-10T20:58:30.717Z"
   },
   "articles": [
+    {
+      "id": "d499d56d-f3d2-4e38-8518-22ed724d0046",
+      "title": "Caleb Deschanel on DP-ing 'Wildwood,' Iconic Shots From 'The Right Stuff,' 'The Natural' and Getting Drugged on 'Titanic'",
+      "summary": "The legendary cinematographer spoke with The Hollywood Reporter in front of an audience of film students at Chapman University.",
+      "content": "Caleb Deschanel , the guest on the latest episode of The Hollywood Reporter &#x2019;s Awards Chatter podcast, recorded in front of an audience of film students at Chapman University, is one of the greatest cinematographers in the history of motion pictures.\n\nThe 82-year-old's career now stretches more than a half-century. He&#x2019;s a winner of the American Society of Cinematographers Award and a six-time Oscar nominee who has received career achievement awards from the National Board of Review (2004), the aforementioned ASC (2010) and the Camerimage Festival (2014). In 2019, when the American Society of Cinematographers released its list of the 100 greatest achievements in cinematography, four films he shot made the cut: The Black Stallion and Being There , both from 1979; 1983&#x2019;s The Right Stuff and 1984&#x2019;s The Natural . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Movies Animators Can Be \"Benevolent Gods With Lower Back Pain\": The THR Animation Roundtable 'Awards Chatter' Podcast Brad Bird on Finally Realizing His Dream of 'Ray Gunn,' Passing on 'Star Wars' and His Future at Pixar\n\nBut no film has challenged him in quite the same way as his latest: Wildwood , LAIKA &#x2019;s stop-motion animated epic, to which he devoted the past five years of his life. During this episode, Deschanel delves into the challenges of lighting and shooting the 132-minute film, which features 165,000 individual frames captured one frame at a time, and which is highlighted by a 12-minute battle sequence that alone features 3,000 characters and 400 shots.\n\nHe also discusses his experiences as part of historic classes at USC and AFI; why he almost quit The Black Stallion ; the backstories of iconic shots like the slow-walk of the astronauts in The Right Stuff and the lights exploding in The Natural ; getting drugged on and fired from Titanic ; being the father of popular TV actresses Zoey and Emily Deschanel; plus much more.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/caleb-deschanel-wildwood-the-natural-drugged-fired-titanic-1236772698",
+      "published_at": "2026-12-10T20:57:39+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 332,
+      "extracted_at": "2026-12-10T20:58:17.463122+00:00",
+      "updated_at": "2026-12-10T20:58:17.463122+00:00"
+    },
     {
       "id": "e44cb80c-aabf-4198-87d7-71512b8056d5",
       "title": "'Nothing to See Here: Watts’ Documentary Blends Perspectives on Conflict to Call for Peace and Healing: 'There’s a Watts in Every State'",
@@ -742,21 +757,6 @@
       "word_count": 563,
       "extracted_at": "2026-12-10T18:46:11.805133+00:00",
       "updated_at": "2026-12-10T18:46:11.805133+00:00"
-    },
-    {
-      "id": "f71cd5a3-eb8c-4ca9-8d14-a80bd8fe67bf",
-      "title": "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
-      "summary": "Netflix‘s The Corrections has rounded out its core cast with another high-profile hire. Sarah Pidgeon, coming off an Emmy nomination for her breakout role in FX's Love Story: John F. Kennedy Jr. &#38; Carolyn Bessette, is set to star opposite Meryl Streep, Kevin Kline, Ebon Moss-Bachrach and Alden Ehrenreich in the limited drama from Paramount […]",
-      "content": "Netflix &#x2018;s The Correction s has rounded out its core cast with another high-profile hire. Sarah Pidgeon , coming off an Emmy nomination for her breakout role in FX's Love Story: John F. Kennedy Jr. & Carolyn Bessette , is set to star opposite Meryl Streep, Kevin Kline, Ebon Moss-Bachrach and Alden Ehrenreich in the limited drama from Paramount Television Studios.\n\nBased on Jonathan Franzen&#x2019;s bestselling 2001 novel, The Corrections is a sharply comic portrait of a Midwestern family whose three unmoored adult siblings (Moss-Bachrach, Pidgeon, Ehrenreich) desperately resist their mother&#x2019;s (Streep) wish for one last Christmas together &#x2013; each undone by the delusional ambitions that were supposed to save them from becoming their parents. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nPidgeon will play Denise Lambert, a young celebrity chef with a very complicated private life. Iron-willed but prone to self-sabotage, Denise struggles to run a popular restaurant while trying to be a model daughter for her parents. Kline plays the father. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nFranzen penned the adaptation and and executive produces alongside Cord Jefferson, who also directs all episodes. Mark Roybal and Paul Lee executive produce for wiip, alongside Nicole Clemens; Amy Sayres and Streep.\n\nPidgeon is already in the Netflix fold; she plays a lead opposite Aaron Taylor-Johnson in the streamer's upcoming limited series Enigma Variations . She is repped by Gersh, Anonymous Content and Jackoway Austen Tyerman.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948",
-      "published_at": "2026-12-10T18:45:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Sarah-Pidgeon.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 294,
-      "extracted_at": "2026-12-10T18:56:13.892354+00:00",
-      "updated_at": "2026-12-10T18:56:13.892354+00:00"
     }
   ]
 }
