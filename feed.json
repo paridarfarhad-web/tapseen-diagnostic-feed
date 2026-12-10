@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T23:34:39.495Z"
+    "updated_at": "2026-12-10T23:44:40.010Z"
   },
   "articles": [
+    {
+      "id": "b4957e3f-2f50-4081-9ab8-b776d61e0c4e",
+      "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Daniel Alegre Exits Spanish-Language Media Giant",
+      "summary": "Alegre is exiting after \"following a loss in his family\" a few weeks ago.",
+      "content": "TelevisaUnivision is making a major change atop the company, appointing Juan Pablo Newman as its new CEO and seeing Daniel Alegre exit the company.\n\nAlegre was tapped as CEO only two years ago, and is leaving \"to dedicate time to his family following a loss in his family two weeks ago.\"\n\nNewman had been the CFO of the Spanish-language media giant since 2024, and before that was chief growth officer of the company&#x2019;s Mexico business.\n\n&#x201C;On behalf of the Board, I&#x2019;m pleased to appoint Juan Pablo Newman as Chief Executive Officer to lead TelevisaUnivision through its next phase of growth,&#x201D; said Alfonso de Angoitia, executive chairman of TelevisaUnivision's board. &#x201C;Fully capitalizing on the strength of our iconic storytelling engine, leveraging our global scale and expanding our commercial capabilities in an increasingly dynamic media landscape are central to TelevisaUnivision&#x2019;s continued evolution. In Juan Pablo, we have a proven leader who is exceptionally well suited to advance these objectives.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Business TelevisaUnivision Quarterly U.S. Ad Revenue Falls 24 Percent, But World Cup Boosts Mexico Results Business TelevisaUnivision Quarterly U.S. Ad Revenue Drops 29 Percent, But World Cup Boosts Mexico Results\n\n&#x201C;We thank Daniel for his contributions to the Company during his tenure and wish his family and him the best during their trying times,\" he added.\n\n&#x201C;I&#x2019;m proud to take on this role at an important moment in TelevisaUnivision&#x2019;s transformation,&#x201D; said Newman. &#x201C;With our integration well advanced, TelevisaUnivision is strongly positioned to harness the full potential of our global footprint with a sharper focus on accelerated, high-value execution. Looking ahead, there is a tremendous opportunity for us to build on the collective strengths of our U.S. and Mexico businesses, unlock greater value from our content and platforms, and drive sustainable growth as the global leader in Spanish-language media.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nTelevisaUnivision is the world's largest Spanish-language media company, formed in 2022 when Mexico's Televisa and the Univision merged in a $4.8 billion deal. In addition to its TV channels and studios, it also operates ViX, the largest Spanish-language streaming service.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/televisaunivision-juan-pablo-newman-new-ceo-1236774452",
+      "published_at": "2026-12-10T23:44:08+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 379,
+      "extracted_at": "2026-12-10T23:44:25.866629+00:00",
+      "updated_at": "2026-12-10T23:44:25.866629+00:00"
+    },
     {
       "id": "975c1479-79a3-4be5-99b1-d78a48a681a2",
       "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
@@ -22,6 +37,21 @@
       "word_count": 109,
       "extracted_at": "2026-12-10T23:34:26.386423+00:00",
       "updated_at": "2026-12-10T23:34:26.386423+00:00"
+    },
+    {
+      "id": "e2a5ddef-fcda-48d7-9e9b-1f8d247d2951",
+      "title": "I Didn’t Expect Kirk Franklin’s Surprising Response To Druski’s Collect & Praise Coming",
+      "summary": "It's nice to hear him speak on this.",
+      "content": "As Druski hears backlash from some of the megachurch pastors across the United States, he's getting some defense from one of the biggest Gospel singers on the planet. Kirk Franklin was asked about Collect & Praise and defended the comedian's series as many stream it with a Netflix subscription .\n\nFranklin asked that people upset with Collect & Praise first look within and look at the cases of corruption that inspired the viral series and other comedies like The Righteous Gemstones . Similarly, Druski had the same message, and he even shared a post showing the real-life events that they mirrored in the series.\n\nThe Gospel legend isn't backing down from supporting Druski's series or the additional antics he's using to promote it . As for Druski, he hasn't balked or offered any apologies.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/kirk-franklin-response-druski-collect-and-praise",
+      "published_at": "2026-12-10T23:31:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/WFfHYru5vStVHaKMJ4VuvW-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 134,
+      "extracted_at": "2026-12-10T23:36:24.325526+00:00",
+      "updated_at": "2026-12-10T23:36:24.325526+00:00"
     },
     {
       "id": "16338587-ad6b-4b80-9138-a57a7527964a",
@@ -506,7 +536,7 @@
     {
       "id": "10adc4f1-acb0-4bcb-be16-de76f4532e68",
       "title": "Don McLean, Singer and Writer of ‘American Pie’ and ‘Vincent,’ Dies at 81",
-      "summary": "Don McLean, the singer-songwriter best known for hits like \"American Pie\" and \"Vincent,\" has died. He was 81. McLean died of cardiac arrest brought on by complications of heart disease on Thursday at Eisenhower Health in Rancho Mirage, Calif.. “It is with sadness I confirm that Songwriters Hall of Fame member Don McLean has passed,” […]",
+      "summary": "Don McLean, the singer-songwriter best known for hits like \"American Pie\" and \"Vincent,\" has died. He was 81. McLean died of cardiac arrest brought on by complications of heart disease on Thursday at Eisenhower Health in Rancho Mirage, Calif. “It is with sadness I confirm that Songwriters Hall of Fame member Don McLean has passed,” […]",
       "content": "Don McLean , the singer-songwriter best known for hits like \"American Pie\" and \"Vincent,\" has died. He was 81.\n\nMcLean died of cardiac arrest brought on by complications of heart disease on Thursday at Desert Regional Medical Center in Palm Springs, California. &#x201C;It is with sadness I confirm that Songwriters Hall of Fame member Don McLean has passed,&#x201D; says McLean's brand manager Kirt Webster. &#x201C;Don was more than a songwriter, he was a musical genius. His stylistic ways and approach to crafting a song was unparalleled. He was a friend and dedicated client. He will be missed greatly.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Huelva Ibero-American Film Festival Prizes: ‘After Elena,’ Alfredo Castro, Lucía Puenzo and ‘La Bola Negra’ Win Big Berlinale World Premieres Include ‘The Housekeeper’ Starring Anthony Hopkins, ‘Return of Stanley Atwell’ With Nicholas Galitzine and Beatles Series ‘Hamburg Days’\n\nThe New York native's biggest hit was with the nearly nine-minute song \"American Pie,\" which was released on 1971. \"American Pie\" and its parent album of the same name were nominated for four Grammys in 1973 for record, album and song of the year, as well as best male pop vocal performance. The song hit No. 1 on the billboard Hot 100 and Adult Contemporary charts at the time.\n\nMcLean's other hits included \"Vincent,\" \"Dreidel\" and \"Castles in the Air.\" In 2002, \"American Pie\" was inducted into the Grammy Hall of Fame, and two years later, he was inducted into the Songwriters Hall of Fame. In 2012, he received as BBC Radio 2 Folk Awards lifetime achievement award.\n\nAccording to a release, McLean lived for decades in Camden, Maine and also kept a home in Palm Desert, California. McLean is survived by his longtime partner Paris Dylan; his children Jackie McLean and Wyatt McLean; and his grandchildren.",
       "source": "Variety",
       "source_url": "https://variety.com/2026/music/news/don-mcclean-dead-american-pie-1236971742",
@@ -515,8 +545,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 316,
-      "extracted_at": "2026-12-10T21:54:20.042487+00:00",
-      "updated_at": "2026-12-10T21:54:20.042487+00:00"
+      "extracted_at": "2026-12-10T23:44:26.706095+00:00",
+      "updated_at": "2026-12-10T23:44:26.706095+00:00"
     },
     {
       "id": "d6117a14-1564-4a03-a27c-a1ee0c31f1b2",
@@ -727,36 +757,6 @@
       "word_count": 316,
       "extracted_at": "2026-12-10T20:50:17.402569+00:00",
       "updated_at": "2026-12-10T20:50:17.402569+00:00"
-    },
-    {
-      "id": "968021f5-4d78-4cbd-9590-72db705148bd",
-      "title": "Erik Bloodaxe Is Out for Blood in Amazon's 'Bloodaxe' Trailer",
-      "summary": "Well, with a (real) name like that...",
-      "content": "The opening scene of Prime Video 's Bloodaxe trailer shows Erik Bloodaxe wielding a sharp, shiny, dangerous… sword. Someone needs to tell this dude about the expectations of his surname. (FWIW, this show will have plenty of blood and numerous axes.)\n\nOn Thursday, the Amazon streaming service released the trailer (below) for the epic new series. Yes, on the same day HBO Max revealed A Knight of the Seven Kingdoms ' season two trailer. (OK, so technically this was the Game of Thrones prequel series' teaser trailer, but words have no meaning.) blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV Colin Farrell to Topline 'We Begin at the End' Series From Prime Video, A24 and David E. Kelley TV 'Maxton Hall' Stars Harriet Herbig-Matten, Damian Hardung Unpack That Painful Season 3 Premiere\n\nBloodaxe 's tagline promises \"Only one will rule,\" which is Game of Thrones -y with a dash of The Lord of the Rings &#x2014; those are sort of Amazon's expectations (hopes, at least) for the historical-ish drama.\n\nYes, Bloodaxe is a real story, more or less. Erik Bloodaxe (Xavier Molyneux) was a Norse raider who, alongside his wife Gunnhild, Mother of Kings (Jessica Madsen), fought desperately to claim Norway's throne. Along the way, the country is \"torn apart by fierce rivals, shifting loyalties, and bloody betrayals,\" the Prime Video synopsis reads. \"With war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavian countries, and even a powerful English ruler, the stage is set for a thundering, cataclysmic, compelling and utterly magical new Norse Saga.\"\n\nBloodaxe hails from Michael Hirst ( creator of Vikings ) and his son Horatio Hirst. All eight episodes will premiere on Wednesday, Jan. 20, 2027. Bloodaxe has already been renewed for &#x2014; and fully filmed &#x2014; a second season. Season one of Bloodaxe additionally stars Karlis Arnolds Avots, Levi Miller, Rod Hallett, Alina Tomnikov, Sisse Marie, Rune Temte and Jesper Christensen. Executive producers are the Hirsts, Morgan O&#x2019;Sullivan (under his O&#x2019;Sullivan Productions label), Steve Stark (under his Toluca Pictures label), Arturo Interian, John Weber, Sheila Hockin and Fred Toye. The series is produced by MGM Television.\n\nWatch the trailer below. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/who-was-erik-bloodaxe-season-one-amazon-prime-video-trailer-1236774227",
-      "published_at": "2026-12-10T20:49:19+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 398,
-      "extracted_at": "2026-12-10T20:50:17.820082+00:00",
-      "updated_at": "2026-12-10T20:50:17.820082+00:00"
-    },
-    {
-      "id": "4a38fecb-4645-4a5b-a9e2-8952fadc00b4",
-      "title": "Alejandro González Iñárritu To Receive Inaugural Spirit Of Independence Award At Film Independent Indie Spirits Ceremony",
-      "summary": "EXCLUSIVE: 5-time Oscar winning director Alejandro González Iñárritu has been chosen to receive the inaugural Spirit of Independence Award, a new honor that will be presented for the first time at the Film Independent Spirit Awards. Deadline understands that its debut at the show is one of several changes planned for the upcoming 42nd edition, […]",
-      "content": "EXCLUSIVE: 5-time Oscar winning director Alejandro Gonz&#xE1;lez I&#xF1;&#xE1;rritu has been chosen to receive the inaugural Spirit of Independence Award, a new honor that will be presented for the first time at the Film Independent Spirit Awards . Deadline understands that its debut at the show is one of several changes planned for the upcoming 42nd edition, set for Saturday, March 6, 2027, at the Hollywood Palladium where the awards ceremony will be held for the 2nd consecutive year ( it was previously held under a big tent on the Santa Monica Beach for years).\n\nI&#xF1;&#xE1;rritu received a Best Director nomination from the Golden Globes this week for his latest film, Digger starring Tom Cruise, which is a prime example of the honoree's \"spirit of independence\" as it challenged audiences with a strong and powerful vision that may have had divided reactions but is the rare comedy with something important to say about the world. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Tom Cruise Calls First Golden Globe Nomination Since Returning His 3 Awards In Protest \"An Honor & A Privilege,\" Indicates He Will Attend Ceremony News Spirit Awards Nominations: 'Club Kid', 'The Invite', 'Josephine', 'Queen At Sea' & 'Your Mother Your Mother Your Mother' In Best Feature Race\n\n&#x201C;Independence is not defined by the size of a budget, but by the courage to take risks,&#x201D; said Film Independent President Juan Devis. &#x201C;From Amores perros and 21 Grams to Digger , Alejandro has consistently challenged conventions, defied expectations and remained fiercely committed to his singular artistic vision. His extraordinary body of work embodies the very spirit of independence this award celebrates and we couldn't be more thrilled to honor him.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nPreviously included as part of the LA Film Festival, the Spirit of Independence Award honors artists and industry leaders whose work reflects artistic integrity, creative freedom and a commitment to independent cinema. The news of its inclusion into the Spirit Awards ceremony comes on the heels of the announcement of two new categories, Best International First Feature and Digital Creator Award, as well as the newly created Robert Redford Environmental Vision Award, recognizing a singular work of narrative television and film that explores environmental themes. Additionally, Roman Coppola has been appointed to the new Creative Consultant role and will, alongside Devis, creatively guide the long-running show. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n&#x201C;I am deeply grateful to Film Independent for this honor,&#x201D; said I&#xF1;&#xE1;rritu. &#x201C;I am proud to be recognized by an organization that continues to champion the artists who make films with courage, with conviction and, most importantly, with freedom. I share this recognition with the collaborators who have been part of that journey and with the audiences who continue to make room for films that challenge them.&#x201D;\n\nA much honored filmmaker, I&#xF1;&#xE1;rritu&#x2019;s varied career has spanned genres, mediums and continents. Among his many awards, he had back-to-back Academy Awards for Best Director for Birdman or (The Unexpected Virtue Of Ignorance) which also won him Oscars for Best Picture and Screenplay, and The Revenant which was also nominated for Best Picture. He also won a Special Achievement Academy Award for his 2017 innovative virtual reality short, Carne y Arena , and was nominated for Best Picture and Director for 2006's Babel. Additionally, he has received two previous Film Independent Spirit Awards: Best Picture for Birdman and a Special Distinction Award for 21 Grams .\n\nNominations for the 42nd annual awards show were announced December 2, 2026 with Your Mother Your Mother Your Mother leading all films with 7 nominations. Kate Berlant and John Early will host.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/alejandro-gonzalez-inarritu-spirit-of-independence-award-1237247064",
-      "published_at": "2026-12-10T20:47:50+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2022/04/Alejandro-G.-Inarritu.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 680,
-      "extracted_at": "2026-12-10T20:48:17.711504+00:00",
-      "updated_at": "2026-12-10T20:48:17.711504+00:00"
     }
   ]
 }
