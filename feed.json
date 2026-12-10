@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T23:30:43.905Z"
+    "updated_at": "2026-12-10T23:34:39.495Z"
   },
   "articles": [
+    {
+      "id": "975c1479-79a3-4be5-99b1-d78a48a681a2",
+      "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
+      "summary": "Spanish-language giant TelevisaUnivision said its current chief financial officer,. Juan Pablo Newman, would take the reins of the company as CEO, succeeding Daniel Alegre, who will step down to \"dedicate time to his family following a loss in his family two weeks ago.\" The executive shuffle will likely raise eyebrows as Alegre, a former chief […]",
+      "content": "Spanish-language giant TelevisaUnivision said its current chief financial officer,. Juan Pablo Newman, would take the reins of the company as CEO, succeeding Daniel Alegre , who will step down to \"dedicate time to his family following a loss in his family two weeks ago.\"\n\nThe executive shuffle will likely raise eyebrows as Alegre, a former chief operating officer at ActivisionBlizzard, has been trying to lead the company through a recalibration of very separate Mexico and U.S. operations, with the company's American business meeting with headwinds in recent months. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/televisaunivision-juan-pablo-newman-ceo-daniel-alegre-1236971952",
+      "published_at": "2026-12-10T23:33:11+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2024/12/TelevisaUnivision.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 109,
+      "extracted_at": "2026-12-10T23:34:26.386423+00:00",
+      "updated_at": "2026-12-10T23:34:26.386423+00:00"
+    },
     {
       "id": "16338587-ad6b-4b80-9138-a57a7527964a",
       "title": "‘The Murder of JonBenet Ramsey’ Cast Guide: Who’s Who in Netflix’s True Crime Series",
@@ -742,21 +757,6 @@
       "word_count": 680,
       "extracted_at": "2026-12-10T20:48:17.711504+00:00",
       "updated_at": "2026-12-10T20:48:17.711504+00:00"
-    },
-    {
-      "id": "9e70bcfa-9922-4180-a548-e00a5713f7f7",
-      "title": "The Mistletoe Murders Cast Knows Fans Want More Episodes, And They Have An A+ Idea",
-      "summary": "What if we got new episodes when mistletoe is scarce?",
-      "content": "I can’t believe another season of Mistletoe Murders is already under Sarah Drew and Peter Mooney’s belts. The two leads have developed some great chemistry across three seasons of the murder mystery/romance show on the Hallmark schedule , but the network hasn’t made a call on Season 4 yet. With that in mind, though, the MM cast does know fans want more episodes, and they have an A+ idea for it.\n\nListen, normally when I’m talking TV complaints , I’m getting into some hairy stuff, but when it comes to the complaint Mistletoe Murders fans have, it’s honestly a pleasure to report. When I was able to visit the set of the hit TV show earlier this year, Sarah Drew told me she really only gets one candid piece of feedback from fans: They want more episodes.\n\nRight now, Mistletoe Murders is producing six episodes a season, with one mystery split between two episodes. This has allowed some guest stars to have some meatier roles, but I do think there’s room to expand to more mysteries, as well. I think 10 episodes a season could also be pretty cool (and more in line with what When Calls The Heart does ). For Drew, these extra episodes wouldn’t even have to happen in the winter.\n\nShe’s not the only one who is hopeful we might be able to catch Emily Lane during other parts of the year. Mistletoe Murders always picks up around the holidays, so a lot of time passes in between when we see the characters, and the show usually has to fill in some gaps. Producer Michelle Melanson echoed Sarah Drew when I asked her about the possibility, and she also mentioned how vocal the fanbase has been.\n\nHallmark does have a Christmas in July block every year, and I think it might be nice to do two mysteries, aka one episode per week, during the charming “pre-holiday” month. That would give us a chance to see what Emily and Sam are up to in the less busy months for Under the Mistletoe.\n\nMaybe they could even vacation and solve a mystery while off duty? That’s something Drew has thought about…\n\nWe’re just spitballing here, but we know the show has made great use of unique sets . It might be nice to take the couple out of Fletcher’s Grove, or at least ditch the heavy coats for a while .",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/the-mistletoe-murders-cast-sarah-drew-fans-want-chrismas-july-episodes-hallmark",
-      "published_at": "2026-12-10T20:42:37+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/C9m84B7pBs4dPZSTfBD9RV-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 403,
-      "extracted_at": "2026-12-10T20:50:16.580895+00:00",
-      "updated_at": "2026-12-10T20:50:16.580895+00:00"
     }
   ]
 }
