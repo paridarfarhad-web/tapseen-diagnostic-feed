@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T14:32:15.462Z"
+    "updated_at": "2026-12-10T14:34:18.871Z"
   },
   "articles": [
+    {
+      "id": "e9ed384f-6c89-4b79-bca5-c97fe0c6e968",
+      "title": "‘Bunker’ Trailer: Javier Bardem &#038; Penélope Cruz Star In Florian Zeller’s Thriller About Wealth, Fear &#038; Paranoia",
+      "summary": "How much security can money buy, and what does pursuing it ultimately cost? Oscar-winning French filmmaker Florian Zeller turns his attention to the anxieties of the ultrawealthy in “ Bunker ,” a psychological thriller starring real-life married couple Javier Bardem and Penélope Cruz that examines a marriage coming apart amid mounting fears of societal collapse. Following the Oscar-winning “ The Father ” and the considerably more divisive “ The Son ,” Zeller’s third feature shifts into genre territory while retaining his fascination with complicated family dynamics and psychological distress. Continue reading ‘Bunker’ Trailer: Javier Bardem &#038; Penélope Cruz Star In Florian Zeller’s Thriller About Wealth, Fear &#038; Paranoia at The Playlist.",
+      "content": "How much security can money buy, and what does pursuing it ultimately cost? Oscar-winning French filmmaker Florian Zeller turns his attention to the anxieties of the ultrawealthy in “ Bunker ,” a psychological thriller starring real-life married couple Javier Bardem and Penélope Cruz that examines a marriage coming apart amid mounting fears of societal collapse. Following the Oscar-winning “ The Father ” and the considerably more divisive “ The Son ,” Zeller’s third feature shifts into genre territory while retaining his fascination with complicated family dynamics and psychological distress. Continue reading ‘Bunker’ Trailer: Javier Bardem &#038; Penélope Cruz Star In Florian Zeller’s Thriller About Wealth, Fear &#038; Paranoia at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/bunker-trailer-javier-bardem-penelope-cruz-florian-zeller-20261210",
+      "published_at": "2026-12-10T14:32:15+00:00",
+      "image_url": "https://www.youtube.com/embed/fdkwGvMB5zQ",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 111,
+      "extracted_at": "2026-12-10T14:33:59.191994+00:00",
+      "updated_at": "2026-12-10T14:33:59.191994+00:00"
+    },
     {
       "id": "7991a6ed-5308-412e-9fbd-0233cf09b61d",
       "title": "'Avengers: Doomsday' Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
@@ -742,21 +757,6 @@
       "word_count": 695,
       "extracted_at": "2026-12-10T09:01:44.699497+00:00",
       "updated_at": "2026-12-10T09:01:44.699497+00:00"
-    },
-    {
-      "id": "79447269-a767-4180-9a0b-7e91a3f8aa7d",
-      "title": "'Black Doves' Renewed For Season 3 At Netflix",
-      "summary": "Netflix is returning to Black Doves. The streamer has greenlit a third season of Joe Barton’s spy thriller starring Keira Knightley and Ben Whishaw. Barton has already returned to the writers' room. Beyond saying it will be returning, Netflix was coy on plot for the third season of one of its biggest thrillers to date. […]",
-      "content": "Netflix is returning to Black Doves .\n\nThe streamer has greenlit a third season of Joe Barton &#x2019;s spy thriller starring Keira Knightley and Ben Whishaw . Barton has already returned to the writers' room.\n\nBeyond saying it will be returning, Netflix was coy on plot for the third season of one of its biggest thrillers to date.\n\nProduced by Sister Pictures, the UK series stars Knightley and Whishaw as Helen and Sam, who are part of a spies-for-hire organization that obtains secrets for the highest bidder. Sarah Lancashire and Andrew Buchan also star, while the likes of Ambika Mod and Sam Riley joined Season 2. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Matt Brittin Says \"Netflix Tax\" Is \"Valid\" Because BBC Trained Creatives Working On Streamer's Shows News Taylor Sheridan Now No-Show At Pivotal Tax Incentives Hearing; Capitol Hill Lobbying Intensifies As Congress Looks To Leave Town For Holidays\n\nBlack Doves Season 2 launched November 5 and spent four weeks in the global top 10, also hitting the top 10 in 75 countries, according to the streamer. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nNetflix commissioned Season 2 of Black Doves several months before Season 1 had even aired. No word yet on whether it will commit beyond Season 3. Apple TV has in the past greenlit seasons of its own spy thriller, Slow Horses, in pairs.\n\nBarton said: \"Heading into the Christmas break knowing we&#x2019;re returning for Black Doves Season 3 is the best gift we could ask for. We&#x2019;re breaking out the sherry and shotguns as we speak. Thanks to everyone who is watching and enjoying S2.\"\n\nBlack Doves is made by Sister and Barton's Noisy Bear. EPs are Jane Featherstone (Eric, This Is Going To Hurt) , Chris Fry (KAOS, Giri/Haji) , Barton ( Amadeus , Giri/Haji) and Knightley .",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/black-doves-season-3-netflix-knightley-whishaw-barton-1237246480",
-      "published_at": "2026-12-10T09:00:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/09/BD_202_Unit_00648-_RT2.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 365,
-      "extracted_at": "2026-12-10T09:01:45.126957+00:00",
-      "updated_at": "2026-12-10T09:01:45.126957+00:00"
     }
   ]
 }
