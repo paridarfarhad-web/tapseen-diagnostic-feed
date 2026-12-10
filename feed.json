@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T22:34:34.775Z"
+    "updated_at": "2026-12-10T22:40:35.053Z"
   },
   "articles": [
+    {
+      "id": "7ee6e3c2-c32a-4af8-84c5-7ee099be9103",
+      "title": "Skydance, Media Shares Shrug Off Market Meltdown As AI &#038; Interest Rates Tank Tech",
+      "summary": "Markets were overall dreadful today but it was a fine session for some media stocks from Skydance and Versant to AMC Entertainment and Lionsgate Studios. The Dow Jones Industrial Average plunged nearly 1,600 points, or over 3%. The Nasdaq, S&#38;P 500 and Russell 2000 also closed deeply in the red as the Fed eyes higher […]",
+      "content": "Markets were overall dreadful today but it was a fine session for some media stocks from Skydance and Versant to AMC Entertainment and Lionsgate Studios.\n\nThe Dow Jones Industrial Average plunged nearly 1,600 points, or over 3%. The Nasdaq, S&P 500 and Russell 2000 also closed deeply in the red as the Fed eyes higher interest rates and a big AI data center project stalled over financing.\n\nAmid the tech chaos, David Ellison&#x2019;s Skydance was a standout with the shares surging 7.4% as the company inked an overall film and TV deal with James Cameron . That follows the entertainment giant's recent agreements with Matt Reeves, European producer Mediawan and Leonardo DiCaprio&#x2019;s Appian Way. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Lionsgate & Mediawan In Talks Over Possible Merger - Report News James Cameron & Lightstorm Land Film & TV Pact At Skydance\n\nVersant Media, the erstwhile Comcast cable spinoff, that's been refining its strategy, closed up over 5%. Lionsgate rose 1%. A report said French group Mediawan is eying a merger with The Hunger Games studio. Theater chains were in the green with AMC up nearly 6%, followed by Imax, Cinemark and Marcus. Broadcasters rose led by Nexstar and Sinclair (up 3% and 2%, respectively). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nNetflix nosed higher. Disney, the only media company that&#x2019;s a component of the hard-hit DJIA , ended slightly down.\n\nElsewhere, tech, materials, industrial and financial stocks all sold off.\n\nNvidia (down 5%), Apple and Alphabet (down 3% and 4%, respectively) dropped a combined trillion dollars in value early on. Oracle shares fell 2.6% (down by 50% year to date). Amazon fell 3%.\n\nNscale, a U.K.-based AI infrastructure company, fueled a panic as it paused work on its flagship West Virginia data center, citing a financing crunch. The center is linked to newly public AI giant Anthropic (down 2%). That news severely spooked bubble-wary investors already freaked by massive AI spending and circular financing deals that involve all the so-called hyperscalers &#x2013; tech giants that have kept the broader market vibrant in recent years.\n\nToday's downdraft began after the Federal Reserve raised interest rates by 25 basis points Wednesday and pledged to battle inflation &#x2013; which, according to CPI data released this morning, remains stubbornly high. Fed officials see at least two more rate hikes in 2027, possibly as soon as the Central Bank's January meeting. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nPresident Donald Trump had tried to head of the rate hike with letters to individual Fed governors and angry posts on Truth Social, which grew louder over the course of today.\n\nNvidia's boomerang CEO Jensen Huang was back on Capitol Hill for a closed-door hearing, where he apologized. &#x201C;I should have been more careful,&#x201D; he said in opening remarks. &#x201C;I&#x2019;m sorry.&#x201D;\n\nHe said his affair with a Chinese businesswoman, whom U.S. officials believe was a spy for Beijing, and use of his personal devices while visiting China, were mistakes. He acknowledged Nvidia chips had found their way to China but also proposed a transformation of the way the company does business abroad.\n\nThe stock has erased all it gained since the Trump administration intervened to reinstate him CEO.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/skydance-media-stocks-avoid-market-ai-meltdown-1237247249",
+      "published_at": "2026-12-10T22:39:31+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2019/11/tdfvfx-101.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 609,
+      "extracted_at": "2026-12-10T22:40:21.882615+00:00",
+      "updated_at": "2026-12-10T22:40:21.882615+00:00"
+    },
     {
       "id": "ab5c1f74-7a31-4215-a606-45499ebe9593",
       "title": "I Watched A Grand Biltmore Christmas A Second Time, And I Caught One Easter Egg I Missed",
@@ -742,21 +757,6 @@
       "word_count": 628,
       "extracted_at": "2026-12-10T20:02:15.017965+00:00",
       "updated_at": "2026-12-10T20:02:15.017965+00:00"
-    },
-    {
-      "id": "3bffb476-5439-4494-b45f-afcc846bbc98",
-      "title": "Robert Pattinson’s Reaction To The Meme About Him Stealing Jobs Made The 007 Situation Even Funnier",
-      "summary": "The James Bond actor has been all over the internet lately.",
-      "content": "Ever since Robert Pattinson swooped in the final hour of the James Bond audition process and officially earned the role of 007 , he's been the talk of the internet. Obviously, there's been a range of reactions about the actor playing the iconic spy, but even more than that he's inspired a viral meme where everyone's joking that Pattinson is stealing everyone's jobs. I've been wondering about the actor's thoughts on the whole thing, and he just gave the best response.\n\nI especially love the response because nabbing the role of James Bond is obviously nowhere near \"a few crumbs\". It's only one of the most beloved characters in movie history! The actor reportedly beat out the likes of Callum Turner, Jack Lowden, Josh O'Connor and Nicholas Hoult .\n\nThese are so funny. I've been seeing memes like this absolutely everywhere. From people showing up to nail salons with the actor as their nail tech to local businesses jumping on it too to say they're not going to let the actor take their job. Pattinson is right, of course; the whole thing is overblown, but that's part of the reason why the internet joke is staying around.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/robert-pattinson-reaction-meme-stealing-jobs-007-situation-even-funnier",
-      "published_at": "2026-12-10T20:01:07+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/GCRcdw6rCKqx3A5Y87LasK-1920-80.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 197,
-      "extracted_at": "2026-12-10T20:04:14.668625+00:00",
-      "updated_at": "2026-12-10T20:04:14.668625+00:00"
     }
   ]
 }
