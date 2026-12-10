@@ -1,9 +1,75 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-10T19:28:26.167Z
+Last Updated: 2026-12-10T19:30:32.488Z
 Website: https://tapseen.com
 
 ============================================================
-[1] 'The Corrections': Actress Sarah Pidgeon The Latest To Join Netflix's Jonathan Franzen Adaptation
+[1] ‘Tuner’: Read The Screenplay That Strikes A Chord Between Music And Crime
+Source: Deadline | Status: expanded | Words: 636
+Published: 2026-12-10T19:30:00+00:00
+URL: https://deadline.com/2026/12/tuner-script-daniel-roher-robert-ramsay-read-the-screenplay-1237246328
+------------------------------------------------------------
+SUMMARY:
+Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Tuner, Black Bear’s crime thriller from Oscar-winning filmmaker Daniel Roher, who co-wrote the screenplay with Robert Ramsey. The movie, which world premiered at the Telluride Film Festival and stars Leo Woodall, Dustin Hoffman and Havana Rose Liu, marks the narrative feature debut […]
+
+CONTENT / EXTRACTED DETAILS:
+Deadline&#x2019;s Read the Screenplay series spotlighting the year&#x2019;s most talked-about scripts continues with Tuner , Black Bear &#x2019;s crime thriller from Oscar-winning filmmaker Daniel Roher , who co-wrote the screenplay with Robert Ramsey .
+
+The movie, which world premiered at the Telluride Film Festival and stars Leo Woodall , Dustin Hoffman and Havana Rose Liu, marks the narrative feature debut of Roher, whose 2022 documentary Navalny won the Academy Award for Best Documentary Feature.
+
+The script follows Niki White (Woodall), a gifted pianist who has abandoned playing music after developing hyperacusis, a painful auditory condition that makes him hypersensitive to sound. Now working as a piano tuner alongside his charismatic and outspoken mentor Harry Horowitz (Hoffman), Niki traverses the streets of New York City, from its prestigious concert halls to the private residences of its wealthy clientele. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Through his profession, Niki crosses paths with Ruthie (Liu), an ambitious composition student whose passion for music reignites his connection to the art form that once defined him.
+
+The script sets into motion when security contractor Uri (Lior Raz) discovers that Niki&#x2019;s heightened auditory abilities can be applied to the criminal enterprise of safecracking. With Harry and his wife Marla (Tovah Feldshuh) facing mounting medical expenses, Niki is presented with an opportunity to alleviate their financial burden, utilizing the very condition that robbed him of his musical aspirations.
+
+As Niki becomes increasingly entangled in the criminal underworld, his moral compass is put to the test, jeopardizing his burgeoning relationship with Ruthie.
+
+At the heart of the screenplay is an exploration of creative paralysis and the fragility of one&#x2019;s identity when the very thing that defines an individual is taken away from them. The premise stems from Roher&#x2019;s own personal experience with a creative drought following his Oscar win at the age of 29. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+&#x201C; Tuner is a film about creative paralysis. About what happens when the thing that defines you just stops working,&#x201D; Roher says. &#x201C;It's about that terrifying space between who you were and who you might become when your identity gets pulled out from under you. If someone&#x2019;s value is predicated on their art, what happens if they can&#x2019;t make art anymore?&#x201D;
+
+The inspiration for the protagonist came from a chance encounter with Los Angeles-based piano tuner Peter White, whose relationship with sound fascinated the filmmaker.
+
+&#x201C;Peter&#x2019;s poetic and almost spiritual relationship to sound was fascinating and directly inspired the character of Niki,&#x201D; says Roher. &#x201C;Soon, I was off and writing.&#x201D;
+
+The duality of Niki&#x2019;s auditory condition serves as an interesting narrative device throughout the screenplay, functioning as both his Achilles&#x2019; heel and his greatest asset. Roher and Ramsey draw parallels between the seemingly disparate worlds of piano tuning and safecracking, two intricate crafts that rely on the precision of sound and touch.
+
+Beneath the conventions of the heist genre, the screenplay is ultimately a story of loss, resilience and rediscovering joy, with Niki&#x2019;s relationship with Ruthie and his paternal bond with Harry serving as the emotional anchors of the film.
+
+&#x201C;Everyone has faced moments of doubt, burnout, or reinvention,&#x201D; Roher says. &#x201C; Tuner is about the human experience of grappling with change, grief, and the hope of renewal. It&#x2019;s about the invisible battles we fight and the unexpected ways we move forward.&#x201D;
+
+============================================================
+[2] Why Newsletter Subscriptions Could Become a Legal Headache for Hollywood and Media
+Source: The Hollywood Reporter | Status: expanded | Words: 673
+Published: 2026-12-10T19:28:35+00:00
+URL: https://www.hollywoodreporter.com/business/business-news/newsletter-subscriptions-legal-issues-media-1236774109
+------------------------------------------------------------
+SUMMARY:
+A unanimous Supreme Court ruling against Paramount may have opened the door to a flood of litigation over sharing what videos viewers watch with advertisers.
+
+CONTENT / EXTRACTED DETAILS:
+The Supreme Court may have exposed media and entertainment companies to a wave of lawsuits with a ruling expanding the group of people who can sue under a federal law that's long been a thorn in the side of streaming providers barring the disclosure of information about what viewers watch.
+
+The justices in a unanimous opinion on Wednesday ruled against Paramount in a lawsuit from a California man who sued over tracking tools that shared his personal information with Meta. Under the court's interpretation of the 1988 law, a company could face liability from consumers over disclosure of viewing history to serve targeted advertisements, even if they don't specifically subscribe to its video service. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization("minsize") ; });
+
+Consider this scenario: A reader subscribes to The New York Times ' daily newsletter and then watches a free video on its website. If the Times shares data about what they watched without their consent, the reader could have a strong case.
+
+The ruling is expected to bolster dozens of identical lawsuits against companies ranging from HBO to the NFL challenging opaque data practices in the absence of a federal data privacy law.
+
+The cases all involve allegations that companies utilizing Meta&#x2018;s Pixel tool, which allows advertisers to track visitor activity on websites, violates the Video Privacy Protection Act. For years, the scope of the VHS-era law has been contested. At the heart of the dispute: wrangling over who can be considered a "consumer." Video service providers have long maintained that newsletter subscribers and customers who purchase unrelated merchandise, among other things, don't count and can't bring a lawsuit since they haven't subscribed to their video-related services. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
+
+Under the 1988 law, a consumer is defined as "any renter, purchaser, or subscriber of goods or services" from a video provider. The court interpreted that language broadly, rebuffing arguments that the term refers solely to users of audiovisual content. That means subscribers of free marketing emails or newsletters qualify as consumers regardless of whether they subscribed to a company's video service.
+
+&#x201C;&#x2018;Goods or services&#x2019; encompasses a broad range of economic offerings," wrote Justice Neil Gorsuch. A person who buys a product from, for example, the Netflix merchandise store can bring a lawsuit, he reasoned.
+
+The legal minutiae may be arcane, but media and entertainment companies are paying attention. Violations are pricey. The law, which was enacted by Congress after Supreme Court justice nominee Robert Bork&#x2019;s rental history was leaked to a newspaper, carries statutory damages of up to $2,500 per class member. For a major media company with millions of newsletter subscribers and a large free-video audience, the potential plaintiff pool could reach millions. A lawsuit could be disastrous for smaller newsletter publishers and digital platforms if they let Meta know what their readers watch.
+
+With Wednesday's decision, "companies are on notice that they disclose the video watching history of their consumers at their peril," says Pepperdine law school professor Victoria Schwartz, who authored a friend-of-the-court brief in the case. She adds that she expects companies to "stop disclosing video watching history as there is plenty of other non-video data they can monetize and sell not subject to the VPPA." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
+
+Still, Wednesday's decision doesn't mean that every publisher mixing videos with newsletters, podcasts and other services is suddenly exposed to liability. The court may have eliminated their most commonly used defense, but they could argue that they don't qualify as video service providers or that they didn't knowingly disclose information identifying readers' viewing history. The question now is how far lawyers representing consumers in these cases will push the ruling and which companies will decide it's safer to change their data practices before finding out in court.
+
+============================================================
+[3] 'The Corrections': Actress Sarah Pidgeon The Latest To Join Netflix's Jonathan Franzen Adaptation
 Source: The Playlist | Status: summary_only | Words: 87
 Published: 2026-12-10T19:27:11+00:00
 URL: https://theplaylist.net/the-corrections-actress-sarah-pidgeon-netflix-jonathan-franzen-adaptation-20261210
@@ -15,7 +81,7 @@ CONTENT / EXTRACTED DETAILS:
 " The Corrections " cast sheet over at Netflix just keeps growing. Just 24 hours after Ebon Moss-Bachrach and Alden Ehrenreich joined the cast of the streamer's series adaptation of Jonathan Franzen 's 2001 novel, Variety reports that Sarah Pidegon has also been added to the ensemble. The role will be the actress's biggest role to date, after recently starring in the FX series " Love Story: John F. Continue reading 'The Corrections': Actress Sarah Pidgeon The Latest To Join Netflix's Jonathan Franzen Adaptation at The Playlist.
 
 ============================================================
-[2] Xbox Is Giving Away a Doctor Doom-Themed Xbox Series X That You Can Win - Here's How
+[4] Xbox Is Giving Away a Doctor Doom-Themed Xbox Series X That You Can Win - Here's How
 Source: ComicBook.com | Status: expanded | Words: 452
 Published: 2026-12-10T19:26:36+00:00
 URL: https://comicbook.com/gaming/news/xbox-is-giving-away-a-doctor-doom-themed-xbox-series-x-that-you-can-win-heres-how
@@ -43,7 +109,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[3] Dragon Ball Needs to Make the Most Out of Goku's Evil Doppelganger
+[5] Dragon Ball Needs to Make the Most Out of Goku's Evil Doppelganger
 Source: ComicBook.com | Status: expanded | Words: 611
 Published: 2026-12-10T19:23:00+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-needs-to-make-the-most-out-of-gokus-evil-doppelganger
@@ -69,7 +135,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] I Have Some Thoughts About Survivor Switching To 2-Hour Episodes, But So Does CBS’ Head Honcho
+[6] I Have Some Thoughts About Survivor Switching To 2-Hour Episodes, But So Does CBS’ Head Honcho
 Source: CinemaBlend | Status: expanded | Words: 217
 Published: 2026-12-10T19:19:43+00:00
 URL: https://www.cinemablend.com/television/i-have-thoughts-survivor-switching-2-hour-episodes-so-does-cbs-head-honcho-amy-reisenbach
@@ -85,7 +151,7 @@ There you have it. Clearly the CBS boss is happy about Survivor being expanded t
 Perhaps Season 52 will be the only season of the show that provides 2-hour long episodes ever week. Only time will tell, but smart money says fans will be making their voices known. There are plenty out there, with some complaining that the network was just trying to make extra money from advertisers. We'll just have to see how this experiment ultimately plays out, and if the next installment joins the ranks of the best Survivor seasons .
 
 ============================================================
-[5] MCU X-Men Star Reveals the Comics They're Reading to Prepare, Including 2 Favorite Writers
+[7] MCU X-Men Star Reveals the Comics They're Reading to Prepare, Including 2 Favorite Writers
 Source: ComicBook.com | Status: expanded | Words: 728
 Published: 2026-12-10T19:12:52+00:00
 URL: https://comicbook.com/movies/news/mcu-x-men-star-reveals-the-comics-theyre-reading-to-prepare-including-2-favorite-writers
@@ -115,7 +181,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] Rotterdam Unveils Opening &#038; Closing Films As Well As Raft Of High-Profile Returnees
+[8] Rotterdam Unveils Opening &#038; Closing Films As Well As Raft Of High-Profile Returnees
 Source: Deadline | Status: expanded | Words: 922
 Published: 2026-12-10T19:06:21+00:00
 URL: https://deadline.com/2026/12/rotterdam-2027-opening-closing-film-returnees-1237246943
@@ -161,7 +227,7 @@ Elsewhere, the Focus Programme 'What Is Cinema Again?' welcomes back Sophie Fien
 The complete IFFR lineup be revealed on December 16. The festival will run from January 28 to February 7.
 
 ============================================================
-[7] WWE Star Rhea Ripley Responds to GTA 6 Character Speculation
+[9] WWE Star Rhea Ripley Responds to GTA 6 Character Speculation
 Source: ComicBook.com | Status: expanded | Words: 492
 Published: 2026-12-10T19:06:03+00:00
 URL: https://comicbook.com/gaming/news/wwe-star-rhea-ripley-responds-to-gta-6-character-speculation
@@ -191,7 +257,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] Ben Whishaw Joins Zendaya in Alex Garland's New Sci-Fi Movie for A24 (Exclusive)
+[10] Ben Whishaw Joins Zendaya in Alex Garland's New Sci-Fi Movie for A24 (Exclusive)
 Source: The Hollywood Reporter | Status: expanded | Words: 347
 Published: 2026-12-10T19:05:37+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066
@@ -217,7 +283,7 @@ On the television side, the actor recently landed a Golden Globe nomination for 
 Whishaw is represented by Hamilton Hodell, CAA, CLD Communications and Peikoff Mahan.
 
 ============================================================
-[9] Taylor Swift Salutes Randy Newman at Society of Composers &#038; Lyricists Event: 'Every New Generation Born Creates Randy Newman Fans — Like Me'
+[11] Taylor Swift Salutes Randy Newman at Society of Composers &#038; Lyricists Event: 'Every New Generation Born Creates Randy Newman Fans — Like Me'
 Source: Variety | Status: expanded | Words: 821
 Published: 2026-12-10T19:03:27+00:00
 URL: https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546
@@ -259,7 +325,7 @@ Hagen's honor was accepted by his widow, Laura Hagen, and the Hamlisch honor was
 Irwin also spent a few minutes honoring the memory of Laurence Rosenthal, the two-time Oscar nominee and seven-time Emmy winner who died last week at the age of 100. In a memorable SCL event just three years ago, Rosenthal accepted a Lifetime Achievement Award, "lucid and erudite as ever," Irwin recalled.
 
 ============================================================
-[10] BioShock 1, 2, and Infinite Get Surprise Updates Bringing New Story Content, Achievements, and More
+[12] BioShock 1, 2, and Infinite Get Surprise Updates Bringing New Story Content, Achievements, and More
 Source: ComicBook.com | Status: expanded | Words: 354
 Published: 2026-12-10T19:03:14+00:00
 URL: https://comicbook.com/gaming/news/bioshock-1-2-infinite-legacy-edition-update
@@ -281,7 +347,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[11] Lena Dunham Exits ‘10 Things I Hate About You' Broadway Musical Creative Team
+[13] Lena Dunham Exits ‘10 Things I Hate About You' Broadway Musical Creative Team
 Source: The Hollywood Reporter | Status: expanded | Words: 270
 Published: 2026-12-10T19:01:57+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/arts/lena-dunham-exits-10-things-i-hate-about-you-broadway-1236774120
@@ -303,7 +369,7 @@ Jessia Huang, originally named as a co-writer of the book, will now take over th
 The plot is based on the 1999 Touchstone Film, which starred Heath Ledger and Julia Stiles. Casting for the Broadway production has not yet been announced nor has the theater.
 
 ============================================================
-[12] Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)
+[14] Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 733
 Published: 2026-12-10T19:00:00+00:00
 URL: https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066
@@ -337,7 +403,7 @@ Chapel Place Prods., launched in 2019 by Farrell and his sister Claudine, has be
 WGA winner and Emmy and Golden Globe nominee Boo Killebrew has worked on &#x201C;Margo&#x2019;s Got Money Troubles,&#x201D; &#x201C;Mrs. America,&#x201D; &#x201C;Fleishman Is in Trouble,&#x201D; &#x201C;Lessons in Chemistry&#x201D; and &#x201C;Physical,&#x201D; among other projects. As for Whitaker, besides the book awards, his works have also been selected for the &#x201C;Read With Jenna&#x201D; Book Club, Waterstones Thriller of the Month, Barnes & Noble Book Club, &#x201C;Good Morning America&#x201D; Book Club and BBC2&#x2019;s &#x201C;Between The Covers.&#x201D; Next up, his novel &#x201C;All the Colors of the Dark&#x201D; is in development at Universal Studio Group. He's repped by UTA and Cathryn Summerhayes at Curtis Brown.
 
 ============================================================
-[13] Sony Reuniting With JT Mollner As TriStar Pictures Snaps Up Spec 'Green Eyes'; Glen Powell Producing
+[15] Sony Reuniting With JT Mollner As TriStar Pictures Snaps Up Spec 'Green Eyes'; Glen Powell Producing
 Source: Deadline | Status: expanded | Words: 384
 Published: 2026-12-10T19:00:00+00:00
 URL: https://deadline.com/2026/12/glen-powell-producing-green-eyes-jt-mollner-1237246942
@@ -361,7 +427,7 @@ Roy Lee and Vertigo are repped by CAA and Goodman Genow. Schneider and Room 101 
 Next up for TriStar is The Nightingale , an adaptation of Kristin Hannah's bestseller marking Elle and Dakota Fanning's first on-screen collaboration as sisters, which releases next March.
 
 ============================================================
-[14] Something’s Not Right In the Desert in Midnight Fantastic Four #3 Preview [EXCLUSIVE]
+[16] Something’s Not Right In the Desert in Midnight Fantastic Four #3 Preview [EXCLUSIVE]
 Source: ComicBook.com | Status: expanded | Words: 545
 Published: 2026-12-10T19:00:00+00:00
 URL: https://comicbook.com/comics/news/somethings-not-right-in-the-desert-in-midnight-fantastic-four-3-preview-exclusive
@@ -389,7 +455,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] ‘Club Kid,’ ‘Late Fame,’ ‘The Only Living Pickpocket in New York’ and ‘The Devil Wears Prada 2’ Costumes Are Love Letters to The Big Apple
+[17] ‘Club Kid,’ ‘Late Fame,’ ‘The Only Living Pickpocket in New York’ and ‘The Devil Wears Prada 2’ Costumes Are Love Letters to The Big Apple
 Source: The Hollywood Reporter | Status: expanded | Words: 1111
 Published: 2026-12-10T19:00:00+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/style/club-kid-devil-wears-prada-2-nyc-costumes-1236773347
@@ -437,7 +503,7 @@ The Enthusiasm Society throws a poetry reading in Bushwick, which turns into Glo
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[16] Linden Entertainment Signs 'The Mummy: Book Of The Dead's Tara Emad
+[18] Linden Entertainment Signs 'The Mummy: Book Of The Dead's Tara Emad
 Source: Deadline | Status: expanded | Words: 346
 Published: 2026-12-10T18:58:23+00:00
 URL: https://deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952
@@ -457,7 +523,7 @@ On television, Emad was seen in the Netflix original comedy series Catalog and s
 Off-screen, since 2022, Emad is Chanel Beauty's first Middle Eastern brand ambassador while also being an ambassador for Cartier in the Middle East. Linden Entertainment will rep her alongside her longtime management company, MAD Solutions.
 
 ============================================================
-[17] Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”
+[19] Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”
 Source: The Hollywood Reporter | Status: expanded | Words: 484
 Published: 2026-12-10T18:51:47+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/edward-burns-backs-federal-film-tax-credit-1236774093
@@ -483,7 +549,7 @@ The director said his film, which bowed at the Tribeca Film Festival, is semi-au
 Burns added the prevalence of global tax credits, including in Ireland and Portugal , allows him to consider moving a script set in the U.S. to another country in search of a tax break. &#x201C;It&#x2019;s definitely something we&#x2019;re thinking about. Especially as we had a great experience in Ireland &#x2013; not just about tax incentives, we had great crews &#x2013; so we can see how we could easily transfer a story to here,&#x201D; Burns said of possibly shooting in Portugal in the future.
 
 ============================================================
-[18] ‘Digger’: Transforming Tom Cruise Into an Oil Tycoon Using Forehead and Cheek Pieces, False Teeth and a Silicone Belly
+[20] ‘Digger’: Transforming Tom Cruise Into an Oil Tycoon Using Forehead and Cheek Pieces, False Teeth and a Silicone Belly
 Source: The Hollywood Reporter | Status: expanded | Words: 1070
 Published: 2026-12-10T18:50:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/transforming-tom-cruise-prosthetic-digger-1236773408
@@ -523,7 +589,7 @@ Fortunately, Cruise's makeup held up for the entirety of his monologue, which he
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[19] 'Wild Horse Nine' Cinematographer Ben Davis Breaks Down the Film's Intimate and Emotional Ending
+[21] 'Wild Horse Nine' Cinematographer Ben Davis Breaks Down the Film's Intimate and Emotional Ending
 Source: Variety | Status: expanded | Words: 563
 Published: 2026-12-10T18:45:40+00:00
 URL: https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424
@@ -551,7 +617,7 @@ The sequence was filmed on location with a limited crew, which added to the inti
 Davis reflects on the emotional weight of the scene. &#x201C;We couldn&#x2019;t overshoot that climax because you&#x2019;re going to get that from an actor a couple of times. I didn&#x2019;t know what to expect &#x2014; what Sam was going to do there at the end. But it was a very intimate moment. That moment where John says, &#x2018;You know where I think it might have been?&#x2019; and then he takes off his hat and throws it away &#x2026; I was watching through the camera, and there were tears in my eyes as I watched it. It was really profound.&#x201D;
 
 ============================================================
-[20] Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’
+[22] Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’
 Source: Deadline | Status: expanded | Words: 294
 Published: 2026-12-10T18:45:00+00:00
 URL: https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948
@@ -571,7 +637,7 @@ Franzen penned the adaptation and and executive produces alongside Cord Jefferso
 Pidgeon is already in the Netflix fold; she plays a lead opposite Aaron Taylor-Johnson in the streamer's upcoming limited series Enigma Variations . She is repped by Gersh, Anonymous Content and Jackoway Austen Tyerman.
 
 ============================================================
-[21] Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a 'Best-Ever' Year That Stretched From the Super Bowl to an All-Requests Tour
+[23] Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a 'Best-Ever' Year That Stretched From the Super Bowl to an All-Requests Tour
 Source: Variety | Status: expanded | Words: 4565
 Published: 2026-12-10T18:44:38+00:00
 URL: https://variety.com/2026/music/news/brandi-carlile-interview-2026-recap-looking-out-foundation-1236971562
@@ -669,7 +735,7 @@ I was so overwhelmed with pride when I read ( Variety 's concert review from nig
 And I think that when I read that, I was like, "No, they're gonna get it. They're gonna get that we're doing our absolute best, and that really this is just something that we're doing as a love letter to our fans for tolerating all of our collaborations and our departures from ourselves or our high-and-mighty, lofty goals for ourselves. And we wanna just come back. We wanna come back to the Rialto (in Tucson) and Revolution Hall (in Portland) and do our best." And that's what it was. We made a lot of mistakes on that tour, and that was a fun thing to learn to accept too.
 
 ============================================================
-[22] One of 2025's Breakout Games Just Released on Xbox, And It's Free Through Game Pass
+[24] One of 2025's Breakout Games Just Released on Xbox, And It's Free Through Game Pass
 Source: ComicBook.com | Status: expanded | Words: 521
 Published: 2026-12-10T18:41:05+00:00
 URL: https://comicbook.com/gaming/news/xbox-games-new-release-schedule-1-game-pass
@@ -695,7 +761,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] Daniel Radcliffe & Rupert Grint Wrote Letters To New Harry Potter Stars. Emma Watson Hasn’t ‘Reached Out’
+[25] Daniel Radcliffe & Rupert Grint Wrote Letters To New Harry Potter Stars. Emma Watson Hasn’t ‘Reached Out’
 Source: CinemaBlend | Status: expanded | Words: 320
 Published: 2026-12-10T18:38:50+00:00
 URL: https://www.cinemablend.com/television/daniel-radcliffe-rupert-grint-wrote-letters-new-harry-potter-stars-emma-watson-hasnt
@@ -715,7 +781,7 @@ Dominic McLaughlin didn't reveal what was in the letter, but getting encourageme
 While the cast of the Potter show are doing a job that'll last years, they're still just kids. Grint hopes that Stout and company are able to have fun and enjoy their time in Hogwarts, despite the pressure of this gig.
 
 ============================================================
-[24] Man of Tomorrow: David Corenswet Reveals Sequel's Big Changes From Superman "Just a Level Up"
+[26] Man of Tomorrow: David Corenswet Reveals Sequel's Big Changes From Superman "Just a Level Up"
 Source: ComicBook.com | Status: expanded | Words: 659
 Published: 2026-12-10T18:38:33+00:00
 URL: https://comicbook.com/movies/news/man-of-tomorrow-david-corenswet-reveals-sequels-big-changes-from-superman-just-a-level-up
@@ -745,7 +811,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] James Gray Made a Classical Film in 'Paper Tiger.' In 2026, That Feels Radical
+[27] James Gray Made a Classical Film in 'Paper Tiger.' In 2026, That Feels Radical
 Source: The Hollywood Reporter | Status: expanded | Words: 2135
 Published: 2026-12-10T18:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831
@@ -809,7 +875,7 @@ After lensing Armageddon Time on digital, Gray eagerly jumped back into shooting
 &#x201C;In the end, all you have at its core is: Are you expressing compassion and sympathy in some way? Because life is really, really hard &#x2014; it&#x2019;s hard for anybody,&#x201D; Gray says. &#x201C;When you feel it, nothing else really matters that much.&#x201D;
 
 ============================================================
-[26] Sarah Pidgeon Boards 'The Corrections' at Netflix
+[28] Sarah Pidgeon Boards 'The Corrections' at Netflix
 Source: The Hollywood Reporter | Status: expanded | Words: 356
 Published: 2026-12-10T18:30:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/sarah-pidgeon-the-corrections-series-netflix-1236774018
@@ -833,7 +899,7 @@ Pidgeon earned an Emmy nomination this year for playing Carolyn Bessette in FX's
 Pidgeon is repped by Gersh, Anonymous Content, Wolf Kasteler Public Relations and Jackoway Austen.
 
 ============================================================
-[27] ‘Dune: Part Three’ Cinematographer Linus Sandgren on Shooting With Different Formats, From Film to Imax
+[29] ‘Dune: Part Three’ Cinematographer Linus Sandgren on Shooting With Different Formats, From Film to Imax
 Source: The Hollywood Reporter | Status: expanded | Words: 759
 Published: 2026-12-10T18:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/dune-3-cinematography-film-imax-1236773351
@@ -865,7 +931,7 @@ See more on the making of Dune: Part Three and other awards contenders at THR 's
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[28] 'Love Story' Star Sarah Pidgeon Joins 'The Corrections' Series at Netflix
+[30] 'Love Story' Star Sarah Pidgeon Joins 'The Corrections' Series at Netflix
 Source: Variety | Status: expanded | Words: 346
 Published: 2026-12-10T18:30:00+00:00
 URL: https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738
@@ -889,7 +955,7 @@ She is repped by Gersh, Anonymous Content, Wolf Kasteler Public Relations, and J
 Franzen will adapt his novel for the screen and executive produce, with Streep executive producing in addition to starring. Mark Roybal and Paul Lee executive produce for wiip, with Nicole Clemens and Amy Sayres executive producing as well. Cord Jefferson will executive produce and direct all episodes. Paramount Television Studios (soon to be Warner Bros. Television Studios) will produce.
 
 ============================================================
-[29] Robert Eggers Says 'Werwulf' is "the Darkest Film I Could Make," Script Made Both Himself and His Stars "Sick to Their Stomachs"
+[31] Robert Eggers Says 'Werwulf' is "the Darkest Film I Could Make," Script Made Both Himself and His Stars "Sick to Their Stomachs"
 Source: The Hollywood Reporter | Status: expanded | Words: 633
 Published: 2026-12-10T18:29:42+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/robert-eggers-werwulf-darkest-film-sick-to-their-stomachs-1236773653
@@ -915,7 +981,7 @@ Eggers has previously declared that he needs a break from dark material after th
 "I realize that I'm always sort of telling the same story over and over and over again. But that's not on purpose," he added. "I do need a break from the Robert Eggers house of horror. This is one of the things that I truly love and I grew up with the Universal horror movies and the Hammer horror movies so this is part of the fabric of who I am."
 
 ============================================================
-[30] Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special 'Open. Now.'
+[32] Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special 'Open. Now.'
 Source: Deadline | Status: expanded | Words: 404
 Published: 2026-12-10T18:26:50+00:00
 URL: https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915
@@ -937,7 +1003,7 @@ Based in L.A., Ozel was a writer and actor on Hulu's comedy series Deli Boys , w
 Ozel is managed by Brandy Rivers and Michael Hepburn at Amplified and represented by Jillian Holch and Olivia Ghersen at Verve.
 
 ============================================================
-[31] Get Big or Die Trying: Europe's TV Giants Race to Merge, But Will Scale Be Enough?
+[33] Get Big or Die Trying: Europe's TV Giants Race to Merge, But Will Scale Be Enough?
 Source: The Hollywood Reporter | Status: expanded | Words: 1372
 Published: 2026-12-10T18:24:48+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/european-tv-mergers-streaming-threat-1236773816
@@ -987,7 +1053,7 @@ Wieser urges European broadcasters to embrace a "refocusing of their efforts tow
 Georg Szalai in London contributed to this report.
 
 ============================================================
-[32] James Cameron Inks Film, TV Deal With Skydance, Where He Will Direct Two Tentpole Movies
+[34] James Cameron Inks Film, TV Deal With Skydance, Where He Will Direct Two Tentpole Movies
 Source: The Hollywood Reporter | Status: expanded | Words: 167
 Published: 2026-12-10T18:24:26+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070
@@ -1005,7 +1071,7 @@ Cameron is arguably the biggest filmmaker in the world thanks to his Avatar tril
 Ellison and Cameron worked together on Terminator: Dark Fate , which saw Cameron return to the franchise as a writer and producer, and more recently on Billie Eilish &#x2013; Hit Me Hard and Soft: The Tour (Live in 3D) , which Cameron co-directed.
 
 ============================================================
-[33] James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct 'Two Event-Scale Theatrical Tentpoles'
+[35] James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct 'Two Event-Scale Theatrical Tentpoles'
 Source: Variety | Status: expanded | Words: 344
 Published: 2026-12-10T18:22:58+00:00
 URL: https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532
@@ -1025,7 +1091,7 @@ As a filmmaker, Cameron remains in rarified air as the only director with three 
 Earlier this week, Skydance chiefs Josh Greenstein and Dana Goldberg inked an expansive first-look deal with Leonardo DiCaprio and his company Appian Way for for film and TV projects. Under their leadership, Greenstein and Goldberg have lured talent including &#x201C;Stranger Things&#x201D; creators Matt and Ross Duffer, Will Smith, James Mangold, Jon M. Chu, Issa Rae and Jessica Biel for various film and television deals. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[34] Lena Dunham Exits Broadway's ‘10 Things I Hate About You' Musical As Book Writer Citing Schedule Conflicts
+[36] Lena Dunham Exits Broadway's ‘10 Things I Hate About You' Musical As Book Writer Citing Schedule Conflicts
 Source: Deadline | Status: expanded | Words: 389
 Published: 2026-12-10T18:21:37+00:00
 URL: https://deadline.com/2026/12/lena-dunham-broadways-10-things-i-hate-about-you-1237246865
@@ -1049,7 +1115,7 @@ According to the official logline, 10 Things I Hate About You "takes us back to 
 A retelling of William Shakespeare&#x2019;s 1594 play The Taming of the Shrew , the 1999 film version of 10 Things I Hate About You starred Joseph Gordon-Levitt, Larisa Oleynik, Julia Stiles and Heath Ledger.
 
 ============================================================
-[35] 'Off Campus' Season Two First Look: Prime Video's Hit YA Series Returns In April 2027
+[37] 'Off Campus' Season Two First Look: Prime Video's Hit YA Series Returns In April 2027
 Source: The Playlist | Status: summary_only | Words: 130
 Published: 2026-12-10T18:20:59+00:00
 URL: https://theplaylist.net/off-campus-season-two-first-look-prime-videos-hit-ya-series-returns-in-april-2027-20261210
@@ -1061,7 +1127,7 @@ CONTENT / EXTRACTED DETAILS:
 Prime Video has a smash hit on its hands with " Off Campus ," and luckily for the streamer, a whole string of books by creator Elle Kennedy to adapt for subsequent seasons. That's one of the reasons the second season of the series comes so soon, next April, and already has new first-look pics for fans to peek at. READ MORE: A college hockey soap much like " Heated Rivalry ," which also a new season on the way, "Off Campus" centers on members of the fictional Briar University hockey team, the women in their lives, and the bonds they create as they navigate their complicated transition to adulthood. Continue reading 'Off Campus' Season Two First Look: Prime Video's Hit YA Series Returns In April 2027 at The Playlist.
 
 ============================================================
-[36] James Cameron &#038; Lightstorm Land Film &#038; TV Pact At Skydance
+[38] James Cameron &#038; Lightstorm Land Film &#038; TV Pact At Skydance
 Source: Deadline | Status: expanded | Words: 294
 Published: 2026-12-10T18:19:22+00:00
 URL: https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896
@@ -1079,7 +1145,7 @@ Both companies are also reinforcing their commitment to the theatrical experienc
 In television, the agreement marks Cameron's most significant commitment to series storytelling since he co-created Dark Angel , opening Skydance's premium series platforms to long-form storytelling from Lightstorm.
 
 ============================================================
-[37] 5 Supporting TV Show Characters That Should Have Their Own Spin-Offs (I Still Can’t Believe #1 Didn’t Happen)
+[39] 5 Supporting TV Show Characters That Should Have Their Own Spin-Offs (I Still Can’t Believe #1 Didn’t Happen)
 Source: ComicBook.com | Status: expanded | Words: 1211
 Published: 2026-12-10T18:19:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-supporting-tv-show-characters-that-should-have-their-own-spin-offs-i-still-cant-believe-1-didnt-happen
@@ -1117,7 +1183,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] Molly Shannon Latest To Join Netflix's 'Non-Refundable'
+[40] Molly Shannon Latest To Join Netflix's 'Non-Refundable'
 Source: Deadline | Status: expanded | Words: 322
 Published: 2026-12-10T18:15:39+00:00
 URL: https://deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902
@@ -1137,7 +1203,7 @@ Based on a spec by David Bernstein, the film will be produced by Andrew Swett an
 Shannon&#x2019;s recent credits include Netflix&#x2019;s The Hawk opposite Will Ferrell, Hulu&#x2019;s Only Murders in the Building , for which she shared a SAG Award for Outstanding Performance by an Ensemble in a Comedy Series, HBO&#x2019;s The Other Two and The White Lotus . Additional film credits include Promising Young Woman and Other People , for which she won an Independent Spirit Award. She is repped by UTA, Framework Entertainment and Hansen, Jacobson, Teller.
 
 ============================================================
-[39] The Most Influential Shows of NBC's First 100 Years
+[41] The Most Influential Shows of NBC's First 100 Years
 Source: The Hollywood Reporter | Status: expanded | Words: 2685
 Published: 2026-12-10T18:15:00+00:00
 URL: https://www.hollywoodreporter.com/lists/most-influential-nbc-tv-shows-100th-anniversary
@@ -1199,7 +1265,7 @@ When Monday Night Football moved to ESPN in 2006, the NFL moved the Sunday night
 • The Macy's Thanksgiving Day Parade (1953-present), annually one of the biggest broadcast programs of the year. • Julia (1968-71), the first series starring a Black woman (Diahann Carroll) in a role that wasn't a servant or enslaved person. • Sanford & Son (1972-77), one of the biggest sitcom hits of its era. • The Rockford Files (1974-80), among the best private eye shows in a decade full of them. • Little House on the Prairie (1974-83), the show of many a Gen X-er's childhood. • Real People (1979-84), a reality TV progenitor. • St. Elsewhere (1982-88), a great medical drama with one of the all-time final scenes. • The Golden Girls (1985-92) (pictured above), which starred four comedic geniuses and had a writers room filled with future showrunners. • L.A. Law (1986-94), which expertly melded courtroom dramatics and soapy storylines (and was David E. Kelley's first TV job). • The Fresh Prince of Bel-Air (1990-96), which made Will Smith a crossover star. • Homicide: Life on the Street (1993-99), another excellent entry in NBC's line of form-breaking police dramas. It was based on a book by Baltimore Sun reporter — and future creator of The Wire — David Simon. • Freaks and Geeks (1999-2000), a top five one-and-done show that launched numerous careers. • Parks and Recreation (2009-15), which ditched some of the documentary rules of The Office but was just as funny (and sometimes more so). • This Is Us (2016-22), currently the last network show to receive a best drama series Emmy nomination.
 
 ============================================================
-[40] How ‘The Mosquito Bowl’ Sound Team Built an Immersive War Film From Scarce Firsthand Accounts
+[42] How ‘The Mosquito Bowl’ Sound Team Built an Immersive War Film From Scarce Firsthand Accounts
 Source: The Hollywood Reporter | Status: expanded | Words: 591
 Published: 2026-12-10T18:15:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/the-mosquito-bowl-sound-immersive-war-1236773348
@@ -1225,7 +1291,7 @@ Adds Stateman: "What I think Pete wanted to accomplish with the film was to say,
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[41] ‘KPop Demon Hunters’ Launches Pottery Barn Kids Collection Featuring Bedding, Backpacks and Derpy Tiger Decor
+[43] ‘KPop Demon Hunters’ Launches Pottery Barn Kids Collection Featuring Bedding, Backpacks and Derpy Tiger Decor
 Source: Variety | Status: expanded | Words: 394
 Published: 2026-12-10T18:07:16+00:00
 URL: https://variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507
@@ -1249,7 +1315,7 @@ The merchandising push is poised to continue for years to come. Netflix and Sony
 Shop the entire &#x201C;KPop Demon Hunters&#x201D; collection at Pottery Barn Kids.
 
 ============================================================
-[42] Heated Rivalry’s Christmas Movie Officially Started Filming, And Fan Reactions Are Making Me Laugh
+[44] Heated Rivalry’s Christmas Movie Officially Started Filming, And Fan Reactions Are Making Me Laugh
 Source: CinemaBlend | Status: expanded | Words: 219
 Published: 2026-12-10T18:00:22+00:00
 URL: https://www.cinemablend.com/streaming-news/heated-rivalrys-christmas-movie-started-filming-fan-reactions-making-me-laugh
@@ -1267,7 +1333,7 @@ Merry “Skipmas” indeed. Even the cast joined in on the hilarious reactions, 
 Heated Rivalry Presents…A Kingfisher Christmas is set to follow Scott Hunter (François Arnaud) and Skip (G.K.) as they get ready to spend their first holiday together as a couple. Of course, it’s not that simple, and Scott will have to deal with a winter storm that threatens to keep him away, while also navigating his new relationship. The script is inspired by the epilogue Game Changers author Rachel Reid wrote for fans years ago.
 
 ============================================================
-[43] ‘Clarissa’ Directors Chuko And Arie Esiri On Adapting Virginia Woolf For Nigeria To Create “African Modernistic Cinema”
+[45] ‘Clarissa’ Directors Chuko And Arie Esiri On Adapting Virginia Woolf For Nigeria To Create “African Modernistic Cinema”
 Source: Deadline | Status: expanded | Words: 4169
 Published: 2026-12-10T18:00:16+00:00
 URL: https://deadline.com/2026/12/clarissa-directors-chuko-and-arie-esiri-sophie-okonedo-1237246661
@@ -1419,7 +1485,7 @@ CHUKO: I would say something like, &#x201C;Clarissa is a film about memory.&#x20
 DEADLINE: Are you going to second that, Arie?
 
 ============================================================
-[44] Ezra Bridger’s Daring Escape Has Just Begun in Star Wars: Ahsoka — Escape From Thrawn #1 Preview [EXCLUSIVE]
+[46] Ezra Bridger’s Daring Escape Has Just Begun in Star Wars: Ahsoka — Escape From Thrawn #1 Preview [EXCLUSIVE]
 Source: ComicBook.com | Status: expanded | Words: 731
 Published: 2026-12-10T18:00:00+00:00
 URL: https://comicbook.com/comics/news/ezra-bridgers-daring-escape-has-just-begun-in-star-wars-ahsoka-escape-from-thrawn-1-preview-exclusive
@@ -1457,7 +1523,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[45] Mekki Leeper's 'New Money' Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot
+[47] Mekki Leeper's 'New Money' Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot
 Source: Deadline | Status: expanded | Words: 385
 Published: 2026-12-10T18:00:00+00:00
 URL: https://deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282
@@ -1477,7 +1543,7 @@ The series is based on the pilot Fintech, which was self-financed, created, and 
 Fox is repped by CAA, Elixr Global, and Cohen & Silver. Holmes is repped by CAA, Artists First, and Felker McGinnis & Ryan. Damiani is repped by Goodman Genow Schenkman. Kaly is repped by UTA, OPE Partners, and Schreck Rose Dapello. Thomas is repped by CAA, 3 Arts, and Ziffren Brittenham.
 
 ============================================================
-[46] 'Einstein' Trailer: Matthew Gray Gubler &#038; Melissa Fumero Are An Unlikely Duo In New CBS Series
+[48] 'Einstein' Trailer: Matthew Gray Gubler &#038; Melissa Fumero Are An Unlikely Duo In New CBS Series
 Source: Deadline | Status: expanded | Words: 366
 Published: 2026-12-10T18:00:00+00:00
 URL: https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800
@@ -1505,7 +1571,7 @@ The Einstein star also praised Andy Breckman, calling him a "comedic genius" and
 Einstein is produced by CBS Studios. Andy Breckman, Randy Zisk, Michael Rauch, Tariq Jalil, Rose Hughes, Rodrigo Herrera Ibarguengoytia, and Laura Beetz serve as executive producers. Matthew Gray Gubler also serves as a Producer.
 
 ============================================================
-[47] 'Vought Rising' Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets 'Ghost Army' Drama For Development At Netflix With Eric Kripke
+[49] 'Vought Rising' Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets 'Ghost Army' Drama For Development At Netflix With Eric Kripke
 Source: Deadline | Status: expanded | Words: 567
 Published: 2026-12-10T18:00:00+00:00
 URL: https://deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031
@@ -1531,7 +1597,7 @@ At Sony Pictures, TV, Grellong previously served as a writer and executive produ
 Grellong, who was an emerging playwright before transitioning to television, also worked on NBC's Law & Order: SVU and Revolution , Fox's Terra Nova and CBS&#x2019; Hawaii Five-0 . He is repped by CAA, The Shuman Company, and Schreck Rose Dapello Adams Berlin & Dunham.
 
 ============================================================
-[48] ‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series
+[50] ‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series
 Source: Variety | Status: expanded | Words: 351
 Published: 2026-12-10T18:00:00+00:00
 URL: https://variety.com/2026/tv/news/einstein-trailer-matthew-gray-gubler-melissa-fumero-1236971515
@@ -1551,56 +1617,4 @@ Randy Zisk, Michael Rauch, Tariq Jalil, Rose Hughes, Rodrigo Herrera Ibarguengoy
 Gubler is best known for his role as Dr. Spencer Reid in &#x201C;Criminal Minds,&#x201D; where he similarly solved the nation&#x2019;s most challenging crimes from 2005-2020. His additional credits include &#x201C;(500) Days of Summer,&#x201D; &#x201C;The Life Aquatic with Steve Zissou,&#x201D; the &#x201C;Alvin and the Chipmunk&#x201D; franchise and Hulu&#x2019;s &#x201C;Dollface.&#x201D;
 
 Fumero famously played a detective in &#x201C;Brooklyn Nine-Nine&#x201D; opposite Andy Samberg. She has also starred in &#x201C;Grosse Pointe Garden Society,&#x201D; &#x201C;Red Dirt&#x201D; and Netflix&#x2019;s &#x201C;Blockbuster.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-============================================================
-[49] Mahershala Ali, Barry Jenkins Set 'Moonlight' 10 Year Reunion and 'Your Mother, Your Mother, Your Mother' American Cinematheque Double Feature (EXCLUSIVE)
-Source: Variety | Status: expanded | Words: 521
-Published: 2026-12-10T18:00:00+00:00
-URL: https://variety.com/2026/film/news/mahershala-ali-barry-jenkins-moonlight-your-mother-american-cinematheque-1236969696
-------------------------------------------------------------
-SUMMARY:
-Mahershala Ali and Barry Jenkins will reunite for a double feature of their Oscar-winning film "Moonlight" and Ali's latest, "Your Mother Your Mother Your Mother," hosted by American Cinematheque. The special event will take place on Dec. 17 at the Aero Theatre in Santa Monica, with Jenkins moderating a conversation following a screening of the […]
-
-CONTENT / EXTRACTED DETAILS:
-Mahershala Ali and Barry Jenkins will reunite for a double feature of their Oscar-winning film " Moonlight " and Ali's latest, " Your Mother Your Mother Your Mother ," hosted by American Cinematheque .
-
-The special screening will take place on Dec. 17 at the Aero Theatre in Santa Monica, with Jenkins moderating a conversation following "Your Mother Your Mother Your Mother." ("Moonlight" will screen following the Q&A.) Related Stories Amazon TV Boss Peter Friedlander Reveals His Plans: More Shows, Quicker Decisions and How a James Bond Series Is 'Not Out of the Question' (EXCLUSIVE) Noa Kirel, Agustín Bernasconi Release 'Mírame Así, El Camino de Noa' Album (EXCLUSIVE)
-
-In writer-director Bassam Tariq's "Your Mother Your Mother Your Mother," Ali stars as Latif, a devout Muslim man &#x2014; who is also a blade-wielding assassin &#x2014;&#xA0;struggling to balance work, faith and fatherhood. "When his wife dies, he embarks on a desperate journey across Houston to protect his children," the logline explains. "As Latif navigates a minefield of physical and spiritual dangers, he must grapple with forces threatening to unravel his beliefs." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-The epic action-thriller has been a hit with critics, including Variety's chief film critic Guy Lodge, who praised the film as "a blistering spiritual actioner [that] finally gives Ali a leading role worth his while." The film is also building awards season momentum: "Your Mother Your Mother Your Mother" led this year's Independent Spirit Award nominations , with seven nods including best feature, best lead performance (Ali) and best director (Tariq), and was named one of the National Board of Review's top 10 independent films. Adia , who plays Latif's teen daughter, won the breakthrough performance award at the Gothams. ( Variety listed both Ali and Adia's work among the 25 best movie performances of 2026.) blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-As for "Moonlight," the best picture Oscar winner turned 10 this fall. (The movie debuted in September 2016 at the Telluride Film Festival and, this October, A24 re-released a 4K remastered cut in theaters.) Ali recently reflected on the longevity of Jenkins' film, which earned him one of his two Academy Awards. The coming-of-age drama centers on Chiron, a young Black man who grapples with his identity and sexuality, following him through three stages of life: childhood, adolescence and early adulthood. Ali played Juan, a local drug dealer who offers Chiron fatherly guidance.
-
-&#x201C;Any time people put flesh on the bones of those who haven&#x2019;t been seen or had their moment, I think it&#x2019;s important,&#x201D; Ali said during a conversation at the BFI London Film Festival, tearing up as he recalled the experience. &#x201C;I think &#x2018;Moonlight&#x2019; was able to make those characters people&#x2026; make it personal.&#x201D;
-
-The American Cinematheque is a member-supported nonprofit cultural arts organization that has supported the movie-going experience since 1985. The Cinematheque showcases over 2,000 films per year. Tickets for the screenings are now available on American Cinematheque&#x2019;s website .
-
-============================================================
-[50] The Game Awards 2026 Start Time and How to Watch
-Source: ComicBook.com | Status: expanded | Words: 612
-Published: 2026-12-10T18:00:00+00:00
-URL: https://comicbook.com/gaming/feature/the-game-awards-2026-start-time-how-where-to-watch
-------------------------------------------------------------
-SUMMARY:
-It's that time of year: The Game Awards are back to celebrate 2026's biggest and best titles. With a year that included several blockbuster games like Grand Theft Auto 6, The Legend of Zelda: Ocarina of Time Remake, and Resident Evil Requiem, there's a lot to cheer for at the awards. Plus, with several announcements […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google It's that time of year: The Game Awards are back to celebrate 2026's biggest and best titles. With a year that included several blockbuster games like Grand Theft Auto 6 , The Legend of Zelda: Ocarina of Time Remake , and Resident Evil Requiem , there's a lot to cheer for at the awards. Plus, with several announcements for titles like The Witcher 4 and Resident Evil Veronica , it seems like the event will be one to attend. So, how can you watch The Game Awards 2026, and what can you expect from the show? We have the answers!
-
-Started in 2014, The Game Awards, hosted by Geoff Keighley, has since continued to grow in size. Seen as the "Oscars of video games", the showcase aims to celebrate the highs of the gaming year and award the games deemed the best that year. Judged by a panel of outlets and gaming professionals and with over 30 categories, The Game Awards puts a pin in the year and crowns one title the Game of the Year. Last year, the award went to Clair Obscur: Expedition 33 , which also took home eight other wins. However, for many, the big reveals are the star of the show. Luckily, all will be there for 2026 and more.
-
-The Game Awards 2026 will be livestreamed on December 10th at 4:30pm PT/ 7:30pm ET. To find out when it will be in your time zone, click the link here . The livestream can be streamed on YouTube , Twitch , Twitter/X , and Facebook . In addition, Prime Video and, for the first time ever, Disney+ will host the showcase on their platforms. A preshow will precede the main show at 4:30pm PT/ 7:30pm ET, with the main show starting at the top of the hour at 5pm PT/ 8pm ET.
-
-If The Game Awards 2026 is like years past, one can expect a lot of great reveals and huge awards. Being an awards show, of course, fans will get to see many of the games out this year take home some hardware. While it may feel one-sided with the huge addition of Grand Theft Auto 6 , it doesn't take away from the many other categories filled with amazing titles. The full list of nominees can be found here . However, below is the nominees for Game of the Year:
-
-As for announcements, there have been some teases over the past few days. A full list of already confirmed titles can be found below:
-
-Of course, it wouldn't be The Game Awards if there weren't any secret reveals. In years past, games like The Witcher 4 , Star Wars: Fate of the Old Republic , Tomb Raider Catalyst , and Divinity got revealed. Several rumors have been floating around for titles like Kingdom Hearts 4 and Knights of the Old Republic Remake , but nothing has been confirmed. Still, The Game Awards 2026 seems like the ideal event for gaming fans to stay tuned in for to get a chance to celebrate 2026 while getting excited for what's next.
-
-Will you be watching The Game Awards 2026? How will you be watching it? What do you think will take home Game of the Year? Any reveals you're hoping to see? Let us know in the comments below!
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
