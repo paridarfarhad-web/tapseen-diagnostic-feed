@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T02:06:35.928Z"
+    "updated_at": "2026-12-10T02:22:36.783Z"
   },
   "articles": [
+    {
+      "id": "a2f21142-bec6-4128-915b-20e0292cad35",
+      "title": "Everything We Know About Amazon MGM's 'Butcher &#038; Blackbird' Film Adaptation So Far",
+      "summary": "Yet another book-to-movie adaptation headed to Amazon MGM’s slate is that of Brynne Weaver’s best-selling novel Butcher &#38; Blackbird, headed to Prime Video for streaming. The dark romantic comedy film’s cast has begun to take shape, with several familiar faces from within the Prime Video ecosystem — specifically from previous book adaptations — reteaming with […]",
+      "content": "Yet another book-to-movie adaptation headed to Amazon MGM&#x2019;s slate is that of Brynne Weaver&#x2019;s best-selling novel Butcher & Blackbird , headed to Prime Video for streaming.\n\nThe dark romantic comedy film&#x2019;s cast has begun to take shape, with several familiar faces from within the Prime Video ecosystem &#x2014; specifically from previous book adaptations &#x2014; reteaming with the streamer and studio for the project.\n\nFor everything we know about the Butcher & Blackbird movie, read on:\n\nWho is in the cast of the Butcher & Blackbird movie?\n\nDeadline broke the news of the adaptation with Emma Laird( War ) and Thomas Doherty ( Paradise, Tell Me Lies ) attached to star in the film as Sloane Sutherland and Rowan Kane. We also first reported the additions of Mika Abdalla ( Off Campus , The Pitt ) and Jonah Hauer-King ( The Little Mermaid, The Tattoist of Auschwitz ) in the roles of Lark and Lachlan, respectively. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe latest trio to board the project are Kieron Moore ( Masters of the Air ), Michael Bradway ( Every Year After ) and David Mazouz ( Gotham ). Moore will portray Fionn Kane, Bradway will play Francis Ross, and Mazouz will play Phantom Flayer.\n\nWho else is behind the Butcher & Blackbird film adaptation?\n\nLyrical Media, who are behind the film adaptation of Emily Henry's Funny Story heading to Netflix, and Embrace sold the feature package to Amazon MGM and Prime Video. Lyrical&#x2019;s Alexander Black and Embrace will produce.\n\nChrist McKay, who directed The Tomorrow War starring Chris Pratt, will direct. Laura Kosann wrote the script for the film with revisions by Ari Berkowitz and Ava Tramer. Author Weaver and Chris McKay will executive produce alongside Lyrical Media&#x2019;s Arlen Konopaki, Jon Rosenberg and Jonathan Faust.\n\nWhat is Butcher & Blackbird about?\n\nThe first installment of Weaver&#x2019;s Ruinous Love trilogy, Butcher & Blackbird centers two competing serial killers &#x2014; Sloane Sutherland known as &#x201C;Blackbird&#x201D; and Rowan Kane, whose murder moniker is &#x201C;The Boston Butcher. The titular assassins form an unlikely rapport as they try to one-up each other with their killing sprees, and their feelings bring them to debate a romantic future. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nWhat are the other books in Brynne Weaver&#x2019;s Butcher & Blackbird series? Could there be more movies?\n\nThe Ruinous Love trilogy contains two more books &#x2014; Leather & Lark and Scythe & Sparrow .\n\nFrom the looks of it, Abdalla&#x2019;s and Hauer-King&#x2019;s characters get their own installment in the trilogy as the second book is named for them. Lachlan Kane, who shares a last name with Thomas Doherty&#x2019;s Rowan Kane, falls into a fake marriage scheme with Lark Montague.\n\nDoctor Fionn Kane &#x2014; who will be portrayed by Kieron Moore in the Butcher & Blackbird movie &#x2014; and Rose Evans center the third book, Scythe & Sparrow .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/feature/butcher-and-blackbird-movie-news-adaptation-updates-1237246317",
+      "published_at": "2026-12-10T02:20:27+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/10/Butcher-Blackbird-.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 559,
+      "extracted_at": "2026-12-10T02:22:21.278317+00:00",
+      "updated_at": "2026-12-10T02:22:21.278317+00:00"
+    },
     {
       "id": "24887249-f8fe-47d2-9279-afa277f956fe",
       "title": "'Chicago Med' Pays Tribute to Marlyne Barrett in First Episode Following Her Death",
@@ -742,21 +757,6 @@
       "word_count": 895,
       "extracted_at": "2026-12-09T22:32:10.49609+00:00",
       "updated_at": "2026-12-09T22:32:10.49609+00:00"
-    },
-    {
-      "id": "290e42f6-aac0-4a53-b0cd-a12179f03f12",
-      "title": "I Just Found Out The Real Reason James Corden Ended The Late Late Show",
-      "summary": "Has James Corden figured out the secret to a healthy work-life balance?",
-      "content": "The last episode of The Late Late Show with James Corden aired on April 27, 2023, and featured appearances by Adele, Tom Cruise , and Harry Styles . It was quite the send-off, after hosting the show for nearly eight years and around 1,200 episodes. And now he’s talking about the real reason he retired from late-night .\n\nMuch like his decision to end his hugely popular British sitcom Gavin & Stacey when he and co-creator Ruth Jones felt like it was time to move on, Corden wasn’t forced out of The Late Late Show . Stephen Colbert had no say in CBS’ decision to end The Late Show , but that wasn’t the case for the Cats star, who closed the doors on his own terms. For him there was seemingly no more important choice to make than putting his family first and collectively deciding what’s best together.\n\nIt must be a pretty jarring experience to go from making a daily late-night TV series and being on that set every day, to not having that as a presence in your life. Then you have to figure out what your next job will be, and go through all the wondering if it’s the right decision or not. It sounds like the jury is still out for the Into the Woods star, when it comes to whether ending The Late Late Show really was the right move.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/i-just-found-out-real-reason-james-corden-ended-the-late-late-show",
-      "published_at": "2026-12-09T22:21:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/YvTHo3a2NjLpTAvnq3A3qM-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 236,
-      "extracted_at": "2026-12-09T22:24:10.011917+00:00",
-      "updated_at": "2026-12-09T22:24:10.011917+00:00"
     }
   ]
 }
