@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T00:26:33.489Z"
+    "updated_at": "2026-12-10T00:34:33.081Z"
   },
   "articles": [
+    {
+      "id": "8480e137-7c65-4083-8688-880905e65b34",
+      "title": "'Slayground' Trailer: Jeremy Saulnier Is Poised to Kick Off 2027 with a Bang",
+      "summary": "The filmmaker behind 'Green Room' and 'Rebel Ridge' is back with a movie about a man who wakes up in a haunted attraction and makes a grisly discovery.",
+      "content": "Longtime fans of Jeremy Saulnier will recognize Slayground as a return to the violent playground that first made him a can&#x2019;t-miss filmmaker. For the uninitiated, it might just be the first must-see movie of 2027. Executive producer Josh Safdie recently called it the &#x201C;apex&#x201D; of a filmography that includes Blue Ruin , Green Room and Rebel Ridge .\n\nSaulnier has always had a knack for introducing audiences to highly specific worlds rarely, if ever, portrayed on the big screen. That pattern continues with Slayground , whose official trailer, released today, finds disoriented scare actor &#x201C;Metal Mike&#x201D; Graves waking up inside a haunted attraction to discover his co-workers have all been slaughtered. The footage has characteristics from Saulnier&#x2019;s entire catalog, including his 2007 micro-budget debut, Murder Party , which marked his first Halloween bloodbath. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV Kristen Wiig to Star in Netflix CIA Comedy 'Cover' Comedy Business A24 Secures $400 Million Investment As It Tops All Studios in Golden Globe Nominations\n\nThe writer-director&#x2019;s latest crime scene sets the stage for a Halloween-set fugitive thriller boasting an impressive ensemble. The cast includes Cory Michael Smith, Chase Sui Wonders, Sophie Wilde, James Badge Dale, Stanley Simons, Stephen Root, Chris Sullivan, Young Mazino, Green Room final girl Imogen Poots, Matty Matheson and Saulnier&#x2019;s longtime collaborator/bestie Macon Blair. Last but certainly not least, the film features a score by Trent Reznor and Atticus Ross.\n\nSafdie has also been effusive in his praise of Smith&#x2019;s star-making performance as Metal Mike. Saulnier appears to be taking a page out of his Rebel Ridge playbook, once again giving an emerging actor the opportunity to become a star rather than building a movie around an established one. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nWhen Saulnier cast Aaron Pierre as the lead of Rebel Ridge , the actor had made an impression in a handful of supporting roles but had yet to land a substantial leading part. The film gave him just that, complete with some of the most dramatic and rousing monologues ever to involve military acronyms. The 2024 action-thriller became a major hit on Netflix, helping launch Pierre into the role of DCU superhero John Stewart and onto short lists all across town. Similarly, Smith, who stole scenes in Todd Haynes&#x2019; May December and Jason Reitman&#x2019;s Saturday Night , is now getting his first opportunity to properly showcase himself in Slayground .\n\nRebel Ridge , which topped this writer&#x2019;s top 10 list that year, also went on to win the Emmy for outstanding television movie. A worthy honor, yes, but perhaps one that helped inform Saulnier&#x2019;s decision to accept A24 &#x2019;s bid for Slayground (then titled October ) over Netflix&#x2019;s highly competitive offer. The indie distributor promised the horror-thriller a wide theatrical release, something that may have been particularly appealing after Rebel Ridge bypassed theaters altogether.\n\nSaulnier and A24 previously collaborated on 2015&#x2019;s Green Room , starring Anton Yelchin, Poots and the late Sir Patrick Stewart . The film reached theaters in May 2016, just a couple of months before Yelchin&#x2019;s tragic death. It also remains one of Stewart&#x2019;s most memorable performances, with the actor delivering a particularly chilling turn as a skinhead villain &#x2014; about as far removed from his usual screen persona as one could imagine. During a recent 10th anniversary screening, held just days after Stewart&#x2019;s passing, Saulnier praised the actor for &#x201C;saving&#x201D; the film at the last second and ultimately averting a shutdown. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', [\"btf\",\"mid-articleX\",\"mid\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-articleX\") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization(\"minsize\") ; });\n\nSlayground arrives in theaters via A24 on Jan. 29.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-features/slayground-trailer-jeremy-saulnier-1236773441",
+      "published_at": "2026-12-10T00:33:32+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 637,
+      "extracted_at": "2026-12-10T00:34:17.083874+00:00",
+      "updated_at": "2026-12-10T00:34:17.083874+00:00"
+    },
     {
       "id": "e6a5cb0e-f377-4db0-8ac6-b2207bff7f16",
       "title": "Giorgio's Has a Date for New Year's Eve",
@@ -742,21 +757,6 @@
       "word_count": 235,
       "extracted_at": "2026-12-09T21:40:07.970241+00:00",
       "updated_at": "2026-12-09T21:40:07.970241+00:00"
-    },
-    {
-      "id": "ffa9be0c-9cb7-47af-8586-72b2bc2ea808",
-      "title": "Quentin Tarantino Confirms He “Pillaged” Scenes From ‘The Movie Critic’ For David Fincher’s ‘Cliff Booth’",
-      "summary": "While Quentin Tarantino ultimately abandoned “The Movie Critic,” the project once intended to be his tenth and final feature film, some of its material managed to find its way into David Fincher ’s “The Further Mis-Adventures of Cliff Booth” (read our review). Fincher recently revealed that two sequences from the unproduced screenplay were repurposed for his Brad Pitt -starring film, including Elizabeth Debicki ’s extended monologue about film criticism and a figure-eight racing sequence. Continue reading Quentin Tarantino Confirms He “Pillaged” Scenes From ‘The Movie Critic’ For David Fincher’s ‘Cliff Booth’ at The Playlist.",
-      "content": "While Quentin Tarantino ultimately abandoned “The Movie Critic,” the project once intended to be his tenth and final feature film, some of its material managed to find its way into David Fincher ’s “The Further Mis-Adventures of Cliff Booth” (read our review). Fincher recently revealed that two sequences from the unproduced screenplay were repurposed for his Brad Pitt -starring film, including Elizabeth Debicki ’s extended monologue about film criticism and a figure-eight racing sequence. Continue reading Quentin Tarantino Confirms He “Pillaged” Scenes From ‘The Movie Critic’ For David Fincher’s ‘Cliff Booth’ at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/quentin-tarantino-movie-critic-cliff-booth-scenes-20261209",
-      "published_at": "2026-12-09T21:33:06+00:00",
-      "image_url": "https://www.youtube.com/embed/nBENQF1CQtU",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 94,
-      "extracted_at": "2026-12-09T21:34:08.671708+00:00",
-      "updated_at": "2026-12-09T21:34:08.671708+00:00"
     }
   ]
 }
