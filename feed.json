@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T17:42:21.354Z"
+    "updated_at": "2026-12-10T17:44:25.925Z"
   },
   "articles": [
+    {
+      "id": "6f85e670-1cfc-42be-b4e7-76515651875d",
+      "title": "‘Ray Gunn’: Brad Bird Talks His 30-Year Passion Project &#038; Live-Action Return, Michael Giacchino Teases ‘The Batman Part II’ &#038; More [Interview]",
+      "summary": "Apparently, all it took to get an ambitious retro-futuristic animated movie about a private detective and a pop starlet made was 30 years and a couple of Oscars. Thankfully, Brad Bird (“ The Incredibles ,” “ Ratatouille ”) is stubborn. His long-gestating passion project, “ Ray Gunn ,” is a glorious concoction of old Hollywood detective movies, retro science fiction, and the kind of elaborate animated world-building that makes you wish Bird could make a movie every year. Continue reading ‘Ray Gunn’: Brad Bird Talks His 30-Year Passion Project & Live-Action Return, Michael Giacchino Teases ‘The Batman Part II’ & More [Interview] at The Playlist.",
+      "content": "Apparently, all it took to get an ambitious retro-futuristic animated movie about a private detective and a pop starlet made was 30 years and a couple of Oscars. Thankfully, Brad Bird (“ The Incredibles ,” “ Ratatouille ”) is stubborn. His long-gestating passion project, “ Ray Gunn ,” is a glorious concoction of old Hollywood detective movies, retro science fiction, and the kind of elaborate animated world-building that makes you wish Bird could make a movie every year. Continue reading ‘Ray Gunn’: Brad Bird Talks His 30-Year Passion Project & Live-Action Return, Michael Giacchino Teases ‘The Batman Part II’ & More [Interview] at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/ray-gunn-brad-bird-michael-giacchino-kimbra-interview-20261210",
+      "published_at": "2026-12-10T17:43:18+00:00",
+      "image_url": "https://www.youtube.com/embed/uJgfElkBQak",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 105,
+      "extracted_at": "2026-12-10T17:44:09.436494+00:00",
+      "updated_at": "2026-12-10T17:44:09.436494+00:00"
+    },
     {
       "id": "a8e3c9c4-0302-4a1f-8c43-8d30e8398e03",
       "title": "Will We See 'All’s Fair' Season 3? Ryan Murphy Is Hopeful",
@@ -742,21 +757,6 @@
       "word_count": 142,
       "extracted_at": "2026-12-10T16:22:05.935506+00:00",
       "updated_at": "2026-12-10T16:22:05.935506+00:00"
-    },
-    {
-      "id": "b1ce2e23-45d3-4329-801b-4f6a8fe35014",
-      "title": "‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War",
-      "summary": "Universal has released the trailer for \"How to Train Your Dragon 2,\" the sequel to the hit live-action remake released in 2025, revealing with it the first look at Cate Blanchett's Valka. The sequel, which is set to release on June 11, takes place five years after the original film, following Hiccup’s journey of successfully […]",
-      "content": "Universal has released the trailer for \" How to Train Your Dragon 2 ,\" the sequel to the hit live-action remake released in 2025, revealing with it the first look at Cate Blanchett's Valka.\n\nThe sequel, which is set to release on June 11, takes place five years after the original film, following Hiccup&#x2019;s journey of successfully training his dragon Toothless and changing the Isle of Berk. In the second &#x201C;How to Train Your Dragon,&#x201D; a 20-year-old Hiccup finally meets his long lost-mother and battles a madman intent on taking over the world with a dragon army.&#xA0; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Ina Garten Says She Turned Down ‘Dancing With the Stars’ Because the Thought of Competing Gave Her ‘Nightmares’ ‘Dancing With the Stars’ Crowns Season 35 Winner After Emotional, Record-Breaking Finale\n\nReturning for the sequel are Mason Thames as Hiccup, Nico Parker as his girlfriend Astrid, Gerard Butler as his father Stoick, plus Julian Dennison, Gabriel Howell, Bronwyn James and Harry Trevaldwyn. Joining the sequel is Cate Blanchett as Valka, Hiccup's mother whom she voiced in the original animated films.\n\nThe film is directed by Dean Deblois, who also oversaw the animated originals and the 2025 live-action remake, with Marc Platt Productions producing.&#xA0;\n\nOn its opening weekend, the first live-action adaptation of &#x201C;How to Train Your Dragon&#x201D; debuted with $83 million at the box office. It went on to earn $114 million at the international box office the same weekend, totaling to a $197.8 million start. It ended its run with a stellar $636 million globally.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150",
-      "published_at": "2026-12-10T16:19:15+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/cate-blanchett-dragno.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 275,
-      "extracted_at": "2026-12-10T16:20:08.665434+00:00",
-      "updated_at": "2026-12-10T16:20:08.665434+00:00"
     }
   ]
 }
