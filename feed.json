@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T03:58:38.231Z"
+    "updated_at": "2026-12-10T04:00:40.553Z"
   },
   "articles": [
+    {
+      "id": "cfa292a1-48d8-4e42-ba53-3cd0b04cff94",
+      "title": "Jordan Stephens To Unveil 'Is Everyone Alright?' Podcast With Michelle De Swarte In Latest 'Miss Me?' Episode",
+      "summary": "EXCLUSIVE: We hear Jordan Stephens has an announcement coming in today's episode of the Miss Me? podcast. The musician and presenter will launch Is Everyone Alright?, a Persephonica podcast inspired by comedian, The Duchess actress and writer Michelle de Swarte, who will co-host. He will announce the news today when his current show goes live […]",
+      "content": "EXCLUSIVE: We hear Jordan Stephens has an announcement coming in today's episode of the Miss Me? podcast .\n\nThe musician and presenter will launch Is Everyone Alright? , a Persephonica podcast inspired by comedian, The Duchess actress and writer Michelle de Swarte , who will co-host. He will announce the news today when his current show goes live in a couple of hours.\n\nEarlier this week, Stephens and Miss Me? co-host Miquita Oliver suddenly announced the end of their talkshow, which will stop at Christmas. Oliver had launched the show with her friend, actress and singer Lily Allen, with Stephens replacing Allen earlier this year, as we first reported at the time . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News How SheMD Amplified The Women's Healthcare Conversation With Help From Hailey Bieber, Kim Kardashian & More News Design Duo Brian Gluckstein & Lynda Reeves Set Video Podcast With Marlo Miazga's M Media\n\nIs Everyone Alright? is being billed as a &#x201C;maximum chat, minimum effort&#x201D; podcast in which Stephens and de Swarte each week film from under their own duvets, whether they&#x2019;re at home or in a hotel bed on tour. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThey&#x2019;ll get into \"everything from the week&#x2019;s biggest stories to the messier, more personal stuff in their own lives,\" with the vibe being billed as \"half check-in, half side-eye at the state of things.\"\n\n\"Jordan is funny, passionate, earnest and, most importantly for our relationship, can take a joke,\" said de Swarte. \"When he asked if I wanted to do a podcast with him, the answer was immediately 'YES.' I&#x2019;ve known him for over a decade and never had a conversation with him where I wasn&#x2019;t completely entertained.\n\n\"Even if I think he&#x2019;s chatting absolute BS, the man has a persuasive way with words that I always appreciate. I&#x2019;m genuinely excited to have everyone join us for our weekly debriefs while we all try to navigate the hellscape that is planet Earth.\"\n\nDino Sofos, founder and CEO of Persephonica, added: \"What I love about Is Everyone Alright? is that Jordan can make a case for almost anything and Michelle will tell him exactly how much of it she buys. Jordan is one of the most influential voices in British culture and I think Michelle is the most exciting comedian of her generation. Together they&#x2019;re going to be hilarious, challenging and great company. I can&#x2019;t wait to tune in.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nPersephonica produces Miss Me? , along with Dig It with Jo Whiley & Zoe Ball and Dua Lipa&#x2019;s Service95 Book Club .\n\nIs Everyone Alright? will launch two video episodes episodes a week, year-round, with the main episode landing on Thursdays. On Mondays, Jordan and Michelle will answer questions sent in by listeners. A teaser episode will launch on YouTube and on major podcast platforms on Thursday, December 31, with the first full episode following on Thursday, January 7, 2027.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/jordan-stephens-michelle-de-swarte-is-everyone-alright-1237245948",
+      "published_at": "2026-12-10T04:00:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Michelle-de-Swarte-and-Jordan-Stephens.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 568,
+      "extracted_at": "2026-12-10T04:00:26.702585+00:00",
+      "updated_at": "2026-12-10T04:00:26.702585+00:00"
+    },
     {
       "id": "e5b3cf20-7786-4bdb-bf9f-e667e769b958",
       "title": "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletubbies",
@@ -742,21 +757,6 @@
       "word_count": 693,
       "extracted_at": "2026-12-09T23:26:12.984986+00:00",
       "updated_at": "2026-12-09T23:26:12.984986+00:00"
-    },
-    {
-      "id": "49a08dde-c879-4c7a-9d0e-88e244608e6c",
-      "title": "I Appreciate Star Trek Vet Anson Mount’s Blunt Take On Future Strange New Worlds Projects",
-      "summary": "Always trust the captain to tell it like it is.",
-      "content": "I can't say Anson Mount 's latest comments about Star Trek: Strange New Worlds are uplifting, but I do appreciate his honesty about the odds of any future projects tied to the series happening. In a year marked by the death of Patrick Stewart and canceled shows , fans are looking for any reason to stay positive about Star Trek . For better or worse, the Captain Pike actor kept it real with his comments, and he was brutally honest about the odds we'll ever see an adventure tied to Strange New Worlds again.\n\nThat's about what I expected the answer to be, which lines up with Akiva Goldsman telling fans to stop wishing for that Kirk-led spinoff . If that wasn't evidence enough that we aren't going to see more Strange New Worlds characters anytime soon, I don't know what is.\n\nI appreciate the honesty from Anson Mount, who has historically been good about offering the truth rather than any fluffy language. Too many times over the years, I've heard actors and creatives give cop out answers like \"If the fans want it,\" which is sometimes worse than simply saying nothing at all. So, I appreciate the actor's candor here.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/streaming-news/i-appreciate-star-trek-anson-mounts-blunt-take-future-strange-new-worlds-projects",
-      "published_at": "2026-12-09T23:21:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/DRXJd2HfYE3rLsw2bCcUm5-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 201,
-      "extracted_at": "2026-12-09T23:24:12.719434+00:00",
-      "updated_at": "2026-12-09T23:24:12.719434+00:00"
     }
   ]
 }
