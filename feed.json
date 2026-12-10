@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T10:44:02.937Z"
+    "updated_at": "2026-12-10T10:48:03.093Z"
   },
   "articles": [
+    {
+      "id": "724218a0-cf7b-4fc1-bc6b-859c3368ca21",
+      "title": "Channel 4 News Cuts Jobs Amid Shift To Digital Storytelling",
+      "summary": "EXCLUSIVE: Channel 4 News is making a handful of redundancies as the service puts a greater emphasis on online platforms, including YouTube. Deadline hears that Channel 4 News is planning to close a handful of behind-the-scenes production roles, with employees currently going through a consultation period. Channel 4 News is made by ITN, the specialist […]",
+      "content": "EXCLUSIVE : Channel 4 News is making a handful of redundancies as the service puts a greater emphasis on online platforms, including YouTube.\n\nDeadline hears that Channel 4 News is planning to close a handful of behind-the-scenes production roles, with employees currently going through a consultation period.\n\nChannel 4 News is made by ITN , the specialist news producer behind ITV News, 5 News, and shows like Good Morning Britain .\n\nOne source said the redundancy process was causing \"a lot of unhappiness\" at Channel 4 News. Related Stories News Zelda Perkins, The Harvey Weinstein Victim & Campaigner, Says Channel 4 & ITN Were \"Dishonest\" About NDAs News Inside The Huw Edwards Scandal: How Documentary On Disgraced BBC Presenter Became A Channel 4 Nightmare\n\nA second person said it could also involve changes to Channel 4 News' output in Leeds, with presenters having to make \"fewer trips\" to ITN's studio at Channel 4's national headquarters. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nA Channel 4 News spokesperson said: &#x201C;Our priority is to protect the investment that goes into the specialist, eyewitness journalism Channel 4 News is known for.\n\n\"We&#x2019;re consulting on changes to create a more integrated and sustainable operation, with greater focus on digital. Our Leeds newsroom remains a vital part of our future as a digital, data, newsgathering and investigative journalism hub.&#x201D;\n\nThe cuts come amid broader layoffs at Channel 4. In September, CEO Priya Dogra announced the closure of 340 jobs , the deepest round of layoffs in the broadcaster's 43-year history.\n\nChannel 4 News bosses are juggling the cuts while attempting to protect investment in distinctive and original eyewitness journalism.\n\nChannel 4 News has also long embraced online storytelling. The service's YouTube channel has 4.3 million subscribers and more than 2 billion views.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/channel-4-news-cuts-jobs-amid-switch-to-digital-1237246458",
+      "published_at": "2026-12-10T10:46:15+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/B81EC798-A92D-4977-900910B1EDB05E82-e1796889110986.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 362,
+      "extracted_at": "2026-12-10T10:47:49.162903+00:00",
+      "updated_at": "2026-12-10T10:47:49.162903+00:00"
+    },
     {
       "id": "84dc5438-72a7-4208-8e63-9414c2e6310f",
       "title": "Batman: The Animated Series' Best Joker Episode Is Also a Christmas Classic",
@@ -742,21 +757,6 @@
       "word_count": 329,
       "extracted_at": "2026-12-10T01:08:18.034227+00:00",
       "updated_at": "2026-12-10T01:08:18.034227+00:00"
-    },
-    {
-      "id": "e138d22c-5eb2-4947-91c7-37a5e7356419",
-      "title": "Macaulay Culkin Made A Hilariously Dark My Girl Joke At An Event (And It’s Still Too Soon)",
-      "summary": "Too soon, Culkin. Too soon.",
-      "content": "When filmmaker Chris Columbus received his star on the Hollywood Walk of Fame, I expected a ceremony with sentimental speeches (and we got those). However, I couldn’t have predicted the shoutout to the childhood film that scarred a generation. We can thank Macaulay Culkin for that, as the actor made a hilariously dark My Girl joke at the event (and it’s still too soon).\n\nFor those who don’t know (and you should be thankful), the joke references a horrifically sad moment in My Girl that leaves you slightly traumatized . The movie follows the friendship between young Vada (Anna Chlumsky) and Thomas (Culkin). However, much like Bridge to Terabithia , the movie veers from coming-of-age romp to outright heartbreak when Thomas is stung by a swarm of bees and then dies from anaphylactic shock.\n\nWhile a traumatizing joke, it’s nice to see Culkin shouting out one of his childhood movies and keeping with his trademark depreciating humor. His love of his childhood work is the opposite of his costar Chlumsky, who avoids questions related to the ‘90s movie. Columbus has often spoken about how much he loves seeing Culkin embrace his childhood movies , and while this particular joke isn’t what fans expected, it’s still nice to see My Girl hasn’t been forgotten.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/macaulay-culkin-hilariously-dark-my-girl-joke-too-soon",
-      "published_at": "2026-12-10T01:06:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/d9qBSgqg7BE6V3oQtZDJgg-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 213,
-      "extracted_at": "2026-12-10T01:12:17.647127+00:00",
-      "updated_at": "2026-12-10T01:12:17.647127+00:00"
     }
   ]
 }
