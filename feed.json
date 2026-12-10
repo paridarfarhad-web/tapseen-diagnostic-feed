@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-10T17:12:28.539Z"
+    "updated_at": "2026-12-10T17:16:20.159Z"
   },
   "articles": [
+    {
+      "id": "9d7b87d9-e534-4801-b0a7-bc0ddb3d546d",
+      "title": "'Born of the Tide' Directors on How Kling AI Helped Make an Animated Feature in 19 Months",
+      "summary": "Kling AI's generative tools helped take Chinese animated feature \"Born of the Tide\" from script to finished film in 19 months, and reshaped how its directors make animation along the way. The 105-minute film, about the Tanka seafaring people of southern China in the late Qing dynasty, was made with Kling AI as exclusive technology […]",
+      "content": "Kling AI 's generative tools helped take Chinese animated feature \" Born of the Tide \" from script to finished film in 19 months, and reshaped how its directors make animation along the way.\n\nThe 105-minute film, about the Tanka seafaring people of southern China in the late Qing dynasty, was made with Kling AI as exclusive technology partner, using its 3.0 and 4.0 models, and had its Singapore premiere on Dec. 7, offering a rare feature-length look at how far the technology has come. It began streaming in China on Dec. 5. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories 'Dancing With the Stars' Season 35 Finale Attracts 9.2 Million Viewers 'Dancing With the Stars' Spinoff to Return to L.A. as State Runs Out of Cash for New TV Shows\n\nTraditional and CG animated features typically take three to five years to make, the filmmakers say. \"Born of the Tide\" also had a core crew of 30 to 40 people, against more than 100 on a traditional animated feature.\n\nAccording to production figures, standard VFX shots that would take four to six weeks in a traditional pipeline were generated within a week.\n\nZhang Yumeng, the film's co-director, screenwriter and editor, says the original production workflow was very linear, with each stage confirmed before the team moved on to the next.\n\n\"But the AI workflow is more like a web. For instance, once a video is generated, we might cut a rough version to see what the scene looks like more completely, and then through that process work backward to regenerate or modify the scene. Then, when working backward to the shot, sometimes we discover it's an image issue, so we might work backward again to the previous stage,\" says Zhang.\n\n\"During production, the stages affect and determine one another. That's the biggest difference. In terms of decision-making and judgment, it actually creates more workload than in a traditionally animated feature.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nCao Han, the film's co-director and AI production director, says character consistency couldn't be maintained at all early in production.\n\n\"Later there was Omni-Reference, meaning you input one character design sheet, and then the character's performance throughout the whole shot can maintain its consistency. That's the improvement in technology,\" says Cao.\n\n\"Sometimes, we would have to split scenes into five or six segments to maintain consistency.\"\n\nThe film's voice performances were recorded by human actors. The filmmakers found AI-generated voices inconsistent in performance and timbre, and the systems tended to produce Northern Chinese accents, a problem for a film set in southern China.\n\n\"[In voice-over] there are very subtle things that might need fine-tuning, very precise requirements where human actors can probably better understand the intent of the performance,\" says Cao.\n\nZhang says performance sometimes has a degree of randomness.\n\n\"When human actors perform, they might not be 'correct' or 'standard,' but they bring their own improvisation, which sometimes sparks new chemistry,\" she says.\n\nDirector Li Wei, a veteran of more than 20 years whose credits include serving as executive director on \"Big Fish & Begonia\" and directing Annecy-nominated \"Jiang Ziya,\" says AI has completely changed the entry rules of the industry for the younger generation.\n\n\"However, as more and more people quickly master this technology, competition in the industry is becoming increasingly fierce,\" says Li. \"I believe it will become increasingly powerful and intuitive to use, and far more responsive as it evolves. That said, deep down, I personally hope to return to traditional 2D hand-drawn creation. I feel that rapid technological advancement is gradually squeezing the space for hand-drawn animation.\"\n\n\"For this reason, I am willing to devote my time and efforts to hand-drawn animation creation. This is truly what I want to pursue.\"",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/news/born-of-the-tide-directors-kling-ai-1236971460",
+      "published_at": "2026-12-10T17:15:08+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/Born-of-the-Tide.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 653,
+      "extracted_at": "2026-12-10T17:16:07.774407+00:00",
+      "updated_at": "2026-12-10T17:16:07.774407+00:00"
+    },
     {
       "id": "66aa7a7d-441c-4e38-9454-df936643c52d",
       "title": "Ron Howard, Jeremy Renner and Sean Astin Argue for Hollywood Tax Credit at House Committee",
@@ -742,21 +757,6 @@
       "word_count": 477,
       "extracted_at": "2026-12-10T16:06:03.311276+00:00",
       "updated_at": "2026-12-10T16:06:03.311276+00:00"
-    },
-    {
-      "id": "1451349a-b529-42d0-b92b-18e1029aee09",
-      "title": "Bethenny Frankel (Who Worked For Kathy Hilton) Just Weighed In On Nicky’s Lobster Drama",
-      "summary": "A Real Housewife has entered the chat.",
-      "content": "Bethenny Frankel is now weighing in on Nicky Hilton's viral lobster salad controversy, and this former Real Housewives of New York City star has the credentials to speak on it. Frankel used to work for Kathy Hilton, and she has some big things to say about what employees can and can't order.\n\nShe added that The Ivy is a prestigious restaurant, and one that she would've never eaten at on her own when she was working. If she was offered a chance to eat there, she was going to take advantage of it. I also like that she added that Nicky Hilton sent the menu to her nanny, and when that's done, etiquette dictates they should be comfortable with covering whatever is ordered.\n\nIt's worth mentioning, as the 2026 TV schedule draws to a close, that Nicky Hilton did post an apology on her Instagram Stories. The apology included an acknowledgement that her previous response to the story was \"defensive\" and that the initial comments were \"insensitive.\"",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/bethenny-frankel-worked-for-kathy-hilton-weighed-in-nicky-lobster-drama",
-      "published_at": "2026-12-10T15:57:29+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/zyCyWubSQMYVTf54fEqPoj-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 167,
-      "extracted_at": "2026-12-10T16:02:03.20132+00:00",
-      "updated_at": "2026-12-10T16:02:03.20132+00:00"
     }
   ]
 }

@@ -1,9 +1,53 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-10T17:12:28.539Z
+Last Updated: 2026-12-10T17:16:20.160Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Ron Howard, Jeremy Renner and Sean Astin Argue for Hollywood Tax Credit at House Committee
+[1] 'Born of the Tide' Directors on How Kling AI Helped Make an Animated Feature in 19 Months
+Source: Variety | Status: expanded | Words: 653
+Published: 2026-12-10T17:15:08+00:00
+URL: https://variety.com/2026/film/news/born-of-the-tide-directors-kling-ai-1236971460
+------------------------------------------------------------
+SUMMARY:
+Kling AI's generative tools helped take Chinese animated feature "Born of the Tide" from script to finished film in 19 months, and reshaped how its directors make animation along the way. The 105-minute film, about the Tanka seafaring people of southern China in the late Qing dynasty, was made with Kling AI as exclusive technology […]
+
+CONTENT / EXTRACTED DETAILS:
+Kling AI 's generative tools helped take Chinese animated feature " Born of the Tide " from script to finished film in 19 months, and reshaped how its directors make animation along the way.
+
+The 105-minute film, about the Tanka seafaring people of southern China in the late Qing dynasty, was made with Kling AI as exclusive technology partner, using its 3.0 and 4.0 models, and had its Singapore premiere on Dec. 7, offering a rare feature-length look at how far the technology has come. It began streaming in China on Dec. 5. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; }); Related Stories 'Dancing With the Stars' Season 35 Finale Attracts 9.2 Million Viewers 'Dancing With the Stars' Spinoff to Return to L.A. as State Runs Out of Cash for New TV Shows
+
+Traditional and CG animated features typically take three to five years to make, the filmmakers say. "Born of the Tide" also had a core crew of 30 to 40 people, against more than 100 on a traditional animated feature.
+
+According to production figures, standard VFX shots that would take four to six weeks in a traditional pipeline were generated within a week.
+
+Zhang Yumeng, the film's co-director, screenwriter and editor, says the original production workflow was very linear, with each stage confirmed before the team moved on to the next.
+
+"But the AI workflow is more like a web. For instance, once a video is generated, we might cut a rough version to see what the scene looks like more completely, and then through that process work backward to regenerate or modify the scene. Then, when working backward to the shot, sometimes we discover it's an image issue, so we might work backward again to the previous stage," says Zhang.
+
+"During production, the stages affect and determine one another. That's the biggest difference. In terms of decision-making and judgment, it actually creates more workload than in a traditionally animated feature." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
+
+Cao Han, the film's co-director and AI production director, says character consistency couldn't be maintained at all early in production.
+
+"Later there was Omni-Reference, meaning you input one character design sheet, and then the character's performance throughout the whole shot can maintain its consistency. That's the improvement in technology," says Cao.
+
+"Sometimes, we would have to split scenes into five or six segments to maintain consistency."
+
+The film's voice performances were recorded by human actors. The filmmakers found AI-generated voices inconsistent in performance and timbre, and the systems tended to produce Northern Chinese accents, a problem for a film set in southern China.
+
+"[In voice-over] there are very subtle things that might need fine-tuning, very precise requirements where human actors can probably better understand the intent of the performance," says Cao.
+
+Zhang says performance sometimes has a degree of randomness.
+
+"When human actors perform, they might not be 'correct' or 'standard,' but they bring their own improvisation, which sometimes sparks new chemistry," she says.
+
+Director Li Wei, a veteran of more than 20 years whose credits include serving as executive director on "Big Fish & Begonia" and directing Annecy-nominated "Jiang Ziya," says AI has completely changed the entry rules of the industry for the younger generation.
+
+"However, as more and more people quickly master this technology, competition in the industry is becoming increasingly fierce," says Li. "I believe it will become increasingly powerful and intuitive to use, and far more responsive as it evolves. That said, deep down, I personally hope to return to traditional 2D hand-drawn creation. I feel that rapid technological advancement is gradually squeezing the space for hand-drawn animation."
+
+"For this reason, I am willing to devote my time and efforts to hand-drawn animation creation. This is truly what I want to pursue."
+
+============================================================
+[2] Ron Howard, Jeremy Renner and Sean Astin Argue for Hollywood Tax Credit at House Committee
 Source: Variety | Status: expanded | Words: 815
 Published: 2026-12-10T17:11:22+00:00
 URL: https://variety.com/2026/film/news/ron-howard-jeremy-renner-sean-astin-hollywood-tax-credit-1236971341
@@ -57,7 +101,7 @@ Astin argued that Smucker was not factoring the economic benefits of the enterta
 "What I know is we've studied how countries are pulling our movies away and our TV shows away," Astin said. "And we're tired of it, and we need help."
 
 ============================================================
-[2] ‘Off Campus’ Season 2 First Look: Allie and Dean’s Love Story Picks Up ‘Exactly’ After That Cliffhanger
+[3] ‘Off Campus’ Season 2 First Look: Allie and Dean’s Love Story Picks Up ‘Exactly’ After That Cliffhanger
 Source: Variety | Status: expanded | Words: 403
 Published: 2026-12-10T17:10:50+00:00
 URL: https://variety.com/2026/tv/news/off-campus-season-2-first-allie-dean-1236971361
@@ -79,7 +123,7 @@ According to Abdalla, Allie and Dean's love story will feel very different from 
 See photos from "Off Campus" Season 2 above and below.
 
 ============================================================
-[3] Berlin Film Festival 2027: New Films Starring Cate Blanchett, Nicholas Galitzine, Rachel Zegler &#038; Anthony Hopkins Join Lineup
+[4] Berlin Film Festival 2027: New Films Starring Cate Blanchett, Nicholas Galitzine, Rachel Zegler &#038; Anthony Hopkins Join Lineup
 Source: The Playlist | Status: summary_only | Words: 102
 Published: 2026-12-10T17:06:13+00:00
 URL: https://theplaylist.net/berlin-film-festival-2027-first-lineup-alpha-gang-the-housekeeper-20261210
@@ -91,7 +135,7 @@ CONTENT / EXTRACTED DETAILS:
 With Sundance having unveiled its inaugural Boulder lineup yesterday, the Berlin International Film Festival is beginning to reveal its own plans for 2027. The 77th Berlinale has announced 13 additional films and television series, including new work from Richard Eyre , David and Nathan Zellner , Simon Stone , Brian Welsh , Julia von Heinz , and Rebecca Zlotowski , with stars including Cate Blanchett , Nicholas Galitzine , Rachel Zegler , Anthony Hopkins , and Andrew Scott . Continue reading Berlin Film Festival 2027: New Films Starring Cate Blanchett, Nicholas Galitzine, Rachel Zegler &#038; Anthony Hopkins Join Lineup at The Playlist.
 
 ============================================================
-[4] How Hollywood Weaponizes Layoffs Against Women
+[5] How Hollywood Weaponizes Layoffs Against Women
 Source: The Hollywood Reporter | Status: expanded | Words: 1063
 Published: 2026-12-10T17:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/how-hollywood-weaponizes-layoffs-women-1236766418
@@ -135,7 +179,7 @@ For those who do not have potential claims but feel like the winds are not in yo
 This story appeared in the Dec. 2 issue of The Hollywood Reporter magazine. Click here to subscribe .
 
 ============================================================
-[5] 'Fashion Police' Is Returning to E!
+[6] 'Fashion Police' Is Returning to E!
 Source: The Hollywood Reporter | Status: expanded | Words: 416
 Published: 2026-12-10T17:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/fashion-police-returning-to-e-tan-france-hosts-1236773788
@@ -161,7 +205,7 @@ France also hosted Netflix&#x2019;s design competition series Next in Fashion al
 Fashion Police is produced by Versant Entertainment Studios, with Jane Mun serving as executive producer and showrunner.
 
 ============================================================
-[6] SXSW Music Unveils Class Of 2027 Emerging Artists Program
+[7] SXSW Music Unveils Class Of 2027 Emerging Artists Program
 Source: Deadline | Status: expanded | Words: 414
 Published: 2026-12-10T17:00:00+00:00
 URL: https://deadline.com/2026/12/sxsw-music-emerging-artists-program-class-of-2027-1237246640
@@ -181,7 +225,7 @@ The SXSW Music team will select developing artists who have not released a major
 &#x201C;There are few places in the world where an emerging artist can take the stage relatively unknown and leave with a record deal, new representation or the attention of the global music industry. That&#x2019;s the power of SXSW,&#x201D; said Brian Hobbs, VP of Music at SXSW. &#x201C;With the Class of 2027, we&#x2019;re bringing together some of the most influential names in music to put an even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.&#x201D;
 
 ============================================================
-[7] American Cinematheque's Tribute To The Crafts Honorees Include Caleb Deschanel, 'Cliff Booth'
+[8] American Cinematheque's Tribute To The Crafts Honorees Include Caleb Deschanel, 'Cliff Booth'
 Source: Deadline | Status: expanded | Words: 447
 Published: 2026-12-10T17:00:00+00:00
 URL: https://deadline.com/2026/12/american-cinematheques-tribute-to-the-crafts-honorees-1237246634
@@ -223,7 +267,7 @@ Here are the 10 category honorees:
 The event will be co-hosted by American Cinematheque board members and producers Stephanie Allain and Paula Wagner. The ceremony is produced by Javier Infante, Madelyn Hammond and Ella Carlson of Hammond Infante Productions.
 
 ============================================================
-[8] 'Fashion Police' Returning To E! With Tan France As Host
+[9] 'Fashion Police' Returning To E! With Tan France As Host
 Source: Deadline | Status: expanded | Words: 567
 Published: 2026-12-10T17:00:00+00:00
 URL: https://deadline.com/2026/12/e-fashion-police-tan-france-host-1237246280
@@ -257,7 +301,7 @@ It remains to be seen whether popular segments like "Bitch Stole My Look," "Star
 The new Fashion Police is produced by Versant Entertainment Studios, with Jane Mun serving as executive producer and showrunner.
 
 ============================================================
-[9] 'Fashion Police' Returns to E! With Tan France as Host
+[10] 'Fashion Police' Returns to E! With Tan France as Host
 Source: Variety | Status: expanded | Words: 429
 Published: 2026-12-10T17:00:00+00:00
 URL: https://variety.com/2026/tv/news/fashion-police-returns-e-tan-france-1236971348
@@ -279,7 +323,7 @@ Versant Entertainment Studios will produce "Fashion Police" with Jane Mun as sho
 &#x201C;'Fashion Police' holds a special place in pop culture, and by popular demand, we&#x2019;re bringing it back to E! to give fans the fashion analysis they crave after Hollywood&#x2019;s biggest nights,&#x201D; said Val Boreland, president of entertainment at Versant. &#x201C;We&#x2019;re thrilled to have Tan carry forward the legacy of one of E!&#x2019;s most iconic series.&#x201D;
 
 ============================================================
-[10] Tubi, Spotter and Rock Squad Expand Partnership With 4 Exclusive Titles (EXCLUSIVE)
+[11] Tubi, Spotter and Rock Squad Expand Partnership With 4 Exclusive Titles (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 548
 Published: 2026-12-10T17:00:00+00:00
 URL: https://variety.com/2026/biz/news/tubi-spotter-and-rock-squad-expand-partnership-1236970640
@@ -307,7 +351,7 @@ The partnership first began in November 2025 with &#x201C;Bloodsuckers: Origins&
 &#x201C;Rock Squad continues to raise the bar with cinematic, compelling shows that keep viewers coming back,&#x201D; said Rich Bloom, the general manager of creator programs and executive vice president of business development at Tubi. &#x201C;Starting with &#x2018;Bloodsuckers: Origins&#x2019; and continuing with her growing slate, Nicole is building a passionate new audience on Tubi while giving her loyal fans the chance to experience these elevated titles on our growing creator platform.&#x201D;
 
 ============================================================
-[11] Scott and Kip 'Heated Rivalry' Christmas Special to Hit Theaters in 2027
+[12] Scott and Kip 'Heated Rivalry' Christmas Special to Hit Theaters in 2027
 Source: The Hollywood Reporter | Status: expanded | Words: 630
 Published: 2026-12-10T16:57:28+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/heated-rivalry-christmas-movie-scott-kip-theaters-2027-1236773884
@@ -335,7 +379,7 @@ Arnaud, G.K. and Goldbach will executive produce alongside Brady and Tierney. Lo
 Heated Rivalry , the series, announced yesterday that they'd wrapped filming on their next installment. The production company posted a video to Instagram of the cast and crew on a beach location shouting "That's a wrap!" to the camera, cheering together. The next season is expected in spring 2027.
 
 ============================================================
-[12] 'A Knight Of The Seven Kingdoms' Sets Season 2 Release Date, Unveils First Look At The Red Widow
+[13] 'A Knight Of The Seven Kingdoms' Sets Season 2 Release Date, Unveils First Look At The Red Widow
 Source: Deadline | Status: expanded | Words: 377
 Published: 2026-12-10T16:55:29+00:00
 URL: https://deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671
@@ -355,7 +399,7 @@ Cast also includes Babou Ceesay as Ser Bennis and Peter Mullan as Ser Eustace Os
 A Knight of the Seven Kingdoms is co-created and executive produced by George R.R. Martin and Ira Parker, who also serves as showrunner. Additional executive producers include Sarah Bradshaw, Owen Harris, Tony Saint, Ryan Condal and Vince Gerardis.
 
 ============================================================
-[13] The Aliens Sequel That Never Made It to the Big Screen Is Hiding in These Rare Comics
+[14] The Aliens Sequel That Never Made It to the Big Screen Is Hiding in These Rare Comics
 Source: ComicBook.com | Status: expanded | Words: 1220
 Published: 2026-12-10T16:53:00+00:00
 URL: https://comicbook.com/collectibles/news/the-aliens-sequel-that-never-made-it-to-the-big-screen-is-hiding-in-these-rare-comics
@@ -387,7 +431,7 @@ I saw the article, but no one posted so here are ones they forgot… 1) Shadowha
 3) Catman from Comely Comics ( no, not Splatter). Going back to the 1970's he used an alien artifact to change into Catman. Claws, strength, unable to feel the elements like cold or heat. He was cool.
 
 ============================================================
-[14] Avengers Stars Already Teasing Secret Wars Return &#038; One Was Rumored to Die in Doomsday
+[15] Avengers Stars Already Teasing Secret Wars Return &#038; One Was Rumored to Die in Doomsday
 Source: ComicBook.com | Status: expanded | Words: 570
 Published: 2026-12-10T16:51:24+00:00
 URL: https://comicbook.com/movies/news/avengers-stars-already-teasing-secret-wars-return-one-was-rumored-to-die-in-doomsday
@@ -411,7 +455,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] 'Born of the Tide' Directors Explain How AI Changes Animated Filmmaking: 'AI Can Break That Linear Process'
+[16] 'Born of the Tide' Directors Explain How AI Changes Animated Filmmaking: 'AI Can Break That Linear Process'
 Source: Variety | Status: expanded | Words: 837
 Published: 2026-12-10T16:47:43+00:00
 URL: https://variety.com/2026/film/news/born-of-the-tide-directors-ai-changes-animated-filmmaking-1236971425
@@ -453,7 +497,7 @@ Cai said AI is great at heavy, repetitive work and saves a lot of time.
 "But here's the thing, the soul of the film, the story, the emotion, the character culture, all of that comes from humans," said Cai. "So I'd like to say AI is just an amplifier. It makes people's creativity shine brighter, but it's just a tool."
 
 ============================================================
-[16] Rosalind Chao, Zoë Chao &#038; Manny Jacinto Wrap Filming On Pete Ohs' 'Certain, Vermont'
+[17] Rosalind Chao, Zoë Chao &#038; Manny Jacinto Wrap Filming On Pete Ohs' 'Certain, Vermont'
 Source: Deadline | Status: expanded | Words: 526
 Published: 2026-12-10T16:45:00+00:00
 URL: https://deadline.com/2026/12/rosalind-chao-zoe-chao-manny-jacinto-wrap-certain-vermont-1237246609
@@ -477,7 +521,7 @@ Manny Jacinto wrapped production on the third season of the Amazon hit series Fa
 Ohs is repped by Linden Entertainment. Chao is repped by Buchwald and Goodman, Genow. Harris is repped by Entertainment 360 and CAA. Birney is repped by Gersh and Fusion. Jacinto is repped by CAA, Alchemy Entertainment, Principals Talent and McKuin Frankel Whitehead. Zo&#xEB; Chao is repped by CAA, Mosaic and Schreck Rose Dapello.
 
 ============================================================
-[17] Ashley Park &#038; Leighton Meester Movie 'Basic' Acquired By Inaugural Entertainment For 2027 Release
+[18] Ashley Park &#038; Leighton Meester Movie 'Basic' Acquired By Inaugural Entertainment For 2027 Release
 Source: Deadline | Status: expanded | Words: 423
 Published: 2026-12-10T16:37:15+00:00
 URL: https://deadline.com/2026/12/leighton-meester-ashley-park-basic-release-date-1237246708
@@ -501,7 +545,7 @@ Devantez expanded the feature which she wrote from her 2020 short. Inaugural too
 Basic is produced by Devantez, Katie McNicol, Nadine de Barros, Richard Alan Reid, Marc Platt, Michael Philip, and Adam Siegel. EPs include Park, Meester, Lucas Jarach, Sandra Siegel, Jordan Moncada, Kevin Weisberg, Clay Pecorin, Russell Geyser, Rachel Douglas, Casey Durant, Neil Parris, Jonathan Zepp, R. Wesley Sierk III, John D. Straley, Audra Gricius, David Gendron, Ali Jazayeri, Thomas Mann, David Polemeni, Erika Canchola, Jina Panebianco, Charles Berg, and Margarita Reyes.
 
 ============================================================
-[18] ‘A Knight Of The Seven Kingdoms’ Season 2 Teaser: Dunk &#038; Egg Return For More Westeros Adventures In February
+[19] ‘A Knight Of The Seven Kingdoms’ Season 2 Teaser: Dunk &#038; Egg Return For More Westeros Adventures In February
 Source: The Playlist | Status: summary_only | Words: 96
 Published: 2026-12-10T16:34:50+00:00
 URL: https://theplaylist.net/a-knight-of-the-seven-kingdoms-season-2-teaser-20261210
@@ -513,7 +557,7 @@ CONTENT / EXTRACTED DETAILS:
 One of the charms of HBO ’s “ A Knight of the Seven Kingdoms ” was its relatively modest scale. Eschewing much of the political intrigue, dragons, and royal power struggles of “ Game of Thrones ” and “ House of the Dragon ,” the prequel found humor and humanity in the adventures of an inexperienced hedge knight and his precocious young squire. Now, Dunk and Egg are hitting the road again. Continue reading ‘A Knight Of The Seven Kingdoms’ Season 2 Teaser: Dunk & Egg Return For More Westeros Adventures In February at The Playlist.
 
 ============================================================
-[19] I Watched Chicago Med Last Night, And Was So Happy The Show Paid Tribute To Nurse Maggie
+[20] I Watched Chicago Med Last Night, And Was So Happy The Show Paid Tribute To Nurse Maggie
 Source: CinemaBlend | Status: expanded | Words: 1307
 Published: 2026-12-10T16:33:31+00:00
 URL: https://www.cinemablend.com/television/i-watched-chicago-med-last-night-happy-paid-tribute-nurse-maggie-marlyne-barrett
@@ -561,7 +605,7 @@ Television A Chicago Med Star Is Leaving, And I’m Overwhelmed By All These One
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[20] Jeremy Renner, Sean Astin Warn “Good American Jobs” Vanishing, Production Infrastructure At Risk Without Federal Tax Incentive
+[21] Jeremy Renner, Sean Astin Warn “Good American Jobs” Vanishing, Production Infrastructure At Risk Without Federal Tax Incentive
 Source: Deadline | Status: expanded | Words: 625
 Published: 2026-12-10T16:31:26+00:00
 URL: https://deadline.com/2026/12/jeremy-renner-sean-astin-testimony-federal-production-incentive-1237246627
@@ -587,7 +631,7 @@ As productions move, so does knowledge. "There are things about making movies th
 &#x201C;The impact at home goes beyond the devastated lives of our members. Once that ecosystem thins out, you cannot simply flip a switch and bring it back. America has the skilled workforce, the infrastructure, and generations of experience. Countries around the world are building what we already have. They aren't just attracting individual productions; they are building production industries of their own. And collectively, they have reshaped the geography of our industry.&#x201D;
 
 ============================================================
-[21] How To Train Your Dragon 2 Trailer Just Revealed the Sequel's Most Emotional Moment - WATCH
+[22] How To Train Your Dragon 2 Trailer Just Revealed the Sequel's Most Emotional Moment - WATCH
 Source: ComicBook.com | Status: expanded | Words: 235
 Published: 2026-12-10T16:31:01+00:00
 URL: https://comicbook.com/movies/news/how-to-train-your-dragon-2-trailer-just-revealed-the-sequels-most-emotional-moment-watch
@@ -605,7 +649,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Fifth Season &#038; See-Saw Strike UK TV Slate Deal Including 'Dangerous Liaisons' &#038; 'Angus Thongs' Remakes
+[23] Fifth Season &#038; See-Saw Strike UK TV Slate Deal Including 'Dangerous Liaisons' &#038; 'Angus Thongs' Remakes
 Source: Deadline | Status: expanded | Words: 535
 Published: 2026-12-10T16:30:00+00:00
 URL: https://deadline.com/2026/12/fifth-season-see-saw-uk-tv-deal-angus-thongs-liaisons-1237246512
@@ -631,7 +675,7 @@ Irving added: "Fifth Season and See-Saw have collaborated fruitfully in the past
 The deal was negotiated by Simon Gillis and Madeleine Brookman on behalf of See-Saw, and Lars Zimmermann and Megan Kane on behalf of Fifth Season.
 
 ============================================================
-[23] 'Slow Horses' Producer See-Saw Films and Fifth Season to Partner on TV Slate Including 'Dangerous Liaisons' and 'Angus, Thongs and Full-Frontal Snogging'
+[24] 'Slow Horses' Producer See-Saw Films and Fifth Season to Partner on TV Slate Including 'Dangerous Liaisons' and 'Angus, Thongs and Full-Frontal Snogging'
 Source: Variety | Status: expanded | Words: 563
 Published: 2026-12-10T16:30:00+00:00
 URL: https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091
@@ -659,7 +703,7 @@ The deal was negotiated by Simon Gillis and Madeleine Brookman on behalf of See-
 &#x201C;We are delighted to have another opportunity to work with Fifth Season and to support See-Saw&#x2019;s continued development and ambitious expansion," said Elisabeth d&#x2019;Arvieu, group chief content officer of Mediawan. "Ben&#x2019;s arrival marked an exciting moment for See-Saw, and we look forward to continuing to support See-Saw and its team as they develop a bold and distinctive slate of projects for audiences around the world."
 
 ============================================================
-[24] As NBC Turns 100, Warren Littlefield Looks Back at the "Must-See TV" Era
+[25] As NBC Turns 100, Warren Littlefield Looks Back at the "Must-See TV" Era
 Source: The Hollywood Reporter | Status: expanded | Words: 2269
 Published: 2026-12-10T16:30:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/nbc-100-warren-littlefield-interview-must-see-tv-shows-1236773140
@@ -735,7 +779,7 @@ There are so many great shows from your NBC era &#x2014; we haven't even mention
 Early on, no. The popular thought was Norm and Cliff. By the way, we got 11 years out of [ Cheers ], and Ted (Danson) said, "I think it's time." We were not ready to stop, but we needed Teddy, and so that was it. That was the last show we had in the top 10, and so I was panicked. I was in charge and desperate to find something. We knew that Norm (George Wendt) and Cliff (John Ratzenberger) were brilliant, but they were a sidebar. If ever there was a character there that we might go somewhere with, it might be Frasier and Lilith (Bebe Neuwirth). And (Peter) Casey, (David) Angell and (David) Lee wonderfully said, "We have a family comedy for you, and here's how it's going to work." Literally in the pitch, we knew exactly what actors we were going after for that ensemble… and they said, "We're setting it in Seattle, so you're not tempted to have all those Cheers cast members drop in every week." And they were right; it has to live on its own.
 
 ============================================================
-[25] The “Casting Olympics” Behind ‘Being Heumann’
+[26] The “Casting Olympics” Behind ‘Being Heumann’
 Source: The Hollywood Reporter | Status: expanded | Words: 1377
 Published: 2026-12-10T16:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/being-heumann-casting-disability-1236773343
@@ -783,7 +827,7 @@ Playing Heumann, a woman who changed the world for disabled people, has made tha
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[26] 'Severance' Producer Fifth Season, 'Slow Horses' Maker See-Saw Partner on TV Slate, Including 'Dangerous Liaisons' Series From 'Sweetpea' Star
+[27] 'Severance' Producer Fifth Season, 'Slow Horses' Maker See-Saw Partner on TV Slate, Including 'Dangerous Liaisons' Series From 'Sweetpea' Star
 Source: The Hollywood Reporter | Status: expanded | Words: 700
 Published: 2026-12-10T16:30:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/fifth-season-see-saw-films-tv-slate-deal-dangerous-liaisons-1236773803
@@ -811,7 +855,7 @@ And Elisabeth d&#x2019;Arvieu, group chief content officer of Mediawan, said: "W
 The deal was negotiated by Simon Gillis and Madeleine Brookman on behalf of See-Saw, and Lars Zimmermann and Megan Kane on behalf of Fifth Season. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
 
 ============================================================
-[27] First Look at LEGO Doctor Doom Offers Two Versions of MCU Villain
+[28] First Look at LEGO Doctor Doom Offers Two Versions of MCU Villain
 Source: ComicBook.com | Status: expanded | Words: 431
 Published: 2026-12-10T16:29:26+00:00
 URL: https://comicbook.com/collectibles/news/first-look-at-lego-doctor-doom-offers-two-versions-of-mcu-villain
@@ -835,7 +879,7 @@ Then again: there are still many rumors swirling that, like so many other charac
 We'll find out when Avengers: Doomsday hits theaters on December 18th.
 
 ============================================================
-[28] First A Knight Of The Seven Kingdoms Season 2 Trailer Has Plenty Of Action, But Its Final Joke Sold Me
+[29] First A Knight Of The Seven Kingdoms Season 2 Trailer Has Plenty Of Action, But Its Final Joke Sold Me
 Source: CinemaBlend | Status: expanded | Words: 948
 Published: 2026-12-10T16:28:21+00:00
 URL: https://www.cinemablend.com/television/knight-of-the-seven-kingdoms-season-2-trailer-action-final-joke-sold-me
@@ -873,7 +917,7 @@ Television Rhaenyra Is On The Struggle Bus In HOTD, And These Comments Have Me N
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[29] Eamonn Holmes, Prolific Daytime TV Host in Britain, Dies at 67
+[30] Eamonn Holmes, Prolific Daytime TV Host in Britain, Dies at 67
 Source: The Hollywood Reporter | Status: expanded | Words: 448
 Published: 2026-12-10T16:22:04+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/eamonn-holmes-dead-daytime-tv-host-britain-1236773857
@@ -899,7 +943,7 @@ He was made an OBE for services to broadcasting in 2018, and received the royal 
 Holmes is survived by four children: three with his first wife, Gabrielle Doherty, and one with Langsford.
 
 ============================================================
-[30] A Knight of the Seven Kingdoms Season 2 Trailer Returns to Westeros, And I'm Ready - WATCH
+[31] A Knight of the Seven Kingdoms Season 2 Trailer Returns to Westeros, And I'm Ready - WATCH
 Source: ComicBook.com | Status: expanded | Words: 676
 Published: 2026-12-10T16:20:55+00:00
 URL: https://comicbook.com/tv-shows/news/a-knight-of-the-seven-kingdoms-season-2-trailer-returns-to-westeros-and-im-ready-watch
@@ -925,7 +969,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] ‘How To Train Your Dragon 2’ Trailer: Mason Thames, Nico Parker &#038; Cate Blanchett Star In Universal’s Live-Action Sequel
+[32] ‘How To Train Your Dragon 2’ Trailer: Mason Thames, Nico Parker &#038; Cate Blanchett Star In Universal’s Live-Action Sequel
 Source: The Playlist | Status: summary_only | Words: 142
 Published: 2026-12-10T16:20:22+00:00
 URL: https://theplaylist.net/how-to-train-your-dragon-2-trailer-mason-thames-nico-parker-cate-blanchett-20261210
@@ -937,7 +981,7 @@ CONTENT / EXTRACTED DETAILS:
 Having successfully translated one of DreamWorks Animation ’s most beloved franchises into live-action last summer, Universal Pictures is wasting little time returning to Berk. After grossing more than $636 million worldwide—a new box office record for the franchise—“ How To Train Your Dragon ” is getting a sequel, with three-time Oscar-nominated filmmaker Dean DeBlois , the creative architect behind the original animated trilogy, returning to write, produce, and direct “ How To Train Your Dragon 2 .” Mason Thames , Nico Parker , and Gerard Butler all return, but perhaps the most intriguing addition is two-time Oscar winner Cate Blanchett , who, like Butler before her, gets to reprise her character from the animated franchise in live action. Continue reading ‘How To Train Your Dragon 2’ Trailer: Mason Thames, Nico Parker &#038; Cate Blanchett Star In Universal’s Live-Action Sequel at The Playlist.
 
 ============================================================
-[32] ‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War
+[33] ‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War
 Source: Variety | Status: expanded | Words: 275
 Published: 2026-12-10T16:19:15+00:00
 URL: https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150
@@ -957,7 +1001,7 @@ The film is directed by Dean Deblois, who also oversaw the animated originals an
 On its opening weekend, the first live-action adaptation of &#x201C;How to Train Your Dragon&#x201D; debuted with $83 million at the box office. It went on to earn $114 million at the international box office the same weekend, totaling to a $197.8 million start. It ended its run with a stellar $636 million globally.
 
 ============================================================
-[33] 'A Knight of the Seven Kingdoms' Season 2 Trailer and Premiere Date Revealed
+[34] 'A Knight of the Seven Kingdoms' Season 2 Trailer and Premiere Date Revealed
 Source: The Hollywood Reporter | Status: expanded | Words: 358
 Published: 2026-12-10T16:18:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/knight-of-the-seven-kingdoms-season-2-trailer-1236773778
@@ -983,7 +1027,7 @@ The second season has also added Lucy Boynton, Babou Ceesay and Peter Mullan to 
 A Knight of the Seven Kingdoms ' debut season is nominated for nine Emmys, including outstanding drama series.
 
 ============================================================
-[34] Doomsday Soundtrack Leak Reveals Surprising Themes That Spoil Unannounced Cameos
+[35] Doomsday Soundtrack Leak Reveals Surprising Themes That Spoil Unannounced Cameos
 Source: ComicBook.com | Status: expanded | Words: 587
 Published: 2026-12-10T16:17:47+00:00
 URL: https://comicbook.com/movies/news/doomsday-soundtrack-leak-reveals-surprising-themes-that-spoil-unannounced-cameos
@@ -1013,7 +1057,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[35] Steam Makes Cult-Classic FPS Game 100% Free for 24 Hours
+[36] Steam Makes Cult-Classic FPS Game 100% Free for 24 Hours
 Source: ComicBook.com | Status: expanded | Words: 510
 Published: 2026-12-10T16:14:47+00:00
 URL: https://comicbook.com/gaming/news/steam-game-free-pc-download-fps-december-10
@@ -1039,7 +1083,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] AMC Global To Handle Sales For Lionsgate FAST Channels Via New Partnership
+[37] AMC Global To Handle Sales For Lionsgate FAST Channels Via New Partnership
 Source: Deadline | Status: expanded | Words: 555
 Published: 2026-12-10T16:14:26+00:00
 URL: https://deadline.com/2026/12/amc-global-ad-sales-lionsgate-fast-channels-1237246583
@@ -1065,7 +1109,7 @@ Thursday's announcement of the partnership noted that Lionsgate's FAST channels 
 &#x201C;This partnership is an important strategic step in maximizing the value of our growing FAST business,&#x201D; said Chase Brisbin, EVP of Global Channels, Lionsgate. &#x201C;Together with AMC Global Media, we&#x2019;re bringing complementary content and audiences into one powerful advertising portfolio, creating greater scale and more opportunities for brands to connect with passionate fans.&#x201D;
 
 ============================================================
-[37] 3 Men Who Replaced Spider-Man But Who Could Never Match Peter Parker, and 2 Who Eclipsed Him
+[38] 3 Men Who Replaced Spider-Man But Who Could Never Match Peter Parker, and 2 Who Eclipsed Him
 Source: ComicBook.com | Status: expanded | Words: 1089
 Published: 2026-12-10T16:13:00+00:00
 URL: https://comicbook.com/comics/list/3-men-who-replaced-spider-man-but-who-could-never-match-peter-parker-and-2-who-eclipsed-him
@@ -1105,7 +1149,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] 'A Knight of the Seven Kingdoms' Season 2 Trailer: Dunk and Egg Are Stuck in a Drought in Another 'Game of Thrones' Adventure
+[39] 'A Knight of the Seven Kingdoms' Season 2 Trailer: Dunk and Egg Are Stuck in a Drought in Another 'Game of Thrones' Adventure
 Source: Variety | Status: expanded | Words: 283
 Published: 2026-12-10T16:12:45+00:00
 URL: https://variety.com/2026/tv/news/knight-seven-kingdoms-season-2-trailer-dunk-egg-hbo-1236970525
@@ -1125,7 +1169,7 @@ Season 1 picked up a nomination for best drama series at this year's Emmy Awards
 The Season 2 cast adds Lucy Boynton (&#x201C;A Cruel Love: The Ruth Ellis Story,&#x201D; &#x201C;Bohemian Rhapsody&#x201D;), Babou Ceesay (&#x201C;Alien: Earth,&#x201D; &#x201C;Damilola, Our Loved Boy&#x201D;), and Peter Mullan (&#x201C;Ozark,&#x201D; &#x201C;I Swear&#x201D;). Boynton will play Lady Rohanne, Ceesay will play Ser Bennis and Mullan is Ser Eustace Osgrey.
 
 ============================================================
-[39] How to Unlock GTA 6's God Mode Without Cheats - Invincibility &#038; No Wanted Level
+[40] How to Unlock GTA 6's God Mode Without Cheats - Invincibility &#038; No Wanted Level
 Source: ComicBook.com | Status: expanded | Words: 521
 Published: 2026-12-10T16:10:05+00:00
 URL: https://comicbook.com/gaming/feature/how-to-unlock-gta-6s-god-mode-without-cheats-invincibility-no-wanted-level
@@ -1159,7 +1203,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[40] Eamonn Holmes, Host of U.K.'s 'GMTV' and 'This Morning,' Dies at 67
+[41] Eamonn Holmes, Host of U.K.'s 'GMTV' and 'This Morning,' Dies at 67
 Source: Variety | Status: expanded | Words: 304
 Published: 2026-12-10T16:08:16+00:00
 URL: https://variety.com/2026/tv/global/eamonn-holmes-dead-uk-tv-host-was-67-1236971350
@@ -1181,7 +1225,7 @@ From 2022, Holmes served as anchor on the GB News' breakfast show. In April of t
 Holmes was made an OBE for services to broadcasting in 2018.
 
 ============================================================
-[41] 'Heated Rivalry' Christmas Movie Starring Robbie G.K. &#038; François Arnaud Goes Into Production
+[42] 'Heated Rivalry' Christmas Movie Starring Robbie G.K. &#038; François Arnaud Goes Into Production
 Source: Deadline | Status: expanded | Words: 988
 Published: 2026-12-10T16:00:00+00:00
 URL: https://deadline.com/2026/12/heated-rivalry-christmas-movie-robbie-gk-francois-arnaud-1237246570
@@ -1227,7 +1271,7 @@ Heated Rivalry exploded on to screens in North American last year after Crave ha
 That's now playing out with Heated Rivalry Presents… A Kingfisher Christmas . Further production details of the film will be announced "at a later date."
 
 ============================================================
-[42] ‘Heated Rivalry’ Movie About Kip and Scott Set for 2027 Theatrical Release
+[43] ‘Heated Rivalry’ Movie About Kip and Scott Set for 2027 Theatrical Release
 Source: Variety | Status: expanded | Words: 317
 Published: 2026-12-10T16:00:00+00:00
 URL: https://variety.com/2026/tv/news/heated-rivalry-movie-kip-scott-set-2027-theatrical-release-1236971344
@@ -1247,7 +1291,7 @@ The cast also includes "Heated Rivalry" stars Matthew Finlan as Kyle, Nadine Bha
 Production will take place Toronto and Hamilton, Ontario. Global distribution rights and furter production details will be confirmed at a later date. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[43] 10 DC Characters Who Deserve to Make Their Injustice Debut in Injustice 3
+[44] 10 DC Characters Who Deserve to Make Their Injustice Debut in Injustice 3
 Source: ComicBook.com | Status: expanded | Words: 1364
 Published: 2026-12-10T16:00:00+00:00
 URL: https://comicbook.com/gaming/list/injustice-3-dc-characters-new-debut-need
@@ -1305,7 +1349,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] ‘Stuart Fails To Save The Universe’ &#038; ‘The Five Star Weekend’ Land California TV Tax Credits In Gavin Newsom’s Final Funding Tranche
+[45] ‘Stuart Fails To Save The Universe’ &#038; ‘The Five Star Weekend’ Land California TV Tax Credits In Gavin Newsom’s Final Funding Tranche
 Source: Deadline | Status: expanded | Words: 927
 Published: 2026-12-10T16:00:00+00:00
 URL: https://deadline.com/2026/12/five-star-weekend-bad-monkey-california-tax-credits-1237246313
@@ -1351,7 +1395,7 @@ Finally, there are two projects from NBCUniversal&#x2019;s Universal Studio Grou
 &#x201C;This final round of the year underscores what a modernized, globally competitive incentive can achieve,&#x201D; added Colleen Bell, outgoing Director of the California Film Commission. &#x201C;We are retaining flagship television series, bringing productions home to California from across the country and around the world, and welcoming new genres made eligible through our historic 2025 expansion. Behind the $543M in economic activity announced today are thousands of talented industry professionals and local small businesses whose expertise, creativity, and ingenuity make California the unrivaled home of film and television production.&#x201D;
 
 ============================================================
-[45] 'Dancing With the Stars: The Next Pro' to Relocate to California, Nabs $5.2 Million in Tax Credits
+[46] 'Dancing With the Stars: The Next Pro' to Relocate to California, Nabs $5.2 Million in Tax Credits
 Source: The Hollywood Reporter | Status: expanded | Words: 586
 Published: 2026-12-10T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/dancing-with-the-stars-next-pro-relocate-california-1236773561
@@ -1381,7 +1425,7 @@ The announcement comes as production in L.A. continues to slide, with filming dr
 The latest projects receiving incentives from California are below:
 
 ============================================================
-[46] 'Dancing With the Stars' Spinoff to Return to L.A. as State Runs Out of Cash for New TV Shows
+[47] 'Dancing With the Stars' Spinoff to Return to L.A. as State Runs Out of Cash for New TV Shows
 Source: Variety | Status: expanded | Words: 457
 Published: 2026-12-10T16:00:00+00:00
 URL: https://variety.com/2026/tv/news/dancing-with-the-stars-spinoff-tax-incentive-1236970939
@@ -1411,7 +1455,7 @@ Priority goes to recurring and relocating TV shows, as the incentive is designed
 The "Baywatch" reboot, one of the most notable recent recipients, was classified as a "relocating" show, even though it had been 25 years since the show filmed its final season in Hawaii.
 
 ============================================================
-[47] YouTube Launches Dedicated Books Hub
+[48] YouTube Launches Dedicated Books Hub
 Source: The Hollywood Reporter | Status: expanded | Words: 377
 Published: 2026-12-10T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/digital/youtube-launches-books-hub-1236773848
@@ -1437,7 +1481,7 @@ YouTube says it plans to add more titles and features next year. blogherads.adq.
 The book destination page allows the platform to &#x201C;bring together a community and also consumption of book content,&#x201C; Steve McLendon, product lead for YouTube Podcasts & Books tells The Hollywood Reporter. &#x201C;We&#x2018;re excited! This is early days for us but we&#x2018;re just getting started. As we think about books, this is really our prologue.&#x201C;
 
 ============================================================
-[48] Eamonn Holmes Dies: Former BBC &#038; ITV News Presenter Was 67
+[49] Eamonn Holmes Dies: Former BBC &#038; ITV News Presenter Was 67
 Source: Deadline | Status: expanded | Words: 524
 Published: 2026-12-10T15:59:56+00:00
 URL: https://deadline.com/2026/12/eamonn-holmes-dead-aged-67-1237246631
@@ -1465,7 +1509,7 @@ On the entertainment front, Holmes presented the likes of ITV's darts coverage a
 His family wrote: "We are immensely proud of all that he achieved in his lifetime and will take great comfort in the many wonderful memories we have of him. We respectfully ask for privacy as we come to terms with our loss."
 
 ============================================================
-[49] Survivor Fans Have Lost All Patience For One Castaway Who Is Blaming The Wrong Player
+[50] Survivor Fans Have Lost All Patience For One Castaway Who Is Blaming The Wrong Player
 Source: CinemaBlend | Status: expanded | Words: 477
 Published: 2026-12-10T15:59:48+00:00
 URL: https://www.cinemablend.com/television/survivor-51-devin-will-not-turn-against-helicopter-alliance-jelly
@@ -1483,20 +1527,4 @@ Devin didn’t burn it all down at camp though. He let off some steam and made i
 Devin was obviously mad when he returned to camp without his loved one, but to the shock of absolutely everyone, instead of directing his anger toward Jelly or even Sharonda, he started scheming to get rid of Mike, who isn't exactly the most likely player to win . To say fans on social media were dumbfounded would be an understatement. They were absolutely blown away at where Devin’s frustrations were directed . I felt the exact same way.
 
 Mike, of course, wound up winning immunity. Devin asked Jelly and Sharonda if they could move the vote to Eric. They weren’t happy campers about it but agreed, at least until Mike started advocating loudly for Thien An, given her strength in challenges and how many friends she has on the jury. Given they wanted Thien An out to begin with, they waffled back and forth and ultimately decided to side with Mike at tribal council after Devin publicly complained about being at the bottom of their alliance.
-
-============================================================
-[50] Bethenny Frankel (Who Worked For Kathy Hilton) Just Weighed In On Nicky’s Lobster Drama
-Source: CinemaBlend | Status: expanded | Words: 167
-Published: 2026-12-10T15:57:29+00:00
-URL: https://www.cinemablend.com/television/bethenny-frankel-worked-for-kathy-hilton-weighed-in-nicky-lobster-drama
-------------------------------------------------------------
-SUMMARY:
-A Real Housewife has entered the chat.
-
-CONTENT / EXTRACTED DETAILS:
-Bethenny Frankel is now weighing in on Nicky Hilton's viral lobster salad controversy, and this former Real Housewives of New York City star has the credentials to speak on it. Frankel used to work for Kathy Hilton, and she has some big things to say about what employees can and can't order.
-
-She added that The Ivy is a prestigious restaurant, and one that she would've never eaten at on her own when she was working. If she was offered a chance to eat there, she was going to take advantage of it. I also like that she added that Nicky Hilton sent the menu to her nanny, and when that's done, etiquette dictates they should be comfortable with covering whatever is ordered.
-
-It's worth mentioning, as the 2026 TV schedule draws to a close, that Nicky Hilton did post an apology on her Instagram Stories. The apology included an acknowledgement that her previous response to the story was "defensive" and that the initial comments were "insensitive."
 
