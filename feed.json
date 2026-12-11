@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T12:41:20.111Z"
+    "updated_at": "2026-12-11T12:47:19.152Z"
   },
   "articles": [
+    {
+      "id": "830a720a-6cf3-4fd9-b90e-af249a4fc4aa",
+      "title": "Jon Hamm Lends His Voice To 'This Is A Story About A Talking Cat'",
+      "summary": "EXCLUSIVE: Emmy and Golden Globe winner Jon Hamm (Mad Men) has joined the short film This is a Story About a Talking Cat from writer-director Richie Starzec, which recently wrapped production in LA. Hamm will be voicing the titular Talking Cat. The short was co-written by Starzec and RJ Szuba and is a proof-of-concept for […]",
+      "content": "EXCLUSIVE : Emmy and Golden Globe winner Jon Hamm ( Mad Men ) has joined the short film This is a Story About a Talking Cat from writer-director Richie Starzec, which recently wrapped production in LA.\n\nHamm will be voicing the titular Talking Cat . The short was co-written by Starzec and RJ Szuba and is a proof-of-concept for a feature film based on an original short story by Szuba. It was produced by Paul Yurick ( Breeder ) and Hayley Orrantia ( The Goldbergs ). This Is a Story About a Talking Cat \"centers on Guy (Richard Ellis, I Am Not Okay With This ), a lonely, eccentric workaholic who agrees to watch after his neighbor Irma's (Gina Hecht, Dave ) cat while she goes in for surgery. But when Irma dies during the procedure, Guy is suddenly stuck with her cat, Morgana (Hamm). At first she's just a skittish new roommate, but things take a surreal turn when, out of nowhere, the cat starts talking and picking apart Guy's life. As their unlikely friendship grows, Morgana forces Guy to face the fact that life is passing him by, and that if he wants it to mean something, he'll have to start living it.\" \"I met Richie [when he was] an assistant on Baby Driver and was immediately impressed with his creativity and initiative,\" Hamm said in a statement to Deadline. \"I believe in lending my voice to new talent however it presents itself and when he asked me to be a part of his project I jumped at the chance.\" Added Starzec: \"I've admired Jon's talent and generosity for a long time, so having him join this film is a dream come true. I'm not sure anyone else could play a talking cat with such a straight face. I can't wait for audiences to hear the work he's done.\" The project is currently being submitted to film festivals worldwide. The film also stars Greg Furman ( Marvel Zombies ), Brett Keating ( The Instigators ), Mara Klein ( The Pitt ), and Julia Gallagher ( Black-ish ). Casting was handled by Jamie Ember ( Thelma , Reminders of Him ). The film was edited by Talia Lidia ( DC's Legends of Tomorrow) and post sound was handled by Julian Slater ( Baby Driver ). Original music was composed by Dan Light America's Sweethearts: Dallas Cowboys Cheerleaders ) Related Stories News Golden Globes Snubs & Surprises: 'Dune: Part Three,' Mahershala Ali & Selena Gomez Left Out; Nicolas Cage & 'Spider-Noir' Make The Cut News 'American Hostage' Anthology Series Starring Jon Hamm To World Premiere At TIFF",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/jon-hamm-short-film-this-is-a-story-about-a-talking-cat-1237248045",
+      "published_at": "2026-12-11T12:46:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Talking-Cat.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 437,
+      "extracted_at": "2026-12-11T12:47:05.796693+00:00",
+      "updated_at": "2026-12-11T12:47:05.796693+00:00"
+    },
     {
       "id": "d57bff08-e840-4b8f-802d-90f2113a41d8",
       "title": "2026's Jurassic Park Replacement Movie Deserved Better, And Should Have Started a Franchise",
@@ -742,21 +757,6 @@
       "word_count": 374,
       "extracted_at": "2026-12-11T03:42:35.555767+00:00",
       "updated_at": "2026-12-11T03:42:35.555767+00:00"
-    },
-    {
-      "id": "8806f82f-df74-40ac-9cd1-9d0cbeab888a",
-      "title": "Judas Finally Returns With New Trailer and a Release Window",
-      "summary": "Judas, the long-awaited project from BioShock director Ken Levine, has finally returned at The Game Awards with a new trailer. While Levine and his studio, Ghost Story Games, have been working on Judas in some capacity for a decade or more, the game wasn't revealed by name until late 2022. Since then, news on Judas […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Judas , the long-awaited project from BioShock director Ken Levine , has finally returned at The Game Awards with a new trailer. While Levine and his studio, Ghost Story Games, have been working on Judas in some capacity for a decade or more, the game wasn't revealed by name until late 2022. Since then, news on Judas has been few and far between, with info on its launch date, in particular, nowhere to be found. Luckily, that has now changed by way of a new trailer for the game.\n\nAs the first new trailer in two years, the latest video for Judas gives us a much better idea of what the game will actually be like to play. Not only does it show off some of the weapons and abilities that the titular Judas will have at her disposal, but it also shows how she will be able to form alliances or make enemies with some of the various characters in the game. Each choice made will then have drastic outcomes on the story, more so than perhaps any other game that we've seen before.\n\nYou can get a look at this new trailer for Judas for yourself right here:\n\nThis story is still developing…\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/judas-game-trailer-release-2027",
-      "published_at": "2026-12-11T03:35:57+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 263,
-      "extracted_at": "2026-12-11T03:36:35.456491+00:00",
-      "updated_at": "2026-12-11T03:36:35.456491+00:00"
     }
   ]
 }
