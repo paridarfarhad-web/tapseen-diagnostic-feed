@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T01:44:46.740Z"
+    "updated_at": "2026-12-11T01:46:47.416Z"
   },
   "articles": [
+    {
+      "id": "566c790a-c7c7-4d15-839d-0b7cc3d17d01",
+      "title": "Lady Gaga Reveals 'The Witcher 4' Role In Surprise Game Awards Appearance: \"A Dark &#038; Savage Monster\"",
+      "summary": "After taking on music and film, Lady Gaga is unleashing a new monster on the video game world. During Thursday's Game Awards, the 16x Grammy winner made a surprise onstage appearance at the Peacock Theater in Los Angeles to announce her The Witcher 4 character Aurelia, who is revealed in the new trailer. \"She's a […]",
+      "content": "After taking on music and film, Lady Gaga is unleashing a new monster on the video game world.\n\nDuring Thursday's Game Awards, the 16x Grammy winner made a surprise onstage appearance at the Peacock Theater in Los Angeles to announce her The Witcher 4 character Aurelia, who is revealed in the new trailer.\n\n\"She's a bold and powerful ruler with exquisite fashion taste,\" said Gaga. \"But beneath this regal facade, a dark and savage monster lurks. The world of The Witcher 4 is dark, vibrant and wild. We can't wait to show you more.\"\n\nIn The Witcher 4 , \"The Conjunction of the Spheres is returning. As countless worlds draw near, the magic of this one begins to unravel, and dark anomalies ripple across the Continent, carrying strange new creatures &#x2014; and old fears &#x2014; in their wake. As these terrors emerge, Ciri chooses to embark upon her own Path as a professional monster slayer. For under the shadow of the coming Conjunction, this world needs no chosen one &#x2014; it needs a witcher,\" according to a synopsis. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638",
+      "published_at": "2026-12-11T01:46:28+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Lady-Gaga-The-Witcher-4.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 228,
+      "extracted_at": "2026-12-11T01:46:32.713681+00:00",
+      "updated_at": "2026-12-11T01:46:32.713681+00:00"
+    },
     {
       "id": "63a3d336-fb78-416c-9756-e67cde5e75c0",
       "title": "'The Office' Cast Reunites on Stage for First Time in 13 Years at NBC100",
@@ -742,21 +757,6 @@
       "word_count": 326,
       "extracted_at": "2026-12-10T22:14:23.644846+00:00",
       "updated_at": "2026-12-10T22:14:23.644846+00:00"
-    },
-    {
-      "id": "de1c7cef-fe20-4f0a-aabf-b0df9cc40b15",
-      "title": "Sydney Sweeney-Starring 'Hollow' From Lindsey Anderson Beer &#038; Sony Sets 2028 Release Date",
-      "summary": "Hollow, the LuckyChap-Sydney Sweeney Sleepy Hollow project that Sony scooped up, will ride into theaters on February 11, 2028. Deadline first told you about the project, which Lindsey Anderson Beer is directing, producing and adapting from her debut novel. In addition to LuckyChap, Sweeney’s Honey Trap banner is producing, as is Beer through her Lab […]",
-      "content": "That LuckyChap Sydney Sweeney Sleepy Hollow project that Sony scooped up, Hollow, will ride into theaters on Feb. 11, 2028.\n\nDeadline first told you about the project which Lindsey Anderson Beer is directing, producing and adapting off her debut novel. In addition to LuckyChap, Sweeney&#x2019;s Honey Trap banner also producing. Beer is also producing through her Lab Brew banner.\n\nThe re-imagining of The Legend of Sleepy Hollow is told through the pov of Katrina Van Tassel, positioning her not as a romantic prize, but as the central figure in a dangerous and mysterious and seductive supernatural love triangle. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThe project also stars Belmont Cameli and Nicholas Galitzine is expected to be one that has a blending of gothic, psychological intrigue and erotic thriller. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246",
-      "published_at": "2026-12-10T22:08:39+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/06/Lindsey-Beer-and-Sydney-Sweeney.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 195,
-      "extracted_at": "2026-12-10T23:12:23.336241+00:00",
-      "updated_at": "2026-12-10T23:12:23.336241+00:00"
     }
   ]
 }
