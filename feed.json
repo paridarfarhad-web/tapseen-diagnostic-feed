@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T09:15:14.395Z"
+    "updated_at": "2026-12-11T09:23:09.177Z"
   },
   "articles": [
+    {
+      "id": "496f69a3-3e2e-4e95-939c-b3766e0a1ecf",
+      "title": "George and Amal Clooney to Attend Vatican Christmas Concert in Rome, Where Clooney Foundation Will Be Honored",
+      "summary": "George and Amal Clooney are in Rome, where on Saturday they will attend a Vatican Christmas concert during which Clooney is expected to launch an appeal for global peace. Earlier in the day, they will receive a \"Peace and Education\" award on behalf of the Clooney Foundation for Justice at Rome’s Capitoline Hill conferred by […]",
+      "content": "George and Amal Clooney are in Rome, where on Saturday they will attend a Vatican Christmas concert during which Clooney is expected to launch an appeal for global peace.\n\nEarlier in the day, they will receive a \"Peace and Education\" award on behalf of the Clooney Foundation for Justice at Rome&#x2019;s Capitoline Hill conferred by Father Fabio Attard, a senior representative of the Salesian congregation, and the Mayor of Rome Roberto Gualtieri. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories 'Galileo' Broadway Review: Raúl Esparza-Led Rock Musical Falls Short of the Heavens\n\nClooney conspicuously missed an \"ER\" reunion at the NBC100 centennial celebration in Los Angeles on Thursday to attend the Vatican event. It is unclear whether the Clooneys will meet at the Vatican with Pope Leo.\n\nThe Vatican Christmas Concert will take place in the Paul VI Audience Hall, where Clooney is slated to make an appeal for peace, \"urging the recognition of education, the protection of rights and care for the most vulnerable as essential conditions for building a more just and compassionate future,\" according to a statement from the event's organizers, Prime Time Promotions.\n\nThe Vatican holiday show, which will air in primetime at a later date on Mediaset's flagship Canal 5 station, which is Italy's top commercial channel, will feature performances and appearances from artists including Joan Baez, Susan Sarandon, Herbie Hancock and Italian singer-songwriter Angelo Branduardi.\n\nBarbara Streisand is also expected to send over a peace-themed video message.\n\nThe show will be broadcast worldwide via Vatican Media. The evening will support a fundraising campaign by Missioni Don Bosco, aimed at building a school in Madagascar.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/global/george-amal-clooney-vatican-christmas-concert-1236972273",
+      "published_at": "2026-12-11T09:20:52+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/The-Clooney-Foundation-For-Justices-The-Albies-2026-Arrivals-1000.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 285,
+      "extracted_at": "2026-12-11T09:22:56.737454+00:00",
+      "updated_at": "2026-12-11T09:22:56.737454+00:00"
+    },
     {
       "id": "082175bd-78fc-4356-8d5b-ebd63c4f6f81",
       "title": "BBC Boss Defends Spend On Consultants As Corporation Fights For Financial Future",
@@ -742,21 +757,6 @@
       "word_count": 80,
       "extracted_at": "2026-12-11T03:44:37.879036+00:00",
       "updated_at": "2026-12-11T03:44:37.879036+00:00"
-    },
-    {
-      "id": "6a802486-8d44-4e56-8c8d-a999d8158d96",
-      "title": "'Seinfeld' Reunion Reimagines Show's Original Pitch Meeting - NBC 100th Anniversary Special",
-      "summary": "Ever wanted to see Jerry Seinfeld and Larry David in bad wigs? Well, you got your chance during the mini Seinfeld reunion on NBC's 100th Anniversary special. The bit reimagined the original pitch meeting for Seinfeld, with David wearing a Travis Bickel-style army jacket and a brown, curly wig reminiscent of another Larry — the […]",
-      "content": "Ever wanted to see Jerry Seinfeld and Larry David in bad wigs? Well, you got your chance during the mini Seinfeld reunion on NBC's 100th Anniversary special.\n\nThe bit reimagined the original pitch meeting for Seinfeld , with David wearing a Travis Bickel-style army jacket and a brown, curly wig reminiscent of another Larry &#x2014; the one from the Three Stooges . Seinfeld was a little more recognizable in a bushy wig offering an exaggerated version of his immutable hairstyle.\n\nIn the bit, the duo enter an office and a trio of executives greet Seinfeld and \"Larry Davis.\"\n\nThen came the pitch. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nAsked what the show would be about, Seinfeld replies, \"We want to do a lot of stuff about jackets.\"\n\n\"What about the story?\" asked one of the suits.\n\n\"No story,\" said Seinfeld, before offering an example of how that might work: \"Where'd you park your car yesterday? But you can't find it. And that's the show.\"\n\nThe three-hour live event honors the stars, stories and moments spanning generations of NBC over its 100-year history. It features surprise reunions, musical performances, comedic tributes and heartwarming flashbacks.\n\nProduced by Done + Dusted, executive producers for NBC100 include Raj Kapoor, Katy Mullan and Sarah Levine Hall, with co-EPs Rob Paine, Taryn Hurd and Patrick Menton.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/seinfeld-reunion-reimagines-shows-original-pitch-meeting-1237247611",
-      "published_at": "2026-12-11T02:09:25+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2024/05/Screenshot-2024-05-26-at-09.33.00.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 286,
-      "extracted_at": "2026-12-11T02:10:32.433457+00:00",
-      "updated_at": "2026-12-11T02:10:32.433457+00:00"
     }
   ]
 }
