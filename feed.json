@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T14:01:28.329Z"
+    "updated_at": "2026-12-11T14:05:26.159Z"
   },
   "articles": [
     {
@@ -82,6 +82,21 @@
       "word_count": 2367,
       "extracted_at": "2026-12-11T14:01:15.185237+00:00",
       "updated_at": "2026-12-11T14:01:15.185237+00:00"
+    },
+    {
+      "id": "21f7d238-6220-47be-a0ce-4ebc7ec912e7",
+      "title": "Colin Meloy Reveals How Laika Landed 'Wildwood' &#038; Where 'The Better Part Of Bravery' Ties Into The Decemberists Catalog [Interview]",
+      "summary": "The quarter-century journey of \"Wildwood\" is full of twists and turns. Initially, it was an idea for a kids' book that housemates Colin Meloy and Carson Ellis eventually discarded. A decade later, Meloy was the founder of the seminal late '00s band The Decemberists and Ellis had a burgeoning career as an illustrator. Revisiting the source material, they transformed it into \"Wildwood,\" a New York Times bestseller that spawned two sequels. Continue reading Colin Meloy Reveals How Laika Landed 'Wildwood' & Where 'The Better Part Of Bravery' Ties Into The Decemberists Catalog [Interview] at The Playlist.",
+      "content": "The quarter-century journey of \"Wildwood\" is full of twists and turns. Initially, it was an idea for a kids' book that housemates Colin Meloy and Carson Ellis eventually discarded. A decade later, Meloy was the founder of the seminal late '00s band The Decemberists and Ellis had a burgeoning career as an illustrator. Revisiting the source material, they transformed it into \"Wildwood,\" a New York Times bestseller that spawned two sequels. Continue reading Colin Meloy Reveals How Laika Landed 'Wildwood' & Where 'The Better Part Of Bravery' Ties Into The Decemberists Catalog [Interview] at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/colin-meloy-reveals-how-laika-landed-wildwood-where-the-better-part-of-bravery-ties-into-the-decemberists-catalog-interview-20261211",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "image_url": "https://www.youtube.com/embed/2dgSVUX-mqQ",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 96,
+      "extracted_at": "2026-12-11T14:05:09.183293+00:00",
+      "updated_at": "2026-12-11T14:05:09.183293+00:00"
     },
     {
       "id": "68a0b4fc-9ab2-47ae-906a-f34e6c112a94",
@@ -742,21 +757,6 @@
       "word_count": 697,
       "extracted_at": "2026-12-11T06:18:43.569519+00:00",
       "updated_at": "2026-12-11T06:18:43.569519+00:00"
-    },
-    {
-      "id": "a29bbd9b-7e3a-4197-8f1f-41ab19c44758",
-      "title": "Microsoft Responds to ‘Big Walk’ Developer's Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
-      "summary": "Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game \"Big Walk\" during an acceptance speech at The Game Awards Thursday. \"We respect the right of creators and players to express their views,\" a Microsoft spokesperson said in a statement to […]",
-      "content": "Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game \" Big Walk \" during an acceptance speech at The Game Awards Thursday.\n\n\"We respect the right of creators and players to express their views,\" a Microsoft spokesperson said in a statement to Variety . \"We take human rights seriously, including how our technology is used around the world. Following an investigation into the use of Microsoft technology by the Israeli Ministry of Defense, Microsoft discontinued certain cloud storage and AI services to the Ministry and has strengthened its oversight and safeguards. The findings and actions Microsoft is taking are available at https://aka.ms/2025InvestigationSummary .\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Pedro Pascal Changed His Name to ‘Alex’ as a Young Actor Because Roles Were ‘Limited’ for Latinos: Some Parts Were ‘Kept From Me’ as a ‘White-Looking Pedro’ Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’\n\nThe call for a boycott of Xbox games was made Jake Strasser , co-founder of Melbourne-based \"Big Walk\" developer House House, when he was accepting the Games for Impact award at the 2026 Game Awards.\n\n\"And I couldn't stand up here talking about the impact we have on each other and the world without saying this: Free Palestine,\" Strasser said while accepting the award for &#x201C;Big Walk&#x201D; on behalf of the House House and publisher Panic at the Peacock Theater in Los Angeles.\n\nAfter pausing for applause from the audience, Strasser added: \"There are things we can do together to try and end this genocide. Cancel your Game Pass subscription. Boycott Xbox games. Free Palestine.\"\n\nThe Geoff Keighley-hosted awards show proceeded on from there without further acknowledgment of the moment. This year&#x2019;s ceremony was livestreamed across more platforms than ever, including Disney+, Roblox, Live TV on PS5, YouTube, Twitch, Steam, TikTok Live, X, Kick, Facebook and Instagram Live. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nIn addition to winning the Games for Impact award, \"Big Walk\" took home the prize for 2026's best multiplayer game.\n\n\"Big Walk\" is not available on Xbox devices and is currently offered across Steam, PlayStation 5 and Nintendo Switch 2.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256",
-      "published_at": "2026-12-11T05:53:23+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Game-Awards-Jake-Strasser.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 403,
-      "extracted_at": "2026-12-11T05:56:42.426963+00:00",
-      "updated_at": "2026-12-11T05:56:42.426963+00:00"
     }
   ]
 }
