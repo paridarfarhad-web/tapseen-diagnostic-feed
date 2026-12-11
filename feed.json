@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T02:10:47.195Z"
+    "updated_at": "2026-12-11T02:16:53.063Z"
   },
   "articles": [
+    {
+      "id": "b36af589-540e-4782-a171-79417dd800a2",
+      "title": "'The Lord of the Rings: Legolas' Video Game in the Works From Crystal Dynamics",
+      "summary": "A new \"The Lord of the Rings\" video games is coming and this one stars everyone's favorite archer from Mirkwood forest. Unveiled during The Game Awards on Thursday, \"The Lord of the Rings: Legolas\" is a video game in the works at \"Tomb Raider\" developer Crystal Dynamics. See a first look at the game in […]",
+      "content": "A new \" The Lord of the Rings \" video games is coming and this one stars everyone's favorite archer from Mirkwood forest.\n\nUnveiled during The Game Awards on Thursday, \" The Lord of the Rings: Legolas \" is a video game in the works at \"Tomb Raider\" developer Crystal Dynamics.\n\nSee a first look at the game in the video below.\n\nA return to middle earth?! Absolutely unreal world premiere of The Lord of the Rings: Aragon. #TheGameAwards pic.twitter.com/whEshTZLpX",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096",
+      "published_at": "2026-12-11T02:16:21+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2016/12/orlando-bloom.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 80,
+      "extracted_at": "2026-12-11T02:16:34.790039+00:00",
+      "updated_at": "2026-12-11T02:16:34.790039+00:00"
+    },
     {
       "id": "6a802486-8d44-4e56-8c8d-a999d8158d96",
       "title": "'Seinfeld' Reunion Reimagines Show's Original Pitch Meeting - NBC 100th Anniversary Special",
@@ -742,21 +757,6 @@
       "word_count": 189,
       "extracted_at": "2026-12-10T23:06:23.125952+00:00",
       "updated_at": "2026-12-10T23:06:23.125952+00:00"
-    },
-    {
-      "id": "7a487da0-3cc3-4d09-befd-6ee488bfe57a",
-      "title": "Future 'Avatar' Films Not Impacted By James Cameron's Skydance Move",
-      "summary": "Following the major news that James Cameron and his Lightstorm Entertainment banner have signed an exclusive film and TV deal at Skydance, the next question becomes what it means for the future of Cameron's Avatar franchise, the highest-grossing trilogy in cinema history. While nothing has been greenlit, sources say that as part of his new […]",
-      "content": "Following the major news that James Cameron and his Lightstorm Entertainment banner have signed an exclusive film and TV deal at Skydance , the next question becomes what it means for the future of Cameron's Avatar franchise, the highest-grossing trilogy in cinema history.\n\nWhile nothing has been greenlit, sources say that as part of his new deal with Skydance , Cameron would still be able to help develop the next films in the series, Avatar 4 and Avatar 5 , which Disney currently has on the release schedule for Dec. 21, 2029 and Dec. 19, 2031.\n\nWhile Cameron will be part of the next film's development, what remains uncertain is who might be directing it. Parts of Avatar 4 have already been shot per reports. Prior to the Skydance deal, Cameron had hinted he was potentially ready for someone else to take over helming on the franchise, which through 2009's Avatar , 2022's Avatar: The Way of Water and 2025's Avatar: Fire and Ash have grossed $6.74 billion at the global box office. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nCameron has talked about potentially making the World War II pic Ghosts of Hiroshima his next film. If that happens, Disney will have a big decision to make about who makes sense to take the Avatar reins.\n\nAvatar: Fire and Ash was one of the biggest films of 2025-2026, bringing in $1.49 billion at the global box office. But by Avatar series standards the gross came up nearly $1 billion short of The Way of Water , and given that the budgets that go into these films, Disney will have much to weigh going forward.\n\nCameron is the only filmmaker to have three movies in the all-time box office top 10 , and all have grossed north of $2B globally: Avatar (No. 2 with $2.92B), Avatar: The Way of Water (No. 4 with $2.33B) and Titanic (No. 6 with $2.66B WW, as a co-production between Paramount and 20th Century Fox). All told, Cameron&#x2019;s films have grossed roughly $10.3 billion worldwide.\n\nCameron's deal with Skydance calls for him to develop, write and produce original stories across both film and TV, and direct two event-scale theatrical tentpoles. He will have access to Skydance&#x2019;s Warner Bros and Paramount brands, franchises and intellectual property. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nEllison and Cameron previously worked together on 2015&#x2019;s Terminator: Genisys and 2019&#x2019;s Terminator: Dark Fate, on which Skydance was a producer and financier; Cameron had a &#x201C;characters by&#x201D; credit on Genisys and a &#x201C;story by&#x201D; and producer credit on Dark Fate. Cameron also a theatrical release via Ellison&#x2019;s new Paramount this past spring with the 3D concert pic Billie Eilish: Hit Me Hard & Soft .",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/avatar-future-james-cameron-skydance-1237246932",
-      "published_at": "2026-12-10T22:44:50+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/03/MCDAVAT_FE019.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 533,
-      "extracted_at": "2026-12-10T22:46:22.074083+00:00",
-      "updated_at": "2026-12-10T22:46:22.074083+00:00"
     }
   ]
 }
