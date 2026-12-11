@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T04:44:55.877Z"
+    "updated_at": "2026-12-11T04:48:53.346Z"
   },
   "articles": [
+    {
+      "id": "18510431-8f8b-4b0d-8059-b0f217f11eec",
+      "title": "'Cheers' Reunion: Show's Stars Return To The Bar",
+      "summary": "The Cheers reunion during the NBC100 Live Celebration at the Dolby Theatre started out with a familiar scene: Ted Danson behind the bar and John Ratzenberger sitting in Cliff Clavin's accustomed spot. Danson and Ratzenberger began by remembering some of the cast who've passed away, including Kirstie Alley, George Wendt, James Burrows and Nicholas Colasanto. […]",
+      "content": "The Cheers reunion during the NBC100 Live Celebration at the Dolby Theatre started out with a familiar scene: Ted Danson behind the bar and John Ratzenberger sitting in Cliff Clavin's accustomed spot.\n\nDanson and Ratzenberger began by remembering some of the cast who've passed away, including Kirstie Alley, George Wendt, James Burrows and Nicholas Colasanto.\n\nDanson then moved quickly to reassure the audience, \"Shelley [Long] and Rhea [Perlman] are not here, but they're fine .\n\nThat's when M.C. Seth Meyers chimed in with, \"Where's Woody?\"\n\nReplied Ratzenberger, \"He makes too much money. He doesn't have to be here.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe actor then recalled his favorite \"Where's Woody?\" story from back in the Cheers days. They were in production, said Ratzenberger, and Harrelson was nowhere to be found. Finally someone said, \"Woody called. He's in Berlin. The wall's coming down and he didn't want to miss it.\"\n\nThe three-hour live event honored the stars, stories and moments spanning generations of NBC over its 100-year history. It features surprise reunions, musical performances, comedic tributes and memorable flashbacks.\n\nProduced by Done + Dusted, executive producers for NBC100 include Raj Kapoor, Katy Mullan and Sarah Levine Hall, with co-EPs Rob Paine, Taryn Hurd and Patrick Menton.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/cheers-reunion-shows-stars-return-to-the-bar-1237247598",
+      "published_at": "2026-12-11T04:48:32+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/2309292350.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 273,
+      "extracted_at": "2026-12-11T04:48:40.753101+00:00",
+      "updated_at": "2026-12-11T04:48:40.753101+00:00"
+    },
     {
       "id": "9628407c-7a10-47c7-8ae3-5b9433608d0b",
       "title": "David Letterman, Conan O'Brien Joke About 'Tonight Show' Pasts at 'NBC100' Live Celebration",
@@ -742,21 +757,6 @@
       "word_count": 687,
       "extracted_at": "2026-12-11T01:32:29.968136+00:00",
       "updated_at": "2026-12-11T01:32:29.968136+00:00"
-    },
-    {
-      "id": "c55854ab-b3ed-42f4-af72-23d00d34df4f",
-      "title": "Ava DuVernay on Her New Trump-Inspired Doc ‘14th,' the Roots of Her Social Conscience and the Decade Since #OscarsSoWhite",
-      "summary": "The trailblazing Oscar nominee spoke with The Hollywood Reporter in front of an audience of film students at Chapman University.",
-      "content": "Ava DuVernay , one of the world's most talented and trailblazing filmmakers, is our special guest on this episode of The Hollywood Reporter &#x2019;s Awards Chatter podcast, which was recorded in front of an audience of film students at Chapman University.\n\nThe Emmy and BAFTA award winner and Oscar and Golden Globe award nominee is perhaps best known for 2014's Selma , which became the first film directed by a Black woman to be nominated for the best director Golden Globe and/or the best picture Oscar; and 2018's A Wrinkle in Time , on which she became the first Black woman to direct a film with a budget of at least $100 million. Her latest film, 14th , is a sequel, of sorts, to 2016's 13th , which became the first documentary to ever open the New York Film Festival, for which she became the first Black woman to receive an Oscar nomination as a director in a feature category, namely best documentary feature. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV Sarah Pidgeon Boards 'The Corrections' at Netflix TV 'Black Doves' Renewed for Season 3 at Netflix\n\nThe earlier film, made on the eve of Donald Trump's first election to the presidency, looked at the 13th Amendment to the U.S. Constitution, which abolished slavery except as a form of punishment for a crime. The new film dissects the 14th Amendment, which is comprised of five sections and addresses things like citizenship, due process and equal protection. Both amendments emerged after the Civil War during the Reconstruction period; and both have been challenged over the century-and-a-half since then, right up to the present day.\n\nOver the course of this conversation, the 54-year-old discusses the roots of her social conscience; her unusual path to directing; her reflections on the #OscarsSoWhite controversy a decade later; why Pres. Trump's efforts to eradicate birthright citizenship inspired her to make 14th ; how several of her earlier projects &#x2014;&#xA0;among them Middle of Nowhere , Selma , the 2019 limited series When They See Us and 2023's Origin &#x2014; helped to prepare her for 14th ; plus more.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/ava-duvernay-awards-chatter-pod-14th-oscars-so-white-1236766115",
-      "published_at": "2026-12-11T01:27:17+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 368,
-      "extracted_at": "2026-12-11T01:28:29.760272+00:00",
-      "updated_at": "2026-12-11T01:28:29.760272+00:00"
     }
   ]
 }
