@@ -1,9 +1,49 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-11T07:01:01.860Z
+Last Updated: 2026-12-11T07:23:06.302Z
 Website: https://tapseen.com
 
 ============================================================
-[1] 'Ramayana,' India's $205 Million Blockbuster, to Launch JioHotstar's Rental Service With Extended Cut
+[1] 'UnMarry' Director Jeffrey Jeturian Appointed Head Of Puregold CinePanalo Film Festival In The Philippines
+Source: Deadline | Status: expanded | Words: 707
+Published: 2026-12-11T07:20:57+00:00
+URL: https://deadline.com/2026/12/puregold-cinepanalo-unmarry-jeffrey-jeturian-philippines-1237247925
+------------------------------------------------------------
+SUMMARY:
+EXCLUSIVE: Puregold CinePanalo Film Festival in the Philippines has appointed local filmmaker Jeffrey Jeturian as festival director as it gears up for its 2027 edition. Established in 2024, the festival aims to support the growth of the Philippine film industry by providing production opportunities for emerging and established filmmakers and by handing out grants to […]
+
+CONTENT / EXTRACTED DETAILS:
+EXCLUSIVE: Puregold CinePanalo Film Festival in the Philippines has appointed local filmmaker Jeffrey Jeturian as festival director as it gears up for its 2027 edition.
+
+Established in 2024, the festival aims to support the growth of the Philippine film industry by providing production opportunities for emerging and established filmmakers and by handing out grants to both feature-length and short films.
+
+The festival was launched by Filipino producer, director and PR exec Chris Cahilig, president of Insight 360, in partnership with supermarket brand Puregold Price Club. Related Stories News 'Sunshine' Director Antoinette Jadaone Launches Ilaya Ilaya; Women-Led Slate Headed By Angelica Panganiban, Kaila Estrada, Eugene Domingo & Maris Racal News Disney+ Scores Live NBA Streaming Deal In Philippines
+
+Jeturian is known for award-winning films exploring the lives of ordinary Filipinos including Larger Than Life (2002), The Bet Collector (2006) and The Bit Player (2013). blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+His most recent film UnMarry , about a woman seeking an annulment from her husband in a nation where divorce is not legal, received Best Director at the Metro Manila Film Festival in 2025. He has also directed popular TV series such as Be Careful With My Heart .
+
+&#x201C;I am grateful to Puregold CinePanalo for giving me this opportunity and for the work the festival has done in creating a platform for Filipino filmmakers, particularly those with stories and perspectives that might otherwise go untold,&#x201D; said Jeturian.
+
+&#x201C;Without a doubt, the festival has become an important space for discovering new voices and encouraging a more diverse landscape for Philippine cinema. This is why I am excited to contribute to this continuing effort by championing unconventional stories, encouraging filmmakers to take creative risks, and opening the doors to perspectives that challenge the familiar and offer audiences something different.&#x201D;
+
+Puregold CinePanalo&#x2019;s founders said Jeturian&#x2019;s involvement would help the festival achieve its aim of creating opportunities for Filipino stories to reach the audiences whose experiences inform them.
+
+&#x201C;Having the acclaimed Jeffrey Jeturian as our festival director brings a wealth of filmmaking experience and a deeper understanding of the stories that deserve to be told,&#x201D; said Puregold Marketing Manager Ivy Hayagan-Piedad. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+&#x201C;We believe his creative vision and body of work will help guide Puregold CinePanalo as we continue to create opportunities for Filipino filmmakers, encourage fresh perspectives, and bring more distinctly Filipino stories to the big screen.&#x201D;
+
+Jeturian added that he hopes the 2027 edition, which will carry the theme Kakaiba (Unique), will enable filmmakers to move beyond familiar formulas and explore fresh perspectives. &#x201C;I hope to encourage filmmakers to take creative risks and trust the stories they want to tell,&#x201D; said Jeturian. &#x201C;There is no single formula for making a meaningful film, and being different should not be something to shy away from. What matters is that a story has something to say and that it is told with conviction.&#x201D;
+
+At the inaugural edition of the festival, full-length film participants received a $40,000 (PHP2.5M) grant towards the budget of their flms, which has now doubled to $80,000 (PHP5M) along with $30,000 (PHP2M) worth of equipment from festival partner CMB.
+
+Similarly, the production grants for student short filmmakers has gone from an initial $1,500 (PHP100,000) to $3,000 (PHP200,000). So far, the festival has produced 20 full-length films and 68 student short films over its three-year run.
+
+Feature-length films produced through the 2026 edition of the festival including Lawrence Fajardo&#x2019;s Beast , Joseph Abello&#x2019;s Wantawsan and Patay Gutom , from Carl Joseph Papa and Ian Pangilinan. The festival also hands out awards in more than 20 categories.
+
+The next edition of Puregold CinePanalo Film Festival is scheduled for September 22 to October 3, 2027, with Awards Night set to take place on September 29.
+
+============================================================
+[2] 'Ramayana,' India's $205 Million Blockbuster, to Launch JioHotstar's Rental Service With Extended Cut
 Source: Variety | Status: expanded | Words: 574
 Published: 2026-12-11T06:59:57+00:00
 URL: https://variety.com/2026/film/news/ramayana-part-one-jiohotstar-rental-premiere-extended-cut-1236972270
@@ -29,7 +69,7 @@ JioHotstar says it draws more than 500 million monthly average users and carries
 "Ramayana" has been conceived as a film in two parts - with the second part due during the 2028 Diwali holiday frame - and Prime Focus plans to use it to launch a broader transmedia franchise built on the saga.
 
 ============================================================
-[2] Full Injustice 3 Roster Allegedly Leaks, Revealing Stacked Cast
+[3] Full Injustice 3 Roster Allegedly Leaks, Revealing Stacked Cast
 Source: ComicBook.com | Status: expanded | Words: 697
 Published: 2026-12-11T06:18:20+00:00
 URL: https://comicbook.com/gaming/news/injustice-3-full-roster-allegedly-leaks-revealing-stacked-cast
@@ -63,7 +103,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[3] Microsoft Responds to ‘Big Walk’ Developer's Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’
+[4] Microsoft Responds to ‘Big Walk’ Developer's Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’
 Source: Variety | Status: expanded | Words: 403
 Published: 2026-12-11T05:53:23+00:00
 URL: https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256
@@ -89,7 +129,7 @@ In addition to winning the Games for Impact award, "Big Walk" took home the priz
 "Big Walk" is not available on Xbox devices and is currently offered across Steam, PlayStation 5 and Nintendo Switch 2.
 
 ============================================================
-[4] Shay Mitchell Borrows Dress for 'Baywatch' Premiere From OG Cast Member Carmen Electra
+[5] Shay Mitchell Borrows Dress for 'Baywatch' Premiere From OG Cast Member Carmen Electra
 Source: The Hollywood Reporter | Status: expanded | Words: 526
 Published: 2026-12-11T05:51:33+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/style/shay-mitchell-carmen-electra-baywatch-premiere-red-carpet-1236774618
@@ -117,7 +157,7 @@ Stephen Amell leads the new cast as Hobie Buchannon, a Baywatch captain who is f
 The new Baywatch debuts on Fox on Jan. 6, 2027.
 
 ============================================================
-[5] Marvel Just Officially Revealed Wolverine &#038; Deadpool For Doomsday, But In The Most Confusing Way Possible
+[6] Marvel Just Officially Revealed Wolverine &#038; Deadpool For Doomsday, But In The Most Confusing Way Possible
 Source: ComicBook.com | Status: expanded | Words: 539
 Published: 2026-12-11T04:53:06+00:00
 URL: https://comicbook.com/movies/news/marvel-just-officially-revealed-wolverine-deadpool-for-doomsday-but-in-the-most-confusing-way-possible
@@ -149,7 +189,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] 'Cheers' Reunion: Show's Stars Return To The Bar
+[7] 'Cheers' Reunion: Show's Stars Return To The Bar
 Source: Deadline | Status: expanded | Words: 273
 Published: 2026-12-11T04:48:32+00:00
 URL: https://deadline.com/2026/12/cheers-reunion-shows-stars-return-to-the-bar-1237247598
@@ -175,7 +215,7 @@ The three-hour live event honored the stars, stories and moments spanning genera
 Produced by Done + Dusted, executive producers for NBC100 include Raj Kapoor, Katy Mullan and Sarah Levine Hall, with co-EPs Rob Paine, Taryn Hurd and Patrick Menton.
 
 ============================================================
-[7] David Letterman, Conan O'Brien Joke About 'Tonight Show' Pasts at 'NBC100' Live Celebration
+[8] David Letterman, Conan O'Brien Joke About 'Tonight Show' Pasts at 'NBC100' Live Celebration
 Source: The Hollywood Reporter | Status: expanded | Words: 576
 Published: 2026-12-11T04:43:03+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/david-letterman-conan-obrien-joke-tonight-show-nbc-100-1236774589
@@ -211,7 +251,7 @@ Speaking to The Hollywood Reporter ahead of hosting the Oscars earlier this year
 "It&#x2019;s clear to me now that I was profoundly depressed and angry for a couple of years," he said in part. "I made the mistake of trying to bypass that part. I thought I was fooling myself, and I now see that I wasn&#x2019;t fooling anybody.&#x201D;
 
 ============================================================
-[8] Justin Timberlake Details Britney Spears Breakup, Admits He "Should've Asked More Questions" About Janet Jackson Super Bowl Fallout in Docuseries
+[9] Justin Timberlake Details Britney Spears Breakup, Admits He "Should've Asked More Questions" About Janet Jackson Super Bowl Fallout in Docuseries
 Source: The Hollywood Reporter | Status: expanded | Words: 2766
 Published: 2026-12-11T04:40:09+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/justin-timberlake-doc-reveals-britney-spears-janet-jackson-1236774517
@@ -353,7 +393,7 @@ Says Timberlake: "I am nothing if I don't have a backbone. I feel like I'm const
 Episode three of Timberlake releases Friday, Dec. 18 on Apple TV with episode four (finale) dropping on Wednesday, Dec. 23
 
 ============================================================
-[9] ‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory
+[10] ‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory
 Source: Variety | Status: expanded | Words: 429
 Published: 2026-12-11T04:11:10+00:00
 URL: https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111
@@ -381,7 +421,7 @@ Perez's win made her the second Rockstar lead to take best performance, after Ro
 The Game Awards are executive produced by Geoff Keighley and Kimmie Kim. Variety is a member of the voting jury.
 
 ============================================================
-[10] 'GTA VI' Heists Game Of Year At The 2026 Game Awards
+[11] 'GTA VI' Heists Game Of Year At The 2026 Game Awards
 Source: Deadline | Status: expanded | Words: 1232
 Published: 2026-12-11T04:11:05+00:00
 URL: https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517
@@ -475,7 +515,7 @@ A Dream of Silence: Revamped (lizardphunk for Baldur&#x2019;s Gate 3)
 Grand Theft Auto VI (Rockstar Games)
 
 ============================================================
-[11] DC's 'Injustice 3' Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman
+[12] DC's 'Injustice 3' Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman
 Source: Variety | Status: expanded | Words: 290
 Published: 2026-12-11T04:10:03+00:00
 URL: https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226
@@ -493,7 +533,7 @@ The first "Injustice" took place in an alternate DC universe where the Joker kil
 The "Injustice" casts have included classic characters like Wonder Woman, Green Lantern, Aquaman, Flash, Cyborg, Catwoman, Green Arrow, Harley Quinn, Lex Luthor and many more. The 2017 sequel, "Injustice 2," introduced fighters like Black Canary, Brainiac, Supergirl, Poison Ivy and even the Teenage Mutant Ninja Turtles (as downloadable characters). Now, "Injustice 3" will add Constantine, Beast Boy, Batwoman, Plastic Man, Static Shock and Killer Croc among the newcomers.
 
 ============================================================
-[12] Star Wars: Knights of the Old Republic Trailer Officially Revealed
+[13] Star Wars: Knights of the Old Republic Trailer Officially Revealed
 Source: ComicBook.com | Status: expanded | Words: 525
 Published: 2026-12-11T04:03:21+00:00
 URL: https://comicbook.com/gaming/news/star-wars-knights-of-the-old-republic-trailer-officially-revealed
@@ -517,7 +557,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] Injustice 3 Trailer Reveals New Fighters and Impending Release Date
+[14] Injustice 3 Trailer Reveals New Fighters and Impending Release Date
 Source: ComicBook.com | Status: expanded | Words: 473
 Published: 2026-12-11T03:54:34+00:00
 URL: https://comicbook.com/gaming/news/injustice-3-trailer-reveals-new-dc-comics-fighter
@@ -545,7 +585,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] Resident Evil Veronica Gets New Gameplay Trailer and Release Window at The Game Awards
+[15] Resident Evil Veronica Gets New Gameplay Trailer and Release Window at The Game Awards
 Source: ComicBook.com | Status: expanded | Words: 538
 Published: 2026-12-11T03:53:01+00:00
 URL: https://comicbook.com/gaming/news/resident-evil-veronica-trailer-game-awards
@@ -571,7 +611,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] Amazon's 'Secret Level' Video Game Anthology Sets Season 2 Episodes: 'Slay the Spire,' 'Halo,' 'Warcraft,' 'Pong' and More Adaptations
+[16] Amazon's 'Secret Level' Video Game Anthology Sets Season 2 Episodes: 'Slay the Spire,' 'Halo,' 'Warcraft,' 'Pong' and More Adaptations
 Source: Variety | Status: expanded | Words: 302
 Published: 2026-12-11T03:51:46+00:00
 URL: https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411
@@ -599,7 +639,7 @@ Watch the first look at "Secret Level" Season 2 below. blogherads.adq.push(funct
 Readers can find the full 2026 Game Awards winners list here .
 
 ============================================================
-[16] Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’
+[17] Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’
 Source: Variety | Status: expanded | Words: 1135
 Published: 2026-12-11T03:45:00+00:00
 URL: https://variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621
@@ -651,7 +691,7 @@ He then recalls the statement he made in January 2023 at a show, days after Spea
 Episode 3 of "Timberlake" debuts on Apple TV on Dec. 18.
 
 ============================================================
-[17] 'Baywatch's Stephen Amell Reveals Wife Cassandra Jean's Guest Role, Who "Has History" With Hobie
+[18] 'Baywatch's Stephen Amell Reveals Wife Cassandra Jean's Guest Role, Who "Has History" With Hobie
 Source: Deadline | Status: expanded | Words: 374
 Published: 2026-12-11T03:38:46+00:00
 URL: https://deadline.com/2026/12/baywatch-stephen-amell-reveals-wife-cassandra-jean-role-1237247833
@@ -675,7 +715,7 @@ The Baywatch reboot sees the wild child Hobie Buchannon (Amell) from the origina
 The series also stars Shay Mitchell, Hassie Harrison, Thaddeus LaGrone, Noah Beck, Brooks Nader and Livvy Dunne, with David Chokachi and Erika Eleniak reprising their roles from the original show.
 
 ============================================================
-[18] Judas Finally Returns With New Trailer and a Release Window
+[19] Judas Finally Returns With New Trailer and a Release Window
 Source: ComicBook.com | Status: expanded | Words: 263
 Published: 2026-12-11T03:35:57+00:00
 URL: https://comicbook.com/gaming/news/judas-game-trailer-release-2027
@@ -697,7 +737,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[19] Major Crunchyroll Isekai Confirms Season 2 Return in 2027 With First Trailer - Watch
+[20] Major Crunchyroll Isekai Confirms Season 2 Return in 2027 With First Trailer - Watch
 Source: ComicBook.com | Status: expanded | Words: 547
 Published: 2026-12-11T03:31:04+00:00
 URL: https://comicbook.com/anime/news/major-crunchyroll-isekai-confirms-season-2-return-in-2027-with-first-trailer-watch
@@ -725,7 +765,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] Milo Ventimiglia Remembers Hayden Panettiere's "Beautiful Soul": "She Was Magnetic"
+[21] Milo Ventimiglia Remembers Hayden Panettiere's "Beautiful Soul": "She Was Magnetic"
 Source: The Hollywood Reporter | Status: expanded | Words: 351
 Published: 2026-12-11T03:29:32+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/milo-ventimiglia-hayden-panettieres-tribute-heroes-1236774567
@@ -751,7 +791,7 @@ Following Panettiere's death, many of her former collaborators paid tribute to t
 Ventimiglia attended NBC's 100th anniversary celebration on Thursday at the Dolby Theatre in Los Angeles, representing for Heroes .
 
 ============================================================
-[21] Marvel Rivals' Doctor Doom Release Date Revealed in New Trailer Starring RDJ
+[22] Marvel Rivals' Doctor Doom Release Date Revealed in New Trailer Starring RDJ
 Source: ComicBook.com | Status: expanded | Words: 329
 Published: 2026-12-11T03:25:59+00:00
 URL: https://comicbook.com/gaming/news/marvel-rivals-doctor-doom-release-date-revealed-in-new-trailer-starring-rdj
@@ -777,7 +817,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Steve Carell, Jenna Fischer, John Krasinski and 'The Office' Cast Reunite at NBC Anniversary Event
+[23] Steve Carell, Jenna Fischer, John Krasinski and 'The Office' Cast Reunite at NBC Anniversary Event
 Source: The Hollywood Reporter | Status: expanded | Words: 325
 Published: 2026-12-11T03:25:51+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/the-office-reunion-steve-carell-jenna-fischer-john-krasinski-1236774575
@@ -799,7 +839,7 @@ A montage of clips from the show then played for the audience, featuring beloved
 The Office reunion at NBC100 marked the first time the cast had been together on such a large scale in 13 years. The show premiered on NBC in 2005, finishing its nine-season run in 2013.
 
 ============================================================
-[23] Resident Evil Requiem DLC Echoes of Spencer and Animated Anthology Revealed
+[24] Resident Evil Requiem DLC Echoes of Spencer and Animated Anthology Revealed
 Source: ComicBook.com | Status: expanded | Words: 339
 Published: 2026-12-11T03:10:50+00:00
 URL: https://comicbook.com/gaming/news/resident-evil-requiem-dlc-echoes-of-spencer-and-animated-anthology-revealed
@@ -825,7 +865,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[24] Spyro: A Realm Beyond Reveals Release Date in Stunning New Gameplay Trailer
+[25] Spyro: A Realm Beyond Reveals Release Date in Stunning New Gameplay Trailer
 Source: ComicBook.com | Status: expanded | Words: 542
 Published: 2026-12-11T03:08:03+00:00
 URL: https://comicbook.com/gaming/news/spyro-realm-beyond-release-date-trailer-game-awards
@@ -851,7 +891,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] Post Malone Developing Strategy Video Game Featuring Cybernetic Cowboys
+[26] Post Malone Developing Strategy Video Game Featuring Cybernetic Cowboys
 Source: Variety | Status: expanded | Words: 315
 Published: 2026-12-11T02:59:41+00:00
 URL: https://variety.com/2026/gaming/news/post-malone-video-game-sundown-1236971830
@@ -873,7 +913,7 @@ Post Malone's "Sundown" was just one of dozens of announcements made during The 
 Readers can find the full 2026 Game Awards winners list here .
 
 ============================================================
-[26] 16 Years Ago, The Third Movie in a $1 Billion Fantasy Film Series Ended the Franchise But Netflix is Bringing it Back in 2027
+[27] 16 Years Ago, The Third Movie in a $1 Billion Fantasy Film Series Ended the Franchise But Netflix is Bringing it Back in 2027
 Source: ComicBook.com | Status: expanded | Words: 732
 Published: 2026-12-11T02:59:27+00:00
 URL: https://comicbook.com/movies/feature/16-years-ago-the-third-movie-in-a-1-billion-fantasy-film-series-ended-the-franchise-but-netflix-is-bringing-it-back-in-2027
@@ -901,7 +941,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Back 4 Blood 2 Trailer Unveils Co-op Zombie Sequel
+[28] Back 4 Blood 2 Trailer Unveils Co-op Zombie Sequel
 Source: ComicBook.com | Status: expanded | Words: 427
 Published: 2026-12-11T02:58:54+00:00
 URL: https://comicbook.com/gaming/news/back-4-blood-2-trailer-unveils-co-op-zombie-sequel
@@ -927,7 +967,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] 'Family Ties' Cast Reunites Onstage During 'NBC100' Special: "Thank You For Bringing Us All Back Together"
+[29] 'Family Ties' Cast Reunites Onstage During 'NBC100' Special: "Thank You For Bringing Us All Back Together"
 Source: Deadline | Status: expanded | Words: 278
 Published: 2026-12-11T02:51:52+00:00
 URL: https://deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593
@@ -955,7 +995,7 @@ The three-hour live event honors the stars, stories and moments spanning generat
 Produced by Done + Dusted, executive producers for NBC100 include Raj Kapoor, Katy Mullan and Sarah Levine Hall, with co-EPs Rob Paine, Taryn Hurd and Patrick Menton.
 
 ============================================================
-[29] Game Awards 2026 Spoiled GTA 6's Final Mission in the First 30 Seconds &#038; Fans Are Mad: "I'm Livid"
+[30] Game Awards 2026 Spoiled GTA 6's Final Mission in the First 30 Seconds &#038; Fans Are Mad: "I'm Livid"
 Source: ComicBook.com | Status: expanded | Words: 565
 Published: 2026-12-11T02:44:36+00:00
 URL: https://comicbook.com/gaming/news/game-awards-2026-spoiled-gta-6s-final-mission-in-the-first-30-seconds-fans-are-mad-im-livid
@@ -987,7 +1027,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] 'It Takes Two' Video Game Sequel Coming in 2028
+[31] 'It Takes Two' Video Game Sequel Coming in 2028
 Source: Variety | Status: expanded | Words: 86
 Published: 2026-12-11T02:43:38+00:00
 URL: https://variety.com/2026/gaming/news/it-takes-two-sequel-game-1236972144
@@ -1005,7 +1045,7 @@ Watch the first teaser in the video below.
 Ready to make room for another two? ✌️ Yup, the secret’s finally out! As announced at #TheGameAwards , the story of It Takes Two continues with our first-ever sequel: It Takes Another Two! Our beloved Cody is back, this time alongside his now-teenage daughter Rose, for a… pic.twitter.com/uvbRxoaVO3
 
 ============================================================
-[31] 5 Marvel Characters Who Prove the '90s Still Have Plenty to Offer
+[32] 5 Marvel Characters Who Prove the '90s Still Have Plenty to Offer
 Source: ComicBook.com | Status: expanded | Words: 1290
 Published: 2026-12-11T02:41:00+00:00
 URL: https://comicbook.com/comics/list/5-marvel-characters-who-prove-the-90s-still-have-plenty-to-offer
@@ -1045,7 +1085,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] The Simpsons: Hit and Run Remaster Officially Revealed
+[33] The Simpsons: Hit and Run Remaster Officially Revealed
 Source: ComicBook.com | Status: expanded | Words: 397
 Published: 2026-12-11T02:38:26+00:00
 URL: https://comicbook.com/gaming/news/the-simpsons-hit-and-run-remaster-officially-revealed
@@ -1071,7 +1111,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100
+[34] Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100
 Source: Variety | Status: expanded | Words: 300
 Published: 2026-12-11T02:37:59+00:00
 URL: https://variety.com/2026/tv/news/michael-j-fox-family-ties-reunion-nbc100-1236970635
@@ -1095,7 +1135,7 @@ Fox took home three consecutive lead comedy actor Emmys for his role as Alex P. 
 Yothers posted a photo of the group on Instagram ahead of the special, writing, "The Family is back together."
 
 ============================================================
-[34] Parris McBride, Wife of Game of Throne Author, George R.R. Martin Has Died at 75
+[35] Parris McBride, Wife of Game of Throne Author, George R.R. Martin Has Died at 75
 Source: ComicBook.com | Status: expanded | Words: 358
 Published: 2026-12-11T02:37:06+00:00
 URL: https://comicbook.com/tv-shows/news/parris-mcbride-wife-of-game-of-throne-author-george-r-r-martin-has-died-at-75
@@ -1121,7 +1161,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[35] Tomb Raider: Legacy of Atlantis Trailer Reveals New Storyline Not Seen in the Original Game
+[36] Tomb Raider: Legacy of Atlantis Trailer Reveals New Storyline Not Seen in the Original Game
 Source: ComicBook.com | Status: expanded | Words: 458
 Published: 2026-12-11T02:34:17+00:00
 URL: https://comicbook.com/gaming/news/tomb-raider-legacy-of-atlantis-trailer-reveals-new-storyline-not-seen-in-the-original-game
@@ -1145,7 +1185,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] David Letterman and Conan O’Brien Team Up to Grill NBC: Working Here ‘Was Like “Game of Thrones.” So Great Until the End’
+[37] David Letterman and Conan O’Brien Team Up to Grill NBC: Working Here ‘Was Like “Game of Thrones.” So Great Until the End’
 Source: Variety | Status: expanded | Words: 448
 Published: 2026-12-11T02:34:14+00:00
 URL: https://variety.com/2026/tv/news/david-letterman-conan-obrien-grill-nbc-1236972091
@@ -1169,7 +1209,7 @@ Before teeing up the Carson montage, O'Brien said, "I have to admit: When NBC ca
 Letterman got in one last jab before the tribute, referring to Carson as "a man who got to leave on his own terms."
 
 ============================================================
-[37] Pete Davidson Got To The Bottom Of That Famous Arnold Schwarzenegger Bet He Made With Jesse Ventura
+[38] Pete Davidson Got To The Bottom Of That Famous Arnold Schwarzenegger Bet He Made With Jesse Ventura
 Source: CinemaBlend | Status: expanded | Words: 193
 Published: 2026-12-11T02:31:00+00:00
 URL: https://www.cinemablend.com/movies/pete-davidson-got-to-bottom-famous-arnold-schwarzenegger-bet-made-with-jesse-ventura-predator
@@ -1185,7 +1225,7 @@ Wanting to preserve it for posterity (and presumably thinking he was going to wi
 With Davidson cracking up, and a wry smile on his face, Schwarzenegger compliments how great Ventura is, and was, on the set. The two also worked together again in 1987 on The Running Man , which is still one of my favorite movies, along with Predator (still the best of the franchise , something the star agrees with ), from that era of Schwarzenegger’s career. Even if I don't like that action sequence in the beginning.
 
 ============================================================
-[38] The Lord of the Rings: Legolas Game Announced From Tomb Raider Dev
+[39] The Lord of the Rings: Legolas Game Announced From Tomb Raider Dev
 Source: ComicBook.com | Status: expanded | Words: 207
 Published: 2026-12-11T02:19:52+00:00
 URL: https://comicbook.com/gaming/news/the-lord-of-the-rings-legolas-game-announced-from-tomb-raider-dev
@@ -1207,7 +1247,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] ‘30 Rock' Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During 'NBC100' Live Show
+[40] ‘30 Rock' Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During 'NBC100' Live Show
 Source: Variety | Status: expanded | Words: 517
 Published: 2026-12-11T02:16:32+00:00
 URL: https://variety.com/2026/tv/news/30-rock-reunion-jack-mcbrayer-tracy-morgan-nbc100-1236969299
@@ -1239,7 +1279,7 @@ The &#x201C;30 Rock&#x201D; crew has had two previous reunions: one during the p
 Fey has gone to work on many other television projects and currently stars in the Netflix dramedy series &#x201C;The Four Seasons,&#x201D; which she cocreated with Lang Fisher and Tracey Wigfield. She is also the executive producer of &#x201C;The Fall and Rise of Reggie Dinkins,&#x201D; a sitcom that stars Morgan and is approaching the end of its second season on NBC.
 
 ============================================================
-[40] 'The Lord of the Rings: Legolas' Video Game in the Works From Crystal Dynamics
+[41] 'The Lord of the Rings: Legolas' Video Game in the Works From Crystal Dynamics
 Source: Variety | Status: expanded | Words: 80
 Published: 2026-12-11T02:16:21+00:00
 URL: https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096
@@ -1257,7 +1297,7 @@ See a first look at the game in the video below.
 A return to middle earth?! Absolutely unreal world premiere of The Lord of the Rings: Aragon. #TheGameAwards pic.twitter.com/whEshTZLpX
 
 ============================================================
-[41] 'Seinfeld' Reunion Reimagines Show's Original Pitch Meeting - NBC 100th Anniversary Special
+[42] 'Seinfeld' Reunion Reimagines Show's Original Pitch Meeting - NBC 100th Anniversary Special
 Source: Deadline | Status: expanded | Words: 286
 Published: 2026-12-11T02:09:25+00:00
 URL: https://deadline.com/2026/12/seinfeld-reunion-reimagines-shows-original-pitch-meeting-1237247611
@@ -1285,7 +1325,7 @@ The three-hour live event honors the stars, stories and moments spanning generat
 Produced by Done + Dusted, executive producers for NBC100 include Raj Kapoor, Katy Mullan and Sarah Levine Hall, with co-EPs Rob Paine, Taryn Hurd and Patrick Menton.
 
 ============================================================
-[42] ‘Fallout’ Season 3 Teaser: Prime Video’s Hit Post-Apocalyptic Series Returns In Summer 2027
+[43] ‘Fallout’ Season 3 Teaser: Prime Video’s Hit Post-Apocalyptic Series Returns In Summer 2027
 Source: The Playlist | Status: summary_only | Words: 94
 Published: 2026-12-11T02:09:23+00:00
 URL: https://theplaylist.net/fallout-season-3-teaser-prime-video-summer-20261210
@@ -1297,7 +1337,7 @@ CONTENT / EXTRACTED DETAILS:
 Good evening, Vault Dwellers. Prime Video is heading back into the Wasteland. During tonight’s Game Awards, Amazon unveiled the first sneak peek at the third season of “ Fallout ,” confirming that the hit video game adaptation will return in summer 2027. After spending much of its second season exploring New Vegas and the Mojave Wasteland, the series is looking toward Colorado, where The Ghoul ( Walton Goggins ) hopes to find his wife and daughter. Continue reading ‘Fallout’ Season 3 Teaser: Prime Video’s Hit Post-Apocalyptic Series Returns In Summer 2027 at The Playlist.
 
 ============================================================
-[43] Kingdom Hearts 4 Confirms Haunted Mansion and Zootopia Worlds in New Trailer
+[44] Kingdom Hearts 4 Confirms Haunted Mansion and Zootopia Worlds in New Trailer
 Source: ComicBook.com | Status: expanded | Words: 236
 Published: 2026-12-11T02:02:29+00:00
 URL: https://comicbook.com/gaming/news/kingdom-hearts-4-confirms-haunted-mansion-and-zootopia-worlds-in-new-trailer
@@ -1315,7 +1355,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] 'Fallout' Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards
+[45] 'Fallout' Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards
 Source: Deadline | Status: expanded | Words: 262
 Published: 2026-12-11T02:00:03+00:00
 URL: https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622
@@ -1335,7 +1375,7 @@ In addition to Goggins reuniting with co-stars Ella Purnell, Aaron Moten, Kyle M
 Based on the popular video game series, Fallout is the story of haves and have-nots in a world in which there&#x2019;s almost nothing left to have. Two-hundred years after the apocalypse, the gentle denizens of luxury fallout shelters are forced to return to the irradiated hellscape their ancestors left behind&#x2014;and are shocked to discover an incredibly complex, gleefully weird, and highly violent universe waiting for them.
 
 ============================================================
-[45] Janet Jackson Defends Justin Timberlake, 22 Years After Super Bowl Incident: 'He Was Treated Unfairly' and 'Is Still Going Through It'
+[46] Janet Jackson Defends Justin Timberlake, 22 Years After Super Bowl Incident: 'He Was Treated Unfairly' and 'Is Still Going Through It'
 Source: Variety | Status: expanded | Words: 983
 Published: 2026-12-11T02:00:00+00:00
 URL: https://variety.com/2026/music/news/janet-jackson-defends-justin-timberlake-apple-documentary-super-bowl-1236971660
@@ -1373,7 +1413,7 @@ Timberlake later apologized in 2021 with a social media post, taking accountabil
 Episode 3 of &#x201C;Timberlake&#x201D; debuts on Apple TV on Dec. 18.
 
 ============================================================
-[46] One of the Greatest '90s Fantasy Shows Lost Its Reboot, but the Original Is a Streaming Hit Again
+[47] One of the Greatest '90s Fantasy Shows Lost Its Reboot, but the Original Is a Streaming Hit Again
 Source: ComicBook.com | Status: expanded | Words: 659
 Published: 2026-12-11T02:00:00+00:00
 URL: https://comicbook.com/tv-shows/news/one-of-the-greatest-90s-fantasy-shows-lost-its-reboot-but-the-original-is-a-streaming-hit-again
@@ -1397,7 +1437,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[47] 'Parks and Recreation' Cast Reunites With Li'l Sebastian for NBC's 100th Anniversary: 'The Greatest Star in NBC History'
+[48] 'Parks and Recreation' Cast Reunites With Li'l Sebastian for NBC's 100th Anniversary: 'The Greatest Star in NBC History'
 Source: Variety | Status: expanded | Words: 361
 Published: 2026-12-11T01:56:24+00:00
 URL: https://variety.com/2026/tv/news/parks-and-recreation-cast-reunites-nbc-100-lil-sebastian-1236969319
@@ -1419,7 +1459,7 @@ Created by Greg Daniels and Michael Schur, "Parks and Recreation" debuted in 200
 The cast included Poehler, Rashida Jones, Pratt, Aziz Ansari, Nick Offerman, Aubrey Plaza, Adam Scott, Rob Lowe, Billy Eichner, Retta, Ben Schwartz, Jenny Slate and more. Many of the "Parks and Recreation" cast members have risen in popularity since the show's ending, like Pratt starring in the "Guardians of the Galaxy" and Marvel universe while Jones is in this year's Oscar conversation for co-writing "The Invite." Poehler has voiced the lead character, Joy, in Pixar's two "Inside Out" movies, and she recently reunited with her "Parks and Recreation" boss Schur to co-create and star in Peacock's new archaeologist comedy "Dig."
 
 ============================================================
-[48] Fallout Season 3 Teaser Reveals First Look at New Location, Release Window — WATCH
+[49] Fallout Season 3 Teaser Reveals First Look at New Location, Release Window — WATCH
 Source: ComicBook.com | Status: expanded | Words: 529
 Published: 2026-12-11T01:52:01+00:00
 URL: https://comicbook.com/tv-shows/news/fallout-season-3-teaser-reveals-first-look-at-new-location-release-window-watch
@@ -1445,7 +1485,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[49] 'Fallout' Season 3 Teaser Debuts at Game Awards, Series to Return in Summer 2027
+[50] 'Fallout' Season 3 Teaser Debuts at Game Awards, Series to Return in Summer 2027
 Source: Variety | Status: expanded | Words: 299
 Published: 2026-12-11T01:51:05+00:00
 URL: https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984
@@ -1465,32 +1505,4 @@ The series stars Ella Purnell, Aaron Moten, Walton Goggins, Kyle MacLachlan, Moi
 "Fallout" is produced by Kilter Films, with executive producers Jonathan Nolan, Lisa Joy and Athena Wickham. Geneva Robertson-Dworet serves as executive producer and showrunner. Todd Howard of Bethesda Game Studios executive produces along with James Altman for Bethesda Softworks. Margot Lulick also executive produces. Amazon MGM Studios and Kilter Films produce in association with Bethesda Game Studios and Bethesda Softworks.
 
 "Fallout" scored a Season 3 renewal at Amazon in May 2025 , more than six months ahead of the show's Season 2 debut. The show has received 27 Emmy nominations to date, including nods for outstanding lead actor in a drama series (Goggins), outstanding writing for a drama series, and outstanding drama series.
-
-============================================================
-[50] The Witcher 4 New Trailer Reveals Geralt's Return, Announces Lady Gaga as New Cast Member
-Source: ComicBook.com | Status: expanded | Words: 522
-Published: 2026-12-11T01:47:39+00:00
-URL: https://comicbook.com/gaming/news/the-witcher-4-new-trailer-shows-gerald-of-riva
-------------------------------------------------------------
-SUMMARY:
-CD Projekt Red has released a new trailer for The Witcher 4, giving fans another look at the highly anticipated RPG during The Game Awards 2026. The latest footage puts Ciri front and center, showcasing her journey as she rises to become the next great Witcher while also giving fans a welcome and slightly surprising […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google CD Projekt Red has released a new trailer for The Witcher 4 , giving fans another look at the highly anticipated RPG during The Game Awards 2026 . The latest footage puts Ciri front and center, showcasing her journey as she rises to become the next great Witcher while also giving fans a welcome and slightly surprising appearance from Geralt of Rivia. The trailer also confirms a 2028 release window for the upcoming RPG.
-
-The trailer arrives after weeks of speculation, during The Game Award Show 2026, surrounding the game's appearance at this year's ceremony. Geoff Keighley previously encouraged Witcher fans to keep an eye on The Game Awards, with the official franchise account responding with a GIF featuring Ciri. Now, CD Projekt Red has delivered a new look at the next chapter of its beloved RPG franchise, complete with a release window that gives fans a better idea of when they can expect to return to the Continent.
-
-The new trailer showcases Ciri embracing her role as a Witcher, taking on the dangerous monsters and challenges that await her throughout the Continent. Fans also get to see Geralt of Rivia make an appearance, providing a welcome connection to the previous games while reinforcing the transition toward Ciri's story. The footage highlights several familiar Witcher abilities, including the Igni Sign, giving longtime fans a look at some of the combat tools returning in the next installment.
-
-Beyond its familiar faces and abilities, the trailer offers another look at the brutal fantasy world CD Projekt Red is building. Ciri appears ready to carve out her own legacy, with the footage emphasizing her growing capabilities as a monster slayer. While the trailer doesn't necessarily reveal the full scope of the game's combat or progression systems, it provides another exciting look at the direction of the upcoming RPG.
-
-The new footage builds on what CD Projekt Red revealed during The Game Awards 2024, when the studio officially introduced The Witcher 4 with a cinematic trailer. The initial reveal confirmed Ciri as the game's protagonist, marking the beginning of a new saga following the events of The Witcher 3: Wild Hunt .
-
-The upcoming RPG is being developed as a single-player, open-world adventure powered by Unreal Engine 5. CD Projekt Red has previously described it as its most ambitious and immersive Witcher game yet , with Ciri taking on the role of a professional monster slayer in a brutal dark-fantasy world.
-
-With Geralt's appearance and another look at Ciri's growing abilities, the latest trailer offers plenty for longtime fans to get excited about. However, players will still have to wait a while before they can experience the next chapter themselves. The Witcher 4 is officially targeting a 2028 release, as confirmed at the end of the new trailer.
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
