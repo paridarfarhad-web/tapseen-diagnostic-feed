@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T09:23:09.177Z"
+    "updated_at": "2026-12-11T09:47:11.399Z"
   },
   "articles": [
+    {
+      "id": "9de25c8e-caa4-43c2-bf20-b3dff355980a",
+      "title": "Paapa Essiedu Read Alan Rickman's Diaries While Filming 'Harry Potter': \"He's An Icon\"",
+      "summary": "Paapa Essiedu has revealed that he attempted to peer into the mind of his predecessor while filming HBO's Harry Potter series. Essiedu will take on the role of Severus Snape in the television show, stepping into the shoes of Alan Rickman, who played the professor to great acclaim in the movies. The I May Destroy […]",
+      "content": "Paapa Essiedu has revealed that he attempted to peer into the mind of his predecessor while filming HBO 's Harry Potter series.\n\nEssiedu will take on the role of Severus Snape in the television show, stepping into the shoes of Alan Rickman, who played the professor to great acclaim in the movies.\n\nThe I May Destroy You actor told Deadline that he has been reading Madly, Deeply: The Alan Rickman Diaries during production on Season 2 of Harry Potter . The book has only strengthened Essiedu's respect for Rickman, who died a decade ago at the age of 69. Related Stories News 'A Knight Of The Seven Kingdoms' Sets Season 2 Release Date, Unveils First Look At The Red Widow News 'Harry Potter' Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy\n\n\"I'm reading his diaries at the moment, which are incredible. I would recommend [them] to anybody. What a witty, human, huge-hearted man, as we can kind of feel through his roles,\" Essiedu said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"There's something about looking behind the candelabra that's incredible. So yeah, I mean, for me, he's an icon. He's a legend. I'd just love to meet him and spend time with him.\"\n\nDuring the same interview, Janet McTeer reflected on what she would have asked Dame Maggie Smith about Minerva McGonagall. \"I would just sit at her feet and look up adoringly,\" she joked.\n\nMcTeer added: \"I think I'd ask her if she had fun. Did she love it? Did she have as much fun as I'm having? I wouldn't necessarily want to speak to her about McGonagall necessarily. I would just want to speak to her about what it was like doing the films, which obviously must have been extremely different from us doing this.\"\n\nClick on the video above to watch the full interview with Paapa Essiedu, Janet McTeer, and Luke Thallon . Potter coverage is here .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/paapa-essiedu-alan-rickman-diaries-filming-harry-potter-1237234102",
+      "published_at": "2026-12-11T09:46:09+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/paapa-essiedu_3b6cc6.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 345,
+      "extracted_at": "2026-12-11T09:46:56.28129+00:00",
+      "updated_at": "2026-12-11T09:46:56.28129+00:00"
+    },
     {
       "id": "496f69a3-3e2e-4e95-939c-b3766e0a1ecf",
       "title": "George and Amal Clooney to Attend Vatican Christmas Concert in Rome, Where Clooney Foundation Will Be Honored",
@@ -742,21 +757,6 @@
       "word_count": 517,
       "extracted_at": "2026-12-11T03:54:37.618949+00:00",
       "updated_at": "2026-12-11T03:54:37.618949+00:00"
-    },
-    {
-      "id": "b36af589-540e-4782-a171-79417dd800a2",
-      "title": "'The Lord of the Rings: Legolas' Video Game in the Works From Crystal Dynamics",
-      "summary": "A new \"Lord of the Rings\" video game is coming, and this one stars everyone's favorite archer from Mirkwood forest. Unveiled via a brief teaser video during The Game Awards on Thursday, \"The Lord of the Rings: Legolas\" is a video game in the works at \"Tomb Raider\" developer Crystal Dynamics. No additional details were […]",
-      "content": "A new \" The Lord of the Rings \" video games is coming and this one stars everyone's favorite archer from Mirkwood forest.\n\nUnveiled during The Game Awards on Thursday, \" The Lord of the Rings: Legolas \" is a video game in the works at \"Tomb Raider\" developer Crystal Dynamics.\n\nSee a first look at the game in the video below.\n\nA return to middle earth?! Absolutely unreal world premiere of The Lord of the Rings: Aragon. #TheGameAwards pic.twitter.com/whEshTZLpX",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096",
-      "published_at": "2026-12-11T02:16:21+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2016/12/orlando-bloom.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 80,
-      "extracted_at": "2026-12-11T03:44:37.879036+00:00",
-      "updated_at": "2026-12-11T03:44:37.879036+00:00"
     }
   ]
 }
