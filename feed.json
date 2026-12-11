@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T18:35:36.645Z"
+    "updated_at": "2026-12-11T18:41:38.319Z"
   },
   "articles": [
+    {
+      "id": "a23cc3a8-c754-492b-86fe-cbf5402e4bd2",
+      "title": "‘Cliff Booth’: David Fincher Reveals Quentin Tarantino Wrote A Role For Samuel L. Jackson &#038; Explains Why He Didn’t Appear",
+      "summary": "While Leonardo DiCaprio ultimately passed on reprising his role as Rick Dalton in David Fincher’s “ The Further Mis-Adventures Of Cliff Booth ” (read our review), he wasn’t the only member of Quentin Tarantino’s regular ensemble who nearly appeared in the film. It turns out Tarantino had written a role specifically for Samuel L. Jackson , but a scheduling conflict prevented the actor from participating. Continue reading ‘Cliff Booth’: David Fincher Reveals Quentin Tarantino Wrote A Role For Samuel L. Jackson & Explains Why He Didn’t Appear at The Playlist.",
+      "content": "While Leonardo DiCaprio ultimately passed on reprising his role as Rick Dalton in David Fincher’s “ The Further Mis-Adventures Of Cliff Booth ” (read our review), he wasn’t the only member of Quentin Tarantino’s regular ensemble who nearly appeared in the film. It turns out Tarantino had written a role specifically for Samuel L. Jackson , but a scheduling conflict prevented the actor from participating. Continue reading ‘Cliff Booth’: David Fincher Reveals Quentin Tarantino Wrote A Role For Samuel L. Jackson & Explains Why He Didn’t Appear at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/david-fincher-samuel-l-jackson-quentin-tarantino-cliff-booth-20261211",
+      "published_at": "2026-12-11T18:39:44+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/11132346/samuel-l-jackson-cliff-booth-david-fincher-tarantino-1024x619.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 90,
+      "extracted_at": "2026-12-11T18:41:23.365694+00:00",
+      "updated_at": "2026-12-11T18:41:23.365694+00:00"
+    },
     {
       "id": "6af3771e-0552-4fda-90b3-9d0660ef309c",
       "title": "‘Percy Jackson &#038; The Olympians’ Season 3 Ending Explained: All Signs Point To A Certain Mythological Maze",
@@ -742,21 +757,6 @@
       "word_count": 355,
       "extracted_at": "2026-12-11T16:31:15.491099+00:00",
       "updated_at": "2026-12-11T16:31:15.491099+00:00"
-    },
-    {
-      "id": "fd0a191c-0e44-4ca9-9429-f98ec3fbe19b",
-      "title": "Star Wars Confirms Disappointing News About KOTOR Remake After New Reveal",
-      "summary": "Star Wars has confirmed some disappointing new info about the upcoming remake of Star Wars: Knights of the Old Republic following its recent re-reveal. After years of silence, Star Wars: Knights of the Old Republic Remake finally received a new trailer this week, giving us our best look yet at the upcoming version of the […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Star Wars has confirmed some disappointing new info about the upcoming remake of Star Wars: Knights of the Old Republic following its recent re-reveal. After years of silence, Star Wars: Knights of the Old Republic Remake finally received a new trailer this week , giving us our best look yet at the upcoming version of the classic RPG. And while this trailer showed that there is plenty for fans of the original game to be ecstatic about, there is one downside to the remake that many hoped wouldn't be the case.\n\nIn an interview shared on the official Star Wars website , KOTOR Remake's game director Uros Banjesevic confirmed that this new version of the game will still not be part of official Star Wars canon. Instead, it will be part of the \"Legends\" continuity, which is what Star Wars has dubbed all legacy stories that are outside of the franchise's true lore. Despite not being part of Star Wars canon, Banjesevic explained that the development team at Saber Interactive is still approaching the story of Knights of the Old Republic as if it were a legend passed down the Star Wars universe. He also left the door open to some part of KOTOR's narrative being folded into canon at some point in the future.\n\n\"Like the original, the remake is a Legends story, but that doesn't mean the story isn't authentic,\" Banjesevic said. \"Imagine someone living in, say, the New Republic era, telling a tale of a long-forgotten age. Perhaps some things happened exactly as told, and perhaps some did not. The understanding of certain events and figures may have changed over time as the legend was passed down from generation to generation. Regardless of how historically accurate the tale is, it would still need to be grounded in that person's reality. It would need to follow the logic of their universe, draw upon its worlds and cultures, and be compatible with its known history. And this is exactly how we're approaching the remake: as if it were an authentic, believable myth within the canon Star Wars universe.\"\n\n\"We're working closely with Lucasfilm Games to ensure consistency with existing lore,\" he continued. \"Everything needs to feel like it could have genuinely happened in the Star Wars galaxy. And maybe some of it did. Only time will tell.\"\n\nAlthough it's not wholly surprising that KOTOR's new remake will remain outside of canon, it's definitely a bit of a bummer. Characters like Darth Revan, Darth Malak, and Bastila Shan have been adored by fans for decades, with many demanding that they be folded into new Star Wars stories. Instead, Lucasfilm has largely continued to steer clear of the Old Republic era across TV, film, books, and comics, and it seems like this trend is one that will continue into the future.\n\nStar Wars: Knights of the Old Republic Remake still doesn't have a release window , but the game has now been confirmed for PS5, Xbox Series X/S, Nintendo Switch 2, and PC. Once we have more information on the remake and its launch, we'll be sure to bring it to you here on ComicBook .\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/star-wars-kotor-knights-of-the-old-republic-remake-canon",
-      "published_at": "2026-12-11T16:26:21+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 583,
-      "extracted_at": "2026-12-11T16:27:15.524687+00:00",
-      "updated_at": "2026-12-11T16:27:15.524687+00:00"
     }
   ]
 }
