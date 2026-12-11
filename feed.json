@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T04:04:49.553Z"
+    "updated_at": "2026-12-11T04:10:57.646Z"
   },
   "articles": [
+    {
+      "id": "dca3cafc-2013-43da-94ba-aaf7a263b7ed",
+      "title": "DC's 'Injustice 3' Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman",
+      "summary": "The next entry in DC's fighting video game series \"Injustice\" has been revealed at the Game Awards on Thursday night. Ed Boon, creative director of developer NetherRealm Studios, took the stage to formally announce \"Injustice 3,\" while poking fun that the sequel had leaked online ahead of time. It will release on April 27. The […]",
+      "content": "The next entry in DC's fighting video game series \"Injustice\" has been revealed at the Game Awards on Thursday night. Ed Boon, creative director of developer NetherRealm Studios, took the stage to formally announce \" Injustice 3 ,\" while poking fun that the sequel had leaked online ahead of time. It will release on April 27.\n\nThe \"Injustice\" series, which pits the greatest DC superheroes and villains against each other, began in 2013 with \"Injustice: Gods Among Us.\" The series hails from \"Mortal Kombat\" developer NetherRealm Studios, known for its highly bloody and violent fighting games — but \"Injustice\" takes a much more family-friendly, PG-13 approach and ditches the ultra-gory \"fatalities\" from \"Mortal Kombat.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories 'The Lord of the Rings: Legolas' Video Game in the Works From Crystal Dynamics\n\nThe first \"Injustice\" took place in an alternate DC universe where the Joker killed Superman's pregnant wife Lois Lane and destroyed Metropolis, which caused a rampaging Man of Steel to kill Joker. The villain's murder put Superman at odds with Batman, who held fast to his strict, no-killing policy. The DC universe then joined sides with either Batman or Superman, letting players control a variety of colorful characters in two-on-two fights.\n\nThe \"Injustice\" casts have included classic characters like Wonder Woman, Green Lantern, Aquaman, Flash, Cyborg, Catwoman, Green Arrow, Harley Quinn, Lex Luthor and many more. The 2017 sequel, \"Injustice 2,\" introduced fighters like Black Canary, Brainiac, Supergirl, Poison Ivy and even the Teenage Mutant Ninja Turtles (as downloadable characters). Now, \"Injustice 3\" will add Constantine, Beast Boy, Batwoman, Plastic Man, Static Shock and Killer Croc among the newcomers.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226",
+      "published_at": "2026-12-11T04:10:03+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/injustice.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 290,
+      "extracted_at": "2026-12-11T04:10:37.822966+00:00",
+      "updated_at": "2026-12-11T04:10:37.822966+00:00"
+    },
     {
       "id": "d969c85b-abfd-4e97-805f-5e1ae2864b30",
       "title": "Star Wars: Knights of the Old Republic Trailer Officially Revealed",
@@ -742,21 +757,6 @@
       "word_count": 541,
       "extracted_at": "2026-12-11T01:14:29.005024+00:00",
       "updated_at": "2026-12-11T01:14:29.005024+00:00"
-    },
-    {
-      "id": "5713ac43-1844-4fd2-9cca-673efd576753",
-      "title": "One Hunger Games Stunt Mckenna Grace Only Did After Being Told Jennifer Lawrence Did It",
-      "summary": "Hope she wasn't afraid of heights.",
-      "content": "Mckenna Grace got to play the latest female District 12 tribute in The Hunger Games , and let's be honest here – those are not easy shoes to fill. Jennifer Lawrence's Katniss Everdeen will always be iconic because she led four book-to-screen adaptations . And look, I already thought the actress behind Maysilee Donner crushed the role, but now that I found out what stunt she did, I think there's even more reason to celebrate the new tribute. SPOILERS AHEAD.\n\nHey, it's hard to argue with that. Francis Lawrence's first Hunger Games movie was Catching Fire , so he actually was on that film and recalled Jennifer Lawrence signing up to be lifted almost 100 feet off the ground for that epic scene at the end of the second movie.\n\nSo, when it came to Maysilee's claw scene, the director knew that J-Law had done the stunt successfully and Grace could do it, too. But he graciously let Grace decide what she was most comfortable with anyway. As he recalled, once she heard Jennifer Lawrence had done the stunt, she was eager to follow in her footsteps.\n\nOn paper I'd think it'd be one of the easier stunts because you literally just lie down as you're thrust high in the air. However, it's got to be more difficult than one thinks. I mean, would you sign up for being lifted high in the air and having to play dead? I imagine it's a bit terrifying unless you're the daredevil kind.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/hunger-games-stunt-mckenna-grace-did-being-told-jennifer-lawrence-did-helicopter-claw",
-      "published_at": "2026-12-11T01:01:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/2dv8mfdseek26pyDF9kmdN-1920-80.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 250,
-      "extracted_at": "2026-12-11T01:06:28.33597+00:00",
-      "updated_at": "2026-12-11T01:06:28.33597+00:00"
     }
   ]
 }
