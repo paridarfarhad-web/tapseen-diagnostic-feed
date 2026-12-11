@@ -1,9 +1,55 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-11T18:05:34.760Z
+Last Updated: 2026-12-11T18:11:34.169Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Universal In Talks For Hot Package 'Five Decembers' Reuniting Timothée Chalamet And Luca Guadagnino
+[1] The Russos Just Walked Us Through How They Decide Who Gets Full And Partial Avengers Scripts (And Their Ruffalo Troll Is Brutal)
+Source: CinemaBlend | Status: expanded | Words: 199
+Published: 2026-12-11T18:07:26+00:00
+URL: https://www.cinemablend.com/movies/the-russos-walked-us-through-who-gets-full-partial-avengers-scripts-and-mark-ruffalo-troll
+------------------------------------------------------------
+SUMMARY:
+Shots fired, but he kinda deserves it.
+
+CONTENT / EXTRACTED DETAILS:
+The MCU is about to expand in a thrilling way, as we're just a week away from the upcoming Marvel movie Avengers: Doomsday . Fans who spent years watching the Marvel movies in order know about the studio's tight security and penchant for leaving even its actors in the dark about spoilers. The Russo Brothers recently broke down how they decide who gets phony ones... and took a savage dig at Mark Ruffalo in the process.
+
+Honestly, I get this logic. Actors can't spoil a scene if they don't actually know about it. So why not eliminate that possibility and leave them blissfully unaware of anything that might slip out during those endless hours being interviewed at press junkets? Plus, the Russos know which stars they have to worry about the most.
+
+This is another understandable security measure. Marvel is guarding a ton of secrets with each new release, although movie endings are perhaps the most important. As such, actors' scripts don't include those sequences unless they're physically needed to bring them to life. So even individuals who are intimately involved in the MCU are still able to be surprised when seeing the full theatrical cut at premiere events.
+
+============================================================
+[2] 'From' Wraps Filming For Fifth &#038; Final Season
+Source: Deadline | Status: expanded | Words: 360
+Published: 2026-12-11T18:06:30+00:00
+URL: https://deadline.com/2026/12/from-season-5-filming-ends-1237248366
+------------------------------------------------------------
+SUMMARY:
+The cast of From has wrapped filming for their fifth and final season. After five seasons, the MGM+ production is ending, and the cast celebrated their final day of filming in a social media video. The science fiction horror series, created by John Griffin, is set in a nightmareish U.S. town that traps everyone who […]
+
+CONTENT / EXTRACTED DETAILS:
+The cast of From has wrapped filming for their fifth and final season.
+
+After five seasons, the MGM + production is ending, and the cast celebrated their final day of filming in a social media video.
+
+The science fiction horror series, created by John Griffin, is set in a nightmareish U.S. town that traps everyone who enters.
+
+From is filmed in Halifax, Nova Scotia, and is expected to premiere in 2027.
+
+The cast of From includes Harold Perrineau, Catalina Sandino Moreno, Eion Bailey, Hannah Cheramy, Simon Webster, Ricky He, Chloe Van Landschoot, Corteon Moore, Pegah Ghafoori, David Alpay, Elizabeth Saunders, Avery Konrad, and Scott McCord. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News 'From' Crosses 8B Minutes Viewed Since Netflix Launch As Buzz Grows For 'The Body' News 'From' Lures Over 5 Billion Minutes Viewed In 3 Weeks After MGM+ Series Lands On Netflix
+
+Nathan D. Simmons, Kaelen Ohm, Angela Moore, A.J. Simmons, Julia Doyle, Robert Joy, and Samantha Brown are also part of the ensemble. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Griffin executive produces From with Jeff Pinkner as showrunner and Jack Bender as the director. Earlier this year, the trio released a statement after MGM+ announced the fifth season would be its last.
+
+"We are wildly excited to announce that we've o&#xFB03;cially begun work on season 5," the trio said in a joint statement. "Which means we will get the chance to see our story to its conclusion. Which means questions will be answered. Answers will be questioned. And there will surely be a cascade of tears and terrors in-between."
+
+The statement continued, "We are thankful for the support of our friends and partners at MGM+. And we are grateful beyond measure for the mad passion of our entire FROMily."
+
+Watch the announcement in the video below.
+
+============================================================
+[3] Universal In Talks For Hot Package 'Five Decembers' Reuniting Timothée Chalamet And Luca Guadagnino
 Source: Deadline | Status: expanded | Words: 236
 Published: 2026-12-11T18:04:10+00:00
 URL: https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376
@@ -21,7 +67,7 @@ Penned by Scott Neustadter and Michael H. Weber the spec is based on the novel o
 More to come… Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[2] 'Sunrise On The Reaping' &#038; 'Zero A.D.: The Birth Of Christ' Battle For No. 1; Angel Pic Has Near $10M In Presales
+[4] 'Sunrise On The Reaping' &#038; 'Zero A.D.: The Birth Of Christ' Battle For No. 1; Angel Pic Has Near $10M In Presales
 Source: Deadline | Status: expanded | Words: 503
 Published: 2026-12-11T18:01:46+00:00
 URL: https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222
@@ -49,7 +95,7 @@ Also debuting today in LA and NYC is A24's Jesse Eisenberg directed, starring, a
 5.) Spider-Man: Brand New Day (Sony) Wk $6.55M, Total $965.6M/Wk 19
 
 ============================================================
-[3] 2027 Producers Guild Awards’ Children’s, Sports and Shortform Nominees Revealed
+[5] 2027 Producers Guild Awards’ Children’s, Sports and Shortform Nominees Revealed
 Source: The Hollywood Reporter | Status: expanded | Words: 448
 Published: 2026-12-11T18:01:13+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/2027-producers-guild-awards-childrens-sports-shortform-nominees-1236774938
@@ -79,7 +125,7 @@ The Award for Outstanding Children's Program &#x2022; Camp Snoopy (S2) &#x2022; 
 The Award for Outstanding shortform Program &#x2022; Cunk on Cinema &#x2022; The Daily Show: Desi Lydic Foxsplains (S7) &#x2022; Hacks: Bit By Bit (S5) &#x2022; Inside The Pitt (S2) &#x2022; Sesame Street x Shrinking (S1)
 
 ============================================================
-[4] Himesh Patel Joins Ari Aster's 'Scapegoat' At A24
+[6] Himesh Patel Joins Ari Aster's 'Scapegoat' At A24
 Source: Deadline | Status: expanded | Words: 292
 Published: 2026-12-11T18:00:00+00:00
 URL: https://deadline.com/2026/12/himesh-patel-joins-scapegoat-a24-1237247461
@@ -99,7 +145,7 @@ The film's stacked cast includes Scarlett Johansson, Jacob Elordi, Jude Law, Ell
 Known for his work in films like Yesterday and Tenet , and series such as Station Eleven , Patel's recent credits include Christopher Nolan's The Odyssey , where he played Eurylochus, and Netflix's Enola Holmes 3 , where he reprised his role of Dr. Watson. Upcoming, he'll be seen starring opposite Danielle Deadwyler in Ryan Coogler's reboot of The X-Files for Hulu. He is repped by 42, WME and Johnson Shapiro Slewett & Kole.
 
 ============================================================
-[5] 'Percy Jackson and the Olympians,' 'Camp Snoopy,' 'Tyson,' 'Desi Lydic Foxsplains' Among PGA Nominees in Sports, Children's and Short-Form
+[7] 'Percy Jackson and the Olympians,' 'Camp Snoopy,' 'Tyson,' 'Desi Lydic Foxsplains' Among PGA Nominees in Sports, Children's and Short-Form
 Source: Variety | Status: expanded | Words: 402
 Published: 2026-12-11T18:00:00+00:00
 URL: https://variety.com/2026/tv/news/producers-guild-nominees-sports-childrens-short-form-2027-1236972575
@@ -127,7 +173,7 @@ Here are the 2027 Producers Guild Awards nominees in the sports, children&#x2019
 The 2027 Producers Guild Awards event chairs are Mike Farah and Joe Farrell, and the event is produced by Anchor Street Collective. Branden Chapman is executive producer, and Carleen Cappelletti is co-executive producer.
 
 ============================================================
-[6] Film Comment's Top 20 Films Of 2026: 'All Of A Sudden,' 'You Can See Everything,' 'Possible Love,' &#038; 'NAZA' Lead The List
+[8] Film Comment's Top 20 Films Of 2026: 'All Of A Sudden,' 'You Can See Everything,' 'Possible Love,' &#038; 'NAZA' Lead The List
 Source: The Playlist | Status: summary_only | Words: 106
 Published: 2026-12-11T17:57:40+00:00
 URL: https://theplaylist.net/film-comments-top-20-films-of-2026-all-of-a-sudden-you-can-see-everything-possible-love-naza-lead-the-list-20261211
@@ -139,7 +185,7 @@ CONTENT / EXTRACTED DETAILS:
 With 2026 drawing to a close, it's time to sort through the annual top movie lists of various publications (and, of course, John Waters ). And Film Comment's Top 20 Films of 2026 is usually hard to beat, in no small part due to its accompanying podcast that announces its list one by one. So let's break down the publication's best films from this year, which is admittedly a little predictable until its gets to its latter ten titles. Continue reading Film Comment's Top 20 Films Of 2026: 'All Of A Sudden,' 'You Can See Everything,' 'Possible Love,' & 'NAZA' Lead The List at The Playlist.
 
 ============================================================
-[7] Netflix Scores U.S. Media Rights for 2030 and '34 Men's World Cup
+[9] Netflix Scores U.S. Media Rights for 2030 and '34 Men's World Cup
 Source: The Hollywood Reporter | Status: expanded | Words: 779
 Published: 2026-12-11T17:57:11+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/netflix-us-media-rights-2030-2034-mens-world-cup-1236774868
@@ -171,7 +217,7 @@ The 2030 World Cup will be held primarily in Spain, Portugal and Morocco, in tim
 The 2026 World Cup smashed U.S. viewing records for soccer at every stage, culminating in a final (Spain's 1-0, extra time win over Argentina) that brought in more than 60 million viewers on Fox, Telemundo and Peacock. The tournament's location &#x2014;&#xA0;most matches were played in U.S. stadiums, with some in Mexico and Canada &#x2014;&#xA0;were a big driver of the outsized ratings, along with a competitive U.S. squad that won its group and first knockout match before being eliminated by Belgium in the round of 16.
 
 ============================================================
-[8] Zosia Mamet Describes Sundance Title ‘Kate Might Die’ in One Word: “Boobs”
+[10] Zosia Mamet Describes Sundance Title ‘Kate Might Die’ in One Word: “Boobs”
 Source: The Hollywood Reporter | Status: expanded | Words: 542
 Published: 2026-12-11T17:56:18+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/zosia-mamet-sundance-kate-might-die-1236774887
@@ -199,7 +245,7 @@ She recalled during the Second World War when people concentration camps put on 
 The Tribeca Lisboa Festival runs through to Sunday.
 
 ============================================================
-[9] Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B
+[11] Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B
 Source: Deadline | Status: expanded | Words: 558
 Published: 2026-12-11T17:46:52+00:00
 URL: https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219
@@ -223,7 +269,7 @@ In its statement, Fox highlighted its status as the broadcaster of several men's
 The NAB didn't hold back in its reaction to the apparent deal. &#x201C;FIFA&#x2019;s decision is a sucker punch to American sports fans," Chief Spokesperson and VP of Communications Carrie Healey said in a statement. "At a time when families are already frustrated by the rising cost and complexity of watching live sports, moving one of the world&#x2019;s biggest sporting events behind a paywall leaves millions of fans behind. It also risks undermining the tremendous momentum soccer has built across our country, as evidenced by the record-breaking audiences broadcasters delivered during this summer&#x2019;s World Cup."
 
 ============================================================
-[10] 'George Michael: The Faith Tour' Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie
+[12] 'George Michael: The Faith Tour' Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie
 Source: Variety | Status: expanded | Words: 1189
 Published: 2026-12-11T17:44:06+00:00
 URL: https://variety.com/2026/film/reviews/george-michael-the-faith-tour-review-1236971355
@@ -249,7 +295,7 @@ All that said, why George Michael, why now? The answer is a bit of a fluke. Davi
 Poised under a spotlight, bathed in smoke and beams of glowing blue, Michael remains a mostly solitary figure (since the band is often shrouded in darkness). Yet he kills every number. The only detail that may throw you is that on one of the two nights he wore fingerless gloves, and on the other night he didn&#x2019;t, so the gloves will come and go within one song. Beyond that, the movie exudes a lush and heightened sensual command. For this was peak George Michael. He delivers the amorous shimmer of "Father Figure" and the wrenching romanticism of "One More Try" at full throttle, he turns "Everything She Wants" into a Pet Shop Boys psychodrama, he stages "Faith" as an audience hootenanny, he does a beautiful Stevie Wonder cover ("Love&#x2019;s in Need of Love Today"), and he performs a sizzling encore duet of "Lady Marmalade" with backup singer Lynn Mabry that&#x2019;s a gift to his French fans ("Voulez-vous coucher"). More than that, though, it&#x2019;s a shot into the retro future. When ecstasy is this tight, it will always be ahead of the curve.
 
 ============================================================
-[11] 5 Marvel Sidekicks That Should Have Never Happened, Including One of Captain America's
+[13] 5 Marvel Sidekicks That Should Have Never Happened, Including One of Captain America's
 Source: ComicBook.com | Status: expanded | Words: 1336
 Published: 2026-12-11T17:39:00+00:00
 URL: https://comicbook.com/uncategorized/news/5-marvel-sidekicks-that-should-have-never-happened
@@ -289,7 +335,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[12] ‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music
+[14] ‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music
 Source: Variety | Status: expanded | Words: 470
 Published: 2026-12-11T17:37:43+00:00
 URL: https://variety.com/2026/film/news/avengers-doomsday-soundtrack-doctor-doom-song-1236972550
@@ -315,7 +361,7 @@ The stars of &#x201C;Fantastic Four: First Steps,&#x201D; including Pedro Pascal
 From Fox&#x2019;s &#x201C;X-Men&#x201D; universe, Patrick Stewart is back as Prof. Charles Xavier, Ian McKellen is Magneto, James Marsden is Cyclops, Kelsey Grammer is Beast, Rebecca Romijn is Mystique, Alan Cumming is Nightcrawler and Channing Tatum is Gambit.
 
 ============================================================
-[13] 'From' Wraps Production on Fifth and Final Season
+[15] 'From' Wraps Production on Fifth and Final Season
 Source: Variety | Status: expanded | Words: 374
 Published: 2026-12-11T17:34:23+00:00
 URL: https://variety.com/2026/tv/news/from-final-season-5-production-wrap-1236972577
@@ -339,7 +385,7 @@ The cast also includes Catalina Sandino Moreno, Eion Bailey, Hannah Cheramy, Sim
 &#x201C;From&#x201D; was created by John Griffin, who serves as executive producer alongside showrunner Jeff Pinkner, director Jack Bender, Perrineau, Josh Appelbaum, Andr&#xE9; Nemec and Scott Rosenberg from Midnight Radio, Anthony and Joe Russo and Mike Larocca from AGBO and Lindsay Dunn. Midnight Radio&#x2019;s Adrienne Erickson serves as co-executive producer. The series is produced by MGM Studios and distributed internationally by Paramount Global Content Distribution.
 
 ============================================================
-[14] New Avengers: Doomsday Promo Spoils the 4 Superheroes Already Captured by Doom
+[16] New Avengers: Doomsday Promo Spoils the 4 Superheroes Already Captured by Doom
 Source: ComicBook.com | Status: expanded | Words: 576
 Published: 2026-12-11T17:30:50+00:00
 URL: https://comicbook.com/movies/news/new-avengers-doomsday-promo-spoils-the-4-superheroes-already-captured-by-doom
@@ -365,7 +411,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] Kingsley Ben-Adir To Star In Josh Giuliano's Next Pic 'Occupant' From Focus Features &#038; Blumhouse Atomic
+[17] Kingsley Ben-Adir To Star In Josh Giuliano's Next Pic 'Occupant' From Focus Features &#038; Blumhouse Atomic
 Source: Deadline | Status: expanded | Words: 606
 Published: 2026-12-11T17:30:00+00:00
 URL: https://deadline.com/2026/12/kingsley-ben-adir-occupant-blumhouse-movie-1237248170
@@ -393,7 +439,7 @@ Previously, Ben-Adir played the role of Barack Obama in Billy Ray's The Comey Ru
 On the UK stage he starred in The Riots , and A Midsummer Night's Dream at the Regent's Park Open Air Theatre, in addition to Mark Rylance's Much Ado About Nothing at the Old Vic starring Vanessa Redgrave and James Earl Jones, and God's Property at the Soho Theatre.
 
 ============================================================
-[16] Ludwig Göransson Built ‘The Odyssey’ Score With 35 Bronze Gongs and an Ancient Flute
+[18] Ludwig Göransson Built ‘The Odyssey’ Score With 35 Bronze Gongs and an Ancient Flute
 Source: The Hollywood Reporter | Status: expanded | Words: 1076
 Published: 2026-12-11T17:30:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/the-odyssey-ludwiggoransson-score-greece-1236769980
@@ -441,7 +487,7 @@ Does he have any desire to just go the old-fashioned way, recording on the Fox l
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[17] Stephan James to Star in 'Molepeople' From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)
+[19] Stephan James to Star in 'Molepeople' From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 383
 Published: 2026-12-11T17:30:00+00:00
 URL: https://variety.com/2026/film/news/stephan-james-molepeople-ben-mendelsohn-1236958161
@@ -463,7 +509,7 @@ Blumhouse Atomic announced &#x201C;Molepeople&#x201D; during its New York Comic-
 James joins &#x201C;Molepeople&#x201D; after previously announced star LaKeith Stanfield's exit. Variety also reported that Wheatley signed on to direct the film after Rob Savage departed due to scheduling conflicts.
 
 ============================================================
-[18] Netflix Lands FIFA Men's World Cup Streaming Rights for 2030 and 2034 in $3.5 Billion-Plus Deal: Report
+[20] Netflix Lands FIFA Men's World Cup Streaming Rights for 2030 and 2034 in $3.5 Billion-Plus Deal: Report
 Source: Variety | Status: expanded | Words: 401
 Published: 2026-12-11T17:27:08+00:00
 URL: https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516
@@ -487,7 +533,7 @@ Fox's statement continued: "That momentum is now in jeopardy. When you hide the 
 Pictured above: Ferran Torres of Spain celebrates scoring the only goal during the FIFA World Cup 2026 Final match between Spain and Argentina on July 19, 2026, in East Rutherford, New Jersey.
 
 ============================================================
-[19] Fall TV Ratings Are In, And The Difference Between The Most Popular Shows And Shows Young People Watch Is Wild
+[21] Fall TV Ratings Are In, And The Difference Between The Most Popular Shows And Shows Young People Watch Is Wild
 Source: CinemaBlend | Status: expanded | Words: 353
 Published: 2026-12-11T17:23:20+00:00
 URL: https://www.cinemablend.com/television/fall-tv-ratings-difference-between-popular-shows-young-people-watch-wild-marshals-ncis
@@ -505,7 +551,7 @@ However, when you look at the top shows for that all-important advertising demo 
 As you can see, the lists are very different. For younger viewers, three of the top five are non-scripted, while only Marshals and Dancing with the Stars appear in the top ten overall. There are some obvious reasons that account for some of this discrepancy. Younger viewers, of course, watch TV in a very different way than those over 50. They don’t watch as much network TV, for certain, and they clearly aren’t as into procedurals as their older counterparts.
 
 ============================================================
-[20] J.K. Rowling Won't Attend HBO's 'Harry Potter' Premiere Amid Controversy
+[22] J.K. Rowling Won't Attend HBO's 'Harry Potter' Premiere Amid Controversy
 Source: The Hollywood Reporter | Status: expanded | Words: 124
 Published: 2026-12-11T17:17:59+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-hbo-harry-potter-premiere-1236774876
@@ -523,7 +569,7 @@ A fan tweeted to the author, "The world premiere of #HarryPotterHBO is coming so
 The move comes amid a press wave for the show where the author's views on trans rights have been a near-constant question to the show's cast and creators. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[21] Return to Narnia in New Look Behind the Scenes at Netflix's 2027 Reboot - WATCH
+[23] Return to Narnia in New Look Behind the Scenes at Netflix's 2027 Reboot - WATCH
 Source: ComicBook.com | Status: expanded | Words: 609
 Published: 2026-12-11T17:17:12+00:00
 URL: https://comicbook.com/movies/news/return-to-narnia-in-new-look-behind-the-scenes-at-netflixs-2027-reboot-watch
@@ -555,7 +601,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Brett Gelman &#038; Zachary Gordon Headline '70s L.A.-Set 'The Gucci Diaries'
+[24] Brett Gelman &#038; Zachary Gordon Headline '70s L.A.-Set 'The Gucci Diaries'
 Source: Deadline | Status: expanded | Words: 568
 Published: 2026-12-11T17:10:00+00:00
 URL: https://deadline.com/2026/12/brett-gelman-zachary-gordon-gucci-diaries-movie-1237248197
@@ -581,7 +627,7 @@ The film also stars singer-songwriter and actress Annie Malee ( No Free Lunch ),
 Brett Gelman is represented by CAA, Entertainment 360 and Schreck Rose. Zachary Gordon is represented by Coast to Coast Talent Group and Toczek Suddleson Law Group.
 
 ============================================================
-[23] Maggie Siff Among Final Additions To Searchlight's 'The Families Stone' As Production Wraps
+[25] Maggie Siff Among Final Additions To Searchlight's 'The Families Stone' As Production Wraps
 Source: Deadline | Status: expanded | Words: 638
 Published: 2026-12-11T17:08:05+00:00
 URL: https://deadline.com/2026/12/the-family-stone-sequel-movie-new-cast-maggie-siff-1237248202
@@ -613,7 +659,7 @@ Guerrieri made her feature debut in V/H/S Halloween . Beyond The Families Stone 
 Rose most recently completed work on the bio-drama Rescued , as well as Mirta Desir's directorial debut Angie . The Families Stone marks her first studio-production. She is repped by Formation Talent Agency and Rebel Creative Group.
 
 ============================================================
-[24] Ian McKellen and Channing Tatum Didn’t Understand a Key ‘Avengers: Doomsday’ Moment While Filming: ‘Do You Know What’s Going on in This Scene?’
+[26] Ian McKellen and Channing Tatum Didn’t Understand a Key ‘Avengers: Doomsday’ Moment While Filming: ‘Do You Know What’s Going on in This Scene?’
 Source: Variety | Status: expanded | Words: 349
 Published: 2026-12-11T17:05:59+00:00
 URL: https://variety.com/2026/film/news/ian-mckellen-channing-tatum-avengers-doomsday-1236972435
@@ -641,7 +687,7 @@ The film is set to open on Dec. 18 and face off against &#x201C;Dune: Part Three
 Watch Tatum and Liu in the interview below.
 
 ============================================================
-[25] A New Wonder Woman Comic Makes Her the Inspiration for Superman's Most Important Team
+[27] A New Wonder Woman Comic Makes Her the Inspiration for Superman's Most Important Team
 Source: ComicBook.com | Status: expanded | Words: 897
 Published: 2026-12-11T17:00:00+00:00
 URL: https://comicbook.com/comics/news/a-new-wonder-woman-comic-makes-her-the-inspiration-for-supermans-most-important-team
@@ -675,7 +721,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[26] Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film
+[28] Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film
 Source: The Hollywood Reporter | Status: expanded | Words: 627
 Published: 2026-12-11T17:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658
@@ -703,7 +749,7 @@ Of course, there's an extensive amount of material about Monroe and her persona.
 This story first appeared in a December stand-alone issue of The Hollywood Reporter magazine. To receive the magazine, click here to subscribe .
 
 ============================================================
-[27] 'Mother Bhumi' Director Chong Keat Aun Unveils Comfort Women Drama, 'Comb Sister' Film at Hainan Festival
+[29] 'Mother Bhumi' Director Chong Keat Aun Unveils Comfort Women Drama, 'Comb Sister' Film at Hainan Festival
 Source: Variety | Status: expanded | Words: 689
 Published: 2026-12-11T16:59:05+00:00
 URL: https://variety.com/2026/film/festivals/mother-bhumi-director-chong-keat-aun-two-new-films-hainan-1236972521
@@ -743,7 +789,7 @@ Chinese director Cheng Ke ("Mr. Huang Danian"), a professor at Hainan Normal Uni
 "Hainan is the southern reach of Chinese family values and the northern harbor of Southeast Asian nostalgia. Blending China's family-oriented heritage with Southeast Asia's diasporic history, the island naturally serves as an ideal bridge for cinematic dialogue and collaboration between the two regions," Cheng said.
 
 ============================================================
-[28] Sebastian Stan's New The Batman Part II Reveal Makes New Set Photos a Major Spoiler
+[30] Sebastian Stan's New The Batman Part II Reveal Makes New Set Photos a Major Spoiler
 Source: ComicBook.com | Status: expanded | Words: 641
 Published: 2026-12-11T16:55:01+00:00
 URL: https://comicbook.com/movies/news/sebastian-stans-new-the-batman-part-ii-reveal-makes-new-set-photos-a-major-spoiler
@@ -769,7 +815,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] J.K. Rowling Will Not Attend 'Harry Potter' Series World Premiere in London
+[31] J.K. Rowling Will Not Attend 'Harry Potter' Series World Premiere in London
 Source: Variety | Status: expanded | Words: 134
 Published: 2026-12-11T16:50:20+00:00
 URL: https://variety.com/2026/tv/global/jk-rowling-harry-potter-premiere-london-1236972496
@@ -785,7 +831,7 @@ The controversial author quote-tweeted a post on X Friday from her agent Neil Bl
 Rowling, who wrote the original "Harry Potter" books and also serves as an executive producer on the HBO series alongside Blair, has sparked controversy over the last few years due to her views on gender, which many believe to be anti-trans. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[30] Elevate Entertainment Signs Filmmaker Gregory Kasunich
+[32] Elevate Entertainment Signs Filmmaker Gregory Kasunich
 Source: Deadline | Status: expanded | Words: 300
 Published: 2026-12-11T16:46:31+00:00
 URL: https://deadline.com/2026/12/gregory-kasunich-signs-elevate-entertainment-1237248175
@@ -803,7 +849,7 @@ Focused on character-driven work that blends comedy, emotion and heightened visu
 Kasunich has also designed campaigns and executed creative for brands including Elijah Craig Bourbon, Sonos, HBO Max, Hot Wheels, Top Chef , eBay and iHeartRadio. In music videos, he's worked with top artists including Taylor Swift, Vampire Weekend, Pentatonix, Superfruit, Sleigh Bells and Cloud Nothings.
 
 ============================================================
-[31] ‘The Batman 2’ Was Filmed in Chronological Order, Says Sebastian Stan: ‘It’s a Lot Harder Than I Thought’
+[33] ‘The Batman 2’ Was Filmed in Chronological Order, Says Sebastian Stan: ‘It’s a Lot Harder Than I Thought’
 Source: Variety | Status: expanded | Words: 487
 Published: 2026-12-11T16:46:04+00:00
 URL: https://variety.com/2026/film/news/batman-2-chronological-order-filming-sebastian-1236972447
@@ -827,7 +873,7 @@ When Wilde asks Stan if he shot "Fjord," his recent indie movie that's in the Os
 After several delays, "The Batman: Part II" will release on Feb. 18, 2028. Plot details are under lock and key, and even Stan's exact role remains unknown. There are rumors online that he's playing Gotham City district Attorney Harvey Dent, who goes on to become the villain Two-Face, and other that Stan is playing serial killer Victor Zsasz.
 
 ============================================================
-[32] Skyh Black, Shannon Thornton &#038; Jason London Lead Cast In 'The Door Beneath The House'
+[34] Skyh Black, Shannon Thornton &#038; Jason London Lead Cast In 'The Door Beneath The House'
 Source: Deadline | Status: expanded | Words: 393
 Published: 2026-12-11T16:40:04+00:00
 URL: https://deadline.com/2026/12/skyh-black-shannon-thornton-jason-london-door-beneath-house-1237248167
@@ -849,7 +895,7 @@ Led by Black, the film "follows Julian Hayes, a charismatic property developer w
 Black is repped by Artist Collective Entertainment. Thornton is repped by Paradigm Talent Agency. London is repped by Endorse Management Group and Maverick Artist Agency.
 
 ============================================================
-[33] Alec Baldwin Says Donald Trump Has Left Americans “Spiritually Exhausted”
+[35] Alec Baldwin Says Donald Trump Has Left Americans “Spiritually Exhausted”
 Source: The Hollywood Reporter | Status: expanded | Words: 400
 Published: 2026-12-11T16:38:39+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/alec-baldwin-trump-era-spiritually-exhausted-1236774825
@@ -875,7 +921,7 @@ On Thursday night, Baldwin took part in the inaugural edition of the Tribeca Nig
 The Tribeca Lisboa Festival runs through to Sunday.
 
 ============================================================
-[34] People Are Mad At MrBeast For Filming Beast Games In The Colosseum, But Hang On A Second
+[36] People Are Mad At MrBeast For Filming Beast Games In The Colosseum, But Hang On A Second
 Source: CinemaBlend | Status: expanded | Words: 202
 Published: 2026-12-11T16:37:44+00:00
 URL: https://www.cinemablend.com/streaming-news/people-mad-mrbeast-filming-beast-games-in-the-colosseum-hang-on
@@ -893,7 +939,7 @@ I can understand the fear of Beast Games: World Champions filming in the Colosse
 ABC News reported, however, that Season 3 only filmed the finale in the Colosseum. Based on past seasons, only a handful of contestants are present for that, and the challenges are usually not physical. Unless they did something radical like flood the arena and do a full-scale naval battle like back in ancient times, I'd assume the Colosseum was largely untouched.
 
 ============================================================
-[35] J.K. Rowling To Skip HBO's 'Harry Potter' Series World Premiere In London
+[37] J.K. Rowling To Skip HBO's 'Harry Potter' Series World Premiere In London
 Source: Deadline | Status: expanded | Words: 497
 Published: 2026-12-11T16:35:46+00:00
 URL: https://deadline.com/2026/12/jk-rowling-skip-hbo-harry-potter-series-premiere-london-1237246533
@@ -925,7 +971,7 @@ Harry Potter showrunner Francesca Gardiner has insisted that the series is a saf
 &#x201C;I can only talk about my opinion, which is that I think that, for me, Hogwarts has always been a place where everybody who feels like an outsider belongs. And I love the books because they&#x2019;re so full of compassion and empathy and I really feel very strongly that our show is for everyone.&#x201D;
 
 ============================================================
-[36] Anthropic CEO Dario Amodei Doesn't Like 'SNL' Impression but Says Tech Billionaires 'Have Thin Skin' Regarding Media Portrayal: 'You Need to Be a Grown-Up About It'
+[38] Anthropic CEO Dario Amodei Doesn't Like 'SNL' Impression but Says Tech Billionaires 'Have Thin Skin' Regarding Media Portrayal: 'You Need to Be a Grown-Up About It'
 Source: Variety | Status: expanded | Words: 413
 Published: 2026-12-11T16:34:44+00:00
 URL: https://variety.com/2026/tv/news/dario-amodei-reacts-snl-impression-1236972424
@@ -949,7 +995,7 @@ Asked if he "sees himself" in Wickline's portrayal of him on "SNL," Amodei repli
 Chuckling, he continued, "Just because I think it's democratically legitimate doesn't mean I agree with it."
 
 ============================================================
-[37] Comedian Jonnie W. Sets December Release For Honest Fox Special 'Right Where You Belong'
+[39] Comedian Jonnie W. Sets December Release For Honest Fox Special 'Right Where You Belong'
 Source: Deadline | Status: expanded | Words: 314
 Published: 2026-12-11T16:31:58+00:00
 URL: https://deadline.com/2026/12/jonnie-w-comedy-special-youtube-premiere-date-1237247580
@@ -971,7 +1017,7 @@ A nationally touring stand-up known for his clean, relatable material, Jonnie W.
 Check out a trailer for the special by clicking above.
 
 ============================================================
-[38] 'Percy Jackson' Star Walker Scobell on [SPOILER]'s Death, the Potentially 'Not Cool' Future of Annabeth Romance and Reuniting With Nico in the Season 3 Finale
+[40] 'Percy Jackson' Star Walker Scobell on [SPOILER]'s Death, the Potentially 'Not Cool' Future of Annabeth Romance and Reuniting With Nico in the Season 3 Finale
 Source: Variety | Status: expanded | Words: 1904
 Published: 2026-12-11T16:30:00+00:00
 URL: https://variety.com/2026/tv/news/percy-jackson-walker-scobell-percabeth-season-3-finale-1236971001
@@ -1037,7 +1083,7 @@ Everyone&#x2019;s always like, &#x201C;Why is Walker denying Percabeth? Why does
 This interview has been edited and condensed.
 
 ============================================================
-[39] 8 Years Ago This Matt Damon SNL Sketch Reminded Us That Christmas Can Be A Wonderful Nightmare
+[41] 8 Years Ago This Matt Damon SNL Sketch Reminded Us That Christmas Can Be A Wonderful Nightmare
 Source: CinemaBlend | Status: expanded | Words: 355
 Published: 2026-12-11T16:27:15+00:00
 URL: https://www.cinemablend.com/television/matt-damon-snl-best-christmas-ever-sketch
@@ -1057,7 +1103,7 @@ Damon's Todd puts on dials up the dinner etiquette by prefacing numerous digs wi
 Matt Damon has hosted SNL three times, the most recent being this past May . Among the sketches he did in the 2026 episode was the funny (but also cringey) "Tough Guy" skit.
 
 ============================================================
-[40] Star Wars Confirms Disappointing News About KOTOR Remake After New Reveal
+[42] Star Wars Confirms Disappointing News About KOTOR Remake After New Reveal
 Source: ComicBook.com | Status: expanded | Words: 583
 Published: 2026-12-11T16:26:21+00:00
 URL: https://comicbook.com/gaming/news/star-wars-kotor-knights-of-the-old-republic-remake-canon
@@ -1083,7 +1129,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] Dolph Lundgren Action Thriller 'Hard Warrant' Wraps In South Dakota; VMI Selling
+[43] Dolph Lundgren Action Thriller 'Hard Warrant' Wraps In South Dakota; VMI Selling
 Source: Deadline | Status: expanded | Words: 383
 Published: 2026-12-11T16:23:58+00:00
 URL: https://deadline.com/2026/12/dolph-lundgren-movie-hard-warrant-wraps-south-dakota-1237248155
@@ -1105,7 +1151,7 @@ The project marks the fourth collaboration between Luke and Lundgren. The pair f
 Producer Dead Bloxom said: &#x201C;What continues to impress me is Dolph&#x2019;s ability to bring something fresh and unexpected to every role. He's constantly finding new dimensions in his characters, and his dedication and versatility never cease to amaze me. With Hard Warrant, we're excited to deliver another action-packed film that audiences will thoroughly enjoy.&#x201D;
 
 ============================================================
-[42] James Cameron Suggests 'Avatar 4' Will Have To Wait As He Pursues "Two Event-Scale Theatrical Tentpoles" In New Skydance Deal
+[44] James Cameron Suggests 'Avatar 4' Will Have To Wait As He Pursues "Two Event-Scale Theatrical Tentpoles" In New Skydance Deal
 Source: The Playlist | Status: summary_only | Words: 96
 Published: 2026-12-11T16:21:50+00:00
 URL: https://theplaylist.net/james-cameron-skydance-deal-20261211
@@ -1117,7 +1163,7 @@ CONTENT / EXTRACTED DETAILS:
 Goodbye, Pandora (for now), hello, Skydance . Variety reports that James Cameron has signed a new, exclusive partnership with David Ellison 's media conglomerate that will have him develop, write, and produce original projects, as well as direct "two event-scale theatrical tentpoles." The deal effectively puts Cameron's future plans for the " Avatar " franchise on hold as he begins "a new era of original storytelling," as per Skydance's press statement. Continue reading James Cameron Suggests 'Avatar 4' Will Have To Wait As He Pursues "Two Event-Scale Theatrical Tentpoles" In New Skydance Deal at The Playlist.
 
 ============================================================
-[43] The Werwulf Red Carpet Was (Appropriately) Goth, But I Didn’t See Those Maleficent Horns Coming
+[45] The Werwulf Red Carpet Was (Appropriately) Goth, But I Didn’t See Those Maleficent Horns Coming
 Source: CinemaBlend | Status: expanded | Words: 291
 Published: 2026-12-11T16:20:58+00:00
 URL: https://www.cinemablend.com/movies/werwulf-red-carpet-was-appropriately-goth-but-i-didnt-see-those-maleficent-horns-coming
@@ -1135,7 +1181,7 @@ Talk about a dramatic and impactful ensemble. It's safe to say Venin made an imp
 While Dunesday will arrive in theaters shortly and Jumanji : Open World is releasing on Christmas, Robert Eggers is offering a very different movie choice for folks who want to see a film on the big screen over The Holidays. As a horror fan who has seen every one of the director's movies (so far), I know I'm curious to see what he's got up his sleeve... especially after Werwulf 's reviews called it the most "gruesome" of his films yet. Take my money.
 
 ============================================================
-[44] David Corenswet Says James Gunn Was “Somewhat Relieved” To Exit DC Studios, Teases Creative Risks &#038; A “More Cerebral” ‘Man Of Tomorrow’
+[46] David Corenswet Says James Gunn Was “Somewhat Relieved” To Exit DC Studios, Teases Creative Risks &#038; A “More Cerebral” ‘Man Of Tomorrow’
 Source: The Playlist | Status: summary_only | Words: 126
 Published: 2026-12-11T16:17:31+00:00
 URL: https://theplaylist.net/david-corenswet-james-gunn-dc-studios-exit-man-of-tomorrow-20261211
@@ -1147,7 +1193,7 @@ CONTENT / EXTRACTED DETAILS:
 Whatever the future holds for DC Studios following the ousting of James Gunn and Peter Safran , there’s apparently one upside for Gunn: he gets to go back to being a filmmaker. It’s something the director hinted at in his original farewell statement on Threads, and according to David Corenswet , that sentiment extends to their private conversations, too. Meanwhile, judging from the actor’s descriptions of next summer’s “ Man Of Tomorrow ,” Gunn wasn’t particularly interested in playing it safe with his follow-up to “ Superman .” Making the press rounds for his upcoming football drama, “ Mr. Continue reading David Corenswet Says James Gunn Was “Somewhat Relieved” To Exit DC Studios, Teases Creative Risks & A “More Cerebral” ‘Man Of Tomorrow’ at The Playlist.
 
 ============================================================
-[45] How the Robins Changed Batman from a Lone Vigilante Into a Father Figure
+[47] How the Robins Changed Batman from a Lone Vigilante Into a Father Figure
 Source: ComicBook.com | Status: expanded | Words: 1011
 Published: 2026-12-11T16:15:00+00:00
 URL: https://comicbook.com/comics/feature/how-the-robins-changed-batman-from-a-lone-vigilante-into-a-father-figure
@@ -1183,7 +1229,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] ‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunger Games’ Director Is the Perfect Choice for the Live-Action Movie
+[48] ‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunger Games’ Director Is the Perfect Choice for the Live-Action Movie
 Source: Variety | Status: expanded | Words: 1401
 Published: 2026-12-11T16:09:39+00:00
 URL: https://variety.com/2026/gaming/news/bioshock-memento-mori-details-netflix-movie-update-1236972412
@@ -1229,7 +1275,7 @@ More "BioShock" remake and " BioShock Memento Mori " news will be revealed by 2K
 "I think what you're seeing us is, I know it's been a long time since the last game. We feel like we have a legacy to uphold,' Ismailer says. "It is not just any franchise. It is a really iconic franchise in the industry. 'BioShock 1' got a 96 [Metacritic score]. So it is really important for us to uphold that legacy and to be stewards of that franchise and bring it back at a moment where, again, consumer choices are more than they had before, and a brand like this should resonate. And we feel it's really important for us to invest in it. So, kind of like the rebirth and what Rod is talking about. Think about all the things that we're doing with the franchise. I think we're trying to make it into something bigger than it could have been before."
 
 ============================================================
-[47] George Clooney Missed The NBC 100 Celebration, And The Reason Why Is Outta Left Field
+[49] George Clooney Missed The NBC 100 Celebration, And The Reason Why Is Outta Left Field
 Source: CinemaBlend | Status: expanded | Words: 1362
 Published: 2026-12-11T16:03:31+00:00
 URL: https://www.cinemablend.com/television/george-clooney-missed-nbc-100-celebration-reason-why-left-field-pope-er
@@ -1279,7 +1325,7 @@ Television Fans Thought George Clooney Would Have A Great Response To Noah Wyle�
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[48] Pudgy Penguins Just Set a VIBES TCG Auction Record, and Its Next Trading Card Release Is All About Love
+[50] Pudgy Penguins Just Set a VIBES TCG Auction Record, and Its Next Trading Card Release Is All About Love
 Source: ComicBook.com | Status: expanded | Words: 556
 Published: 2026-12-11T16:00:00+00:00
 URL: https://comicbook.com/collectibles/news/pudgy-penguins-just-set-a-vibes-tcg-auction-record-and-its-next-trading-card-release-is-all-about-love
@@ -1305,90 +1351,4 @@ It isn’t just Table for Two that’s dropping on the 11th, however. Pudgy Peng
 Table for Two and the Flopper box drop on December 11th. You can learn more at vibes.game .
 
 Do you play VIBES? What’s your favorite card? Let us know in the comments!
-
-============================================================
-[49] Where To Find Every Legendary Animal in GTA 6 &#038; What You Get as a Reward
-Source: ComicBook.com | Status: expanded | Words: 2505
-Published: 2026-12-11T16:00:00+00:00
-URL: https://comicbook.com/gaming/list/where-to-find-every-legendary-animal-in-gta-6-what-you-get-as-a-reward
-------------------------------------------------------------
-SUMMARY:
-Courtesy of Rockstar Games Grand Theft Auto 6 has almost 250 different species of animal in the game, representing a truly herculean effort from developers at Rockstar Games to create a complete ecosystem. The island of Leonida is home to a few Legendary animals as well, with rare creatures existing in rare encounters or environments you could easily miss […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Grand Theft Auto 6 has almost 250 different species of animal in the game, representing a truly herculean effort from developers at Rockstar Games to create a complete ecosystem. The island of Leonida is home to a few Legendary animals as well, with rare creatures existing in rare encounters or environments you could easily miss as you explore the open-world sandbox. With some Legendary animals tied to specific missions, tracking them down can lead to great rewards, but any hunt for these creatures is easier said than done.
-
-You won't be able to go hunting for any rare animals until Chapter 2, where Jason unlocks hunting through his old friend Bret Vogel, who runs a hunting business. Most of the quests tied to Legendary animals are trough this NPC, who asks you to track down all of the unique wildlife in Leonida as you explore the map. Unlike collecting rare cars in GTA 6 , tracking down Legendary animals can be tricky, as they are living, breathing creatures that are constantly on the move or dangerous enough to attack you once you do reveal their locations.
-
-Perhaps the most well-known Legendary animal in GTA 6 is the Giant Crab, a creature that made waves through the viral shenanigans players were posting during the early stages of the game's release. The real name for this creature is the Karkinos, and it appears as an Easter Egg in GTA 6 during a cutscene that really doesn't exist for any of the other animals on this List. As a result, this crab is often the easiest creature to hunt down first, even if there are extra steps required to make it appear on your map.
-
-To encounter the Karkinos, travel to the Pelican Valley on the west side of the GTA 6 map, southwest of Hamlet and directly south of Watson Bay. With the Pelican Valley, you should find an outpost or research center within the swamp. Once you discover this location, you have to turn on the power through a local generator to activate a computer inside the facility, with that computer's monitor being next to a large safe. To access the computer, enter the password "Cleaves," from a clue carved into a wooden section of the bedroom within the same space.
-
-For players struggling to figure out where to find the initial giant crab encounter, check out the video below:
-
-Typing in the password pulls up the combination for the safe, but after leaving the monitor desk, the Karkinos will appear in the rafters of the building, jumping down to attack you. Fighting off this giant crab in the cutscene will cause it to flee, making it dash out into the wild to track down later. After you've raided the rest of the compound, travel out to Wetman Bay, a series of small islands at the western edge of Mariana County before the ocean. Here, you should be able to hunt the Karkinos, kill it, and send a picture of it to Bret to claim your rewards and advance any quests.
-
-There are actually two kinds of Black Panther animals in GTA 6 — a "normal" version of the exotic creature and a Gang Panther that has a collar on it. These creatures are essentially the same, but the are in vastly different locations to track down, and are worth unique amounts of money as rewards with Bret. At first, you'll hear about one Panther through Bret's hunting quests, with it rumored to be preying on runners. On the other hand, the Gang Panther (also known as the "Pristine" Panther) has almost no information on it, existing as a surprise encounter elsewhere in Leonida.
-
-The stranger Panther of the two is located in the Frampton Islands, stalking for prey in the long grasses and plains of that forested area. This Panther is far away from civilization, and can be found by driving a boat to the Frampton Islands north of East Lummox County. It may take some searching to find, but this Panther is quite dangerous, making itself known by attacking you as you explore. Bringing a strong weapon is crucial here to take the Panther down, where you'll see its collar that differentiates itself from the other Legendary creature.
-
-Unlike other Legendary animals, you have to physically take the "Gang" Pristine Panther to Bret to claim a reward for it. For the "Normal" Panther, simply follow Bret's instructions on the creature and travel to Belpoint Island slightly northwest of North Mariana County. This area is fairly small, so you should find the Panther laying around the sands here or stalking some form of food. A quick sniper shot to the head takes this animal out fast, giving you another big cash reward for sending a picture of the Legendary beast to Bret.
-
-Small animals like the special Coyote Bret asks you to track down need to be put in the back of your vehicle and delivered to the NPC to claim any rewards. However, finding this Coyote is quite difficult, as it exists in an area with a heavy population of typical Northern Coyotes already. To find this Coyote, you have to track certain scents and tracks of all the coyotes in the region, until you have a unique signature that is different from the Northern Coyote species. Doing this will help you find the Legendary animal fast.
-
-The special Legendary Coyote is located in the farmlands north of Belville, past anywhere close to urban city streets or anything resembling Vice City to the south. Once you find the right kind of Coyote, try to avoid damaging it too much, as your reward is directly tied to how pristine of a condition the animal is in after you kill it. Unless you're doing these hunts for just completion goals and using a money glitch in GTA 6 to earn cash instead, you'll want to keep every Legendary animal in good condition by killing them with one, clean shot.
-
-Probably one of the more endearing Legendary animals, the White Fox is a strange, almost ethereal creature wandering a more obscure part of GTA 6 's map. This animal only appears in Kelly County, in a pristine forested area called Emerald Springs. The northern part of this Leonida region is almost all wilderness, making the White Fox a fairly difficult animal to find. Following the paths of different Turkey animals in this area could help you find the White Fox somehow, as those birds tend to be hunted by foxes anywhere you go.
-
-The White Fox has one of the largest money rewards of any other Legendary animal, yet it is also the animal Bret has the least information on for its associated quest. The White Fox may not be magical, but its Pokemon -like appearance certainly gives off that impression when you see it in the wild. The brilliant white coat of this creature should make it easier to spot through a rifle's scope, but taking it down with one headshot to keep it in Pristine condition is a challenge you'll have to figure out yourself.
-
-At this point, you may have completed at least 15 of Bret's various hunting quests, letting him gift you his special truck vehicle in GTA 6 . This off-roading truck is going to be useful for hunting animals out in the swamps, wetlands, and forests of Leonida, rather than the fairly clean wilderness zones you'd been hunting in up until this point. However, one Legendary animal that doesn't require Bret's truck to find is the Golf Course Alligator, an albino Alligator roaming a country club that Bret heard about.
-
-The Links Leaf Golf Course is located at the very northern point of Vice Beach, existing just east of Belville that you may have just visited for the Legendary Coyote. According to Bret, an albino alligator was spotted at the fourth hole of this golf course, but security won't just let you into the space with a loaded gun. You have to either get a wanted level by trespassing, or sneak into the place at night to find your quarry. Players can pay to golf too, giving you access to the region without as many questions. Unlike the other animals, though, this large Alligator might take several shots to take down, making it harder to collect in good condition.
-
-A large Black Bear is a Legendary animal players can find closer to civilization than they might expect, in the Hamlet area on the GTA 6 map. At the southern edge of the Hamlet city, right before it starts to become the Gullet Marsh below, players might be able to spot a Black Bear roaming around with several red and black cords around its neck. This distinctive feature makes the creature unique, along with a tranquilizer dart also noticeable on the bear's body. It appears someone tried to pacify this creature before, without much success.
-
-This would-be zoo or circus animal will be a lethal attacker if you alert it to your presence, or if you shoot it without killing it. A high powered sniper rifle would be best here, with a weapon like the Shrewsbury SM-69 being an optimal tool for the job. A clean headshot shouldn't give you any trouble here, as locating the Legendary Black Bear first is by far the harder part of this process.
-
-As you might expect from a GTA game whose map is inspired by Florida, there are plenty of alligators to spot in GTA 6 . One of the other Legendary animals in the game is another Alligator, this one a sharp green color and full of kelp and yellow weeds from lurking in murky swamps all its life. This animal is deep within the Buckskin Swamp, a mostly waterlogged region north of West Vice-Dale County and east of South Kelly County. Almost in the middle of your map, this area isn't too far from Vice City, making it simple to access via roads from that location.
-
-Renting an airboat in Buckskin Swamp might be your best bet for finding the Swamp Alligator, as it could be almost unnoticeable in the tall reeds and waters there. This creature becomes easier to spot when it comes out of the water, as the bright yellow plants attached to it make it far clearer to see. This Alligator is also massive compared to others of its kind, indicating an age that likely led to its Legendary status. Using a sniper, a quick shot to the head should put this creature down, securing another reward after sending a picture to Bret.
-
-Many of the wild boars or feral hogs in GTA 6 come in groups, attempting to attack you with headbutts at every turn. This annoying creatures don't really compare to the Legendary Wild Boar, though, as that animal looks to be far different from the North American inspired creatures featured in Leonida normally. The Legendary Wild Boar has a huge orange crest at the top of its head, as well as black and white stripes that mimic a zebra rather than a boar. With large tusks bigger than most boars too, this creature is distinct enough to track.
-
-As its name would suggest, Wild Hog Point is full of pig-like animals, and is a location simple to discover on your map southwest of Port Gellhorn. On a secluded peninsula, just drive up to an old radar station in this area to begin hunting. Along the coastline, you might spot the Legendary Wild Boar roaming around in a pack. Taking it out from a distance is ideal, as this creature is fast with its herd once it starts moving, therefore making it hard to take out in one shot as its allies begin to attack you while you're trying to shoot it.
-
-Deer are almost everywhere in GTA 6 , but the Legendary Buck is truly unique in the scope of the game's vast wildlife. This creature looks like a White-Tailed Deer for the most part, if not for its huge array of sprouting antlers that hunters would die to have on their wall. This creature is quite big, with white fur around its neck and head that make it easier to spot. Almost one of the most "traditional" hunts among the ones Bret suggests, this Buck exists at the northern edge of Grayson, a small sub-region next to South West Lummox County.
-
-Right before you reach the ocean that leads to San Malo Bay, you could spot the Buck in the forests below a cliff you can use as an eagle-eye view of the region below. Be careful hunting this creature, as it won't attack you, but it will be easily spooked by noise you make with a car, footsteps, or gunshot. Try to wait for an opportunity when the Buck is eating some of the long grasses on the ground, where one shot can put it down without it fleeing.
-
-Unsurprisingly, the last Legendary animal in GTA 6 had to be another swamp-based reptile, as a unique Crocodile stands out as a far more intimidating creature than the Alligators you've already hunted. This creature is almost twice the size of those Alligators, but carries no distinctive markings like those animals to make it easier to track. As a result, this can be a hard secret in GTA 6 to find , even if you are exploring the right place. To start looking for this Crocodile, head to Wetman Bay or Cottonmouth Lake, the area where you found the giant crab in the beginning of your journey.
-
-Cottonmouth Lake has several islands to the southeast, right before the region turns into Key Lento, where the Crocodile tends to roam the most. It might take some time, but eventually, you should be able to find the Crocodile as it comes ashore to walk around. Once again, a single sniper shot to the head can take the creature out while keeping it in Pristine condition, maximizing what is the biggest reward for any individual animal hunt in GTA 6 .
-
-Putting aside Bret's truck that you get from just hunting any kind of animal naturally, these Legendary creatures net you around $250,000 for delivering them all. This is a large source of cash in the game, helping you afford better gear for the main missions of the game or for luxury cars, fashion, or other items. In GTA 6 , earning cash fast is great, as is finishing a completion goal that puts you one step closer to reaching 100% of Rockstar's latest big hit.
-
-What Legendary animals did you enjoy hunting the most? Let us know in the comments below!
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[50] 'Sonic 4' Trailer Speeds to Record-Breaking 161 Million Views in 24 Hours, Biggest Ever for a Video Game Movie (EXCLUSIVE)
-Source: Variety | Status: expanded | Words: 360
-Published: 2026-12-11T16:00:00+00:00
-URL: https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114
-------------------------------------------------------------
-SUMMARY:
-Gotta go fast! The blue speedster Sonic is breaking records with the trailer for his latest video game movie. Wednesday's trailer for "Sonic the Hedgehog 4" is now the biggest ever for a movie based on a video game. The Paramount film has received 161 million views in its first 24 hours, based on data […]
-
-CONTENT / EXTRACTED DETAILS:
-Gotta go fast! The blue speedster Sonic is breaking records with the trailer for his latest video game movie.
-
-Wednesday's trailer for "Sonic the Hedgehog 4" is now the biggest ever for a movie based on a video game. The Paramount film has received 161 million views in its first 24 hours, based on data from WaveMetrix, setting a new record. The trailer launch for the fourth movie is the biggest of the "Sonic" franchise, and the second most-viewed trailer in its first 24 hours in Paramount Pictures history. It also falls among the top 10 trailers debuts of the year. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; }); Related Stories 'I Love Being Vile': Glenn Close and John Malkovich Reunite to Discuss Shocking 'Dangerous Liaisons' Set Stories, 'The Hunger Games' and More 'I Had Stepped Too Far In': Amanda Seyfried Tells All to Seth Rogen About Elizabeth Holmes, 'You Can See Everything' and Billy Evans' Nude Scene
-
-Releasing March 19, " Sonic the Hedgehog 4 " is bringing together characters from across the video game franchise for a time-traveling adventure. Ben Schwartz is back as Sonic, and he'll be joined by Kristen Bell as his fan-favorite love interest Amy Rose, a pink, hammer-wielding hedgehog, in the new movie. Jim Carrey is back as the evil Dr. Ivo Robotnik, aka Eggman, plus Colleen O'Shaughnessey returns as Sonic's yellow, flying fox friend Tails, Idris Elba is the hard-hitting red echidna Knuckles and Keanu Reeves is the reformed evil hedgehog Shadow. James Marsden, Tika Sumpter and Lee Majdoub are also back; Ben Kingsley, Matt Berry, Nick Offerman and Richard Ayoade are joining the franchise in new roles.
-
-Jeff Fowler returns to direct "Sonic 4" after helming all of the movies in the series so far. The live-action/CGI hybrid films have been incredibly lucrative at the global box office, grossing a collective $1 billion. In addition to the four movies, there was a "Knuckles" TV series, starring Elba, that ran for one season on Paramount+. And there's an untitled &#x201C;Sonic Universe Event Film&#x201D; on the horizon for Dec. 22, 2028.
 
