@@ -5,13 +5,58 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T02:02:47.541Z"
+    "updated_at": "2026-12-11T02:10:47.195Z"
   },
   "articles": [
     {
+      "id": "6a802486-8d44-4e56-8c8d-a999d8158d96",
+      "title": "'Seinfeld' Reunion Reimagines Show's Original Pitch Meeting - NBC 100th Anniversary Special",
+      "summary": "Ever wanted to see Jerry Seinfeld and Larry David in bad wigs? Well, you got your chance during the mini Seinfeld reunion on NBC's 100th Anniversary special. The bit reimagined the original pitch meeting for Seinfeld, with David wearing a Travis Bickel-style army jacket and a brown, curly wig reminiscent of another Larry — the […]",
+      "content": "Ever wanted to see Jerry Seinfeld and Larry David in bad wigs? Well, you got your chance during the mini Seinfeld reunion on NBC's 100th Anniversary special.\n\nThe bit reimagined the original pitch meeting for Seinfeld , with David wearing a Travis Bickel-style army jacket and a brown, curly wig reminiscent of another Larry &#x2014; the one from the Three Stooges . Seinfeld was a little more recognizable in a bushy wig offering an exaggerated version of his immutable hairstyle.\n\nIn the bit, the duo enter an office and a trio of executives greet Seinfeld and \"Larry Davis.\"\n\nThen came the pitch. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nAsked what the show would be about, Seinfeld replies, \"We want to do a lot of stuff about jackets.\"\n\n\"What about the story?\" asked one of the suits.\n\n\"No story,\" said Seinfeld, before offering an example of how that might work: \"Where'd you park your car yesterday? But you can't find it. And that's the show.\"\n\nThe three-hour live event honors the stars, stories and moments spanning generations of NBC over its 100-year history. It features surprise reunions, musical performances, comedic tributes and heartwarming flashbacks.\n\nProduced by Done + Dusted, executive producers for NBC100 include Raj Kapoor, Katy Mullan and Sarah Levine Hall, with co-EPs Rob Paine, Taryn Hurd and Patrick Menton.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/seinfeld-reunion-reimagines-shows-original-pitch-meeting-1237247611",
+      "published_at": "2026-12-11T02:09:25+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2024/05/Screenshot-2024-05-26-at-09.33.00.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 286,
+      "extracted_at": "2026-12-11T02:10:32.433457+00:00",
+      "updated_at": "2026-12-11T02:10:32.433457+00:00"
+    },
+    {
+      "id": "3f370ccf-59a0-45b5-bc0d-6145d5703ddb",
+      "title": "‘Fallout’ Season 3 Teaser: Prime Video’s Hit Post-Apocalyptic Series Returns In Summer 2027",
+      "summary": "Good evening, Vault Dwellers. Prime Video is heading back into the Wasteland. During tonight’s Game Awards, Amazon unveiled the first sneak peek at the third season of “ Fallout ,” confirming that the hit video game adaptation will return in summer 2027. After spending much of its second season exploring New Vegas and the Mojave Wasteland, the series is looking toward Colorado, where The Ghoul ( Walton Goggins ) hopes to find his wife and daughter. Continue reading ‘Fallout’ Season 3 Teaser: Prime Video’s Hit Post-Apocalyptic Series Returns In Summer 2027 at The Playlist.",
+      "content": "Good evening, Vault Dwellers. Prime Video is heading back into the Wasteland. During tonight’s Game Awards, Amazon unveiled the first sneak peek at the third season of “ Fallout ,” confirming that the hit video game adaptation will return in summer 2027. After spending much of its second season exploring New Vegas and the Mojave Wasteland, the series is looking toward Colorado, where The Ghoul ( Walton Goggins ) hopes to find his wife and daughter. Continue reading ‘Fallout’ Season 3 Teaser: Prime Video’s Hit Post-Apocalyptic Series Returns In Summer 2027 at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/fallout-season-3-teaser-prime-video-summer-20261210",
+      "published_at": "2026-12-11T02:09:23+00:00",
+      "image_url": "https://www.youtube.com/embed/qw-dMjc7qKw",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 94,
+      "extracted_at": "2026-12-11T02:10:33.656925+00:00",
+      "updated_at": "2026-12-11T02:10:33.656925+00:00"
+    },
+    {
+      "id": "ce4511b9-9776-40f9-9c3d-54b3563c1662",
+      "title": "Kingdom Hearts 4 Confirms Haunted Mansion and Zootopia Worlds in New Trailer",
+      "summary": "Kingdom Hearts 4 is just around the corner. Fans have long been waiting for more news concerning its release. Now, a new trailer has shed some light on more settings from the upcoming entry in the Kingdom Hearts franchise, including a look at a world centered around Disney's famous Haunted Mansion, complete with an appearance […]",
+      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Kingdom Hearts 4 is just around the corner. Fans have long been waiting for more news concerning its release. Now, a new trailer has shed some light on more settings from the upcoming entry in the Kingdom Hearts franchise, including a look at a world centered around Disney's famous Haunted Mansion, complete with an appearance by Final Fantasy VII's Vincent Valentine. The trailer also depicted characters and a world from Zootopia , the animated Disney film. The trailer provided a release window of \"late 2027\" for the Nintendo Switch 2, PS5, Xbox Series X/S, Steam, and the Epic Store.\n\nThe game was first announced back in 2022. Since then, fans have been looking forward to the release of the next big installment in the franchise. After four years, this trailer is the latest in a string of footage and trailers revealing more of the game . Earlier this year, the Disney world of Coco was unveiled as part of the experience. A recent leak also revealed several other worlds that would be available in Kingdom Hearts 4 .\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
+      "source": "ComicBook.com",
+      "source_url": "https://comicbook.com/gaming/news/kingdom-hearts-4-confirms-haunted-mansion-and-zootopia-worlds-in-new-trailer",
+      "published_at": "2026-12-11T02:02:29+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 236,
+      "extracted_at": "2026-12-11T02:04:32.323682+00:00",
+      "updated_at": "2026-12-11T02:04:32.323682+00:00"
+    },
+    {
       "id": "975cf3e2-1345-4867-9728-07f786213a77",
       "title": "'Fallout' Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
-      "summary": "Lucy, Ghoul and Maximus are back in New Vegas as Fallout teases a first look at Season 3. At Thursday's 2026 Game Awards, Prime Video shared a sneak peak at the third season of the video game adaptation, which they announced will debut on the platform in Summer 2027. In October, Ghoul star Walton Goggins […]",
+      "summary": "Lucy, Ghoul and Maximus are back in New Vegas as Fallout teases a first look at Season 3. At Thursday's 2026 Game Awards, Prime Video shared a sneak peak at the third season of the video game adaptation, which they announced will debut on the platform in Summer 2027. \"You still don't get it. You're […]",
       "content": "Lucy, Ghoul and Maximus are back in New Vegas as Fallout teases a first look at Season 3.\n\nAt Thursday's 2026 Game Awards, Prime Video shared a sneak peak at the third season of the video game adaptation, which they announced will debut on the platform in Summer 2027.\n\nIn October, Ghoul star Walton Goggins revealed he wrapped on filming Season 3 in Southern California, after Prime Video gave the video game series adaptation an early renewal in May 2025, ahead of the show's Season 2 premiere last December.\n\nIn addition to Goggins reuniting with co-stars Ella Purnell, Aaron Moten, Kyle MacLachlan, Mois&#xE9;s Arias and Frances Turner, new additions to the Season 3 cast include Aaron Paul, Manny Jacinto, Emily Mortimer and Thomasin McKenzie. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBased on the popular video game series, Fallout is the story of haves and have-nots in a world in which there&#x2019;s almost nothing left to have. Two-hundred years after the apocalypse, the gentle denizens of luxury fallout shelters are forced to return to the irradiated hellscape their ancestors left behind&#x2014;and are shocked to discover an incredibly complex, gleefully weird, and highly violent universe waiting for them.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622",
@@ -20,8 +65,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 262,
-      "extracted_at": "2026-12-11T02:00:31.339311+00:00",
-      "updated_at": "2026-12-11T02:00:31.339311+00:00"
+      "extracted_at": "2026-12-11T02:04:32.399602+00:00",
+      "updated_at": "2026-12-11T02:04:32.399602+00:00"
     },
     {
       "id": "4edda72d-eaea-4569-8833-a934cc648508",
@@ -115,7 +160,7 @@
     },
     {
       "id": "0aa9b031-c916-4f28-8890-96768852d5b9",
-      "title": "New Dead Rising Game Announced by Capcom, With Frank West Returning as Protagonist",
+      "title": "New Dead Rising Game Announced by Capcom With Frank West Returning as Protagonist",
       "summary": "Capcom has revealed that it's working on a new entry in the Dead Rising series that will bring back protagonist Frank West as the central character. Back in 2024, Capcom released a new remaster of the original Dead Rising that it dubbed Dead Rising: Deluxe Remaster. At the time, many fans were wondering if this […]",
       "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Capcom has revealed that it's working on a new entry in the Dead Rising series that will bring back protagonist Frank West as the central character. Back in 2024, Capcom released a new remaster of the original Dead Rising that it dubbed Dead Rising: Deluxe Remaster . At the time, many fans were wondering if this remaster could lay the groundwork for Capcom to develop a wholly new installment in the series, which would be the first since 2016's Dead Rising 4 . Now, that has finally proven to be true.\n\nRevealed during The Game Awards , Capcom showed off Dead Rising Wreckoning for the first time. As previous rumors about the game's existence indicated, Wreckoning will be set on the lot of a movie studio, where Frank will have a multitude of movie props and other items at his disposal to take down zombies. The gameplay footage seen throughout this first trailer looks a bit rough at times, but that's perhaps best explained by the fact that Wreckoning is still somewhat far off and won't launch until 2028.\n\nYou can watch the debut trailer for Dead Rising Wreckoning for yourself right here:\n\nIn a world where the rules of life and death have an asterisk, one man must fight to survive the film lot from hell using everything and anything as a weapon… In 2028, Frank West returns… Dead Rising Wreckoning! Coming to PS5, XBOX Series X|S, Switch 2, and Steam! pic.twitter.com/ynryKeeKfF\n\nThis story is still developing…\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
       "source": "ComicBook.com",
@@ -125,8 +170,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 306,
-      "extracted_at": "2026-12-11T01:48:31.244516+00:00",
-      "updated_at": "2026-12-11T01:48:31.244516+00:00"
+      "extracted_at": "2026-12-11T02:06:31.4993+00:00",
+      "updated_at": "2026-12-11T02:06:31.4993+00:00"
     },
     {
       "id": "566c790a-c7c7-4d15-839d-0b7cc3d17d01",
@@ -712,51 +757,6 @@
       "word_count": 533,
       "extracted_at": "2026-12-10T22:46:22.074083+00:00",
       "updated_at": "2026-12-10T22:46:22.074083+00:00"
-    },
-    {
-      "id": "9d88c38b-58ba-4c64-b8f7-4795ecc563d6",
-      "title": "The 110 Most Anticipated Television Shows Of 2027",
-      "summary": "The end of Peak TV has been well documented by now. Television production is contracting, streaming services are tightening their belts, episode counts are shrinking, and longer gaps between seasons make it hard for even the most devoted audiences to stay invested. Add to that rampant corporate consolidation, a dwindling pool of buyers, and an increasingly risk-averse industry, and the future of television can look decidedly grim. And yet, curiously, our annual list of the most anticipated television shows has grown even more this year. Continue reading The 110 Most Anticipated Television Shows Of 2027 at The Playlist.",
-      "content": "The end of Peak TV has been well documented by now. Television production is contracting, streaming services are tightening their belts, episode counts are shrinking, and longer gaps between seasons make it hard for even the most devoted audiences to stay invested. Add to that rampant corporate consolidation, a dwindling pool of buyers, and an increasingly risk-averse industry, and the future of television can look decidedly grim. And yet, curiously, our annual list of the most anticipated television shows has grown even more this year. Continue reading The 110 Most Anticipated Television Shows Of 2027 at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/110-most-anticipated-television-shows-2027-20261210",
-      "published_at": "2026-12-10T22:42:29+00:00",
-      "image_url": "https://www.youtube.com/embed/lpY2Ao5JCc4",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 98,
-      "extracted_at": "2026-12-11T01:28:29.919792+00:00",
-      "updated_at": "2026-12-11T01:28:29.919792+00:00"
-    },
-    {
-      "id": "8d8845b7-194e-48dd-9c72-3187a6b5697b",
-      "title": "Streaming Ratings: 'Hunting Wives' Shoots Back Onto Charts With Season 2 Premiere",
-      "summary": "'Percy Jackson and the Olympians' also scores a series best in Thanksgiving week.",
-      "content": "Netflix's The Hunting Wives scored the first billion-minute viewing total for an original streaming series in five weeks with its second season premiere. But it wasn't quite enough to dethrone From at the top of the Nielsen charts.\n\nThe Hunting Wives drew 1.14 billion minutes of viewing for the week of Nov. 23-29 (season two premiered on Thanksgiving, Nov. 26). That's off by about 16 percent from its series debut in July 2025, but it was the first streaming original to get over the 1 billion minute mark since The Diplomat in the week of Oct. 19-25. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV 'P-Valley' Scores Strong Viewing Numbers for Long-Awaited Third Season Debut TV TV Ratings: 'Marshals' Rides to No. 1 in Early Season Cross-Platform Numbers\n\nFrom (1.17 billion minutes) held the top overall spot for a sixth consecutive week, the longest run for an acquired series since Suits had a 12-week reign in 2023.\n\nThe Lord of the Rings: The Rings of Power ticked up week to week as its third season concluded, drawing 831 million minutes of watch time on Prime Video. Percy Jackson and the Olympians set a series high with 711 million minutes as the show reached the halfway point of its third season. Its previous best was 700 million minutes for the week after its 2023 series debut.\n\nThree shows made their first ever appearances on the charts: Netflix's short documentary series The Trials of Karen Read (695 million minutes), Peacock's Amy Poehler-led comedy Dig (495 million) and Prime Video's Blade Runner 2099 (403 million).\n\nNetflix's animated film Steps (786 million minutes) led the movie charts, but seven of the top 10 spots were taken up by the annual influx of holiday movies. Home Alone (596 million minutes on Disney+) led that group.\n\nNielsen's streaming ratings cover viewing on TV sets only and don&#x2019;t include minutes watched on computers or mobile devices. The ratings only measure U.S. audiences. The top streaming titles for Nov. 23-29, 2026, are below.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-23-29-2026-1236774375",
-      "published_at": "2026-12-10T22:42:28+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 351,
-      "extracted_at": "2026-12-10T22:44:24.184901+00:00",
-      "updated_at": "2026-12-10T22:44:24.184901+00:00"
-    },
-    {
-      "id": "7ee6e3c2-c32a-4af8-84c5-7ee099be9103",
-      "title": "Skydance, Media Shares Shrug Off Market Meltdown As AI &#038; Interest Rates Tank Tech",
-      "summary": "Markets were overall dreadful today but it was a fine session for some media stocks from Skydance and Versant to AMC Entertainment and Lionsgate Studios. The Dow Jones Industrial Average plunged nearly 1,600 points, or over 3%. The Nasdaq, S&#38;P 500 and Russell 2000 also closed deeply in the red as the Fed eyes higher […]",
-      "content": "Markets were overall dreadful today but it was a fine session for some media stocks from Skydance and Versant to AMC Entertainment and Lionsgate Studios.\n\nThe Dow Jones Industrial Average plunged nearly 1,600 points, or over 3%. The Nasdaq, S&P 500 and Russell 2000 also closed deeply in the red as the Fed eyes higher interest rates and a big AI data center project stalled over financing.\n\nAmid the tech chaos, David Ellison&#x2019;s Skydance was a standout with the shares surging 7.4% as the company inked an overall film and TV deal with James Cameron . That follows the entertainment giant's recent agreements with Matt Reeves, European producer Mediawan and Leonardo DiCaprio&#x2019;s Appian Way. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Lionsgate & Mediawan In Talks Over Possible Merger - Report News James Cameron & Lightstorm Land Film & TV Pact At Skydance\n\nVersant Media, the erstwhile Comcast cable spinoff, that's been refining its strategy, closed up over 5%. Lionsgate rose 1%. A report said French group Mediawan is eying a merger with The Hunger Games studio. Theater chains were in the green with AMC up nearly 6%, followed by Imax, Cinemark and Marcus. Broadcasters rose led by Nexstar and Sinclair (up 3% and 2%, respectively). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nNetflix nosed higher. Disney, the only media company that&#x2019;s a component of the hard-hit DJIA , ended slightly down.\n\nElsewhere, tech, materials, industrial and financial stocks all sold off.\n\nNvidia (down 5%), Apple and Alphabet (down 3% and 4%, respectively) dropped a combined trillion dollars in value early on. Oracle shares fell 2.6% (down by 50% year to date). Amazon fell 3%.\n\nNscale, a U.K.-based AI infrastructure company, fueled a panic as it paused work on its flagship West Virginia data center, citing a financing crunch. The center is linked to newly public AI giant Anthropic (down 2%). That news severely spooked bubble-wary investors already freaked by massive AI spending and circular financing deals that involve all the so-called hyperscalers &#x2013; tech giants that have kept the broader market vibrant in recent years.\n\nToday's downdraft began after the Federal Reserve raised interest rates by 25 basis points Wednesday and pledged to battle inflation &#x2013; which, according to CPI data released this morning, remains stubbornly high. Fed officials see at least two more rate hikes in 2027, possibly as soon as the Central Bank's January meeting. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nPresident Donald Trump had tried to head of the rate hike with letters to individual Fed governors and angry posts on Truth Social, which grew louder over the course of today.\n\nNvidia's boomerang CEO Jensen Huang was back on Capitol Hill for a closed-door hearing, where he apologized. &#x201C;I should have been more careful,&#x201D; he said in opening remarks. &#x201C;I&#x2019;m sorry.&#x201D;\n\nHe said his affair with a Chinese businesswoman, whom U.S. officials believe was a spy for Beijing, and use of his personal devices while visiting China, were mistakes. He acknowledged Nvidia chips had found their way to China but also proposed a transformation of the way the company does business abroad.\n\nThe stock has erased all it gained since the Trump administration intervened to reinstate him CEO.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/skydance-media-stocks-avoid-market-ai-meltdown-1237247249",
-      "published_at": "2026-12-10T22:39:31+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2019/11/tdfvfx-101.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 609,
-      "extracted_at": "2026-12-10T22:40:21.882615+00:00",
-      "updated_at": "2026-12-10T22:40:21.882615+00:00"
     }
   ]
 }
