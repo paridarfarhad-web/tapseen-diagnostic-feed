@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T21:41:44.757Z"
+    "updated_at": "2026-12-11T21:53:46.722Z"
   },
   "articles": [
+    {
+      "id": "414499f2-9a26-4dfb-964b-50bae15a2c97",
+      "title": "Lego Owner Acquires Theme Park Company Merlin, Operator of Legoland",
+      "summary": "Financial terms of the deal between Lego owner KIRKBI A/S and Merlin owner Blackstone were not disclosed.",
+      "content": "Lego and Legoland are set to be reunited under control of the toy brand's founding family, thanks to a deal between the family's holding company KIRKBI A/S and Blackstone, the owner of Merlin Entertainments.\n\nThe deal will see LEGO Holding acquire the 52.5 percent of Merlin Entertainments that it does not already own from Blackstone and Canada Pension Plan Investment Board (CPP Investments).\n\nMerlin owns all the Legoland locations around the world, as as brands like Madame Tussauds, the London Eye, Peppa Pig World, and Italy's Gardaland. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Business Night Custodians Form Union at Knott's Berry Farm Business Lego Has Hired a Hollywood Whisperer\n\nTerms of the deal were not disclosed, though it is expected to closed in the first half of next year. When it closes Merlin will operate as a standalone company alongside LEGO Group and LEGO Digital Play, with its existing executive team and strategy in place.\n\n&#x201C;We have been part of Merlin&#x2019;s journey for more than 20 years, and the Legoland Resorts have always been particularly close to our hearts,\" said Thomas Kirk Kristiansen, 4th generation Lego owner and Chair of KIRKBI, in a statement. \"They bring the Lego brand to life in a unique way, creating experiences that families can enjoy together and remember for years to come. We are truly excited about the opportunity to support Merlin&#x2019;s continued development and create even more playful experiences across its attractions for children, families and fans around the world.&#x201D;\n\n&#x201C;Over more than two decades, Blackstone has helped Merlin Entertainments grow into one of the world&#x2019;s largest independent theme park operators,\" added Joe Baratta, global head of Blackstone Private Equity Strategies and Merlin Board member. \"We are proud to have supported the business alongside KIRKBI, CPP Investments and the management team, building an exceptional portfolio of high-quality attractions loved around the world. We are confident Merlin will continue to thrive under LEGO Holding&#x2019;s stewardship.&#x201D;",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/lego-owner-buys-legoland-owner-merlin-entertainment-1236775157",
+      "published_at": "2026-12-11T21:51:52+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 338,
+      "extracted_at": "2026-12-11T21:53:31.332544+00:00",
+      "updated_at": "2026-12-11T21:53:31.332544+00:00"
+    },
     {
       "id": "448366da-a820-4258-b8f4-f9a933694387",
       "title": "Did the 'Heated Rivalry' Cast Shack Up at This Mexican Resort?",
@@ -742,21 +757,6 @@
       "word_count": 778,
       "extracted_at": "2026-12-11T19:27:31.929013+00:00",
       "updated_at": "2026-12-11T19:27:31.929013+00:00"
-    },
-    {
-      "id": "72a34763-b0c8-4bc4-bb6c-7f0c80648697",
-      "title": "'The Perfect Couple': Netflix Scraps Plans For Season 2 Of Mystery Series",
-      "summary": "EXCLUSIVE: Netflix's The Perfect Couple will stay perfect as it is, with no follow-up installment. The streamer no longer is pursuing a second season of the limited series starring and executive produced by Nicole Kidman, after taking two stabs with two writers rooms, Deadline has learned. Following the ratings success of the 2024 Perfect Couple […]",
-      "content": "EXCLUSIVE : Netflix 's The Perfect Couple will stay perfect as it is, with no followup installment. The streamer is no longer pursuing a second season of the limited series, starring and executive produced by Nicole Kidman, after taking two stabs with two writers rooms, Deadline has learned.\n\nFollowing the ratings success of the 2024 Perfect Couple limited series, based on Elin Hilderbrand's novel of the same name, Netflix started exploring a continuation, something it has done successfully with such limited series as Beef, Untamed and The Beast In Me.\n\nBy this past spring, Netflix had commissioned a writers room for a potential second seaso n based on another novel in Hilderbrand's Nantucket series, the 2024 Swan Song , with The Bear executive producer/co-showrunner Joanna Calo as showrunner. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories Casting AnnaSophia Robb & Jonah Hauer-King To Topline Netflix Rom-Com 'Accidentally In Love' News Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B\n\nThe material generated by the room did not lead to a series order, I hear. Still high on the title, Netflix opened a new writers room to develop a different concept with a new showrunner, Justin Lo.\n\nBy mid-October, Lo and his writing team asked for a room extension, I hear. Their request was not granted, with Netflix sticking to the room's original term, which ended on Oct. 30.\n\nShortly after receiving the final scripts, the streamer's executives, who I hear already had been leaning in that direction, informed the writers that the project would not be moving forward. While the reasons appear to be largely creative, budgetary concerns also may have been a factor.\n\nThere will be no further attempt to extend the Perfect Couple franchise, I hear.\n\nThe original installment, developed and executive produced by Jenna Lamia, starred Kindman, Liev Schreiber, Meghann Fahy, Eve Hewson, Dakota Fanning and Billy Howle.\n\nIt spent six weeks on Netflix's Global Top 10 for English-language series, holding the #1 spot for the first two weeks with 20.3 million and 21.9 million views, respectively.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/the-perfect-couple-season-2-dead-netflix-1237247012",
-      "published_at": "2026-12-11T19:22:36+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2024/04/TCDPECO_ZX005.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 409,
-      "extracted_at": "2026-12-11T20:15:26.050067+00:00",
-      "updated_at": "2026-12-11T20:15:26.050067+00:00"
     }
   ]
 }
