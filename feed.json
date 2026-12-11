@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T19:31:43.431Z"
+    "updated_at": "2026-12-11T19:35:49.044Z"
   },
   "articles": [
+    {
+      "id": "b0c75fbc-2972-4a4d-859a-7cdcaef33d9c",
+      "title": "'KPop Demon Hunters' Drops First Premium Home Line With Pottery Barn Kids",
+      "summary": "Inspired by Rumi, Mira, Zoey and Derpy, the limited-edition lineup spans bedding, wall art, beanbags and backpacks.",
+      "content": "KPop Demon Hunters gets the premium treatment it deserves in the franchise's first-ever high-end home line with Pottery Barn Kids .\n\nNow available online in limited quantities, the 22-piece product line centers around bedroom decor, namely bedding, wall art, trinkets and an ultra-plush Derpy beanbag. An assortment of backpacks, lunch boxes and reusable water bottles round out the drop. Personalization is available on select items, including the Derpy Tiger Snow Globe, beanbags, backpacks and lunch boxes. Related Stories Lifestyle Lola Blankets x Rare Beauty: Selena Gomez's Favorite Throw Meets Her Signature Blush Shades Lifestyle THR's Top 30 Holiday Gifts of 2026 -- From $30 to $3,000\n\nAt the core of this collaboration is the mix-and-match bedding selection , featuring Rumi, Mira and Zoey on organic cotton sheet sets, quilts and shams, plus Derpy faux fur blankets and matching throw pillows. Bedding is available in twin, full and queen. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nAs for the bags, backpacks come in two sizes &#x2014; Small ($69.50) and Large ($79.50) &#x2014; while the lunch boxes are offered either as cold packs ($36.50) or classic lunch bags ($34.50). Coordinating water bottles cost between $32.50 and $34.50.\n\nThe collection's two playful beanbags have to be the highlight. Both the Honmoon and Derpy Tiger designs are printed on Pottery Barn Kids' best-selling Anywhere Beanbag , a plush beanbag insert paired with a machine-washable, 100 percent cotton slipcover that zips off for easy cleaning.\n\nNetflix 's Kpop Demon Hunters x Pottery Barn Kids line ranges in price from $32.50 for the smaller water bottle to $590.50 for the full KPop Demon Hunters Quilt Bedding Set in the queen size. Shop the limited-run collaboration now at PotteryBarnKids.com .\n\nRelated: Lola Blankets x Rare Beauty: Selena Gomez&#x2019;s Favorite Throw Meets Her Signature Blush Shades",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/lifestyle/shopping/kpop-demon-hunters-pottery-barn-kids-home-decor-collab-2026-1236774969",
+      "published_at": "2026-12-11T19:35:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 312,
+      "extracted_at": "2026-12-11T19:35:29.854012+00:00",
+      "updated_at": "2026-12-11T19:35:29.854012+00:00"
+    },
     {
       "id": "a1f3d5c4-9273-4e98-ac90-4a7ac8e27bbd",
       "title": "The Many Lives of Djo's ‘End of Beginning’",
@@ -67,6 +82,21 @@
       "word_count": 756,
       "extracted_at": "2026-12-11T19:31:26.205157+00:00",
       "updated_at": "2026-12-11T19:31:26.205157+00:00"
+    },
+    {
+      "id": "fdd7188d-00be-4fcc-b08c-ee29d7b7a5b8",
+      "title": "Adam Scott Just Made That Parks And Rec Reunion Even Better By Bringing Back My Favorite Ongoing Bit",
+      "summary": "He deserves a calzone for this.",
+      "content": "Did you catch NBC100 ? The special honoring the network's centennial anniversary happened live on Thursday night (and is streaming now with a Peacock subscription ), and it featured a ton of reunions from beloved NBC shows, including Parks and Recreation . I loved seeing five of the main cast members reunite at the Dolby Theatre, but Adam Scott just made it better (even though he wasn't there).\n\nAww, how sweet is it to see Chris Pratt , Rob Lowe , Amy Poehler , Jim O'Heir and Retta all together again? The Parks and Recreation stars came together to honor the animals of NBC over the years with their favorite being a tiny horse named Li'l Sebastian ...obviously. The famed animal even took the stage for the segment.\n\nNailed it! Of course, throughout Parks and Recreation, Scott's character, Ben Wyatt, is endlessly confused about all the excitement over the miniature horse. Whenever Li'l Sebastian ends up on an episode, the character, without fail, has asides with the cameras about how he just doesn't get the hype. So, it's pretty perfect that the actor would bring the joke back to explain his absence from the special. Check out some of the moments below:\n\nWhenever I rewatch Parks and Recreation , I'm always cracking up over this ongoing bit with Ben Wyatt. Everyone else who grew up in Pawnee is obsessed with the cute hometown celebrity, but Ben just doesn't see Li'l Sebastian the same.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/adam-scott-parks-and-rec-reunion-better-bringing-back-favorite-ongoing-bit-lil-sebastian",
+      "published_at": "2026-12-11T19:29:47+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/MEhcB4xSrBsUx3nD5Q5gYg-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 243,
+      "extracted_at": "2026-12-11T19:33:25.635526+00:00",
+      "updated_at": "2026-12-11T19:33:25.635526+00:00"
     },
     {
       "id": "0cf4fb7f-6124-406c-971f-165de54660bb",
@@ -727,36 +757,6 @@
       "word_count": 353,
       "extracted_at": "2026-12-11T17:27:18.407719+00:00",
       "updated_at": "2026-12-11T17:27:18.407719+00:00"
-    },
-    {
-      "id": "59b6070c-1d98-4df5-ae18-f99346cc2a59",
-      "title": "J.K. Rowling Won't Attend HBO's 'Harry Potter' Premiere Amid Controversy",
-      "summary": "The divisive author says she's skipping the debut season's world premiere in London.",
-      "content": "J.K Rowling won't apparate onto HBO's Harry Potter red carpet.\n\nIn what must surely be a relief to the network brass, the divisive author is not attending the show's world premiere in London next week.\n\nA fan tweeted to the author, \"The world premiere of #HarryPotterHBO is coming soon!\" Then Rowling wrote back, \"Sending all involved in this wonderful production huge congratulations. Have a great time!\" An HBO insider confirmed the author will not attend.\n\nThe move comes amid a press wave for the show where the author's views on trans rights have been a near-constant question to the show's cast and creators. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-hbo-harry-potter-premiere-1236774876",
-      "published_at": "2026-12-11T17:17:59+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 124,
-      "extracted_at": "2026-12-11T17:21:18.015901+00:00",
-      "updated_at": "2026-12-11T17:21:18.015901+00:00"
-    },
-    {
-      "id": "c2a9cc3e-93c1-4316-bd04-a98e7d3e72ea",
-      "title": "Return to Narnia in New Look Behind the Scenes at Netflix's 2027 Reboot - WATCH",
-      "summary": "Netflix The Chronicles of Narnia is headed back to theaters for a whole new reboot, with Barbie director Greta Gerwig leading fans back into the mystical world created by author C.S. Lewis. Narnia: The Magician's Nephew will adapt book 6 (of 7) in Lewis's series; it is a prequel story that is, chronologically speaking, the first […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google The Chronicles of Narnia is headed back to theaters for a whole new reboot, with Barbie director Greta Gerwig leading fans back into the mystical world created by author C.S. Lewis. Narnia: The Magician's Nephew will adapt book 6 (of 7) in Lewis's series; it is a prequel story that is, chronologically speaking, the first story in the saga, which sets up the events of the most famous book, The Lion, the Witch, and the Wardrobe .\n\nAs a film, The Magician's Nephew will reveal some key formative milestones in the history of Narnia, including the lion Aslan birthing the world of Narnia, and how the White Witch Jadis was created and found her way to Narnia. That gives Gerwig and her team some fun new (but still very sacred) space to play in, as they recreate the world of Narnia from its primordial beginnings.\n\nNetflix is producing The Magician's Nephew , which will be the streaming service's first big blockbuster film to go into wide theatrical release. There's a lot riding on that detail, as Netflix continues trying to expand into being the hub of the entire entertainment industry. Greta Gerwig is a strong bet, as her take on Barbie became a cultural phenomenon that earned $1.4 billion at the box office. If she could turn that old dress-up doll into a modern cultural phenomenon, then it's a safe bet that Gerwig has a good (and deeply resonant) angle on C.S. Lewis's work.\n\nIn the video, Gerwig reiterates that \" The Chronicles of Narnia was such an important part of my childhood. I have a real love and reverence for C.S. Lewis. He wrote seven books in the series, and before The Lion, the Witch, and the Wardrobe , the battle between good and evil starts when Narnia is created, which is The Magician's Nephew. \"\n\nThe sizzle reel of footage shows us the juxtaposition between a drab version of London in the 1900s and the mystical world between worlds that child protagonists, Digory Kirke (David McKenna) and Polly Plummer (Beatrice Campbell), stumble into, which eventually leads them to a primordial space, where they witness the lion Aslan birth the beautiful mystical land of Narnia, and populate it with talking animals and mythical creatures (fawns, centaurs, nymphs, etc.).\n\n\"At its heart, it's a story about friendship and two children who go on this incredible adventure, and they end up going to the creation of the universe,\" Gerwig explains in the video. \"C.S. Lewis wrote that Aslan sings the world to life; that is how Narnia is born. And I thought, 'That's the movie!'\"\n\nUnfortunately, the two human children's presence spoils the divine act, as their travels also open the door for a dark evil from another world to find its way into Aslan's new paradise, setting up a complicated legacy that the kids must reconcile with into adulthood. The Lion, the Witch, and the Wardrobe picks up the story a generation later, when some new kids must correct what Digory and Polly got wrong.\n\n\"I am the biggest fan you can imagine, and this is the film that I've been preparing for my whole life,\" Gerwig concluded. \"I can't wait to go on this journey with you.\"\n\nThe Magician's N e phew will be released theatrically on February 12, 2027.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/return-to-narnia-in-new-look-behind-the-scenes-at-netflixs-2027-reboot-watch",
-      "published_at": "2026-12-11T17:17:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 609,
-      "extracted_at": "2026-12-11T17:17:20.123311+00:00",
-      "updated_at": "2026-12-11T17:17:20.123311+00:00"
     }
   ]
 }
