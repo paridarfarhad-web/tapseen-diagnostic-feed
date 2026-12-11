@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T15:01:26.080Z"
+    "updated_at": "2026-12-11T15:09:27.007Z"
   },
   "articles": [
+    {
+      "id": "cbc3dac0-096b-425f-ae13-2ff77c1a42a5",
+      "title": "The Man With The Bag Snuck In An A+ Jingle All The Way Reference That Had Me Ho-Ho-Howling",
+      "summary": "Did anyone else clock this?",
+      "content": "Tis the season to watch the best Christmas movies , but as usual there are a bunch of new offerings this Holiday Season. While Violent Night 2 is in theaters , cinephiles can also watch Arnold Schwarzenegger 's The Man with the Bag with their Amazon Prime subscription . The movie features the Governator as Santa himself and pairs him with Reacher star Alan Ritchson . The movie is a pretty easy watch, but one slick reference to Schwarzenegger's Jingle All the Way had me ho-ho-howling.\n\nSchwarzenegger is leaning into playing Santa this year, and he had plenty of funny moments throughout The Man with the Bag 's 114-minute runtime. I particularly loved that his Santa had apparently never eaten anything salty, and seeing his adoration of dishes like soft pretzels and pastrami. Still, my favorite moment from the film had to be watching the 79-year-old actor recite the reindeer's names while flying his sleigh.\n\nObviously, Jingle All the Way didn't invent the names of Santa's reindeer, which are Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and Blitzen. Rudolph is typically left off this list, just as he was in The Man with the Bag . In fact, there's a fun recurring joke about the Amazon movie not being able to use Rudolph's name for legal reasons.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/the-man-with-the-bag-snuck-in--jingle-all-the-way-reference-that-had-me-ho-ho-howling",
+      "published_at": "2026-12-11T15:05:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xXBTNdTsp4UHcEs68GC9CE-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 217,
+      "extracted_at": "2026-12-11T15:09:11.923515+00:00",
+      "updated_at": "2026-12-11T15:09:11.923515+00:00"
+    },
     {
       "id": "97f3a917-d1b5-47c8-87f0-c1f50e87f59f",
       "title": "The Year in Hollywood: 26 of THR’s Best Stories of 2026",
@@ -742,21 +757,6 @@
       "word_count": 285,
       "extracted_at": "2026-12-11T13:33:07.798775+00:00",
       "updated_at": "2026-12-11T13:33:07.798775+00:00"
-    },
-    {
-      "id": "082175bd-78fc-4356-8d5b-ebd63c4f6f81",
-      "title": "BBC Boss Defends Spend On Consultants As Corporation Fights For Financial Future",
-      "summary": "EXCLUSIVE: The BBC's director-general has defended hiring external consultants to help unlock £500 million ($647M) of savings amid a rumbling crisis over the corporation's future funding. Deadline revealed last month that the BBC had engaged AlixPartners, a consultancy that specializes in helping turnaround companies in financial distress, to find new ways of cutting costs. Matt […]",
-      "content": "EXCLUSIVE : The BBC 's director-general has defended hiring external consultants to help unlock &#xA3;500 million ($647M) of savings amid a rumbling crisis over the corporation's future funding.\n\nDeadline revealed last month that the BBC had engaged AlixPartners, a consultancy that specializes in helping turnaround companies in financial distress, to find new ways of cutting costs.\n\nMatt Brittin was questioned about AlixPartners during a staff town hall meeting on Wednesday. An employee asked the BBC boss how much budget was set aside for the consultancy contract, and what hourly rate AlixPartners consultants were charging the BBC. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67 News 'You Are Here': First Look At David Nicholls Series For BBC & Starz\n\n\"I guess this colleague works in news,\" Brittin responded. \"I won't give any confidential commercial details about any deal that we have here because this [call] &#x2014; although I'd love it to be a confidential forum &#x2014; does tend to kind of leak immediately to the press.\"\n\nHe continued: \"We will judiciously use expert support in areas where we either lack capability or we're trying to move faster. And this is all about helping us to get a better map of some aspects of cost that were harder to grip, in order that we can make savings that help us make every pound work harder for licence fee payers.\"\n\nBrittin said a portion of AlixPartners' fee is dependent on consultants \"capturing\" savings. He added that the BBC will not support \"profligate use\" of external advisers. \"I'd only use them where there's a gap in capability or an urgency that we need to address,\" Brittin said.\n\nThe BBC must save &#xA3;500M after more than 2M Brits have stopped paying the licence fee over the past six years. The BBC detailed its savings measures in a recent letter to Ofcom, in which the corporation confirmed that it had delivered &#xA3;203M of cuts to date, including 1,165 of 2,000 redundancies.\n\nThe letter, written by deputy director-general Rhodri Talfan Davies, revealed that the BBC will save &#xA3;1.7M from closing BBC Three, the youth channel behind Fleabag , and &#xA3;1.5M from shutting Radio 4 Extra. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"Our focus will remain on finding as many savings as possible from the non-audience-facing areas of the organisation,\" Talfan Davies wrote. \"However, the scale of the remaining challenge means it is inevitable that there will be some further impact on the audience.\"\n\nThe BBC is currently in talks with the government to reform its funding model, but the options on the table, including a so-called \"Netflix tax\" and a household levy, are proving deeply unpopular with the public.\n\nThe Financial Times reported on Thursday that Prime Minister Andy Burnham had ordered Culture Secretary Lisa Nandy to go back to the drawing board and examine rejected models, which could include advertising and subscription.\n\nThe BBC and ministers have previously declined to embrace funding mechanisms that would change the corporation's universal reach. The BBC has been upbeat about a household levy, but has stopped short of saying that this is its preferred model.\n\nDuring the town hall meeting, Brittin said: &#x201C;What&#x2019;s been accepted by government really helpfully is our pitch which is for a universal and sustainable funding model and the understanding that the current model is broken.\"",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/bbc-boss-defends-spend-on-consultants-amid-funding-crisis-1237248037",
-      "published_at": "2026-12-11T09:13:17+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2276302921.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 644,
-      "extracted_at": "2026-12-11T09:14:55.063516+00:00",
-      "updated_at": "2026-12-11T09:14:55.063516+00:00"
     }
   ]
 }
