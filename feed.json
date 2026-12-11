@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-11T16:47:33.123Z"
+    "updated_at": "2026-12-11T16:51:35.934Z"
   },
   "articles": [
+    {
+      "id": "a21dab14-fea8-4d56-bccb-45e87c1dee62",
+      "title": "J.K. Rowling Will Not Attend 'Harry Potter' Series World Premiere in London",
+      "summary": "J.K. Rowling will not be in attendance at the world premiere of HBO's \"Harry Potter\" series in London next week. The controversial author quote-tweeted a post on X Friday from her agent Neil Blair about preparations for the London premiere on Dec. 16, saying: \"Sending all involved in this wonderful production huge congratulations. Have a […]",
+      "content": "J.K. Rowling will not be in attendance at the world premiere of HBO 's \" Harry Potter \" series in London next week.\n\nThe controversial author quote-tweeted a post on X Friday from her agent Neil Blair about preparations for the London premiere on Dec. 16, saying: \"Sending all involved in this wonderful production huge congratulations. Have a great time!\" Variety understands this to mean she will not be at the event.\n\nRowling, who wrote the original \"Harry Potter\" books and also serves as an executive producer on the HBO series alongside Blair, has sparked controversy over the last few years due to her views on gender, which many believe to be anti-trans. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/global/jk-rowling-harry-potter-premiere-london-1236972496",
+      "published_at": "2026-12-11T16:50:20+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2024/03/jk-rowling.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 134,
+      "extracted_at": "2026-12-11T16:51:23.422079+00:00",
+      "updated_at": "2026-12-11T16:51:23.422079+00:00"
+    },
     {
       "id": "d1be8434-e5d7-46e9-bc7e-34eccadabc00",
       "title": "Elevate Entertainment Signs Filmmaker Gregory Kasunich",
@@ -742,21 +757,6 @@
       "word_count": 1765,
       "extracted_at": "2026-12-11T14:17:09.426466+00:00",
       "updated_at": "2026-12-11T14:17:09.426466+00:00"
-    },
-    {
-      "id": "5ecb7f1e-2e28-46db-b51e-417ce135e360",
-      "title": "‘Narnia: The Magician’s Nephew’ Featurette: Greta Gerwig Brings Narnia To Life",
-      "summary": "Following the billion-dollar success of “ Barbie ,” filmmaker Greta Gerwig is bringing C.S. Lewis’ fantasy world to life. One of our most anticipated films of 2027, “ Narnia: The Magician’s Nephew ” explores the origins of Lewis’ magical realm. Netflix has released a new behind-the-scenes featurette showcasing the fantasy epic, which stars David McKenna , Beatrice Campbell , Daniel Craig , Emma Mackey , Carey Mulligan , Ciarán Hinds , and Meryl Streep . Continue reading ‘Narnia: The Magician’s Nephew’ Featurette: Greta Gerwig Brings Narnia To Life at The Playlist.",
-      "content": "Following the billion-dollar success of “ Barbie ,” filmmaker Greta Gerwig is bringing C.S. Lewis’ fantasy world to&nbsp;life. One of our most anticipated films of 2027, “ Narnia: The Magician’s Nephew ” explores the origins of Lewis’ magical realm. Netflix has released a new behind-the-scenes featurette showcasing the fantasy epic, which stars David McKenna , Beatrice Campbell , Daniel Craig , Emma Mackey , Carey Mulligan , Ciarán Hinds , and Meryl Streep . Continue reading ‘Narnia: The Magician’s Nephew’ Featurette: Greta Gerwig Brings Narnia To Life at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/narnia-the-magicians-nephew-featurette-greta-gerwig-20261211",
-      "published_at": "2026-12-11T14:09:50+00:00",
-      "image_url": "https://www.youtube.com/embed/aIOT7rI1ogk",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 90,
-      "extracted_at": "2026-12-11T14:11:09.290674+00:00",
-      "updated_at": "2026-12-11T14:11:09.290674+00:00"
     }
   ]
 }
