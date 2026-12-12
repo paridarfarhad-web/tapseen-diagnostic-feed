@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-12T15:16:31.531Z"
+    "updated_at": "2026-12-12T15:24:31.930Z"
   },
   "articles": [
+    {
+      "id": "dac5f732-fbc8-4a87-80b9-fcc0d569800c",
+      "title": "James Cameron Goes Off About Report Claiming Disney ‘Lost’ Him, Wants To Correct ‘Most Egregious Error’",
+      "summary": "The director didn't hold back.",
+      "content": "James Cameron recently made a major business move, as the director inked an overall deal with Skydance. As part of that agreement, Cameron will reportedly develop original stories across film and TV, and he’ll also direct two films. Sometime after the news was announced, an article outlined alleged details regarding the state of the Oscar winner’s longtime partnership with Fox, which is owned by Disney. Cameron himself saw the piece and didn’t mince words about the claim that the House of Mouse “lost” him.\n\nPer the initial report, which cited several insiders, Cameron purportedly became unhappy with the marketing that had been done for 2025’s Avatar: Fire and Ash . It was also alleged that Asbell and Disney were displeased with Cameron regularly utilizing so many people from his Lightstorm Entertainment banner. Per the reporting, Disney allegedly wanted to cut the budgets for both Lightstorm and future Avatar films. Overall, the report claimed the relationship between Cameron and Asbell greatly changed between Avatar 2 and 3 .\n\nThis new agreement comes on the heels of the birth of newly enhanced conglomerate Skydance, which was officially established after the finalization of the Paramount/Warner Bros. merger . After launching a hostile takeover bid, CEO David Ellison landed the deal for the WB assets and overtook Netflix’s bid in the process. James Cameron was also vocal amid those early business discussions and called out Netflix’s attempt to acquire WB . It was Cameron’s belief that the streamer would reduce theatrical releases.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/james-cameron-went-off-report-claiming-disney-lost-him-wants-correct-most-egregious-error",
+      "published_at": "2026-12-12T15:21:09+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/aqkiLh7rvi7LUJ7MTtB5AT-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 248,
+      "extracted_at": "2026-12-12T15:24:18.430482+00:00",
+      "updated_at": "2026-12-12T15:24:18.430482+00:00"
+    },
     {
       "id": "7f055292-cab5-4fd4-8e5c-02aa5dc5d78d",
       "title": "$60 Nintendo Switch Games Now Available for $6",
@@ -742,21 +757,6 @@
       "word_count": 552,
       "extracted_at": "2026-12-12T01:17:40.891908+00:00",
       "updated_at": "2026-12-12T01:17:40.891908+00:00"
-    },
-    {
-      "id": "770353fc-0c32-4050-b8ec-f8603fcc54cb",
-      "title": "I Didn't Expect One Modern Family Actor To Have A Similar Story To Robert Downey Jr. And Marvel",
-      "summary": "Glad he took that risk.",
-      "content": "While in front of the camera, sitcoms deliver laughs and messy relationships, off camera can be a little trickier. It’s well-known that some iconic shows have gone head-to-head with studios for more money, and most often, they won. However, there are some cases when big-name actors take less money to land a part. Though I didn’t expect one Modern Family actor to have a similar story to Robert Downey Jr . and Marvel.\n\nHowever, it wasn’t set in stone. Originally, ABC had their sights set on a different sitcom actor: Craig T. Nelson. He starred as Hayden Fox on Coach (1989–1997) and had a similar grumpy set-in-your-ways attitude to O’Neill. The actor explains, “Craig had a very good run with ABC, so that was the choice.” Thankfully, Nelson reportedly declined the role and would later show up in Young Sheldon . Can you imagine anyone else sharing Jay's thoughts?\n\nAccording to the Modern Family star, “somebody must have liked me,” because the part was once again offered to him. While he’s been wrong before about roles being successful, he fully believed that “this is it,” which is a belief that is at the heart of what has kept this group so close .\n\nComing off his success as Al Bundy on Married… with Children (1987 to 1997), it makes sense that he was so sure. However, O’Neill shares that his agent wasn’t as convinced:\n\nHe chose a similar strategy to RDJ, who in 2008 was a risky hire for the studio. So the actor reportedly took a modest base salary of around $500,000 to play Tony Stark, making less than co-star Terrence Howard. However, this set up massive future paydays, which included a reported $10 million base for Iron Man 2 and tens of millions more with backend cuts in later Avengers films. Part of this included pay negotiations with ABC.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/didnt-expect-one-modern-family-actor-have-similar-story-robert-downey-jr-marvel",
-      "published_at": "2026-12-12T01:02:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/2CpQYV3HgR4bFwNFRag8Q5-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 311,
-      "extracted_at": "2026-12-12T01:07:39.321543+00:00",
-      "updated_at": "2026-12-12T01:07:39.321543+00:00"
     }
   ]
 }
