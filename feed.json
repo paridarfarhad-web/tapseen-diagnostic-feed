@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-12T03:46:02.034Z"
+    "updated_at": "2026-12-12T04:00:00.534Z"
   },
   "articles": [
+    {
+      "id": "27f0b4cc-15d6-4411-9026-ae6cbb206c19",
+      "title": "Beyond Fest Declares \"We'd Rather Fold\" Than Spotlight AI-Generated Films: \"Creative Theft\"",
+      "summary": "As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize the use of AI, Beyond Fest is taking a stand for human-made art. On Friday, the Los Angeles-based film fest declared they would not spotlight \"creative theft repackaged as 'AI filmmaking,'\" which they called \"dogshit\" in response to a post about an AI-generated […]",
+      "content": "As filmmaking titans like David Fincher , Steven Soderbergh and Martin Scorsese normalize the use of AI , Beyond Fest is taking a stand for human-made art.\n\nOn Friday, the Los Angeles-based film fest declared they would not spotlight \"creative theft repackaged as 'AI filmmaking,'\" which they called \"dogshit\" in response to a post about an AI-generated film.\n\n\"We'd rather fold and never screen another movie than support creative theft repackaged as 'AI filmmaking,'\" Beyond Fest posted on X . \"Anyway, go see Werwulf , Club Kid , The Debut , Elsinore , Josephine , Tender Loving Care or Behemoth! instead of this dogshit.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBeyond Fest's statement comes amid ongoing concerns around AI's plagiarism of copyrighted materials and the threat it poses to jobs in Hollywood and beyond, as well as recent warnings from those working in AI that continued progress could \" cause a billion deaths \" and pose \" existential risks to humanity .\"\n\nCalifornia Gov. Gavin Newsom signed an executive order in September to fast-track stringent oversight and control of AI. Convening \"a group of world-leading experts\" within 60 days, the order lays out a discussion of \"safety plans\" and \"an emergency shutoff, or 'kill switch,' for frontier models.\"\n\nOn a federal level, Trump has brushed off concerns about AI as \"a hoax,\" insisting the U.S. government \"already have tremendous CRIMINAL and REGULATORY power\" over AI companies, and most recently attempting to rebrand artificial intelligence as \"super intelligence.\"",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885",
+      "published_at": "2026-12-12T03:58:32+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 313,
+      "extracted_at": "2026-12-12T03:59:47.559128+00:00",
+      "updated_at": "2026-12-12T03:59:47.559128+00:00"
+    },
     {
       "id": "8601182a-3467-44a8-997a-c85b20a2da41",
       "title": "5 Great Anime to Watch If You Love Superheroes",
@@ -742,21 +757,6 @@
       "word_count": 323,
       "extracted_at": "2026-12-11T22:13:32.858382+00:00",
       "updated_at": "2026-12-11T22:13:32.858382+00:00"
-    },
-    {
-      "id": "c17ccb26-83d7-4f22-8088-1f4eae89f276",
-      "title": "Ex-New York Public Radio CEO Sues for Discrimination, Retaliation",
-      "summary": "Christy Tanner claims she was fired by the board after hiring legal counsel to look into alleged gender and race discrimination at the news organization.",
-      "content": "Former New York Public Radio CEO Christy Tanner has sued the media company for breach of contract and retaliation, alleging she was fired for trying to cure widespread discrimination at the organization.\n\nIn a lawsuit filed in New York federal court on Friday, Tanner says she was replaced after looking to implement major changes designed to address \"long-standing and widespread dysfunction and misconduct\" relating to \"discrimination against women and people of color by the Board and senior staff.\"\n\nNew York Public Radio is home to stations and news sites including WNYC, WQXR, WNYC Studios, Gothamist, New Jersey Public Radio, as well as The Jerome L. Greene Performance Space. In October, it announced Tanner's exit as president and CEO. She assumed the position eight months earlier after previously working as chief of TV Guide Digital and executive VP and GM of CBS News Digital. At the time, it didn't provide a reason for Tanner stepping down. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Business New York Public Radio CEO Christy Tanner Steps Down Beyond the Book Inside the Book-to-Screen Boom: UTA's Jason Richman on Hollywood's New Rules for Buying Books\n\nIn Friday's lawsuit, Tanner claims she was fired for raising concerns about discrimination and hiring legal counsel to probe the issue. She points to \"systematic racial and gender bias\" by senior management and the board, which she mostly consist of white men.\n\n\"There has been a consistent pattern of mistreatment reflecting the Board&#x2019;s view that women and employees of color are not capable of running NYPR and that important decisions must be made by white individuals and mostly men,\" the lawsuit states.\n\nNumerous staff members have complained to Tanner, who was called \"kiddo\" by a board member, about discrimination, according to the complaint. Less qualified white candidates were frequently hired over more experienced women and minorities, the lawsuit says. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe three most recent full-time CEOs, all of whom were women or minorities, saw short tenures because the board consistently interfered with their management of the company, Tanner claims. She alleges board members conducted secret investigations to undermine them and justify their firings.\n\nTanner brings several claims for gender discrimination, retaliation and breach of contract. She seeks unspecified damages.\n\nIn Tanner's place, three board members and longtime media leaders have formed an office of the CEO: Jenna Weiss-Berman, Gary Knell and LaFontaine Oliver, who is also serving as interim acting president. New York Public Radio didn't immediately respond to a request for comment.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/new-york-public-radio-ceo-sues-discrimination-retaliation-1236775179",
-      "published_at": "2026-12-11T22:12:14+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 448,
-      "extracted_at": "2026-12-11T22:13:33.396378+00:00",
-      "updated_at": "2026-12-11T22:13:33.396378+00:00"
     }
   ]
 }
