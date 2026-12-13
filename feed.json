@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-13T21:04:44.217Z"
+    "updated_at": "2026-12-13T21:16:39.186Z"
   },
   "articles": [
+    {
+      "id": "f84bf678-7547-4015-a07f-4c0d112bb022",
+      "title": "I Just Found Out The Real Reason Timothée Chalamet Shaved His Head For Dune: Part Three",
+      "summary": "The death of an icon (Timothée Chalamet's hair).",
+      "content": "There's a lot to look forward to with the imminent release of Dune Part: Three . Fans are set to see more of Anya Taylor Joy’s Aleia Atreides , learn why Florence Pugh's Empress Irulan is covered in clay and of course, witness the epic conclusion to Paul Atreides' story. Aside from all that, fans have also long known that Timothée Chalamet rocks a shaved head in this installment, though it was never clear why he had to cut off his iconic locks. Well, as I've just learned, there's a practical answer.\n\nPugh suggested it may have been to make the character darker and more intimidating, which makes sense as Atreides emerges as a leader and a warlike figure in Part Three . However, Chalamet suggested that the head shave may have had more practical implications rather than thematic ones, as he recalled some exchanges with director Denis Villeneuve . Chalamet said (as shared on Instagram ):\n\nThis actually makes a lot of sense. When a person's hair is so dense and constantly changing day to day, it’s hard to keep it consistent for a film shoot. It would almost be impossible to make Chalamet’s hair look exactly the same every day considering how curly it is, and how unpredictable the desert weather can be. Based on these comments, it sounds like it's been an issue for Villeneuve for years, and the filmmaker was tired of dealing with it. I definitely wouldn't have expected Chalamet to have a shaved head, but I understand how it solves a lot of logistical problems.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/reason-timothee-chalamet-shaved-head-dune-part-three",
+      "published_at": "2026-12-13T21:11:34+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/rCFzM9X73hJxKeiBJuHhrU-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 261,
+      "extracted_at": "2026-12-13T21:16:27.329841+00:00",
+      "updated_at": "2026-12-13T21:16:27.329841+00:00"
+    },
     {
       "id": "b22fecc6-4034-48d7-aca4-cdc939f2349e",
       "title": "Lee Majors Tribute: 'Bionic Woman's Lindsay Wagner Recounts Her \"Fondest Memories\" With 'Six Million Dollar Man' Co-Star",
@@ -742,21 +757,6 @@
       "word_count": 671,
       "extracted_at": "2026-12-13T16:14:15.103884+00:00",
       "updated_at": "2026-12-13T16:14:15.103884+00:00"
-    },
-    {
-      "id": "59e3e6d6-0eb9-4f0a-923f-da948546d912",
-      "title": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
-      "summary": "Universal Film is the first major studio to cross $2 billion at the North American box office in 2026. This is all before Disney dominates the holiday season with Marvel Studio's Avengers: Doomsday. The milestone marks the second time in Universal's history that the Studio has crossed the $2 billion threshold domestically in a single […]",
-      "content": "Universal Film is the first major studio to cross $2 billion at The North American box office in 2026. This is all before Disney dominants the holiday season with Marvel Studio's Avengers: Doomsday.\n\nThe milestone marks the second time in Universal&#x2019;s history that the Studio has crossed the $2 billion threshold domestically in a single calendar year, following its record-setting performance in 2015.\n\nEarlier this year, the studio was the first to cross $5 billion at the global box office and $3 billion at the international box office this year. Related Stories News 'Violent Night 2' Review: David Harbour Is Back As Kickass Santa Who Gets Down And Naughty In A Shopping Mall Of Terror For This Nutty Franchise News 'Snoop': Hercy Miller Will Portray Master P, Zachariah Rogers Is The D.O.C., & Tyquan Givens Set As Original Character In Universal's Snoop Dogg Biopic\n\n&#x201C;2026 has been an extraordinary year for Universal, and becoming the first studio to surpass $2 billion at the domestic box office is another defining achievement in a year filled with historic milestones,&#x201D; said Jim Orr, President, Domestic Theatrical Distribution, Universal Pictures. &#x201C;This accomplishment is a testament to the creative ambition of our filmmakers and teams, the remarkable breadth of our slate and the enduring power of theatrical storytelling to captivate audiences nationwide.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nOther notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio with Nintendo and Illumination's The Super Mario Galaxy Movie , followed by Michael and Christopher Nolan's The Odyssey .\n\nThere were other big achievements including The Odyssey becoming Universal's highest-grossing film of all time and Curry Barker's Obsession becoming Focus Features' highest-grossing release.\n\nUniversal movies occupy 40% of the American Film Institute&#x2019;s Motion Pictures of the Year with Disclosure Day , Elsinore , Obsession and The Odyssey .\n\nHighlights of Universal's 2026 domestic box office performance include:",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106",
-      "published_at": "2026-12-13T16:10:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2021/10/Universal-Pictures-Logo.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 386,
-      "extracted_at": "2026-12-13T16:28:15.412286+00:00",
-      "updated_at": "2026-12-13T16:28:15.412286+00:00"
     }
   ]
 }
