@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-13T00:51:01.466Z"
+    "updated_at": "2026-12-13T01:08:57.017Z"
   },
   "articles": [
+    {
+      "id": "d713deb7-3b47-4f2e-a284-f3923e744988",
+      "title": "Pixar's Up House Was Made In Real Life (And You Gotta See It To Believe It)",
+      "summary": "Carl Fredricksen would approve!",
+      "content": "I remember watching Pixar's Up for the first time and having a big question: Could a ton of balloons actually carry a house off the ground? I figured the answer was no, but then I saw a team just took off in a tiny house suspended by 600 helium-filled balloons with their sights set on beating a Guinness World Record.\n\nIsn't this amazing? I love when people use their free will like this. While many of us are happy to watch movies like Up at home with a Disney+ subscription or our beloved physical copies, the passengers of what's been called \"The Challenge Cluster\" are actually living the movie. And the flying house's FAA registration number was N878UP, as another fun nod to one of the best Pixar movies .\n\nThe voyage had the current record-holder for the longest-duration flight by helium balloons piloting it. Trappe was able to remain airborne for 13 hours, 36 minutes and 57 seconds during a journey he completed in April 2010 under 57 balloons. They were hoping to stay above ground (up to 18k feet off the ground) for 24 hours. They made it about eight hours before landing the house safely in California. They didn't complete their journey, but it's still amazing that they showed us all that 2009's Up isn't impossible, and \"Adventure Is Out There!\"\n\nThis isn't the first time Up has inspired real-life events. Back in 2014, a couple in Santa Clara, California, decided to re-paint their home like the movie for their kids, but were met with backlash from their cranky neighbors . Aside from Up 's iconic house, the movie has long been thought of as having one of the saddest first few minutes of a movie ever made, as well. Some argue the beginning is better than the animated film itself. All that's to say, Up truly has some unforgettable elements that are very much still impacting people today.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/pixar-up-house-made-real-life",
+      "published_at": "2026-12-13T01:06:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/uBAqStyn6MGXFks8Gf2fEe-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 322,
+      "extracted_at": "2026-12-13T01:08:44.859066+00:00",
+      "updated_at": "2026-12-13T01:08:44.859066+00:00"
+    },
     {
       "id": "a36c8686-29b5-473f-840f-e6afc3a12329",
       "title": "'You Deserve Each Other' Author Says Rom-Com Is \"Not A True Adaptation\": \"Almost Everything Of Mine Was Erased\"",
@@ -742,21 +757,6 @@
       "word_count": 625,
       "extracted_at": "2026-12-12T19:32:30.838279+00:00",
       "updated_at": "2026-12-12T19:32:30.838279+00:00"
-    },
-    {
-      "id": "c4579973-c45f-4d03-9e01-278ea6c75614",
-      "title": "Michael Weatherly Weighed In On THAT Kiss In The NCIS Fall Finale, And Now I Have A Theory",
-      "summary": "What is Tony up to?",
-      "content": "Warning! Spoilers ahead for the NCIS fall finale, “The Chair.” You can stream it now with a Paramount+ subscription .\n\nWeatherly’s return to NCIS this season as Tony DiNozzo has been great for the Mothership. Not only do we get to see an OG cast member back in the bullpen and working with the team, but Tony is now officially in charge of NCIS following the death of Rocky Carroll’s Leon Vance. While it hasn’t been too bad so far with him in charge, he is taking on more than he’s used to and acting differently. To that point, in Season 24's midseason finale, “The Chair,” Tony got closer to Pentagon official Erin Marsh and eventually kissed her.\n\nI was not expecting Tony to kiss someone, and I really wasn't expecting this to be the cliffhanger we were left on.\n\nSince Weatherly basically admitted there’s more to the kiss than viewers can see, I’m thinking this might not be cheating. Or at least, that’s what I’m hoping.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/michael-weatherly-tony-erin-marsh-kiss-ncis-fall-finale-theory",
-      "published_at": "2026-12-12T19:27:03+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/wgaFL2HZpkbKqf6kLCBK9E-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 167,
-      "extracted_at": "2026-12-12T19:32:29.567706+00:00",
-      "updated_at": "2026-12-12T19:32:29.567706+00:00"
     }
   ]
 }
