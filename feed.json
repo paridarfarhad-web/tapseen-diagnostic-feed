@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-13T02:33:01.694Z"
+    "updated_at": "2026-12-13T02:37:01.293Z"
   },
   "articles": [
+    {
+      "id": "21f3f221-d893-47b9-a528-77d7e87f6b6a",
+      "title": "JonBenét Ramsey's Family Reacts To Netflix Series, Says She \"Deserves Justice, Not Another Made-For-TV Movie\"",
+      "summary": "After 30 years, the family of JonBenét Ramsey is still seeking justice for her killing, which is the subject of Netflix's latest true crime series. Following Thursday's release of The Murder of JonBenét Ramsey, the late child beauty pageant winner's family claimed that \"no one involved ever contacted us,\" declaring that their daughter and sister […]",
+      "content": "After 30 years, the family of JonBen&#xE9;t Ramsey is still seeking justice for her killing, which is the subject of Netflix 's latest true crime series.\n\nFollowing Thursday's release of The Murder of JonBen&#xE9;t Ramsey , the late child beauty pageant winner's family claimed that \"no one involved ever contacted us,\" declaring that their daughter and sister \"deserves justice, not another made-for-TV movie.\"\n\n\"We know nothing about this Netflix show as we were not contacted and have not been involved in any way, therefore we are unable to make meaningful comments,\" said her father John Bennett Ramsey in a statement to NBC News . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nJonBen&#xE9;t's brother Burke told the outlet, \"My sister JonBen&#xE9;t was a kindergartner when she was brutally murdered nearly thirty years ago. Her killer still walks free. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"Netflix is releasing a series about JonBen&#xE9;t's murder and our family,\" he added. \"No one involved ever contacted us. When we asked to see it first, Netflix said no. JonBen&#xE9;t deserves justice, not another made-for-TV movie. Our focus remains on finding the person who killed her.\"\n\nOn the morning of Dec. 26, 1996, 6-year-old JonBen&#xE9;t Ramsey was reported missing by her parents, hours before her body was discovered in the basement of the family's Boulder, Colorado home. Thirty years later, her murder remains unsolved.\n\nCreated by Harrison Query, Tommy Wallach and Richard LaGravenese, Netflix's six-part series stars Clive Owen and Melissa McCarthy as JonBen&#xE9;t's parents John Bennett and Patsy Ramsey, exploring the family's life before and after her killing.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008",
+      "published_at": "2026-12-13T02:35:21+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/JBR_103_CL_1029_0480r.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 321,
+      "extracted_at": "2026-12-13T02:36:49.423503+00:00",
+      "updated_at": "2026-12-13T02:36:49.423503+00:00"
+    },
     {
       "id": "a615d1ef-e1ae-49c7-bd5c-7ca55a0c895b",
       "title": "The Apothecary Diaries Fans Can't Watch the Most Crucial Anime Scene",
@@ -742,21 +757,6 @@
       "word_count": 1025,
       "extracted_at": "2026-12-12T20:36:35.027904+00:00",
       "updated_at": "2026-12-12T20:36:35.027904+00:00"
-    },
-    {
-      "id": "bd0f3920-d0e3-4a52-a1b8-aa779264beb8",
-      "title": "Al Leong, Bill &#038; Ted and Die Hard Actor, Dead at 75",
-      "summary": "Al Leong, iconic martial artist and actor, has passed away at age 75 following complications from a recent stroke. Leong, best known for Die Hard and Lethal Weapon, as well as his role as Genghis Khan in Bill &#38; Ted's Excellent Adventure, died Thursday at a hospital in Burbank, California, according to a spokesperson for […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Al Leong, iconic martial artist and actor, has passed away at age 75 following complications from a recent stroke. Leong, best known for Die Hard and Lethal Weapon , as well as his role as Genghis Khan in Bill & Ted 's Excellent Adventure , died Thursday at a hospital in Burbank, California, according to a spokesperson for his family, who reported the event to The Hollywood Reporter .\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/al-leong-bill-ted-and-die-hard-actor-dead-at-75",
-      "published_at": "2026-12-12T20:23:24+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 127,
-      "extracted_at": "2026-12-12T20:24:32.463259+00:00",
-      "updated_at": "2026-12-12T20:24:32.463259+00:00"
     }
   ]
 }
