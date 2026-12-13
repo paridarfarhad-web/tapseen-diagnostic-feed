@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-13T00:06:58.467Z"
+    "updated_at": "2026-12-13T00:10:56.192Z"
   },
   "articles": [
+    {
+      "id": "9ff82c22-a38e-4fa8-9aa4-b0be5c92b5dd",
+      "title": "I Just Found Out LOTR's Iconic Second Breakfast Scene Only Happened Because Of A Snowstorm!",
+      "summary": "\"What about second breakfast?\"",
+      "content": "There are a handful of lines from The Lord of the Rings movies that I think about often. “My precious,” “You shall not pass” and “One does not simply walk into Mordor” (which inspired the legendary meme ) are some of them. Another very important quote to me is “What about second breakfast?” That scene is iconic and funny, and learning about the Hobbits meals is so gosh darn endearing. However, it turns out we almost didn’t get that scene in The Fellowship of the Ring , and we have a snowstorm to thank for its inclusion.\n\nWith that in mind, director Peter Jackson realized they shouldn’t move. So he put a stop to the walking, and decided the Hobbits were hungry. And that, my friends, is how we got this sequence involving the Hobbits and Aragorn, as Monaghan explained:\n\nThe Lord of the Rings cast member went on to say that this line is unique to the movie and “doesn’t even occur in the books.” Now, second breakfast is in The Hobbit ; it’s mentioned in Chapter 2. So, it did have to do with Tolkien. However, per CBR , the iconic line Pippin says in the movie The Fellowship of the Ring is unique to the film itself.\n\nAfter that, a couple of apples come flying at the hobbits, with one hitting Pippin in the head, and they move on. Overall, it’s a short moment, but it really is hard to imagine the beloved Fellowship of the Ring without it. So, thank goodness for that snowstorm.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/lord-of-the-rings-second-breakfast-scene-happened-snowstorm-dominic-monaghan",
+      "published_at": "2026-12-13T00:06:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/gMwEQe8GtfzzGkFHcNgvQE-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 258,
+      "extracted_at": "2026-12-13T00:10:41.999071+00:00",
+      "updated_at": "2026-12-13T00:10:41.999071+00:00"
+    },
     {
       "id": "6d36481a-437f-4dd3-8aa6-602468d264c3",
       "title": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
@@ -742,21 +757,6 @@
       "word_count": 850,
       "extracted_at": "2026-12-12T19:22:30.404469+00:00",
       "updated_at": "2026-12-12T19:22:30.404469+00:00"
-    },
-    {
-      "id": "cc4d1c30-c964-4e86-8b7a-1ab7fff74cb0",
-      "title": "An Exec Just Dropped A Big Frozen III Update, And It’s Getting Me Pumped",
-      "summary": "I have no chill.",
-      "content": "Between the release of Toy Story 5, Hoppers and Hexed , this was another solid year to be a fan of Walt Disney Studios. Now, as we look ahead to the upcoming Disney movies coming out in 2027, I don't think there's a bigger release from the studio than Frozen III . I mean, there's no way it's not one of the highest-grossing films of the year, right? I've already been hyped for Anna and Elsa's next chapter, but the latest update has me ready to bundle up and return to the icy destination of Arendelle... like, tomorrow.\n\nWhoa, the production for Frozen III sounds like it's really moving along. Bush's update speaks very highly of the project on the 2027 movie schedule. Meanwhile, I love hearing that a bunch of songs have been finished and there's a mix of comedy and emotion in it that we've come to expect from a Frozen movie.\n\nHowever, perhaps the most exciting reveal we've had about the movie so far was when the D23 audience saw a teaser that briefly introduced another female ice-powered character who comes out of an Aurora Borealis portal. We don't know who this character is yet, or which talented actress is behind the voice , but I know the development really piqued my interest.\n\nUsually new Disney trailers come out next to other Disney releases. Honestly, I wouldn't be surprised if we got our first teaser in front of Avengers: Doomsday next weekend. However, I could also see it happening in front of Pixar's Gatto , coming out March 5 or ahead of Star Wars: Starfighter hitting theaters on May 28.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/jared-bush-big-frozen-3-update-getting-pumped",
-      "published_at": "2026-12-12T19:09:11+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/UBZDswfqAnasFzGNsoZiK9-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 273,
-      "extracted_at": "2026-12-12T19:12:28.680696+00:00",
-      "updated_at": "2026-12-12T19:12:28.680696+00:00"
     }
   ]
 }
