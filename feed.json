@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-13T05:45:12.458Z"
+    "updated_at": "2026-12-13T05:59:12.275Z"
   },
   "articles": [
+    {
+      "id": "e06ec3b7-8288-4718-a554-19bdcc800203",
+      "title": "Mick Jagger Crashes Robert De Niro's 'SNL' Nativity Sketch As Mary's Bickering Mother",
+      "summary": "As Robert De Niro returned to Saturday Night Live for his fourth hosting gig, he was joined by an old friend. In a nativity sketch on this weekend's episode, the 2x Oscar winner was joined by Mick Jagger as Mary's (Ashley Padilla) bickering parents, who visit her and Joseph at the inn to see their […]",
+      "content": "As Robert De Niro returned to Saturday Night Live for his fourth hosting gig, he was joined by an old friend.\n\nIn a nativity sketch on this weekend's episode, the 2x Oscar winner was joined by Mick Jagger as Mary's (Ashley Padilla) bickering parents, who visit her and Joseph at the inn to see their grandson.\n\n\"They hate me!\" Mikey Day's Joseph whined to Mary.\n\nJagger arrived in drag as Mary's mother, while De Niro gloated, \"We got a room 'cuz we called ahead.\"\n\n\"Always call ahead,\" insisted Jagger. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nWhile holding her grandson, Jagger said in a thick Jersey accent, \"Oh my god! He looks just like God!\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThis weekend's Saturday Night Live marks Robert De Niro's fourth time hosting, while Slayyyter's made her debut Studio 8H performance as musical guest.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058",
+      "published_at": "2026-12-13T05:58:36+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-9.52.40-PM.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 203,
+      "extracted_at": "2026-12-13T05:58:59.403373+00:00",
+      "updated_at": "2026-12-13T05:58:59.403373+00:00"
+    },
     {
       "id": "7c852232-39e1-4d89-86a3-1727bac9a6c3",
       "title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
@@ -742,21 +757,6 @@
       "word_count": 445,
       "extracted_at": "2026-12-12T21:44:35.542627+00:00",
       "updated_at": "2026-12-12T21:44:35.542627+00:00"
-    },
-    {
-      "id": "66ad43b3-cf00-4278-916f-4e44d516ac58",
-      "title": "I Didn’t See Scrubs’ Charlie Twist Coming, But I Understand Zach Braff’s Reason For Pitching It",
-      "summary": "The hits just keep coming for J.D.",
-      "content": "The second season of Scrubs ' revival has officially wrapped up on the 2026 TV schedule , and the show still seems to have fans captivated. As viewers continue to get reacquainted with their favorites at Sacred Heart, the series has also been introducing new characters, such as Rachel Bilson’s Charlie, who first appeared in the Season 1 finale after meeting Zach Braff 's J.D. in the hospital gift shop. While things seemed to have been going well for the couple in Season 2, there was a Charlie twist I didn't see coming. Still, Braff's reason for pitching it makes sense.\n\nBraff told Us Weekly he was actually the one who pitched the idea to the writers, and he also stressed his love for Bilson. Per the actor/EP, the pitch was more so done at J.D.’s expense:\n\nTo put it simply, I was a fan of Charlie and J.D. Their relationship was so new, and after Elliot, J.D. definitely needed some change in his life. Plus, I love that Braff and Bilson still have a lot of love for each other, even 20 years after The Last Kiss . With all that said, I do get where Braff is coming from. J.D. has given Sean a hard time for dating Elliot. And on an even worse note, J.D. and Elliot were both so wrapped up in their new relationships before their partners ultimately ended up with each other. Braff couldn’t help but laugh at the coincidence:\n\nAnyone who has watched Scrubs knows that J.D. hasn’t exactly had the best luck with love. It took him forever to land Elliot, and even then, they had a complicated relationship, and as the revival revealed, that ended in divorce. Also, I can't help but chuckle over the fact that Braff finds J.D.'s romantic stumbles so funny. Considering that, I wonder if the character will ever actually find a permanent partner. If Braff’s take is anything to go off, though, that doesn’t seem likely.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/scrubs-zach-braff-talks-charlie-relationship-twist-jd",
-      "published_at": "2026-12-12T21:31:41+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/HgSVimmo4YUHpbw9VeE8PP-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 330,
-      "extracted_at": "2026-12-12T21:38:35.223116+00:00",
-      "updated_at": "2026-12-12T21:38:35.223116+00:00"
     }
   ]
 }
