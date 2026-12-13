@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-13T00:24:58.217Z"
+    "updated_at": "2026-12-13T00:35:01.974Z"
   },
   "articles": [
+    {
+      "id": "a36c8686-29b5-473f-840f-e6afc3a12329",
+      "title": "'You Deserve Each Other' Author Says Rom-Com Is \"Not A True Adaptation\": \"Almost Everything Of Mine Was Erased\"",
+      "summary": "With Penn Badgley and Meghann Fahy giving You Deserve Each Other the rom-com treatment, the film doesn't seem to provide a happy ever after for the book's author. Sarah Hogle, who penned the 2020 romance novel on which the Abby Kohn/Marc Silverstein-helmed movie is based, said the film \"is not a true adaptation\" and that […]",
+      "content": "With Penn Badgley and Meghann Fahy giving You Deserve Each Other the rom-com treatment, the film doesn't seem to provide a happy ever after for the book's author.\n\nSarah Hogle , who penned the 2020 romance novel on which the Abby Kohn/Marc Silverstein-helmed movie is based, said the film \"is not a true adaptation\" and that \"almost everything of mine was erased\" from the final cut of the Amazon MGM Studios title, which premieres Jan. 6 on Prime Video.\n\n\"My wonderful readers, I want to say thank you for all the love you've shown You Deserve Each Other over the past six years,\" she wrote on Instagram . \"And I'm sorry to confirm what you likely suspect if you've watched the movie trailer - which is that it is not a true adaptation. Let me preface this post with: There are a billion things happening in the world right now that are more important than this, and I am enormously lucky in so many ways. But I do think that I am entitled to one (1) post sharing my thoughts. Spoilers ahead!\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nHogle continued, \"Think of your favorite scene from the book. Are you imagining it? Okay, here goes. It isn't in the movie. Think of your favorite line of dialogue. It isn't in the movie.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nIn You Deserve Each Other , Meghann Fahy and Penn Badgley play picture-perfect couple Naomi and Nick, whose wedding day is fast approaching. But when the notoriously non-committal bride begins getting cold feet, the pair secretly schemes to get the other to call off the nuptials.\n\nThe author emphasized \"none of it\" from her book made it into the film. \"Almost everything of mine was erased and I'll never understand why. If my story wasn't deemed good enough to make it into the screenplay, then why adapt this book in the first place? If all they wanted was the basic premise, then why not just write a similar one and leave mine alone, so that I'd at least have the option of selling film rights to someone who might keep the story largely the same? These changelings Nick Rose and Naomi Duncan are strangers to me. Now I'll never see Nicholas Rose and Naomi Westfield come to life on a screen,\" said Hogle. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"The long and short of it is that I made a naive leap of trust, sold my film rights, and this is the outcome,\" she added. \"I'm heartbroken but I do appreciate that the title remains the same, at least. Hopefully it'll encourage new people to pick up the book. But to my readers who have been looking forward to this, I'm sorry & I'm right there with you. Thank you for caring.\"\n\nDirected by Kohn and Silverstein, the pair co-wrote the feature adaptation of You Deserve Each Other along with Marc Basch and Brett Haley.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/you-deserve-each-other-author-not-true-adaptation-1237248990",
+      "published_at": "2026-12-13T00:34:22+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/YDEO_2026_UT_250715_PARJEO_04774RC_3000.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 569,
+      "extracted_at": "2026-12-13T00:34:45.200125+00:00",
+      "updated_at": "2026-12-13T00:34:45.200125+00:00"
+    },
     {
       "id": "61b06305-b3b2-4c36-b7f2-639ae1398910",
       "title": "I’m All For Justin Hartley’s Colter Finding Romance On Tracker, And The EP Addressed The Haters",
@@ -742,21 +757,6 @@
       "word_count": 167,
       "extracted_at": "2026-12-12T19:32:29.567706+00:00",
       "updated_at": "2026-12-12T19:32:29.567706+00:00"
-    },
-    {
-      "id": "6439e321-9d8e-4f5f-85ac-ee245dc2e2bb",
-      "title": "The Best Gifts for the Collectors, Gamers, and Toy Fans in Your Life",
-      "summary": "",
-      "content": "When readers purchase products after clicking links in our articles, Comicbook.com may earn an affiliate commission. Affiliate relationships have no impact on editorial ratings and reviews.",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/crate/news/best-gifts-collectors-gamers-toy-fans",
-      "published_at": "2026-12-12T19:21:49+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 26,
-      "extracted_at": "2026-12-12T19:22:30.270288+00:00",
-      "updated_at": "2026-12-12T19:22:30.270288+00:00"
     }
   ]
 }
