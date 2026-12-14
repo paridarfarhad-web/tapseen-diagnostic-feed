@@ -1,9 +1,27 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-14T06:43:06.519Z
+Last Updated: 2026-12-14T06:57:06.290Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition
+[1] Meta Mess: Outages Hinder Instagram, WhatsApp &#038; Other Zuckerberg Platforms Worldwide
+Source: Deadline | Status: expanded | Words: 187
+Published: 2026-12-14T06:56:46+00:00
+URL: https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324
+------------------------------------------------------------
+SUMMARY:
+Mark Zuckerberg's Meta is experiencing disruptions and throttles globally throughout its social media empire, the company has confirmed. "We are aware that some people are having trouble accessing Meta platforms," the Menlo Park, CA based tech behemoth said late Sunday as Instagram, WhatsApp, Facebook and Muse to varying degree all proved frozen or only partially […]
+
+CONTENT / EXTRACTED DETAILS:
+Mark Zuckerberg 's Meta is experiencing disruptions and throttles globally throughout its social media empire, the company has confirmed.
+
+"We are aware that some people are having trouble accessing Meta platforms," the Menlo Park, CA based tech behemoth said late Sunday as Instagram , WhatsApp , Facebook and Muse to varying degree all proved frozen or only partially working. "We're working to get things back to normal as quickly as possible and we apologize for any inconvenience," Meta added.
+
+Additionally, on the company's MetaStatus page, designed to "monitor and check the status of Meta business products," the Facebook Ads platform, Marketing API and the WhatsApp Business platform were all listed as having "high disruptions." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+MORE Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+============================================================
+[2] Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition
 Source: Deadline | Status: expanded | Words: 389
 Published: 2026-12-14T06:42:32+00:00
 URL: https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316
@@ -27,7 +45,7 @@ Kinolights is now expected to integrate Watch&#x2019;s content review and recomm
 In addition to global players such as Netflix, Disney+ and Prime Video, Watcha&#x2019;s competition in the Korean market include local streamers Tving, Wavve and Coupang Play, the latter owned by e-commerce giant Coupang. TVing, backed primarily by CJ ENM, and Wavve, backed by SK Telecom and three leading Korean broadcasters, announced merger plans in 2023 that have failed to materialise due to shareholder disagreements.
 
 ============================================================
-[2] 2028 Democratic National Convention Will Take Place In Philadelphia
+[3] 2028 Democratic National Convention Will Take Place In Philadelphia
 Source: Deadline | Status: expanded | Words: 356
 Published: 2026-12-14T04:53:08+00:00
 URL: https://deadline.com/2026/12/2028-democratic-national-convention-philadelphia-1237249297
@@ -49,7 +67,7 @@ Pennsylvania Gov. Josh Shapiro, who is on many shortlists of Democratic presiden
 Dates for the Republican National Convention have yet to be announced, though it is likely to happen later in August, offering yet another ratings bump for network and cable news outlets. That confab is being held in Houston.
 
 ============================================================
-[3] 5 Things One Piece Fans Need to Look Forward to in 2027
+[4] 5 Things One Piece Fans Need to Look Forward to in 2027
 Source: ComicBook.com | Status: expanded | Words: 1026
 Published: 2026-12-14T04:02:17+00:00
 URL: https://comicbook.com/anime/list/5-things-one-piece-fans-need-to-look-forward-to-in-2027
@@ -87,7 +105,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] Why Woody Harrelson Missed the 'Cheers' Reunion at the 'NBC100' Live Celebration
+[5] Why Woody Harrelson Missed the 'Cheers' Reunion at the 'NBC100' Live Celebration
 Source: The Hollywood Reporter | Status: expanded | Words: 458
 Published: 2026-12-14T03:54:05+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/why-woody-harrelson-missed-cheers-reunion-nbc100-1236775774
@@ -113,7 +131,7 @@ Harrelson was far from the only NBC star to miss the marquee event celebrating t
 Since starring in Cheers , for which he won a best supporting actor in a comedy series Emmy in 1989, Harrelson has appeared in films such as White Men Can't Jump, Indecent Proposal, Natural Born Killers and The People vs. Larry Flynt as well as the The Hunger Games, Now You See Me and Zombieland franchises. On TV, he has lead roles in True Detective and Brothers .
 
 ============================================================
-[5] Doomsday vs Dune 3’s Estimated Opening Weekends Reveal How Much More the Avengers Will Make
+[6] Doomsday vs Dune 3’s Estimated Opening Weekends Reveal How Much More the Avengers Will Make
 Source: ComicBook.com | Status: expanded | Words: 603
 Published: 2026-12-14T03:37:02+00:00
 URL: https://comicbook.com/movies/news/doomsday-vs-dune-3s-estimated-opening-weekends-reveal-how-much-more-the-avengers-will-make
@@ -143,7 +161,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] 5 Mutant Abilities From Marvel Comics That Are Too OP for the MCU X-Men Reboot
+[7] 5 Mutant Abilities From Marvel Comics That Are Too OP for the MCU X-Men Reboot
 Source: ComicBook.com | Status: expanded | Words: 1146
 Published: 2026-12-14T03:23:00+00:00
 URL: https://comicbook.com/comics/list/5-mutant-abilities-from-marvel-comics-that-are-too-op-for-the-mcu-x-men-reboot
@@ -183,7 +201,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] Denis Villeneuve Reveals The "Most Important Decision" He'll Make For His Bond Movie
+[8] Denis Villeneuve Reveals The "Most Important Decision" He'll Make For His Bond Movie
 Source: Deadline | Status: expanded | Words: 722
 Published: 2026-12-14T03:06:30+00:00
 URL: https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288
@@ -219,7 +237,7 @@ It doesn't, however sound like Villeneuve will be bound by rules in his choices 
 &#x201C;Look, my job is just to make a great Bond movie,&#x201D; he continued. &#x201C;That&#x2019;s it. There is something so free about that thought for me&#x2026; It&#x2019;s not about performing for anyone other than for Bond. I adore this idea, and I feel that I&#x2019;m doing the right thing at the right moment.&#x201D;
 
 ============================================================
-[8] 90 Day Fiancé: The Other Way Put Jessy To Work On The Farm, And I Need To Discuss Why I Hate These Scenes
+[9] 90 Day Fiancé: The Other Way Put Jessy To Work On The Farm, And I Need To Discuss Why I Hate These Scenes
 Source: CinemaBlend | Status: expanded | Words: 276
 Published: 2026-12-14T03:01:00+00:00
 URL: https://www.cinemablend.com/television/90-day-fiance-the-other-way-jessy-farm-reason-hate-these-scenes
@@ -239,7 +257,7 @@ It seems like anytime someone lives in the countryside or has farmland, 90 Day F
 Those are just a few examples, and every time, I just have to question why they were included. Jessy is never going to work on a farm, nor did she express a desire to. Vittorio does not look like he's ever worked on a farm. So why is it important to know how she feels about farm animals and how their pens smell?
 
 ============================================================
-[9] “Why Would He Say That?” Doomsday x Fortnite Trailer Just Spoiled a Major Doctor Doom Backstory Detail
+[10] “Why Would He Say That?” Doomsday x Fortnite Trailer Just Spoiled a Major Doctor Doom Backstory Detail
 Source: ComicBook.com | Status: expanded | Words: 598
 Published: 2026-12-14T02:41:57+00:00
 URL: https://comicbook.com/movies/news/why-would-he-say-that-doomsday-x-fortnite-trailer-just-spoiled-a-major-doctor-doom-backstory-detail
@@ -273,7 +291,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] Joe Carnahan Used AI to Help Him Write 'Bad Boys 5' in Less Than a Month
+[11] Joe Carnahan Used AI to Help Him Write 'Bad Boys 5' in Less Than a Month
 Source: The Hollywood Reporter | Status: expanded | Words: 875
 Published: 2026-12-14T02:40:44+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761
@@ -319,7 +337,7 @@ Speaking on The Hollywood Reporter 's documentary roundtable , DuVernay said tha
 "People are not wrong to question what this new technology will bring. There&#x2019;s fear, there&#x2019;s anger about it. People are losing their jobs, artists&#x2019; work is being stolen and things are being faked," she said. "For me, the ends justified the means [because] these tools [allowed me] to illuminate the real images that we had and to give them dimensionality, bring them into a space of really being seen as human, not just as history."
 
 ============================================================
-[11] Crunchyroll Confirms Release Date for Major Action Anime Revival After 14 Years - Watch Trailer
+[12] Crunchyroll Confirms Release Date for Major Action Anime Revival After 14 Years - Watch Trailer
 Source: ComicBook.com | Status: expanded | Words: 594
 Published: 2026-12-14T02:36:39+00:00
 URL: https://comicbook.com/anime/news/crunchyroll-confirms-release-date-for-major-action-anime-revival-after-14-years-watch-trailer
@@ -347,7 +365,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[12] Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party
+[13] Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party
 Source: Variety | Status: expanded | Words: 450
 Published: 2026-12-14T02:30:19+00:00
 URL: https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638
@@ -373,7 +391,7 @@ Before their deaths, the Reiners had a cause they had been working on for severa
 "It's enough already. He needs to be out," Jake Reiner said. A judge recommended in September that Williams' conviction be thrown out, and he is now awaiting a verdict from the Texas Court of Criminal Appeals. Jake Reiner says he looks at Williams almost like an older brother. "There have been times where I, specifically, have asked for his advice on certain things. specifically to deal with, like, how the hell do I get through this?" he told NBC News.
 
 ============================================================
-[13] The Long-Awaited Sequel to a 90s Fantasy Is Dominating Streaming Despite a Massive Divide Between Critics and Audiences
+[14] The Long-Awaited Sequel to a 90s Fantasy Is Dominating Streaming Despite a Massive Divide Between Critics and Audiences
 Source: ComicBook.com | Status: expanded | Words: 669
 Published: 2026-12-14T02:30:00+00:00
 URL: https://comicbook.com/movies/news/the-long-awaited-sequel-to-a-90s-fantasy-is-dominating-streaming-despite-a-massive-divide-between-critics-and-audiences
@@ -397,7 +415,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] DC Built Up One Of Batman's Biggest Foes For 7 Months Before Giving Him His First Appearance In This Comic
+[15] DC Built Up One Of Batman's Biggest Foes For 7 Months Before Giving Him His First Appearance In This Comic
 Source: ComicBook.com | Status: expanded | Words: 549
 Published: 2026-12-14T01:58:00+00:00
 URL: https://comicbook.com/collectibles/news/dc-built-up-one-of-batmans-biggest-foes-for-a-year-before-giving-him-his-first-appearance-in-this-comic
@@ -417,7 +435,7 @@ Despite being a milestone issue, and being awarded a relatively high grade, this
 Is Ra's al Ghul one of Batman's most dangerous foes? Let us know in the comments.
 
 ============================================================
-[15] Major Action Anime Confirms 2027 Return for Final Arc - Watch Trailer
+[16] Major Action Anime Confirms 2027 Return for Final Arc - Watch Trailer
 Source: ComicBook.com | Status: expanded | Words: 540
 Published: 2026-12-14T01:46:16+00:00
 URL: https://comicbook.com/anime/news/major-action-anime-confirms-2027-return-for-final-arc-watch-trailer
@@ -445,7 +463,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[16] Jason Statham's Explosive 2026 Flop Battles Arnold Schwarzenegger's Santa on Streaming
+[17] Jason Statham's Explosive 2026 Flop Battles Arnold Schwarzenegger's Santa on Streaming
 Source: ComicBook.com | Status: expanded | Words: 712
 Published: 2026-12-14T01:45:00+00:00
 URL: https://comicbook.com/movies/news/jason-stathams-explosive-2026-flop-battles-arnold-schwarzeneggers-santa-on-streaming
@@ -469,7 +487,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[17] Rebecca Romijn Debunks Reported Condition for Returning as Mystique: “Not True”
+[18] Rebecca Romijn Debunks Reported Condition for Returning as Mystique: “Not True”
 Source: ComicBook.com | Status: expanded | Words: 592
 Published: 2026-12-14T01:37:54+00:00
 URL: https://comicbook.com/movies/news/rebecca-romijn-debunks-reported-condition-for-returning-as-mystique-not-true
@@ -497,7 +515,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] One Year Later, Jake Reiner Sets The Record Straight About His Parents' Death
+[19] One Year Later, Jake Reiner Sets The Record Straight About His Parents' Death
 Source: Deadline | Status: expanded | Words: 310
 Published: 2026-12-14T01:22:04+00:00
 URL: https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264
@@ -521,7 +539,7 @@ The oldest Reiner sibling also said the story did not comport with what he knew 
 "My dad and my mom would not have a public argument with my brother, They knew better. It wouldn't happen," he said.
 
 ============================================================
-[19] Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City's 44th Mayor
+[20] Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City's 44th Mayor
 Source: Variety | Status: expanded | Words: 472
 Published: 2026-12-14T01:20:35+00:00
 URL: https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623
@@ -555,7 +573,7 @@ She invited the public to measure her administration's progress and hold it acco
 &#x201C;There will be days when what we are able to get done falls short of what you should expect from us,&#x201D; she said. &#x201C;But even on those hard days, I promise you this: I will always, always be honest with you about what we're facing.&#x201D;
 
 ============================================================
-[20] This Underrated Ethan Hawke Action Thriller Is the Perfect New Year's Eve Movie
+[21] This Underrated Ethan Hawke Action Thriller Is the Perfect New Year's Eve Movie
 Source: ComicBook.com | Status: expanded | Words: 858
 Published: 2026-12-14T01:17:00+00:00
 URL: https://comicbook.com/movies/feature/this-underrated-ethan-hawke-action-thriller-is-the-perfect-new-years-eve-movie
@@ -587,7 +605,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] Santa Claus Got the Superman Treatment in One of the Best Modern Christmas Comics
+[22] Santa Claus Got the Superman Treatment in One of the Best Modern Christmas Comics
 Source: ComicBook.com | Status: expanded | Words: 866
 Published: 2026-12-14T01:14:00+00:00
 URL: https://comicbook.com/comics/feature/santa-claus-got-the-superman-treatment-in-one-of-the-best-modern-christmas-comics
@@ -617,7 +635,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Marvel Confirms Vision's New Superhero Name, and It's Way Better Than the Fan Creation
+[23] Marvel Confirms Vision's New Superhero Name, and It's Way Better Than the Fan Creation
 Source: ComicBook.com | Status: expanded | Words: 575
 Published: 2026-12-14T00:53:24+00:00
 URL: https://comicbook.com/tv-shows/news/marvel-confirms-visions-new-superhero-name-and-its-way-better-than-the-fan-creation
@@ -643,7 +661,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’
+[24] Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’
 Source: Variety | Status: expanded | Words: 507
 Published: 2026-12-14T00:40:08+00:00
 URL: https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605
@@ -669,7 +687,7 @@ While anything related to the director&#x2019;s Bond remains a ways away, anothe
 "Dune: Part Three" hits theaters on Dec. 18.
 
 ============================================================
-[24] 5 Movies Everyone Forgets Are Actually Set During Christmas
+[25] 5 Movies Everyone Forgets Are Actually Set During Christmas
 Source: ComicBook.com | Status: expanded | Words: 1103
 Published: 2026-12-14T00:34:00+00:00
 URL: https://comicbook.com/movies/list/5-movies-everyone-forgets-are-actually-set-during-christmas
@@ -707,7 +725,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] Marshals Keeps Namedropping Taylor Sheridan’s Yellowstone Character. So, Will He Ever Appear?
+[26] Marshals Keeps Namedropping Taylor Sheridan’s Yellowstone Character. So, Will He Ever Appear?
 Source: CinemaBlend | Status: expanded | Words: 1300
 Published: 2026-12-14T00:21:00+00:00
 URL: https://www.cinemablend.com/television/marshals-namedropping-taylor-sheridan-yellowstone-character-travis-appear
@@ -757,7 +775,7 @@ Television Marshals Boss Explains How Yellowstone's Jimmy Shows Up In Season 2, 
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[26] Robert Downey Jr. Made A Key Tony Stark Point While Filming Iron Man, And I’m Glad Marvel Stuck With It
+[27] Robert Downey Jr. Made A Key Tony Stark Point While Filming Iron Man, And I’m Glad Marvel Stuck With It
 Source: CinemaBlend | Status: expanded | Words: 277
 Published: 2026-12-14T00:06:00+00:00
 URL: https://www.cinemablend.com/movies/robert-downey-jr-made-tony-stark-point-filming-iron-man-marvel
@@ -773,7 +791,7 @@ Anyone who’s seen Favreau’s hit 2008 superhero film likely knows that the st
 Many would probably agree that there are plenty of stories in which unlikely and unsavory protagonists go through personality changes after they’ve had a life-changing event. Thankfully, that’s not the case with Tony. Sure, the character’s moral compass is strengthened as that first film goes on, and that continues throughout his MCU journey, which culminates with him making the ultimate sacrifice in Avengers: Endgame . However, Tony never becomes the totally upstanding and respectable hero archetype. He maintains his snark, cynicism and indulgent tendencies. Honestly, those attributes are what make him one of the most enduring characters not just in the MCU but in cinema history.
 
 ============================================================
-[27] 5 Underpowered Superman Villains That Could Actually Beat Him With 1 Upgrade
+[28] 5 Underpowered Superman Villains That Could Actually Beat Him With 1 Upgrade
 Source: ComicBook.com | Status: expanded | Words: 1349
 Published: 2026-12-13T23:49:00+00:00
 URL: https://comicbook.com/comics/list/5-underpowered-superman-villains-that-could-actually-beat-him-with-1-upgrade
@@ -813,7 +831,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] Dungeon Crawler Carl Creator Confirms the TV Show's Big Rule, And Everyone Agrees
+[29] Dungeon Crawler Carl Creator Confirms the TV Show's Big Rule, And Everyone Agrees
 Source: ComicBook.com | Status: expanded | Words: 570
 Published: 2026-12-13T23:23:56+00:00
 URL: https://comicbook.com/tv-shows/news/dungeon-crawler-carl-creator-confirms-the-tv-shows-big-rule-and-everyone-agrees
@@ -837,7 +855,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] This Jurassic Park-Inspired Playset Is One of the Absolute Rarest G.I. Joes Ever Produced
+[30] This Jurassic Park-Inspired Playset Is One of the Absolute Rarest G.I. Joes Ever Produced
 Source: ComicBook.com | Status: expanded | Words: 1173
 Published: 2026-12-13T23:09:00+00:00
 URL: https://comicbook.com/collectibles/news/this-jurassic-park-inspired-playset-is-one-of-the-absolute-rarest-g-i-joes-ever-produced
@@ -871,7 +889,7 @@ Spider-Man's supporting cast is hard to beat, but my favorite is hands down Capt
 I hadn't thought of Captain Marvel. Honestly, I haven't read much Captain Marvel in a long time.
 
 ============================================================
-[30] Where Do Prince Harry And Meghan Markle Stand With The Royal Family Amid Christmas Planning?
+[31] Where Do Prince Harry And Meghan Markle Stand With The Royal Family Amid Christmas Planning?
 Source: CinemaBlend | Status: expanded | Words: 337
 Published: 2026-12-13T23:06:00+00:00
 URL: https://www.cinemablend.com/streaming-news/where-prince-harry-meghan-markle-stand-royal-family-christmas
@@ -889,7 +907,7 @@ There’s reportedly been tension between Prince Harry and his relatives since h
 For clarity, however, neither Prince Harry nor Meghan Markle have provided a concrete reason for moving back to the UK with their kids, Archie and Lilibet. More recently, the family celebrated Thanksgiving in England and, after the holidays, they’ll allegedly resume their search for a permanent home , given their currently staying with friends in the Cotswolds. Whether or not they’ll reconcile with the royal family in the coming year remains to be seen.
 
 ============================================================
-[31] 'Book of Mormon' Broadway Crew Member Dies From Heart Attack Before Saturday Matinee
+[32] 'Book of Mormon' Broadway Crew Member Dies From Heart Attack Before Saturday Matinee
 Source: Deadline | Status: expanded | Words: 209
 Published: 2026-12-13T22:45:38+00:00
 URL: https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252
@@ -909,7 +927,7 @@ Saturday's matinee was canceled after the audience had seated in the wake of Dix
 As Broadway stagehand for 35 years, Dixon served as the flyman on The Book of Mormon , raising and lowering scenery, curtains, lighting and other stage effects from the theater's fly zone above the stage.
 
 ============================================================
-[32] Every Order 66 Survivor Darth Vader Hunted (But Why Didn't He Beat #1?)
+[33] Every Order 66 Survivor Darth Vader Hunted (But Why Didn't He Beat #1?)
 Source: ComicBook.com | Status: expanded | Words: 1830
 Published: 2026-12-13T22:27:00+00:00
 URL: https://comicbook.com/tv-shows/list/every-order-66-survivor-darth-vader-hunted-but-why-didnt-he-beat-1
@@ -957,7 +975,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell &#038; More Remember The "Legend" As "A Good Man And A True Professional"
+[34] Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell &#038; More Remember The "Legend" As "A Good Man And A True Professional"
 Source: Deadline | Status: expanded | Words: 579
 Published: 2026-12-13T22:25:45+00:00
 URL: https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235
@@ -987,7 +1005,7 @@ CNN's Jake Tapper shared a childhood letter he wrote to Majors, along with an In
 On Saturday, Majors died at age 87 . In a statement from his wife Faith, she announced that he "passed away peacefully, surrounded by love."
 
 ============================================================
-[34] I Just Learned Matt Damon ‘Felt The Urge’ And Improvised A Key Line In The Odyssey
+[35] I Just Learned Matt Damon ‘Felt The Urge’ And Improvised A Key Line In The Odyssey
 Source: CinemaBlend | Status: expanded | Words: 296
 Published: 2026-12-13T22:25:01+00:00
 URL: https://www.cinemablend.com/movies/matt-damon-improvised-key-line-the-odyssey-penelope
@@ -1007,7 +1025,7 @@ As Damon and Nolan have worked on three films together, it’s clear the two hav
 The We Bought a Zoo actor also co-wrote the 2002 arthouse film Gerry with Gus Van Sant and Casey Affleck . A decade later, Damon collaborated with John Krasinski to write the screenplay for Promised Land . Then, in 2021, the talented actor/screenwriter reunited with Affleck to write The Last Duel alongside Nicole Holofcener. With all of these screenwriting credits, it’s clear that Damon was the perfect man to lend his rich words to The Odyssey ’s screenplay.
 
 ============================================================
-[35] Don Toliver's 'Nitrous' Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10
+[36] Don Toliver's 'Nitrous' Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10
 Source: Variety | Status: expanded | Words: 417
 Published: 2026-12-13T22:13:23+00:00
 URL: https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587
@@ -1029,7 +1047,7 @@ Among the four other albums that held over on the chart that are not Christmas c
 Ella Langley's "Dandelion" remained in the mix at No. 7, and Noah Kahan's "The Great Divide" hangs in there amid the Christmas competition at No. 9.
 
 ============================================================
-[36] ‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater
+[37] ‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater
 Source: Variety | Status: expanded | Words: 361
 Published: 2026-12-13T22:12:00+00:00
 URL: https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594
@@ -1055,7 +1073,7 @@ News first broke of the incident on Saturday, when ABC7 reported that a member o
 &#x201C;The Book of Mormon&#x201D; won nine Tony Awards when it opened, including best musical, best original score, best direction and best scenic design. The show, written by Trey Parker, Robert Lopez and Matt Stone, follows two Mormon missionaries sent to Uganda to convert members of the local village. Andrew Rannells and Josh Gad originated the leading roles of Elder Price and Elder Cunningham.
 
 ============================================================
-[37] Charlie Hunnam's New Heist Show Is Giving Me Serious GTA VI Vibes, And I Can't Wait
+[38] Charlie Hunnam's New Heist Show Is Giving Me Serious GTA VI Vibes, And I Can't Wait
 Source: CinemaBlend | Status: expanded | Words: 299
 Published: 2026-12-13T22:05:00+00:00
 URL: https://www.cinemablend.com/streaming-news/charlie-hunnam-new-heist-show-criminal-giving-serious-gta-vi-vibes-cant-wait-adria-arjona-emilia-clarke-luke-evans
@@ -1071,7 +1089,7 @@ First, it should be noted that the show is actually two stories, based on two in
 The series, which adapts two volumes, 1 and 2 of the Criminal series (vol. 2 is called “Lawless”), will be split into two miniseries of four episodes each. The first four, the one with Hunnam and Arjona, drops on January 13. The second series, which stars Luke Evans and Emilia Clarke , will drop two weeks later on the 27th. I’m not sure how the two will cross over, but they are two separate stories. The supporting cast is impressive, too. Richard Jenkins, Kadeem Hardison, Logan Browning, John Hawkes, and Gus Halper all play parts in the main cast, with supporting roles from Garrett Hedlund and Michael Mando.
 
 ============================================================
-[38] Xbox Leak Reveals Surprise Return of Xbox One Launch Game After 13 Years
+[39] Xbox Leak Reveals Surprise Return of Xbox One Launch Game After 13 Years
 Source: ComicBook.com | Status: expanded | Words: 519
 Published: 2026-12-13T22:03:25+00:00
 URL: https://comicbook.com/gaming/news/xbox-one-launch-game-return
@@ -1099,7 +1117,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]
+[40] Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]
 Source: ComicBook.com | Status: expanded | Words: 570
 Published: 2026-12-13T21:49:21+00:00
 URL: https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive
@@ -1123,7 +1141,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[40] Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang
+[41] Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang
 Source: The Hollywood Reporter | Status: expanded | Words: 607
 Published: 2026-12-13T21:46:43+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/azealia-banks-nyc-concert-canceled-jacky-liang-comments-backlash-1236775723
@@ -1153,7 +1171,7 @@ On Saturday, Menin wrote on X that the rapper's "concert no longer appears on So
 Banks initially said on Friday that her show was postponed. "Ive [sic] already postponed it sis," she wrote on X. "The chinese psyop has a weeks worth a news cycle in nyc shelf life. I'll wait…."
 
 ============================================================
-[41] Marvel Comics Built Its Legacy by Taking Chances and Somewhere Along the Way It Forgot How
+[42] Marvel Comics Built Its Legacy by Taking Chances and Somewhere Along the Way It Forgot How
 Source: ComicBook.com | Status: expanded | Words: 1440
 Published: 2026-12-13T21:43:00+00:00
 URL: https://comicbook.com/comics/feature/marvel-comics-built-its-legacy-by-taking-chances-and-somewhere-along-the-way-it-forgot-how
@@ -1193,7 +1211,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Dragon Ball GT Should Continue With Its Own Separate Timeline
+[43] Dragon Ball GT Should Continue With Its Own Separate Timeline
 Source: ComicBook.com | Status: expanded | Words: 834
 Published: 2026-12-13T21:35:56+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-gt-should-continue-with-its-own-separate-timeline
@@ -1225,7 +1243,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] 'Young Sheldon' Star Annie Potts Clarifies Her Criticism of the Show's Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’
+[44] 'Young Sheldon' Star Annie Potts Clarifies Her Criticism of the Show's Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’
 Source: Variety | Status: expanded | Words: 385
 Published: 2026-12-13T21:28:56+00:00
 URL: https://variety.com/2026/tv/news/annie-potts-criticizes-media-young-sheldon-1236973563
@@ -1249,7 +1267,7 @@ In the book, released in October, Potts called out the scene set decades after t
 &#x201C;Young Sheldon&#x201D; was so successful that the Sheldon Cooper-focused &#x201C;Big Bang Theory&#x201D; prequel inspired its own spinoff, &#x201C; Georgie & Mandy&#x2019;s First Marriage ,&#x201D; which premiered in 2024.
 
 ============================================================
-[44] Doctor Doom Arrived At Disneyland, And I Can’t Get Over This Photo Of The Long Line
+[45] Doctor Doom Arrived At Disneyland, And I Can’t Get Over This Photo Of The Long Line
 Source: CinemaBlend | Status: expanded | Words: 297
 Published: 2026-12-13T21:25:46+00:00
 URL: https://www.cinemablend.com/theme-parks/doctor-doom-arrived-disneyland-long-line-photo
@@ -1267,7 +1285,7 @@ As a Disney Adult, I’ve waited in some long lines over the years, including wa
 From videos, it appears that Disney cast members escort groups of 30 or so people into the Sanctum where Doctor Doom sits on a throne surrounded by the Haazareth witches. Guests then get to interact with Doom and take selfies with him as he makes his way through the group. All in all, it sounds like a pretty cool experience. Though, if I were waiting four hours, I’d like to have the option of a Disney PhotoPass photographer taking my picture.
 
 ============================================================
-[45] I Just Found Out The Real Reason Timothée Chalamet Shaved His Head For Dune: Part Three
+[46] I Just Found Out The Real Reason Timothée Chalamet Shaved His Head For Dune: Part Three
 Source: CinemaBlend | Status: expanded | Words: 261
 Published: 2026-12-13T21:11:34+00:00
 URL: https://www.cinemablend.com/movies/reason-timothee-chalamet-shaved-head-dune-part-three
@@ -1283,7 +1301,7 @@ Pugh suggested it may have been to make the character darker and more intimidati
 This actually makes a lot of sense. When a person's hair is so dense and constantly changing day to day, it’s hard to keep it consistent for a film shoot. It would almost be impossible to make Chalamet’s hair look exactly the same every day considering how curly it is, and how unpredictable the desert weather can be. Based on these comments, it sounds like it's been an issue for Villeneuve for years, and the filmmaker was tired of dealing with it. I definitely wouldn't have expected Chalamet to have a shaved head, but I understand how it solves a lot of logistical problems.
 
 ============================================================
-[46] 'Bionic Woman's Lindsay Wagner Pays Tribute To Lee Majors, Recounts "Fondest Memories" With 'Six Million Dollar Man' Co-Star
+[47] 'Bionic Woman's Lindsay Wagner Pays Tribute To Lee Majors, Recounts "Fondest Memories" With 'Six Million Dollar Man' Co-Star
 Source: Deadline | Status: expanded | Words: 385
 Published: 2026-12-13T21:03:00+00:00
 URL: https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192
@@ -1309,7 +1327,7 @@ After first appearing as bionically enhanced tennis player Jaime Sommers in a 19
 Majors and Wagner reprised their roles in the TV movies The Return of the Six Million Dollar Man and the Bionic Woman (1987), Bionic Showdown: The Six Million Dollar Man and the Bionic Woman (1989) and Bionic Ever After? (1994), which concludes with Steve and Jaime tying the knot.
 
 ============================================================
-[47] 1994 SNES Exclusive Game Re-Released for the First Time on Modern Consoles
+[48] 1994 SNES Exclusive Game Re-Released for the First Time on Modern Consoles
 Source: ComicBook.com | Status: expanded | Words: 466
 Published: 2026-12-13T21:02:46+00:00
 URL: https://comicbook.com/gaming/news/snes-exclusive-game-1994-re-released
@@ -1335,7 +1353,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[48] A-Caroling They Go: A Guide to 2026's New Holiday Pop, Including Olivia Rodrigo, Alanis Morissette, Hilary Duff, EJAE and Lana Del Rey
+[49] A-Caroling They Go: A Guide to 2026's New Holiday Pop, Including Olivia Rodrigo, Alanis Morissette, Hilary Duff, EJAE and Lana Del Rey
 Source: Variety | Status: expanded | Words: 2732
 Published: 2026-12-13T20:59:05+00:00
 URL: https://variety.com/2026/music/news/new-holiday-singles-christmas-album-olivia-rodrigo-ejae-1236973554
@@ -1397,7 +1415,7 @@ Various Artists, &#x201C;The Nice List: Studio Cast Recording&#x201D; (Center St
 Various artists, &#x201C;Snowed In: A Merge Records Holiday Album" (Merge) Initially designed by its co-CEOS Laura Ballance and Mac McCaughan to curate the crunchy psy-pop scene of Durham, North Carolina in the 1990s &#x2013; such as their band, Superchunk &#x2013; Merge Records has been an eccentric warehouse of eclectic oddities such as experimental space-soul goddess Dawn Richard, Philly-based indie-skronker Rosali, the cinematic New Pornographers, and whatever it is the Fruit Bats do. They each present their own versions of the Hosanna-on-High in this new, lo-fi Christmas music package. Christian Euman, &#x201C;Xmas Euman&#x201D; (Chill Tone Records) Los Angeles-based drummer-composer Christian Euman has made a name for himself on that city&#x2019;s improvisational set just in time for that entire scene to have blown up as a haven for intuitive, instrumental musicality and exploration. That's courtesy (mainly) of the peeps of the SML collective, such as saxophonist Josh Johnson and bassist Anna Butterss &#x2013; both of whom famously took part in Flea&#x2019;s free-everything debut solo album, &#x201C;Honora,&#x201D; and its 2026 tour. Despite being that town&#x2019;s most instinctive avant-garde drummer, Euman is also fond of lustrous melodicism, and enlisted Johnson, Butterss and ever-so-atonal vocalist Michael Mayo to adventurously interpret the likes of &#x201C;Winter Wonderland&#x201D; and &#x201C;I Saw Three Ships&#x201D; in soft, smokey, stately, cool jazz fashion with its wintry winds blowing more soto voce than we&#x2019;re used to hearing from this wild group of players.
 
 ============================================================
-[49] Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I'm a Person With Independent Thought’
+[50] Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I'm a Person With Independent Thought’
 Source: Variety | Status: expanded | Words: 371
 Published: 2026-12-13T20:52:57+00:00
 URL: https://variety.com/2026/film/news/russell-brand-wife-mouthpiece-prison-1236973561
@@ -1415,36 +1433,4 @@ Previously, Gallacher shared a message from Brand in prison on the show, in whic
 &#x201C;We were set guidelines, which I'm continuing to honor. So I reiterate that,&#x201D; she continued during Sunday&#x2019;s video. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 Earlier this month, Brand submitted an appeal against his convictions, though no further comment was given by the Met Police. Further allegations against Brand have also been reported since his initial sentencing.
-
-============================================================
-[50] Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: "The Man Earned His Stripes"
-Source: The Hollywood Reporter | Status: expanded | Words: 696
-Published: 2026-12-13T20:34:36+00:00
-URL: https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681
-------------------------------------------------------------
-SUMMARY:
-Majors, known for his roles in 'The Big Valley,' 'The Six Million Dollar Man' and 'The Fall Guy,' died Saturday at age 87.
-
-CONTENT / EXTRACTED DETAILS:
-Lee Majors' friends, former co-stars and fellow industry notables are paying tribute to the actor following his death at 87 .
-
-Majors, known for his roles in The Big Valley , The Six Million Dollar Man and The Fall Guy , died Saturday, his fourth wife, Faith, told People . His cause of death wasn't immediately available. &#x201C;Lee and I shared nearly 32 years, and I will always be grateful for our time together and all that we shared. I will cherish those years forever,&#x201D; Faith said.
-
-Bruce Campbell, Lindsay Wagner, William Shatner, Rob Lowe, Lou Diamond Phillips and Robert Davi are among those who have taken to social media to share heartfelt words about Majors. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization("minsize") ; }); Related Stories Music Deen Castronovo, Journey Drummer, Dies at 62 TV Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87
-
-On the TV series Ash vs Evil Dead , Majors portrayed Brock Williams, the father of Campbell's character, Ash Williams, from 2016-18. Following his death, Campbell wrote on X, "I had the distinct pleasure of working with this man on Ash Vs. Evil Dead , where he played Ash&#x2019;s dad. Perfect casting. What a hoot!"
-
-"Lee was an old-school professional," he added. "Never left the set when he was working. Never needed anything. 'Lee, water? Coffee? Wanna go back to your trailer?' His reply was always the same: 'I&#x2019;m good.' He was good, all right. Appearing in 3 different TV shows, each over 100 episodes. What a run! The stories! The man earned his stripes. Thanks for the fun, Lee. Safe travels."
-
-Wagner, who worked with Majors on several projects, including The Six Million Dollar Man and The Bionic Woman , wrote on Instagram, "I&#x2019;m having a hard time finding the words to say goodbye to Lee. Initially, Lee and I spent gruelling hours together filming The Six Million Dollar Man and The Bionic Woman . It wasn't until later, during the reunion movies when we had a more relaxed schedule, that our friendship really began to grow." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
-
-"Some of my fondest memories are from the years that followed, traveling and doing conventions together. I'd look over and see Lee smiling, chatting and enjoying his time with fans. Then he'd turn to me and ask, 'When's lunch?' That's the Lee I'll remember. Faith, I&#x2019;m thinking of you and the whole family. Sending love and support," she concluded.
-
-Shatner, who briefly collaborated with Majors on The Six Million Dollar Man and $#*! My Dad Says , shared, "I am saddened to hear of the passing of Lee Majors. He was a good man and a true professional; someone who carried himself with quiet strength and never needed the spotlight to prove it. My thoughts are with his wife Faith, his family, and everyone who knew and loved him."
-
-Lowe wrote in a tribute on X, "Like every 70&#x2019;s kid, I mourn the loss of Lee Majors, the six million dollar man. Today, I will run in slow-mo in his honor!"
-
-Phillips, who starred with Majors in the 2004 Western film The Trail to Hope Rose , shared, "Gasped this morning when I learned of Lee Majors&#x2019; passing. He was always so kind and warm to me and I was proud to be considered a friend. When we filmed Trail To Hope Rose with Ernie Borgnine, I knew how blessed I was to be working with Legends."
-
-Davi, who appeared in two episodes of The Fall Guy with Majors, also wrote on X, "Am saddened by the Passing of my friend Lee Majors - I have known him since I guest starred in The Fall Guy season 2 and Season 4 then GTA - we remained friends and spoke - he was a wonderful person and A GREAT AMERICAN RIP LEE PRAYERS MY DEAR FRIEND." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
 
