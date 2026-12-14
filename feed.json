@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-14T22:31:42.985Z"
+    "updated_at": "2026-12-14T22:33:44.980Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 408,
       "extracted_at": "2026-12-14T22:31:29.746872+00:00",
       "updated_at": "2026-12-14T22:31:29.746872+00:00"
+    },
+    {
+      "id": "c80a094c-c83d-4f33-9f90-aa6583a66390",
+      "title": "'Crystal Lake' Renewed For Season 2 At Peacock",
+      "summary": "Peacock's Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
+      "content": "Peacock 's Friday the 13th prequel series Crystal Lake has been renewed for a second season.\n\nThe slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her young, sickly son Jason (Callum Vinson) tragically drowned in the town lake almost a year before. When two strangers arrive at Pam&#x2019;s door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees? blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nIn addition to Cardellini, the series regular cast also includes William Catlett, Devin Kessler, Cameron Scoggins, and Gwendolyn Sundstrom. Vinson recurs alongside Nick Cordileone, Joy Suprano, Danielle Kotch, and Phoenix Parnevik. Jonathan Tison played an older version of Jason Voorhees in the Season 1 finale of Crystal Lake . Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nIn October, Kane revealed he had plans for how the story should continue if the show was renewed for a second season, which goes beyond the main character.\n\n\"It&#x2019;s not just Pam&#x2019;s story; it&#x2019;s Crystal Lake, so you have all of the peripheral characters who are interesting to me,\" he told Deadline in October . \"You have the opportunity for this to be more of a Twin Peaks -y kind of vibe, with Ralph and with Dorf and Trudy and all of those characters. There&#x2019;s a lot more to get into with them. But obviously, the nexus is always gonna be Pam and Jason and their story.&#x201D;",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "published_at": "2026-12-14T22:30:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/10/NUP_207978_01144_264d6a.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 332,
+      "extracted_at": "2026-12-14T22:33:30.443792+00:00",
+      "updated_at": "2026-12-14T22:33:30.443792+00:00"
     },
     {
       "id": "0646d23e-9960-4fdf-b39f-5ca7b6fe6684",
@@ -742,21 +757,6 @@
       "word_count": 288,
       "extracted_at": "2026-12-14T21:37:27.215534+00:00",
       "updated_at": "2026-12-14T21:37:27.215534+00:00"
-    },
-    {
-      "id": "d09a6ae2-1707-4c88-a17c-ad395af2406f",
-      "title": "Why Are Many Of Bari Weiss’ CBS News Staffers Choosing To Leave? Network Sources Drop Claims",
-      "summary": "CBS News is undergoing some major changes.",
-      "content": "CBS News has reportedly seen some significant setbacks in recent months, with one being declining viewership for several of its shows. For example, 60 Minutes ’ ratings have been a topic of concern that editor-in-chief Bari Weiss has had to address since the series’ creative overhaul. Now, Weiss and her company are experiencing even more changes due to voluntary buyouts that have been offered to employees. It’s been reported that numerous staffers have chosen to leave, and insiders are dropping claims on their reasoning.\n\nSince Weiss was hired by Skydance (then-Paramount Skydance) CEO David Ellison to head up CBS News, a sum of employees have allegedly taken issues with her editorial decisions . Some reports have claimed that some employees have positive thoughts on working with Weiss . Meanwhile, though, others have alleged that her means of communicating and running staff meetings leaves a lot to be desired. Some former employees have also accused her of initiating news bias in coverage, though Weiss has denied that.\n\nA spokesperson for CBS News did respond to this report, however, and refuted the claim that the company was in a less-than-positive position due to the layoffs. The person stated that the “anonymous sources are plain wrong” and that the brand continues to produce “high-quality journalism.” Said network official didn’t provide any specific information in regard to employees opting for buyouts. It remains to be seen whether any execs might provide clarity on that aspect of the situation.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/why-cbs-news-staffers-leaving-network-bari-weiss",
-      "published_at": "2026-12-14T20:23:41+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/wymiTn9xP3GLpothFMiXo7-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 244,
-      "extracted_at": "2026-12-14T20:25:24.511262+00:00",
-      "updated_at": "2026-12-14T20:25:24.511262+00:00"
     }
   ]
 }
