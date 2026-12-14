@@ -1,9 +1,37 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-14T07:01:06.374Z
+Last Updated: 2026-12-14T07:21:09.164Z
 Website: https://tapseen.com
 
 ============================================================
-[1] China Box Office: 'Karry Wang’s Concert' Tops Chart Ahead of 'Les Miserables' Adaptation
+[1] BBC Won't Be Funded By "Netflix Tax," Says Andy Burnham
+Source: Deadline | Status: expanded | Words: 464
+Published: 2026-12-14T07:20:44+00:00
+URL: https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334
+------------------------------------------------------------
+SUMMARY:
+The British prime minister has ruled out funding the BBC through a so-called "Netflix tax" that would extend the licence fee to commercial streaming services. In comments to journalists en route to the G20 summit in Miami, Andy Burnham said he will not ask Netflix or Disney users to pay for the BBC, even if […]
+
+CONTENT / EXTRACTED DETAILS:
+The British prime minister has ruled out funding the BBC through a so-called "Netflix tax" that would extend the licence fee to commercial streaming services.
+
+In comments to journalists en route to the G20 summit in Miami, Andy Burnham said he will not ask Netflix or Disney users to pay for the BBC, even if they don't watch the UK broadcaster.
+
+&#x201C;Other political parties have created the impression that there will be a top-up tax on top of the licence fee &#x2014; a Netflix tax. I can say that any such thing is categorically ruled out," he said, per The Guardian . Related Stories News BBC Boss "Desperate" For Clarity On Funding As He Rues Chaos Over UK Broadcaster's Future News BBC Chart Show Refuses To Play "Tasteless" AI Song Protesting Against "Netflix Tax"
+
+"People will not pay any more than the licence fee, whatever that is, and that&#x2019;s a thing I can say. We&#x2019;re not having a levy on top of the licence fee. That&#x2019;s not happening and it&#x2019;s firmly ruled out.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Burnham is set to decide this week how the BBC will be financed, but ditching the "Netflix tax" means months of government planning will be undone.
+
+Extending the licence fee to commercial streamers has been Culture Secretary Lisa Nandy's preferred way forward, but the idea has faced a fierce backlash over the past two weeks in the UK.
+
+In his comments to journalists, Burnham said he was committed to the &#x201C;principle&#x201D; of a licence fee, which suggests that his thinking has also evolved beyond a household levy &#x2014; the second option on the table.
+
+Burnham did not elaborate on how the licence fee could be updated to ensure that the BBC is funded sustainably. Currently, 94% of the UK uses the BBC, but only 80% pay the &#xA3;180 ($233) licence fee.
+
+Burnham said: &#x201C;I&#x2019;m really clear, I&#x2019;ve got to act in this role in the national interest even if at times it makes you unpopular. I am really clear that the BBC is one of, I think, Britain&#x2019;s proudest achievements; we all have our gripes about it, but by and large it has served the country hugely, home and abroad, and I believe it needs to be set up for the future. That&#x2019;s my judgment: it&#x2019;s in the interests of our country to set it up for the future.&#x201D;
+
+============================================================
+[2] China Box Office: 'Karry Wang’s Concert' Tops Chart Ahead of 'Les Miserables' Adaptation
 Source: Variety | Status: expanded | Words: 402
 Published: 2026-12-14T06:59:03+00:00
 URL: https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659
@@ -27,13 +55,13 @@ Warner Bros. Pictures&#x2019; DC Studios body-horror thriller " Clayface " round
 Mainland China's overall weekend box office reached $20.2 million, marking a modest uptick from the prior week's sluggish corridor. Year-to-date box office revenue stands at $4.88 billion, trailing the same period in 2025 by 34.7%.
 
 ============================================================
-[2] Meta Mess: Outages Hinder Instagram, WhatsApp &#038; Other Zuckerberg Platforms Worldwide
+[3] Meta Mess: Outages Hinder Instagram, WhatsApp &#038; Other Zuckerberg Platforms Worldwide
 Source: Deadline | Status: expanded | Words: 187
 Published: 2026-12-14T06:56:46+00:00
 URL: https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324
 ------------------------------------------------------------
 SUMMARY:
-Mark Zuckerberg's Meta is experiencing disruptions and throttles globally throughout its social media empire, the company has confirmed. "We are aware that some people are having trouble accessing Meta platforms," the Menlo Park, CA based tech behemoth said late Sunday as Instagram, WhatsApp, Facebook and Muse to varying degree all proved frozen or only partially […]
+Mark Zuckerberg's Meta is experiencing disruptions and throttles globally throughout its social media empire, the company has confirmed. "We are aware that some people are having trouble accessing Meta platforms," the Menlo Park, CA based tech behemoth said late Sunday as Instagram, WhatsApp, Threads, Facebook and Muse to varying degree all proved frozen or only […]
 
 CONTENT / EXTRACTED DETAILS:
 Mark Zuckerberg 's Meta is experiencing disruptions and throttles globally throughout its social media empire, the company has confirmed.
@@ -45,7 +73,7 @@ Additionally, on the company's MetaStatus page, designed to "monitor and check t
 MORE Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[3] Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition
+[4] Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition
 Source: Deadline | Status: expanded | Words: 389
 Published: 2026-12-14T06:42:32+00:00
 URL: https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316
@@ -69,7 +97,7 @@ Kinolights is now expected to integrate Watch&#x2019;s content review and recomm
 In addition to global players such as Netflix, Disney+ and Prime Video, Watcha&#x2019;s competition in the Korean market include local streamers Tving, Wavve and Coupang Play, the latter owned by e-commerce giant Coupang. TVing, backed primarily by CJ ENM, and Wavve, backed by SK Telecom and three leading Korean broadcasters, announced merger plans in 2023 that have failed to materialise due to shareholder disagreements.
 
 ============================================================
-[4] 2028 Democratic National Convention Will Take Place In Philadelphia
+[5] 2028 Democratic National Convention Will Take Place In Philadelphia
 Source: Deadline | Status: expanded | Words: 356
 Published: 2026-12-14T04:53:08+00:00
 URL: https://deadline.com/2026/12/2028-democratic-national-convention-philadelphia-1237249297
@@ -91,7 +119,7 @@ Pennsylvania Gov. Josh Shapiro, who is on many shortlists of Democratic presiden
 Dates for the Republican National Convention have yet to be announced, though it is likely to happen later in August, offering yet another ratings bump for network and cable news outlets. That confab is being held in Houston.
 
 ============================================================
-[5] 5 Things One Piece Fans Need to Look Forward to in 2027
+[6] 5 Things One Piece Fans Need to Look Forward to in 2027
 Source: ComicBook.com | Status: expanded | Words: 1026
 Published: 2026-12-14T04:02:17+00:00
 URL: https://comicbook.com/anime/list/5-things-one-piece-fans-need-to-look-forward-to-in-2027
@@ -129,7 +157,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] Why Woody Harrelson Missed the 'Cheers' Reunion at the 'NBC100' Live Celebration
+[7] Why Woody Harrelson Missed the 'Cheers' Reunion at the 'NBC100' Live Celebration
 Source: The Hollywood Reporter | Status: expanded | Words: 458
 Published: 2026-12-14T03:54:05+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/why-woody-harrelson-missed-cheers-reunion-nbc100-1236775774
@@ -155,7 +183,7 @@ Harrelson was far from the only NBC star to miss the marquee event celebrating t
 Since starring in Cheers , for which he won a best supporting actor in a comedy series Emmy in 1989, Harrelson has appeared in films such as White Men Can't Jump, Indecent Proposal, Natural Born Killers and The People vs. Larry Flynt as well as the The Hunger Games, Now You See Me and Zombieland franchises. On TV, he has lead roles in True Detective and Brothers .
 
 ============================================================
-[7] Doomsday vs Dune 3’s Estimated Opening Weekends Reveal How Much More the Avengers Will Make
+[8] Doomsday vs Dune 3’s Estimated Opening Weekends Reveal How Much More the Avengers Will Make
 Source: ComicBook.com | Status: expanded | Words: 603
 Published: 2026-12-14T03:37:02+00:00
 URL: https://comicbook.com/movies/news/doomsday-vs-dune-3s-estimated-opening-weekends-reveal-how-much-more-the-avengers-will-make
@@ -185,7 +213,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] 5 Mutant Abilities From Marvel Comics That Are Too OP for the MCU X-Men Reboot
+[9] 5 Mutant Abilities From Marvel Comics That Are Too OP for the MCU X-Men Reboot
 Source: ComicBook.com | Status: expanded | Words: 1146
 Published: 2026-12-14T03:23:00+00:00
 URL: https://comicbook.com/comics/list/5-mutant-abilities-from-marvel-comics-that-are-too-op-for-the-mcu-x-men-reboot
@@ -225,7 +253,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] Denis Villeneuve Reveals The "Most Important Decision" He'll Make For His Bond Movie
+[10] Denis Villeneuve Reveals The "Most Important Decision" He'll Make For His Bond Movie
 Source: Deadline | Status: expanded | Words: 722
 Published: 2026-12-14T03:06:30+00:00
 URL: https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288
@@ -261,7 +289,7 @@ It doesn't, however sound like Villeneuve will be bound by rules in his choices 
 &#x201C;Look, my job is just to make a great Bond movie,&#x201D; he continued. &#x201C;That&#x2019;s it. There is something so free about that thought for me&#x2026; It&#x2019;s not about performing for anyone other than for Bond. I adore this idea, and I feel that I&#x2019;m doing the right thing at the right moment.&#x201D;
 
 ============================================================
-[10] 90 Day Fiancé: The Other Way Put Jessy To Work On The Farm, And I Need To Discuss Why I Hate These Scenes
+[11] 90 Day Fiancé: The Other Way Put Jessy To Work On The Farm, And I Need To Discuss Why I Hate These Scenes
 Source: CinemaBlend | Status: expanded | Words: 276
 Published: 2026-12-14T03:01:00+00:00
 URL: https://www.cinemablend.com/television/90-day-fiance-the-other-way-jessy-farm-reason-hate-these-scenes
@@ -281,7 +309,7 @@ It seems like anytime someone lives in the countryside or has farmland, 90 Day F
 Those are just a few examples, and every time, I just have to question why they were included. Jessy is never going to work on a farm, nor did she express a desire to. Vittorio does not look like he's ever worked on a farm. So why is it important to know how she feels about farm animals and how their pens smell?
 
 ============================================================
-[11] “Why Would He Say That?” Doomsday x Fortnite Trailer Just Spoiled a Major Doctor Doom Backstory Detail
+[12] “Why Would He Say That?” Doomsday x Fortnite Trailer Just Spoiled a Major Doctor Doom Backstory Detail
 Source: ComicBook.com | Status: expanded | Words: 598
 Published: 2026-12-14T02:41:57+00:00
 URL: https://comicbook.com/movies/news/why-would-he-say-that-doomsday-x-fortnite-trailer-just-spoiled-a-major-doctor-doom-backstory-detail
@@ -315,7 +343,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[12] Joe Carnahan Used AI to Help Him Write 'Bad Boys 5' in Less Than a Month
+[13] Joe Carnahan Used AI to Help Him Write 'Bad Boys 5' in Less Than a Month
 Source: The Hollywood Reporter | Status: expanded | Words: 875
 Published: 2026-12-14T02:40:44+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761
@@ -361,7 +389,7 @@ Speaking on The Hollywood Reporter 's documentary roundtable , DuVernay said tha
 "People are not wrong to question what this new technology will bring. There&#x2019;s fear, there&#x2019;s anger about it. People are losing their jobs, artists&#x2019; work is being stolen and things are being faked," she said. "For me, the ends justified the means [because] these tools [allowed me] to illuminate the real images that we had and to give them dimensionality, bring them into a space of really being seen as human, not just as history."
 
 ============================================================
-[13] Crunchyroll Confirms Release Date for Major Action Anime Revival After 14 Years - Watch Trailer
+[14] Crunchyroll Confirms Release Date for Major Action Anime Revival After 14 Years - Watch Trailer
 Source: ComicBook.com | Status: expanded | Words: 594
 Published: 2026-12-14T02:36:39+00:00
 URL: https://comicbook.com/anime/news/crunchyroll-confirms-release-date-for-major-action-anime-revival-after-14-years-watch-trailer
@@ -389,7 +417,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party
+[15] Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party
 Source: Variety | Status: expanded | Words: 450
 Published: 2026-12-14T02:30:19+00:00
 URL: https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638
@@ -415,7 +443,7 @@ Before their deaths, the Reiners had a cause they had been working on for severa
 "It's enough already. He needs to be out," Jake Reiner said. A judge recommended in September that Williams' conviction be thrown out, and he is now awaiting a verdict from the Texas Court of Criminal Appeals. Jake Reiner says he looks at Williams almost like an older brother. "There have been times where I, specifically, have asked for his advice on certain things. specifically to deal with, like, how the hell do I get through this?" he told NBC News.
 
 ============================================================
-[15] The Long-Awaited Sequel to a 90s Fantasy Is Dominating Streaming Despite a Massive Divide Between Critics and Audiences
+[16] The Long-Awaited Sequel to a 90s Fantasy Is Dominating Streaming Despite a Massive Divide Between Critics and Audiences
 Source: ComicBook.com | Status: expanded | Words: 669
 Published: 2026-12-14T02:30:00+00:00
 URL: https://comicbook.com/movies/news/the-long-awaited-sequel-to-a-90s-fantasy-is-dominating-streaming-despite-a-massive-divide-between-critics-and-audiences
@@ -439,7 +467,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[16] DC Built Up One Of Batman's Biggest Foes For 7 Months Before Giving Him His First Appearance In This Comic
+[17] DC Built Up One Of Batman's Biggest Foes For 7 Months Before Giving Him His First Appearance In This Comic
 Source: ComicBook.com | Status: expanded | Words: 549
 Published: 2026-12-14T01:58:00+00:00
 URL: https://comicbook.com/collectibles/news/dc-built-up-one-of-batmans-biggest-foes-for-a-year-before-giving-him-his-first-appearance-in-this-comic
@@ -459,7 +487,7 @@ Despite being a milestone issue, and being awarded a relatively high grade, this
 Is Ra's al Ghul one of Batman's most dangerous foes? Let us know in the comments.
 
 ============================================================
-[17] Major Action Anime Confirms 2027 Return for Final Arc - Watch Trailer
+[18] Major Action Anime Confirms 2027 Return for Final Arc - Watch Trailer
 Source: ComicBook.com | Status: expanded | Words: 540
 Published: 2026-12-14T01:46:16+00:00
 URL: https://comicbook.com/anime/news/major-action-anime-confirms-2027-return-for-final-arc-watch-trailer
@@ -487,7 +515,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] Jason Statham's Explosive 2026 Flop Battles Arnold Schwarzenegger's Santa on Streaming
+[19] Jason Statham's Explosive 2026 Flop Battles Arnold Schwarzenegger's Santa on Streaming
 Source: ComicBook.com | Status: expanded | Words: 712
 Published: 2026-12-14T01:45:00+00:00
 URL: https://comicbook.com/movies/news/jason-stathams-explosive-2026-flop-battles-arnold-schwarzeneggers-santa-on-streaming
@@ -511,7 +539,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[19] Rebecca Romijn Debunks Reported Condition for Returning as Mystique: “Not True”
+[20] Rebecca Romijn Debunks Reported Condition for Returning as Mystique: “Not True”
 Source: ComicBook.com | Status: expanded | Words: 592
 Published: 2026-12-14T01:37:54+00:00
 URL: https://comicbook.com/movies/news/rebecca-romijn-debunks-reported-condition-for-returning-as-mystique-not-true
@@ -539,7 +567,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] One Year Later, Jake Reiner Sets The Record Straight About His Parents' Death
+[21] One Year Later, Jake Reiner Sets The Record Straight About His Parents' Death
 Source: Deadline | Status: expanded | Words: 310
 Published: 2026-12-14T01:22:04+00:00
 URL: https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264
@@ -563,7 +591,7 @@ The oldest Reiner sibling also said the story did not comport with what he knew 
 "My dad and my mom would not have a public argument with my brother, They knew better. It wouldn't happen," he said.
 
 ============================================================
-[21] Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City's 44th Mayor
+[22] Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City's 44th Mayor
 Source: Variety | Status: expanded | Words: 472
 Published: 2026-12-14T01:20:35+00:00
 URL: https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623
@@ -597,7 +625,7 @@ She invited the public to measure her administration's progress and hold it acco
 &#x201C;There will be days when what we are able to get done falls short of what you should expect from us,&#x201D; she said. &#x201C;But even on those hard days, I promise you this: I will always, always be honest with you about what we're facing.&#x201D;
 
 ============================================================
-[22] This Underrated Ethan Hawke Action Thriller Is the Perfect New Year's Eve Movie
+[23] This Underrated Ethan Hawke Action Thriller Is the Perfect New Year's Eve Movie
 Source: ComicBook.com | Status: expanded | Words: 858
 Published: 2026-12-14T01:17:00+00:00
 URL: https://comicbook.com/movies/feature/this-underrated-ethan-hawke-action-thriller-is-the-perfect-new-years-eve-movie
@@ -629,7 +657,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] Santa Claus Got the Superman Treatment in One of the Best Modern Christmas Comics
+[24] Santa Claus Got the Superman Treatment in One of the Best Modern Christmas Comics
 Source: ComicBook.com | Status: expanded | Words: 866
 Published: 2026-12-14T01:14:00+00:00
 URL: https://comicbook.com/comics/feature/santa-claus-got-the-superman-treatment-in-one-of-the-best-modern-christmas-comics
@@ -659,7 +687,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[24] Marvel Confirms Vision's New Superhero Name, and It's Way Better Than the Fan Creation
+[25] Marvel Confirms Vision's New Superhero Name, and It's Way Better Than the Fan Creation
 Source: ComicBook.com | Status: expanded | Words: 575
 Published: 2026-12-14T00:53:24+00:00
 URL: https://comicbook.com/tv-shows/news/marvel-confirms-visions-new-superhero-name-and-its-way-better-than-the-fan-creation
@@ -685,7 +713,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’
+[26] Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’
 Source: Variety | Status: expanded | Words: 507
 Published: 2026-12-14T00:40:08+00:00
 URL: https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605
@@ -711,7 +739,7 @@ While anything related to the director&#x2019;s Bond remains a ways away, anothe
 "Dune: Part Three" hits theaters on Dec. 18.
 
 ============================================================
-[26] 5 Movies Everyone Forgets Are Actually Set During Christmas
+[27] 5 Movies Everyone Forgets Are Actually Set During Christmas
 Source: ComicBook.com | Status: expanded | Words: 1103
 Published: 2026-12-14T00:34:00+00:00
 URL: https://comicbook.com/movies/list/5-movies-everyone-forgets-are-actually-set-during-christmas
@@ -749,7 +777,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Marshals Keeps Namedropping Taylor Sheridan’s Yellowstone Character. So, Will He Ever Appear?
+[28] Marshals Keeps Namedropping Taylor Sheridan’s Yellowstone Character. So, Will He Ever Appear?
 Source: CinemaBlend | Status: expanded | Words: 1300
 Published: 2026-12-14T00:21:00+00:00
 URL: https://www.cinemablend.com/television/marshals-namedropping-taylor-sheridan-yellowstone-character-travis-appear
@@ -799,7 +827,7 @@ Television Marshals Boss Explains How Yellowstone's Jimmy Shows Up In Season 2, 
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[28] Robert Downey Jr. Made A Key Tony Stark Point While Filming Iron Man, And I’m Glad Marvel Stuck With It
+[29] Robert Downey Jr. Made A Key Tony Stark Point While Filming Iron Man, And I’m Glad Marvel Stuck With It
 Source: CinemaBlend | Status: expanded | Words: 277
 Published: 2026-12-14T00:06:00+00:00
 URL: https://www.cinemablend.com/movies/robert-downey-jr-made-tony-stark-point-filming-iron-man-marvel
@@ -815,7 +843,7 @@ Anyone who’s seen Favreau’s hit 2008 superhero film likely knows that the st
 Many would probably agree that there are plenty of stories in which unlikely and unsavory protagonists go through personality changes after they’ve had a life-changing event. Thankfully, that’s not the case with Tony. Sure, the character’s moral compass is strengthened as that first film goes on, and that continues throughout his MCU journey, which culminates with him making the ultimate sacrifice in Avengers: Endgame . However, Tony never becomes the totally upstanding and respectable hero archetype. He maintains his snark, cynicism and indulgent tendencies. Honestly, those attributes are what make him one of the most enduring characters not just in the MCU but in cinema history.
 
 ============================================================
-[29] 5 Underpowered Superman Villains That Could Actually Beat Him With 1 Upgrade
+[30] 5 Underpowered Superman Villains That Could Actually Beat Him With 1 Upgrade
 Source: ComicBook.com | Status: expanded | Words: 1349
 Published: 2026-12-13T23:49:00+00:00
 URL: https://comicbook.com/comics/list/5-underpowered-superman-villains-that-could-actually-beat-him-with-1-upgrade
@@ -855,7 +883,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] Dungeon Crawler Carl Creator Confirms the TV Show's Big Rule, And Everyone Agrees
+[31] Dungeon Crawler Carl Creator Confirms the TV Show's Big Rule, And Everyone Agrees
 Source: ComicBook.com | Status: expanded | Words: 570
 Published: 2026-12-13T23:23:56+00:00
 URL: https://comicbook.com/tv-shows/news/dungeon-crawler-carl-creator-confirms-the-tv-shows-big-rule-and-everyone-agrees
@@ -879,7 +907,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] This Jurassic Park-Inspired Playset Is One of the Absolute Rarest G.I. Joes Ever Produced
+[32] This Jurassic Park-Inspired Playset Is One of the Absolute Rarest G.I. Joes Ever Produced
 Source: ComicBook.com | Status: expanded | Words: 1173
 Published: 2026-12-13T23:09:00+00:00
 URL: https://comicbook.com/collectibles/news/this-jurassic-park-inspired-playset-is-one-of-the-absolute-rarest-g-i-joes-ever-produced
@@ -913,7 +941,7 @@ Spider-Man's supporting cast is hard to beat, but my favorite is hands down Capt
 I hadn't thought of Captain Marvel. Honestly, I haven't read much Captain Marvel in a long time.
 
 ============================================================
-[32] Where Do Prince Harry And Meghan Markle Stand With The Royal Family Amid Christmas Planning?
+[33] Where Do Prince Harry And Meghan Markle Stand With The Royal Family Amid Christmas Planning?
 Source: CinemaBlend | Status: expanded | Words: 337
 Published: 2026-12-13T23:06:00+00:00
 URL: https://www.cinemablend.com/streaming-news/where-prince-harry-meghan-markle-stand-royal-family-christmas
@@ -931,7 +959,7 @@ There’s reportedly been tension between Prince Harry and his relatives since h
 For clarity, however, neither Prince Harry nor Meghan Markle have provided a concrete reason for moving back to the UK with their kids, Archie and Lilibet. More recently, the family celebrated Thanksgiving in England and, after the holidays, they’ll allegedly resume their search for a permanent home , given their currently staying with friends in the Cotswolds. Whether or not they’ll reconcile with the royal family in the coming year remains to be seen.
 
 ============================================================
-[33] 'Book of Mormon' Broadway Crew Member Dies From Heart Attack Before Saturday Matinee
+[34] 'Book of Mormon' Broadway Crew Member Dies From Heart Attack Before Saturday Matinee
 Source: Deadline | Status: expanded | Words: 209
 Published: 2026-12-13T22:45:38+00:00
 URL: https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252
@@ -951,7 +979,7 @@ Saturday's matinee was canceled after the audience had seated in the wake of Dix
 As Broadway stagehand for 35 years, Dixon served as the flyman on The Book of Mormon , raising and lowering scenery, curtains, lighting and other stage effects from the theater's fly zone above the stage.
 
 ============================================================
-[34] Every Order 66 Survivor Darth Vader Hunted (But Why Didn't He Beat #1?)
+[35] Every Order 66 Survivor Darth Vader Hunted (But Why Didn't He Beat #1?)
 Source: ComicBook.com | Status: expanded | Words: 1830
 Published: 2026-12-13T22:27:00+00:00
 URL: https://comicbook.com/tv-shows/list/every-order-66-survivor-darth-vader-hunted-but-why-didnt-he-beat-1
@@ -999,7 +1027,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[35] Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell &#038; More Remember The "Legend" As "A Good Man And A True Professional"
+[36] Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell &#038; More Remember The "Legend" As "A Good Man And A True Professional"
 Source: Deadline | Status: expanded | Words: 579
 Published: 2026-12-13T22:25:45+00:00
 URL: https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235
@@ -1029,7 +1057,7 @@ CNN's Jake Tapper shared a childhood letter he wrote to Majors, along with an In
 On Saturday, Majors died at age 87 . In a statement from his wife Faith, she announced that he "passed away peacefully, surrounded by love."
 
 ============================================================
-[36] I Just Learned Matt Damon ‘Felt The Urge’ And Improvised A Key Line In The Odyssey
+[37] I Just Learned Matt Damon ‘Felt The Urge’ And Improvised A Key Line In The Odyssey
 Source: CinemaBlend | Status: expanded | Words: 296
 Published: 2026-12-13T22:25:01+00:00
 URL: https://www.cinemablend.com/movies/matt-damon-improvised-key-line-the-odyssey-penelope
@@ -1049,7 +1077,7 @@ As Damon and Nolan have worked on three films together, it’s clear the two hav
 The We Bought a Zoo actor also co-wrote the 2002 arthouse film Gerry with Gus Van Sant and Casey Affleck . A decade later, Damon collaborated with John Krasinski to write the screenplay for Promised Land . Then, in 2021, the talented actor/screenwriter reunited with Affleck to write The Last Duel alongside Nicole Holofcener. With all of these screenwriting credits, it’s clear that Damon was the perfect man to lend his rich words to The Odyssey ’s screenplay.
 
 ============================================================
-[37] Don Toliver's 'Nitrous' Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10
+[38] Don Toliver's 'Nitrous' Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10
 Source: Variety | Status: expanded | Words: 417
 Published: 2026-12-13T22:13:23+00:00
 URL: https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587
@@ -1071,7 +1099,7 @@ Among the four other albums that held over on the chart that are not Christmas c
 Ella Langley's "Dandelion" remained in the mix at No. 7, and Noah Kahan's "The Great Divide" hangs in there amid the Christmas competition at No. 9.
 
 ============================================================
-[38] ‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater
+[39] ‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater
 Source: Variety | Status: expanded | Words: 361
 Published: 2026-12-13T22:12:00+00:00
 URL: https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594
@@ -1097,7 +1125,7 @@ News first broke of the incident on Saturday, when ABC7 reported that a member o
 &#x201C;The Book of Mormon&#x201D; won nine Tony Awards when it opened, including best musical, best original score, best direction and best scenic design. The show, written by Trey Parker, Robert Lopez and Matt Stone, follows two Mormon missionaries sent to Uganda to convert members of the local village. Andrew Rannells and Josh Gad originated the leading roles of Elder Price and Elder Cunningham.
 
 ============================================================
-[39] Charlie Hunnam's New Heist Show Is Giving Me Serious GTA VI Vibes, And I Can't Wait
+[40] Charlie Hunnam's New Heist Show Is Giving Me Serious GTA VI Vibes, And I Can't Wait
 Source: CinemaBlend | Status: expanded | Words: 299
 Published: 2026-12-13T22:05:00+00:00
 URL: https://www.cinemablend.com/streaming-news/charlie-hunnam-new-heist-show-criminal-giving-serious-gta-vi-vibes-cant-wait-adria-arjona-emilia-clarke-luke-evans
@@ -1113,7 +1141,7 @@ First, it should be noted that the show is actually two stories, based on two in
 The series, which adapts two volumes, 1 and 2 of the Criminal series (vol. 2 is called “Lawless”), will be split into two miniseries of four episodes each. The first four, the one with Hunnam and Arjona, drops on January 13. The second series, which stars Luke Evans and Emilia Clarke , will drop two weeks later on the 27th. I’m not sure how the two will cross over, but they are two separate stories. The supporting cast is impressive, too. Richard Jenkins, Kadeem Hardison, Logan Browning, John Hawkes, and Gus Halper all play parts in the main cast, with supporting roles from Garrett Hedlund and Michael Mando.
 
 ============================================================
-[40] Xbox Leak Reveals Surprise Return of Xbox One Launch Game After 13 Years
+[41] Xbox Leak Reveals Surprise Return of Xbox One Launch Game After 13 Years
 Source: ComicBook.com | Status: expanded | Words: 519
 Published: 2026-12-13T22:03:25+00:00
 URL: https://comicbook.com/gaming/news/xbox-one-launch-game-return
@@ -1141,7 +1169,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]
+[42] Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]
 Source: ComicBook.com | Status: expanded | Words: 570
 Published: 2026-12-13T21:49:21+00:00
 URL: https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive
@@ -1165,7 +1193,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang
+[43] Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang
 Source: The Hollywood Reporter | Status: expanded | Words: 607
 Published: 2026-12-13T21:46:43+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/azealia-banks-nyc-concert-canceled-jacky-liang-comments-backlash-1236775723
@@ -1195,7 +1223,7 @@ On Saturday, Menin wrote on X that the rapper's "concert no longer appears on So
 Banks initially said on Friday that her show was postponed. "Ive [sic] already postponed it sis," she wrote on X. "The chinese psyop has a weeks worth a news cycle in nyc shelf life. I'll wait…."
 
 ============================================================
-[43] Marvel Comics Built Its Legacy by Taking Chances and Somewhere Along the Way It Forgot How
+[44] Marvel Comics Built Its Legacy by Taking Chances and Somewhere Along the Way It Forgot How
 Source: ComicBook.com | Status: expanded | Words: 1440
 Published: 2026-12-13T21:43:00+00:00
 URL: https://comicbook.com/comics/feature/marvel-comics-built-its-legacy-by-taking-chances-and-somewhere-along-the-way-it-forgot-how
@@ -1235,7 +1263,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] Dragon Ball GT Should Continue With Its Own Separate Timeline
+[45] Dragon Ball GT Should Continue With Its Own Separate Timeline
 Source: ComicBook.com | Status: expanded | Words: 834
 Published: 2026-12-13T21:35:56+00:00
 URL: https://comicbook.com/anime/feature/dragon-ball-gt-should-continue-with-its-own-separate-timeline
@@ -1267,7 +1295,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[45] 'Young Sheldon' Star Annie Potts Clarifies Her Criticism of the Show's Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’
+[46] 'Young Sheldon' Star Annie Potts Clarifies Her Criticism of the Show's Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’
 Source: Variety | Status: expanded | Words: 385
 Published: 2026-12-13T21:28:56+00:00
 URL: https://variety.com/2026/tv/news/annie-potts-criticizes-media-young-sheldon-1236973563
@@ -1291,7 +1319,7 @@ In the book, released in October, Potts called out the scene set decades after t
 &#x201C;Young Sheldon&#x201D; was so successful that the Sheldon Cooper-focused &#x201C;Big Bang Theory&#x201D; prequel inspired its own spinoff, &#x201C; Georgie & Mandy&#x2019;s First Marriage ,&#x201D; which premiered in 2024.
 
 ============================================================
-[46] Doctor Doom Arrived At Disneyland, And I Can’t Get Over This Photo Of The Long Line
+[47] Doctor Doom Arrived At Disneyland, And I Can’t Get Over This Photo Of The Long Line
 Source: CinemaBlend | Status: expanded | Words: 297
 Published: 2026-12-13T21:25:46+00:00
 URL: https://www.cinemablend.com/theme-parks/doctor-doom-arrived-disneyland-long-line-photo
@@ -1309,7 +1337,7 @@ As a Disney Adult, I’ve waited in some long lines over the years, including wa
 From videos, it appears that Disney cast members escort groups of 30 or so people into the Sanctum where Doctor Doom sits on a throne surrounded by the Haazareth witches. Guests then get to interact with Doom and take selfies with him as he makes his way through the group. All in all, it sounds like a pretty cool experience. Though, if I were waiting four hours, I’d like to have the option of a Disney PhotoPass photographer taking my picture.
 
 ============================================================
-[47] I Just Found Out The Real Reason Timothée Chalamet Shaved His Head For Dune: Part Three
+[48] I Just Found Out The Real Reason Timothée Chalamet Shaved His Head For Dune: Part Three
 Source: CinemaBlend | Status: expanded | Words: 261
 Published: 2026-12-13T21:11:34+00:00
 URL: https://www.cinemablend.com/movies/reason-timothee-chalamet-shaved-head-dune-part-three
@@ -1325,7 +1353,7 @@ Pugh suggested it may have been to make the character darker and more intimidati
 This actually makes a lot of sense. When a person's hair is so dense and constantly changing day to day, it’s hard to keep it consistent for a film shoot. It would almost be impossible to make Chalamet’s hair look exactly the same every day considering how curly it is, and how unpredictable the desert weather can be. Based on these comments, it sounds like it's been an issue for Villeneuve for years, and the filmmaker was tired of dealing with it. I definitely wouldn't have expected Chalamet to have a shaved head, but I understand how it solves a lot of logistical problems.
 
 ============================================================
-[48] 'Bionic Woman's Lindsay Wagner Pays Tribute To Lee Majors, Recounts "Fondest Memories" With 'Six Million Dollar Man' Co-Star
+[49] 'Bionic Woman's Lindsay Wagner Pays Tribute To Lee Majors, Recounts "Fondest Memories" With 'Six Million Dollar Man' Co-Star
 Source: Deadline | Status: expanded | Words: 385
 Published: 2026-12-13T21:03:00+00:00
 URL: https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192
@@ -1351,7 +1379,7 @@ After first appearing as bionically enhanced tennis player Jaime Sommers in a 19
 Majors and Wagner reprised their roles in the TV movies The Return of the Six Million Dollar Man and the Bionic Woman (1987), Bionic Showdown: The Six Million Dollar Man and the Bionic Woman (1989) and Bionic Ever After? (1994), which concludes with Steve and Jaime tying the knot.
 
 ============================================================
-[49] 1994 SNES Exclusive Game Re-Released for the First Time on Modern Consoles
+[50] 1994 SNES Exclusive Game Re-Released for the First Time on Modern Consoles
 Source: ComicBook.com | Status: expanded | Words: 466
 Published: 2026-12-13T21:02:46+00:00
 URL: https://comicbook.com/gaming/news/snes-exclusive-game-1994-re-released
@@ -1375,66 +1403,4 @@ If this SNES nostalgia doesn't tickle your fancy, the good news is that SNES nos
 Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
 
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[50] A-Caroling They Go: A Guide to 2026's New Holiday Pop, Including Olivia Rodrigo, Alanis Morissette, Hilary Duff, EJAE and Lana Del Rey
-Source: Variety | Status: expanded | Words: 2732
-Published: 2026-12-13T20:59:05+00:00
-URL: https://variety.com/2026/music/news/new-holiday-singles-christmas-album-olivia-rodrigo-ejae-1236973554
-------------------------------------------------------------
-SUMMARY:
-Pop stars and other musicians crafting new holiday music are often doing so in dedication to a higher power — whether that's the Lord or the power of the almighty dollar, given where creating a new Christmas tune may sit in the Venn diagram of relative ease and profit. The capacity to stir at this […]
-
-CONTENT / EXTRACTED DETAILS:
-Pop stars and other musicians crafting new holiday music are often doing so in dedication to a higher power &#x2014; whether that's the Lord or the power of the almighty dollar, given where creating a new Christmas tune may sit in the Venn diagram of relative ease and profit. The capacity to stir at this time of year remains, whatever the motivation. Here are some of the better or more notable efforts from this year's crop of new singles and albums, with a few notable reissues slipped in. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization("minsize") ; }); Related Stories Trump Posts Bizarre AI Meme of Jensen Huang Holding Up a Bra, Riffing Off 2024 Assassination Attempt on President, After Nvidia Board Reinstates CEO Rupert Murdoch's News Corp Asks Trump to Pay $1 Million in Legal Fees After WSJ Lawsuit Tossed
-
-Olivia Rodrigo , &#x201C;Take Me Home (4 Christmas)&#x201D; and &#x201C;Miss This Christmas&#x201D; (Interscope) Olivia Rodrigo caps off her pretty great year &#x2013; especially those seven Grammy nominations for &#x201C;You Seem Pretty Sad for a Girl So in Love&#x201D; &#x2013; with her first shots at making merry and bright, not once, but twice. &#x201C;Take Me Home (4 Christmas)&#x201D; finds Rodrigo sticking to her fondness for all-things vintage New Wave by paying homage to the flicker of the Waitresses' &#x201C;Christmas Wrapping&#x201D; and wishing nothing less than to become &#x201C;the coolest daughter-in-law&#x201D; in this first time meeting her boyfriend&#x2019;s parents. If that seems like a rushed plan, there's charm in the single&#x2019;s video with &#x201C;SNL's" Ben Marshall playing Olivia&#x2019;s beau and Cynthia Nixon (&#x201C;The Gilded Age&#x201D;) as his mom.
-
-Rodrigo fans who purchased the seven-inch vinyl of &#x201C;Take Me Home (4 Christmas)&#x201D; already have Rodrigo&#x2019;s less-festive holiday follow-up, &#x201C;Miss This Christmas.&#x201D; Since Nov. 27, however, Rodrigo&#x2019;s made her lonely, melancholy ballad available for streaming on Amazon Music. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
-
-Hilary Duff , &#x201C;Holiday Things&#x201D; EP (Atlantic) Duff continues her year-long ride along the comeback trail (is it really just 12 months ago that she dropped her &#x201C;Mature&#x201D; single?) with husband-producer Matthew Koma onboard and a mixed Santa-bag of flighty new pop originals (&#x201C;All You Want for Christmas is Me&#x201D;), old school chestnuts (&#x201C;Have Yourself a Merry Little Christmas&#x201D;) and a quirky triple-drummed take on Wham!&#x2019;s &#x201C;Last Christmas (Mine)." Find the vinyl version of Duff&#x2019;s new EP pressed on smoky/clouded white vinyl.
-
-EJAE , &#x201C;Christmas in New York&#x201D; (Lunamu, Inc.) The sweet singing voice behind Rumi in &#x201C;KPop Demon Hunters&#x201D; and the co-author of the soundtrack smashes &#x201C;Golden&#x201D; is extending the good cheer of her Oscar and Grammy scores with a shiny R&B-lite holiday song dedicated to her time at New York University Tisch School of the Arts. If you want to find EJAE, just look &#x201C;around under the Rockefeller tree,&#x201D; or check out the &#x201C;ice skating on 50th Street.&#x201D;
-
-Lana Del Rey , &#x201C;Calico Christmas&#x201D; (Interscope) When Lana Del Rey sings the words &#x201C;May there be beauty / may there be light,&#x201D; she&#x2019;s pretty much describing her airy, pastoral first-ever holiday song, &#x201C;Calico Christmas.&#x201D; Co-authored with her husband, Jeremy Dufrene, and songwriter Jessie Jo Dillon, this piano-laden, pancakes-and-candy-cane-filled ballad came with an Instagram announcement that her long-discussed new albums, &#x201C;Stove&#x201D; and its companion LP, would soon be sliding down the chimney. Nile Rodgers x Rebecca Ferguson "The Christmas Song" (Nile Rodgers Productions LLC) Rather than make with his usual funky-but-Chic clicking guitar signature, Nile Rodgers strums and picks his way through this Mel Torme-penned holiday classic with shushing British chanteuse Rebecca Ferguson by his side. Instead of arranging it as the usual Nat King Cole-style homey ballad, Rodgers and Ferguson make this Yuletide favorite into something closer to cool, sloe-ginning jazz.
-
-Alanis Morissette , &#x201C;Good Weather for Immaculate Conception&#x201D; (Epiphany/Virgin) Along with penning the curiously titled "To an Empath at Christmas Time" and filling it with &#x201C;days that are super dark&#x201D; and &#x201C;precious sensitivities that felt like curse and crime,&#x201D; Alanis hosts wild-and-crazy banjo-player Steve Martin and Brandi Carlile on "Beautiful Star of Bethlehem," acts as vocal duet partner with Martin Short and the Trans Voices choir, and brings Christmas day to the dance floor, all with a gorgeously burnished voice that, frankly, has never sounded better. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
-
-Queen, &#x201C;Thank God It&#x2019;s Christmas &#x2026; Again!&#x201D; (Hollywood) This 1984holiday track gets some extra gravy and cranberry sauce added alongside Freddie Mercury&#x2019;s booming voice courtesy added efforts from Brian May and Roger Taylor in 2026. The co-founding Queens toss in new squealing guitars, live drums, and their own background vocals, in order to spruce up the original&#x2019;s lo-fidelity production for something worthy of &#x201C;Night at the Opera&#x201D;-style bombast.
-
-The Jackson 5, &#x201C;The Christmas Album&#x201D; (UMe Vinylphile) The Beach Boys, &#x201C;The Beach Boys&#x2019; The Christmas Album&#x201D; (UMe Sparkling Liquid-Filled Vinyl Series) In a year where the "Michael" biopic racked up receipts of over $1 billion, and Mike Love has gone to the great little deuce coupe in the sky, celebrating the Jackson 5 and the Beach Boys seems appropriate, especially since both of their holiday music albums have gone so underappreciated. While the Jackson 5&#x2019;s 1970 &#x201C;Christmas&#x201D; LP is given the deluxe packaging treatment and an all-analog sonic boost viaa UME Vinylphile special edition, the Beach Boys' reissue focuses on a visual upgrade, meant to look like a spinning snow globe. You can now hear the Wilsons&#x2019; harmonies with Love on 1964 selections such as &#x201C;Little Saint Nick&#x201D; bathed in a gold-glitter, liquid-filled disc.
-
-Martha Wainwright, &#x201C;Christmas Is Not a Good Time&#x201D; (Report Card Music Inc) While Martha Wainwright&#x2019;s sad new holiday single toasts to the once-married spirits of Christmas&#x2019; past, its poignancy and volume get boosted several notches in a duet setting with her brother, Rufus, live on &#x201C;The Tonight Show Starring Jimmy Fallon&#x201D; ( https://www.youtube.com/watch?v=1tkDmhIOmCk ). Martha wrote the &#x201C;Good Time&#x201D; track, and her quiet vocals are its tart highlight (as they are always), but Rufus&#x2019; usual bassoon-like voice at its lowest register is pretty damned handsome too.
-
-Black Fortune & BIA, &#x201C;Buy What U Want: Christmas Version" (Epic) Chaotic Baltimore trap rapper Black Fortune heads back to his R&B origin story on this holiday banger with neighboring Maryland chanteuse BIA . He knows that &#x201C;money can&#x2019;t ease your pain,&#x201D; and sings about it while heavily ensconced in seasonal AutoTune. Ultimately, BIA takes the cash and all is well with the world by song&#x2019;s end. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid3' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
-
-Ava Max: "Christmas Wonderland" (Ava Brands) Dance diva Ava Max brings her usual ABBA-esque aesthetic of huge choruses, thick beats and flossy electronica to another of her annual holiday-themed tracks, only this time she&#x2019;s headed &#x201C;where the bass is pumping through us all, under silver skies like a mirror ball.&#x201D; Bring a coat.
-
-Michael Mott & Friends, &#x201C;Broadway Holiday&#x201D; (Center Stage Records) Mott has an interesting pedigree when it comes to self-devised material: Off Broadway theater musicals, or songs for Netflix reality competition programs &#x201C;Love Is Blind,&#x201D; &#x201C;Owning Manhattan&#x201D; and &#x201C;Temptation Island.&#x201D; On his debut Christmas LP, Mott writes several precious new selections that wouldn&#x2019;t sound foreign if programmed into a Sondheim mix tape, as well as adorning fellow theater singers such as Broadway&#x2019;s Mandy Gonzales and Sierra Boggess with the appropriate (sleigh) bells and whistles in his role as producer, arranger and Christmas music mash-up designer.
-
-Sufjan Stevens: &#x201C;Worst Christmas Ever!&#x201D; (Asthmatic Kitty) Stevens has been applying his pithily lit-witty lyrics and soft voice to his spun-glass holiday originals since the top of the 2000s with several box sets (&#x201C;Songs for Christmas,&#x201D; &#x201C;Silver & Gold&#x201D;) already packed and wrapped for the giving. &#x201C;Worst Christmas Ever!&#x201D; plucks 15 of the best (e.g. &#x201C;Sister Winter&#x201D;) from that bunch and adds one new additional holiday treat, "On This Christmas (It Only Gets Better).&#x201D; Sorry to say, even if you have every track and box set, you&#x2019;re going to have to cough up just a little more money for Sufjan, as this new, reverberating twilight electronic carol is as good and as breathtaking as anything he&#x2019;s ever done.
-
-Norah Jones & Chris Stapleton, "April's Gone" (Blue Note) After Norah and producer Leon Michels finished Jones&#x2019; 2021 holiday album, &#x201C;I Dream of Christmas,&#x201D; they just kept on working and wrote this sleepy, reverse winter-turns-to-spring busted romance number, then involved their tough-but-tender country cousin, Chris Stapleton, to join in on the fun. Why&#x2019;d they have to go and break up right before Christmas? Sad story. Subtly great track. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid4' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
-
-Elton John & CMAT, "Step Into Christmas" (Amazon Music exclusive) Because Elton John&#x2019;s manifest destiny seems geared toward re-recording all of his '70s hit singles with young singers of the 21 st century, he&#x2019;s turned his 1973 Christmas classic into something less like the glam rock of his original than it is a nu-hillbilly hoedown. Credit his young duet partner, Irish country-pop crooner CMAT and her particular brand of hootenanny folk. Somehow, Elton has the golden touch, as &#x201C;Step into Christmas&#x201D; 2026 Tennessee-waltzes and Western-swings like an old Bob Willis & His Texas Playboys record.
-
-Clay Walker, &#x201C;A Clay Walker Family Christmas&#x201D; (Maven/Thirty Tigers) After releasing a holiday album all by his lonesome in 2002, rugged, rustic, rasping Texan Clay Walker packs up his wife and five children for a day drive through &#x201C;O Little Town of Bethlehem&#x201D; and beyond. The highlight of their family holiday travelogue is dad&#x2019;s smokey baritone-filled ballad, &#x201C;All Wrapped Up in You,&#x201D; a new school, pedal steel-yawning, country Christmas classic.
-
-Voices of the Gilded Age, &#x201C;The Christmas Album&#x201D; (Concord Theatricals Recordings) There&#x2019;s a lot that&#x2019;s delightfully strange about this album, the least of which happens to be that it was produced by Desmond Child, the grandly rocking songwriter and mix-master behind primetime hits for Bon Jovi, Aerosmith and Ricky Martin. This is the cast of HBO's &#x201C;The Gilded Age&#x201D; singing Christmas selections, a feat they are well prepared for, as &#x201C;Gilded&#x201D; stars Christine Baranski, Audra McDonald, Keli O&#x2019;Hara and Den&#xE9;e Benton are Broadway musical royalty, and show off as such here. And while Carrie Coon and social media &#x2018;Train Daddy&#x201D; sensation Morgan Spector speak their way through a three-part recitation of "'Twas the Night Before Christmas,&#x201D; Donna &#x201C;Mrs. Astor&#x201D; Murphy belts her way through &#x201C;It&#x2019;s Been Real,&#x201D; a Child original that sounds more like a Shirley Bassey-like audition tape for the next James Bond theme than it does anything from the turn of the century. https://www.youtube.com/watch?v=dtz1hoUTZtA .
-
-Victor Manuelle, &#x201C;La Parranda Es Nuestra&#x201D; (Sony Music Latin) Legendary Puerto Rican-American salsero Victor Manuelle has been down the lively Latin Christmas route before, back in 2007. This time, however, singer Manuelle does the seasonal thing and gathers like-minded music makers Elvis Crespo, Gilberto Santa Rosa, Tito Nieves, Jos&#xE9; Alberto and more for celebratory salsa tracks such as "Yo Traigo la Parranda.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid5' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
-
-David Benoit, &#x201C;A Vince Guaraldi Holiday Symphony&#x201D; (Candid Records) Vince Guaraldi Trio, &#x201C;A Charlie Brown Christmas: Remastered (Craft Recordings) One has to have real balls &#x2013; beyond Christmas orbs &#x2013; to take on the &#x201C;Peanuts&#x201D;-y legend of Vince Guaraldi&#x2019;s seasonal jazz. Fellow jazzbo pianist-composer David Benoit does just that, sensationally, too, as this project&#x2019;s conductor and arranger, leading his way through still-life Schroeder-esque pianissimos while guiding the hands of the Czech National Symphony Orchestra. Yes, Benoit&#x2019;s animated Holiday album also draws from Guaraldi's &#x201C;Great Pumpkin&#x201D; Peanuts music, plus David's own addition to the &#x201C;Charlie Brown&#x201D; jazz cartoon canon, "Just Like Me." And if you don&#x2019;t already own Guaraldi&#x2019;s woozy, bluesy, post-bossa nova score to &#x201C;A Charlie Brown Christmas&#x201D; &#x2013; now the best-selling jazz album of all time as it just hit 6X platinum &#x2013; stuff your own stocking and buy this crisper-than-crisp remaster.
-
-John Legend, "Get Ready" (Republic) Like his newest album release, Legend&#x2019;s &#x201C;Get Ready&#x201D;-for-Santa-song is produced by Raphael Saadiq, but sounds closer to what Guaraldi and Benoit did with their &#x201C;Charlie Brown Christmas." Rather than blame it on the bossa nova, however, Legend gets all R&B-brassy on his salute to the holiday that can be found on &#x201C;Snoopy Presents: 12 Days of Snoopy,&#x201D; the new &#x201C;Peanuts&#x201D; special on Apple TV. If you pay attention to this new &#x201C;Snoopy,&#x201D; the animated dog has gone all out 21st century jazz with Laufey softly covering "Have Yourself a Merry Little Christmas" and saxophonist Kamasi Washington paired with vocalist Leon Bridges for the new "Trying to Get There.&#x201D;
-
-Steven Page, &#x201C;Steven&#x2019;s Greetings&#x201D; (Fresh Baked Goods) Whether or not he&#x2019;s using snark as the boldest tone in his wide, lyrical palette, Barenaked Ladies&#x2019; Steven Page is still steered by his clean expressive tenor on epic material such as "Blow Blow Thou Winter Wind," a newer, more intimately humorous song of his such as "Cheese Log," and a cover of &#x201C;The Power of Love&#x201D; from Frankie Goes to Hollywood.
-
-The Sound, &#x201C;Christmas LIVE&#x201D; (Gaither Music Group) Father Rob Mills and his two sons, Jacob and Levi, are the three-part harmonists of the powerful Nashvillian country vocal trio, who &#x2013; on the Sound&#x2019;s first Christmas collection &#x2013; re-interpret George Harrison&#x2019;s &#x201C;Here Comes the Sun&#x201D; and &#x201C;Tennessee Christmas&#x201D; as humble holiday prayers, and "The Chipmunk Song" (Christmas Don&#x2019;t Be Late)&#x201D; as an achingly hard-won plea. I dare anyone to top this Christmas miracle. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid6' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .setClsOptimization("minsize") ; });
-
-Niia, &#x201C;Christmas with Niia&#x201D; (Candid Records) First off, the drum and piano sound that guides &#x201C;Wonderful Christmas Time&#x201D; would have already sold me on this holiday album even before nu-jazz chanteuse Niia&#x2019;s vulnerable, vexing, whispery pipes kicked in &#x2013; especially since McCartney&#x2019;s winter seasonal song never really moved me much. So, that&#x2019;s huge. Though Niia repeats that same peculiar drum-piano-vocal order on pulsating renditions of &#x201C;My Favorite Things&#x201D; and a ticklish Stevie Wonder-like &#x201C;This Christmas,&#x201D; the Boston-based pianist-vocalist finds a more shimmeringly impressionistic way into &#x201C;Snowfall&#x201D; and a near-chamber classical take on &#x201C;Have Yourself a Merry Little Christmas.&#x201D; That last track nearly brought me to tears.
-
-Various Artists, &#x201C;The Nice List: Studio Cast Recording&#x201D; (Center Stage Records/Yellow Sound Label) Disney Channel composer Gary Adler and satirical Pizza Underground lyricist Phoebe Kreutz created this deeply warm and ridiculously hummable theater musical during the pandemic&#x2019;s lockdown. Centering on holiday cheer and featuring the likes of &#x201C;Saturday Night Live&#x201D; improvisational comedian-turned-Broadway stalwart Ana Gasteyer and Tony Award winner James Monroe Iglehart as Santa, this &#x201C;Nice List&#x201D; in a cosmic, comic theatrical winner. And if you feel like driving to Peoria, AZ, you can see it throughout the Christmas season at the Arizona Broadway Theatre.
-
-Various artists, &#x201C;Snowed In: A Merge Records Holiday Album" (Merge) Initially designed by its co-CEOS Laura Ballance and Mac McCaughan to curate the crunchy psy-pop scene of Durham, North Carolina in the 1990s &#x2013; such as their band, Superchunk &#x2013; Merge Records has been an eccentric warehouse of eclectic oddities such as experimental space-soul goddess Dawn Richard, Philly-based indie-skronker Rosali, the cinematic New Pornographers, and whatever it is the Fruit Bats do. They each present their own versions of the Hosanna-on-High in this new, lo-fi Christmas music package. Christian Euman, &#x201C;Xmas Euman&#x201D; (Chill Tone Records) Los Angeles-based drummer-composer Christian Euman has made a name for himself on that city&#x2019;s improvisational set just in time for that entire scene to have blown up as a haven for intuitive, instrumental musicality and exploration. That's courtesy (mainly) of the peeps of the SML collective, such as saxophonist Josh Johnson and bassist Anna Butterss &#x2013; both of whom famously took part in Flea&#x2019;s free-everything debut solo album, &#x201C;Honora,&#x201D; and its 2026 tour. Despite being that town&#x2019;s most instinctive avant-garde drummer, Euman is also fond of lustrous melodicism, and enlisted Johnson, Butterss and ever-so-atonal vocalist Michael Mayo to adventurously interpret the likes of &#x201C;Winter Wonderland&#x201D; and &#x201C;I Saw Three Ships&#x201D; in soft, smokey, stately, cool jazz fashion with its wintry winds blowing more soto voce than we&#x2019;re used to hearing from this wild group of players.
 
