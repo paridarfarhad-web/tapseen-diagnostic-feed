@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-14T20:39:39.392Z"
+    "updated_at": "2026-12-14T20:43:39.106Z"
   },
   "articles": [
+    {
+      "id": "1bf52a55-ccb4-4d66-86e1-6cce246f7489",
+      "title": "Rob Reiner's Son Says There Was \"No Argument\" at Conan O'Brien Party Before Killings",
+      "summary": "In an NBC News interview, the couple's eldest son said, “My dad and my mom would not have a public argument with my brother. They knew better. It wouldn’t happen.”",
+      "content": "One year after Rob Reiner and his wife, Michele Singer Reiner, were found stabbed to death in their Brentwood home, the couple's eldest son is disputing one of the most widely repeated accounts of the night before the killings.\n\nIn an interview with NBC News published Sunday, Jake Reiner , 35, called the day his parents' bodies were found, and the chaos that followed as police searched for his younger brother, the start of a \"brand new and horrific\" life. He also denied reports that his parents had a loud public argument with his brother Nick Reiner at Conan O'Brien's holiday party hours before their deaths. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories TV David Letterman, Conan O'Brien Joke About 'Tonight Show' Pasts at 'NBC100' Live Celebration Movies 'There Will Be Blood,' 'Stand by Me,' 'Rain Man,' 'The Blair Witch Project,' 'The Avengers' Enter National Film Registry\n\n\"I think the first day of my new life happened on Dec. 14, 2025. Everything after that has been brand new and horrific, honestly,\" Jake Reiner told NBC.\n\n\"It literally hits me every day at different points,\" he added. \"There's anger. There's sadness. There's frustration. There's just overwhelming feelings that you have to combat every single day.\"\n\nHe also described the scene that day: \"There was an active crime scene at my childhood home. They're searching for my brother. My parents are dead. My sister is inconsolable.\"\n\nRob Reiner, 78, and Michele Singer Reiner, 70, were found dead on Dec. 14, 2025. Days later, the Los Angeles County Medical Examiner said both died of \"multiple sharp force injuries.\" Nick Reiner, the couple's younger son, was arrested later that night.\n\nTwo days after the killings, Nick Reiner was charged with two counts of first-degree murder. A grand jury later indicted him on the same counts, adding a special-circumstance allegation of lying in wait. He has pleaded not guilty and is being held without bail. The L.A. County District Attorney's Office has said it will not seek the death penalty, and no trial date has been set. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nSoon after the killings, TMZ , citing Reiner family sources, reported that Rob and Nick Reiner had gotten into a \"very loud argument\" at O'Brien's Christmas party on the night of Dec. 13, and that Rob and Michele left afterward. Other outlets, including The Hollywood Reporter , which cited a source with knowledge of the situation, followed with accounts of Nick acting erratically at the gathering. At the time, The New York Times reported that accounts of a shouting match were overblown.\n\nJake Reiner says the argument never happened.\n\n\"There was no argument at the Conan O'Brien party. It didn't happen,\" he said. Asked whether he was there, he said, \"I was not, but my sister was there, and I've talked to her about it. My dad and my mom would not have a public argument with my brother. They knew better. It wouldn't happen.\"\n\nJake Reiner also talked about his wedding to Maria Gilfillan. The couple eloped in August, and he said he felt his parents' absence. \"I wanted to hear what my dad's speech would have been. And my mom's speech. And, you know &#x2026; the mother-son dance,\" he said.\n\nMeanwhile, Nick Reiner is fighting for access to a trust his parents set up for him in 1993. Under the trust, the first of two distributions, about $558,000, was due when he turned 30. He wants the money to pay legal costs and possibly rehire defense attorney Alan Jackson, who withdrew from the criminal case in January because of a lack of funds. The trust's successor trustee, Jodi Pais Montgomery, has opposed the request. She cites California's so-called slayer statute, which bars anyone who \"feloniously and intentionally kills\" another person from inheriting from the victim. Nick Reiner's attorneys argue the statute can't apply because he hasn't been convicted. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', [\"btf\",\"mid-articleX\",\"mid\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-articleX\") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization(\"minsize\") ; });\n\nThe two sides in the trust case go to mediation on Wednesday and any settlement petition is due Feb. 16; a hearing on approval, if necessary, would be held on March 17.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/rob-reiner-jake-reiner-no-argument-conan-obrien-party-1236776250",
+      "published_at": "2026-12-14T20:42:34+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 733,
+      "extracted_at": "2026-12-14T20:43:26.118242+00:00",
+      "updated_at": "2026-12-14T20:43:26.118242+00:00"
+    },
     {
       "id": "0e20d299-f4ad-4267-9dde-47b71426a2c0",
       "title": "Star Wars: KOTOR Remake Confirms a Big Gameplay Change From the Original",
@@ -742,21 +757,6 @@
       "word_count": 358,
       "extracted_at": "2026-12-14T18:37:23.991711+00:00",
       "updated_at": "2026-12-14T18:37:23.991711+00:00"
-    },
-    {
-      "id": "ca79ef5d-1d73-402a-9554-9584adb85179",
-      "title": "I Can’t Stop Thinking About Diane Keaton After BTS Photos From The Family Stone Sequel Drop",
-      "summary": "Some celebrity deaths stay with us.",
-      "content": "2026 has been a brutal year for celebrity losses , but part of me is still mourning the 2025 passing of beloved actress Diane Keaton . The holiday season and the end of the year always drum up grief, and it’s even more apparent with my feelings around Keaton since she starred in two Christmas movies that I watch year after year . And now that BTS photos from The Family Stone sequel have started popping up, I can’t help but miss her presence even more.\n\nAs can be seen above, Mulroney, who played eldest son Everett Stone in the original, shared a carousel of photos of the cast on set and in front of the iconic Stone family home. While it’s exciting to see the cast reunited after two decades and be introduced to some new faces like Niles Fitch (who drama TV lovers might remember as teenage Randall from This Is Us ), it’s hard seeing the gang together without Keaton. Even Mulroney pointed out the gaping hole left in her absence in his caption:\n\nThere’s a part of me that can’t help but wonder what The Families Stone would have looked like had the sequel happened before Keaton’s sudden passing. On one hand, the film might have looked exactly the same, since her character, Sybil, passes away at the end of the original film due to terminal breast cancer.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/thinking-about-diane-keaton-bts-photos-the-family-stone-sequel",
-      "published_at": "2026-12-14T18:32:57+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/zhfQQMxXeKvzbXyBkqUu2c-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 232,
-      "extracted_at": "2026-12-14T18:35:20.24662+00:00",
-      "updated_at": "2026-12-14T18:35:20.24662+00:00"
     }
   ]
 }
