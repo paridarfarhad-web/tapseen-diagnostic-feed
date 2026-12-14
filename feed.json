@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-14T15:07:33.526Z"
+    "updated_at": "2026-12-14T15:17:27.131Z"
   },
   "articles": [
+    {
+      "id": "303f4195-d11f-4df5-bc2c-e9663bf4b72f",
+      "title": "‘Your Friendly Neighborhood Spider-Man’ Season 2 Trailer: Venom &#038; Gwen Stacy Join Marvel’s Animated Series In January",
+      "summary": "Marvel Animation ’s “ Your Friendly Neighborhood Spider-Man ” returns for its second season in January, introducing Gwen Stacy, Venom, and several more familiar faces from the web-slinger’s extensive comic book mythology. Created by showrunner and head writer Jeff Trammell , the animated series continues to chart Peter Parker’s formative years as a superhero in an alternate reality where Norman Osborn, rather than Tony Stark, becomes his mentor. Employing a distinctive cel-shaded animation style inspired by the artwork of Steve Ditko and John Romita Sr. Continue reading ‘Your Friendly Neighborhood Spider-Man’ Season 2 Trailer: Venom &#038; Gwen Stacy Join Marvel’s Animated Series In January at The Playlist.",
+      "content": "Marvel Animation ’s “ Your Friendly Neighborhood Spider-Man ” returns for its second season in January, introducing Gwen Stacy, Venom, and several more familiar faces from the web-slinger’s extensive comic book mythology. Created by showrunner and head writer Jeff Trammell , the animated series continues to chart Peter Parker’s formative years as a superhero in an alternate reality where Norman Osborn, rather than Tony Stark, becomes his mentor. Employing a distinctive cel-shaded animation style inspired by the artwork of Steve Ditko and John Romita Sr. Continue reading ‘Your Friendly Neighborhood Spider-Man’ Season 2 Trailer: Venom &#038; Gwen Stacy Join Marvel’s Animated Series In January at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/your-friendly-neighborhood-spider-man-season-2-trailer-20261214",
+      "published_at": "2026-12-14T15:16:46+00:00",
+      "image_url": "https://www.youtube.com/embed/vRq5f75XuyU",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 107,
+      "extracted_at": "2026-12-14T15:17:13.351012+00:00",
+      "updated_at": "2026-12-14T15:17:13.351012+00:00"
+    },
     {
       "id": "b318d8a7-8c38-4a99-ab11-a88e00af05c0",
       "title": "'Avengers: Doomsday' Criticisms Won't Change 'Secret Wars' Story, Say Directors: 'We Know Where the Controversy Will Lie. Those Are Premeditated'",
@@ -742,21 +757,6 @@
       "word_count": 562,
       "extracted_at": "2026-12-14T10:23:00.701452+00:00",
       "updated_at": "2026-12-14T10:23:00.701452+00:00"
-    },
-    {
-      "id": "ddf5735a-e93b-409b-9b37-6226a0278118",
-      "title": "Toronto Film Critics Association Picks 'You Can See Everything' as Best Film of 2026",
-      "summary": "Canadian Nathan Fielder and Lance Oppenheimer’s celebrity tell-all documentary won three other prizes, including best supporting performance for Amanda Seyfried.",
-      "content": "Nathan Fielder and Lance Oppenheimer&#x2019;s You Can See Everything swept the Toronto Film Critics Association awards on Sunday, including winning best picture of 2026 for the mind-scrambling docu-drama.\n\nTheir Elizabeth Holmes documentary also picked up trophies for best director, the Allan King Documentary Award and outstanding supporting performance for Amanda Seyfried , who in reenactments portrays the disgraced Theranos entrepreneur and convicted fraudster.\n\nYou Can See Everything marks the first time the TFCA has given its top picture prize to a documentary. In the acting categories, the prize for best lead performance was shared by John Malkovich in Wild Horse Nine and Andrew Scott in Elsinore . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Hollywood Flashback How 'The Lives of Others' Turned A Story About East Germany's Stasi Into Oscar Gold Movies 'In Waves': How a Graphic Memoir of Love and Loss Became an Animated Heartbreaker\n\nSandra H&#xFC;ller also picked up a best supporting performance prize for her star turn in Fatherland , while Jay Baruchel came tops in the best lead performance competition for a Canadian film for The Stunt Driver, and Stephen McHattie won best supporting performance in a Canadian film for playing a crime boss in Little Lorraine.\n\nAnd the best breakthrough performance prize went to Inde Navarrette for playing a woman possessed by a spell in Obsession . In the writing categories, Jesse Eisenberg won for best original screenplay for The Debut , while The Invite earned the best adapted screenplay prize for Will McCormack and Rashida Jones&#x2019; reinvention of the 2020 Spanish film The People Upstairs .\n\nAnd the best international feature prize went to Minotaur by Andrey Zvyagintsev, while the best first feature competition ended in a tie for two queer coming-of-age pictures, Club Kid , directed by Jordan Firstman, and La Gradiva , directed by Marine Atlan.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/toronto-film-critics-association-2-1236775806",
-      "published_at": "2026-12-14T09:45:21+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 320,
-      "extracted_at": "2026-12-14T09:46:58.58238+00:00",
-      "updated_at": "2026-12-14T09:46:58.58238+00:00"
     }
   ]
 }
