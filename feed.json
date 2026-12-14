@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-14T19:51:36.346Z"
+    "updated_at": "2026-12-14T19:57:39.065Z"
   },
   "articles": [
+    {
+      "id": "1320a0ee-9d00-41ce-8eb8-13300909f418",
+      "title": "Paramount Enlists Gore Verbinski To Direct 'The Saint' Remake",
+      "summary": "Filmmaker Gore Verbinski , known for overseeing the successful \" Pirates of the Caribbean \" trilogy for Disney , has secured a new directing gig at Paramount Pictures and could help the studio with a franchise starter as they might have finally cracked an idea for their long-in-development remake of \" The Saint .\" Deadline reveals that Verbinski met with the studio and convinced them with his pitch for it, as Patrick Aison is now going to be working on a screenplay after writing on Dan Trachtenberg 's \" Prey \" and \" Predator: Badlands .\" Lorenzo di Bonaventura (best known for the \" Transformers \" films) is producing through his recent first-look deal with Paramount (a growing trend with the Skydance -owned studio after recently ink deals with Leonardo DiCpario / Appian Way and James Cameron / Lightstorm Entertainment ) alongside Mark Vahradian and Brad Krevoy . Continue reading Paramount Enlists Gore Verbinski To Direct 'The Saint' Remake at The Playlist.",
+      "content": "Filmmaker Gore Verbinski , known for overseeing the successful \" Pirates of the Caribbean \" trilogy for Disney , has secured a new directing gig at Paramount Pictures and could help the studio with a franchise starter as they might have finally cracked an idea for their long-in-development remake of \" The Saint .\" Deadline reveals that Verbinski met with the studio and convinced them with his pitch for it, as Patrick Aison is now going to be working on a screenplay after writing on Dan Trachtenberg 's \" Prey \" and \" Predator: Badlands .\" Lorenzo di Bonaventura (best known for the \" Transformers \" films) is producing through his recent first-look deal with Paramount (a growing trend with the Skydance -owned studio after recently ink deals with Leonardo DiCpario / Appian Way and James Cameron / Lightstorm Entertainment ) alongside Mark Vahradian and Brad Krevoy . Continue reading Paramount Enlists Gore Verbinski To Direct 'The Saint' Remake at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/paramount-gore-verbinski-the-saint-remake-20261214",
+      "published_at": "2026-12-14T19:55:46+00:00",
+      "image_url": "https://www.youtube.com/embed/qkscr4gDcP8",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 162,
+      "extracted_at": "2026-12-14T19:57:25.101675+00:00",
+      "updated_at": "2026-12-14T19:57:25.101675+00:00"
+    },
     {
       "id": "b1726007-c466-4fc6-81a0-030cc7781f38",
       "title": "Skydance Hires Alex Okuliar, Morrison Foerster's Antitrust Co-Chair and Former Trump DOJ Official, as Head of Litigation",
@@ -742,21 +757,6 @@
       "word_count": 426,
       "extracted_at": "2026-12-14T18:13:19.545803+00:00",
       "updated_at": "2026-12-14T18:13:19.545803+00:00"
-    },
-    {
-      "id": "08623bfc-8e03-4c6a-bf90-ccc704d21d57",
-      "title": "Universal Names Chelsey Summey SVP of Global Communications",
-      "summary": "Summey joins Uni from Warner Bros.",
-      "content": "Universal has named Chelsey Sumney senior VP of global communications.\n\nSumney joins Uni from her most recent post at Warner Bros, where she led communications across the studio film labels, including Warner Bros. Pictures, New Line Cinema and Warner Bros. Pictures Animation. She is also a veteran of AmazonMGM, 20th Century Fox, Paramount Pictures and CAA.\n\nAt Uni, Sumney will report to Cindy Gardner, executive VP of NBCUniversal West Coast, and will work with Evan Langweiler, executive VP of global communications of NBCUniversal entertainment. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\n&#x201C;Chelsey has built an outstanding reputation as a trusted advisor, thoughtful strategist and highly respected communications leader in our industry,&#x201D; said Cindy Gardner, Executive Vice President, NBCUniversal West Coast. &#x201C;She delivers a rare combination of experience and perspective that will be invaluable as we continue to build on Universal&#x2019;s extraordinary momentum. We are thrilled to welcome her to the team.&#x201D;\n\nUniversal recently crossed $5 billion at the global box office in 2026 (the first studio to reach the milestone this year), buyoed by Christopher Nolan&#x2018;s The Odyssey , Curry Barker&#x2018;s Obsession and Illumination's The Super Mario Galaxy Movie .",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/universal-chelsey-sumney-svp-communications-1236776022",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 204,
-      "extracted_at": "2026-12-14T18:05:19.257866+00:00",
-      "updated_at": "2026-12-14T18:05:19.257866+00:00"
     }
   ]
 }
