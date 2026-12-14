@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-14T10:47:17.165Z"
+    "updated_at": "2026-12-14T11:03:15.045Z"
   },
   "articles": [
+    {
+      "id": "c6ad8e4f-804c-4cc2-8b13-51cf864709e7",
+      "title": "'Capturing Bigfoot' Film Getting UK Release With Sky",
+      "summary": "EXCLUSIVE: XYZ Films' Sasquatch doc Capturing Bigfoot is getting a UK release this month via broadcaster Sky. Directed by Marq Evans, the film will air December 21 on Sky Documentaries and streaming service Now. The documentary follows the story of Roger Patterson’s pursuit of Bigfoot, and in particular the 1967 'footage' - 59 seconds of […]",
+      "content": "EXCLUSIVE : XYZ Films' Sasquatch doc Capturing Bigfoot is getting a UK release this month via broadcaster Sky.\n\nDirected by Marq Evans, the film will air December 21 on Sky Documentaries and streaming service Now.\n\nThe documentary follows the story of Roger Patterson&#x2019;s pursuit of Bigfoot, and in particular the 1967 'footage' - 59 seconds of it, known as the Patterson-Gimlin Tape — purportedly showing a creature (dubbed &#x201C;Patty&#x201D;) walking through the woods of Northern California. The footage has been keenly discussed and debated over the decades. According to the synopsis: \"When a reel of 16mm film discovered in a safe five decades later blows the legend wide open, the people who were there come together to give the full picture.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Bel Powley: HBO's 'Harry Potter' Series Shows Petunia Dursley's Secret Love For Young Wizard News BBC Won't Be Funded By \"Netflix Tax,\" Says Andy Burnham\n\nIn October, the team unveiled a newly-produced, archival quality 4K scan of the Patterson-Gimlin Tape using the Patterson family&#x2019;s own 16mm reel, which has already revealed new details to skeptics and believers alike. Meanwhile, Marq Evans has been hosting a weekly companion podcast in the run-up to the documentary&#x2019;s release, sitting down with mainstays of the Bigfoot community including Daniel Perez and Greg Long in order to widen the conversation around the film. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe film features new archival footage and original interviews with figures including Bob Heironimus, Bob Gimlin, Jeff Meldrum, Greg Long, Bill Munns, as well as Roger&#x2019;s own son, Clint Patterson, and Clint&#x2019;s mother Patricia Patterson, both of whom have never before engaged in interviews on the subject.\n\nNick Spicer of XYZ Films produced alongside Marq Evans and Tamir Ardon. Executive producers are Douglas Hamm and Lara Hamm, as well as Nate Bolotin and Aram Tertzakian for XYZ Films.\n\nDirector Marq Evans stated: &#x201C;The story of Roger Patterson, his film, and the reverberations it had over the next six decades is the stuff of American legend. I&#x2019;m thrilled to have this opportunity to partner with Sky and bring this story to an audience that might find something new in it.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThe release of the film coincides with a companion podcast launched in September on YouTube.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/capturing-bigfoot-film-getting-uk-release-with-sky-1237249390",
+      "published_at": "2026-12-14T11:01:14+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Bigfoot-image.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 460,
+      "extracted_at": "2026-12-14T11:03:01.938709+00:00",
+      "updated_at": "2026-12-14T11:03:01.938709+00:00"
+    },
     {
       "id": "6246ed24-781e-43d7-b1e6-ebf8aa88b962",
       "title": "A Power Manager on Every Film and TV Set! Film London Unveils New Recommendations",
@@ -742,21 +757,6 @@
       "word_count": 299,
       "extracted_at": "2026-12-13T22:06:29.190623+00:00",
       "updated_at": "2026-12-13T22:06:29.190623+00:00"
-    },
-    {
-      "id": "899ad1d5-d390-46d8-bc48-c3b461993c26",
-      "title": "Xbox Leak Reveals Surprise Return of Xbox One Launch Game After 13 Years",
-      "summary": "An Xbox leak has revealed the unexpected return of an Xbox One launch game. The Xbox One was Xbox's worst generation and potentially nuked the future of the brand in the process. You wouldn't blame Microsoft for doing its best to forget it ever existed, yet one of its more random launch games is apparently […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google An Xbox leak has revealed the unexpected return of an Xbox One launch game. The Xbox One was Xbox's worst generation and potentially nuked the future of the brand in the process. You wouldn't blame Microsoft for doing its best to forget it ever existed, yet one of its more random launch games is apparently making an even more random return after 13 years, and the return appears to be coming soon.\n\nBack on November 22, 2013, developer Zoe Mode — a team best known for making Xbox Kinect games — and Xbox itself released a game called Powerstar Golf . And like many launch games, it wasn't very good. To this end, it earned a 65 on Metacritic, and as far as we know, didn't sell very well either. Yet, it's returning. And we know it's returning because of a new leak.\n\nIn two different regions — South Korea and Australia — a rating for Powerstar Golf: Definitive Edition was published. Maybe you'd think Xbox sold or licensed out the IP for others to do something with it, but the applicant on the ratings is Microsoft. Whatever the case, not only are these ratings new, but the \"Definitive Edition\" tag is also new. So, this is a new product. More specifically, seemingly an enhanced port of sorts. But why?\n\nWell, we don't know why Xbox would have any interest in reviving this game, but it is. Not only do these rating leaks reveal their plans, but they imply this re-release is on the horizon, as games don't go through the submission process until they are nearing release.\n\nA Forgotten Xbox One Launch Game At the moment of publishing, none of the implicated parties have commented on this development. For a variety of reasons, we do not expect this to change; however, if it does, we will update the story accordingly.\n\nPowerstar Golf in its original form is currently available on the Xbox Store, and it's actually available for free, unlike the original launch version. It's not the whole game, though, but an introductory part of it meant to allow gamers to test it out before spending money on the rest of the game through DLC. To this end, this new version would only really make sense if the game was releasing on a platform beyond Xbox, whether that be PC, Nintendo Switch 2, or PS5.\n\nAs for the game itself, for those just learning about it, it is a light-hearted, stylized, and arcadey take on golf. The game has a variety of unique characters, complete with customizable gear and special abilities. Unfortunately, the actual golfing in the game isn't great. That said, it can be played solo or with others via co-op, which does elevate a rather middling experience otherwise.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/xbox-one-launch-game-return",
-      "published_at": "2026-12-13T22:03:25+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 519,
-      "extracted_at": "2026-12-13T22:04:29.615216+00:00",
-      "updated_at": "2026-12-13T22:04:29.615216+00:00"
     }
   ]
 }
