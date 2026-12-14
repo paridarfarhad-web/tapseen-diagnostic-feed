@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-14T21:19:42.863Z"
+    "updated_at": "2026-12-14T21:25:48.115Z"
   },
   "articles": [
+    {
+      "id": "44628898-df00-46c0-9d3d-953fcd869d23",
+      "title": "'Star Trek' Captain Alex Kurtzman Leaving CBS Studios After 15 Years",
+      "summary": "Kurtzman has guided the sci-fi franchise in the streaming era.",
+      "content": "Alex Kurtzman , the chief architect of the Star Trek TV franchise for the past decade, is set to leave his long-time studio home.\n\nKurtzman will depart CBS Studios when his current deal is up at the end of the year. He has been with the studio for 15 years, much of that time spent shaping Star Trek for the streaming era. Kurtzman has created, written and/or executive produced eight Trek series and movies &#x2014;&#xA0; Discovery, Strange New Worlds, Picard, Short Treks, Starfleet Academy , the animated Lower Decks and Prodigy and film Section 31 &#x2014; in that time. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Business Skydance's Warner Bros. TV Sets Org Chart, Combines Some Functions With CBS Studios TV Warner Bros. TV, Paramount TV Studios to Combine as a Single Mega-Studio\n\nKurtzman opted to go after new creative opportunities in leaving CBS Studios, but both he and studio executives expressed gratitude for their time together.\n\n&#x201C;Partnership is a word that looks great in a press release. It&#x2019;s when things get hard, and they always do, that you find out who meant it,\" Kurtzman said in a statement. \"George Cheeks, David Stapf, and everyone at CBS Studios meant it, every time. They work harder than anyone will ever know at finding the line between protecting a writer's voice and getting a series on the air. They found the balance on every show, every time. That's a real partnership. Every filmmaker deserves one. Most will never get it. I got fifteen years. I will never be able to thank them enough.&#x201D;\n\nSaid Cheeks, co-chair and chief creative officer of Skydance TV, \"Alex is one of those rare, creative talents who has always understood both the art of storytelling, and the responsibility that comes with stewarding one of the most beloved franchises in entertainment. His impact and contributions have been immeasurable, and we are incredibly proud not only of what we accomplished together, but the friendship we built along the way. We wish Alex and the team at Secret Hideout every success on this new journey.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/star-trek-alex-kurtzman-leaving-cbs-studios-1236776312",
+      "published_at": "2026-12-14T21:25:16+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 382,
+      "extracted_at": "2026-12-14T21:25:30.930679+00:00",
+      "updated_at": "2026-12-14T21:25:30.930679+00:00"
+    },
     {
       "id": "90a1130d-2394-4698-8a31-e2e3ef56a233",
       "title": "Gerry Cardinale and RedBird Have Been Snapping Up Millions More Skydance Shares in the Open Market",
@@ -742,21 +757,6 @@
       "word_count": 1104,
       "extracted_at": "2026-12-14T19:15:22.289746+00:00",
       "updated_at": "2026-12-14T19:15:22.289746+00:00"
-    },
-    {
-      "id": "df19ca7d-58b3-44b3-bcb7-156f52e263f4",
-      "title": "Leo Reich Wasn't Trying To Make A Gen Z-Defining Show With 'It Gets Worse,' But He's Already Working On Season Two [Interview]",
-      "summary": "No one wants to be told they need to watch a show they haven't heard of. Take a breath, then suck it up and believe us when we tell you that you need to watch \"It Gets Worse.\" Like, you really need to watch it. Commissioned by A24 and Channel 4, Leo Reich 's six-episode comedy is now on Paramount+ in the United States. And, no hype, it's arguably the most revealing, hilarious, and moving portrait of Gen Z in episodic television yet. Continue reading Leo Reich Wasn't Trying To Make A Gen Z-Defining Show With 'It Gets Worse,' But He's Already Working On Season Two [Interview] at The Playlist.",
-      "content": "No one wants to be told they need to watch a show they haven't heard of. Take a breath, then suck it up and believe us when we tell you that you need to watch \"It Gets Worse.\" Like, you really need to watch it. Commissioned by A24 and Channel 4, Leo Reich 's six-episode comedy is now on Paramount+ in the United States. And, no hype, it's arguably the most revealing, hilarious, and moving portrait of Gen Z in episodic television yet. Continue reading Leo Reich Wasn't Trying To Make A Gen Z-Defining Show With 'It Gets Worse,' But He's Already Working On Season Two [Interview] at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/leo-reich-wasnt-trying-to-make-a-gen-z-show-it-gets-worse-20261214",
-      "published_at": "2026-12-14T19:12:21+00:00",
-      "image_url": "https://www.youtube.com/embed/GvRdyKpcApQ",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 110,
-      "extracted_at": "2026-12-14T19:13:23.452035+00:00",
-      "updated_at": "2026-12-14T19:13:23.452035+00:00"
     }
   ]
 }
