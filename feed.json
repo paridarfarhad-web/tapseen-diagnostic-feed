@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-13T23:24:43.826Z"
+    "updated_at": "2026-12-14T00:08:48.514Z"
   },
   "articles": [
+    {
+      "id": "123c8cfe-d638-4c3a-9f83-6bb6b373addd",
+      "title": "Robert Downey Jr. Made A Key Tony Stark Point While Filming Iron Man, And I’m Glad Marvel Stuck With It",
+      "summary": "It's a simple decision, but it made all the difference for Tony.",
+      "content": "Fans are about to witness Robert Downey Jr.’s return to the Marvel Cinematic Universe, which will see him play the villainous Doctor Doom in Avengers: Doomsday . Of course, in the eyes of many, the actor is still Tony Stark due to having played the hero for over a decade. Downey absolutely nailed the role when he debuted as the character in 2008’s Iron Man , and he was quite thoughtful in his approach to playing him. Downey even dropped a key note about Tony amid development, and I’m so happy it didn’t fall upon deaf ears.\n\nAnyone who’s seen Favreau’s hit 2008 superhero film likely knows that the story sees devil-may-care industrialist Stark getting kidnapped by a terrorist organization known as the Ten Rings and eventually escaping by building an armored suit. After returning to his home and company, he aims to stop making weapons, which kicks off his journey to becoming a full-fledged superhero. Downey’s take on Stark’s characterization ultimately proved to be quite crucial to the character’s journey.\n\nMany would probably agree that there are plenty of stories in which unlikely and unsavory protagonists go through personality changes after they’ve had a life-changing event. Thankfully, that’s not the case with Tony. Sure, the character’s moral compass is strengthened as that first film goes on, and that continues throughout his MCU journey, which culminates with him making the ultimate sacrifice in Avengers: Endgame . However, Tony never becomes the totally upstanding and respectable hero archetype. He maintains his snark, cynicism and indulgent tendencies. Honestly, those attributes are what make him one of the most enduring characters not just in the MCU but in cinema history.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/robert-downey-jr-made-tony-stark-point-filming-iron-man-marvel",
+      "published_at": "2026-12-14T00:06:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/JkyAfiP9Jz8SY27PADgHFQ-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 277,
+      "extracted_at": "2026-12-14T00:08:34.299215+00:00",
+      "updated_at": "2026-12-14T00:08:34.299215+00:00"
+    },
     {
       "id": "0e029414-0481-4e33-bb6f-af42e1a0b6a1",
       "title": "Dungeon Crawler Carl Creator Confirms the TV Show's Big Rule, And Everyone Agrees",
@@ -742,21 +757,6 @@
       "word_count": 253,
       "extracted_at": "2026-12-13T21:48:29.274919+00:00",
       "updated_at": "2026-12-13T21:48:29.274919+00:00"
-    },
-    {
-      "id": "41bc640a-c3cd-4708-91d2-8d743090dc8d",
-      "title": "A Young Sheldon Star Criticized Jim Parsons’ Final Appearance. Years Later, She’s Explained Why",
-      "summary": "She's speaking up about it.",
-      "content": "It's been roughly two-and-half years since Young Sheldon aired its series finale on CBS, and it remains a topic of discussion. The episode recently came up in a behind-the-scenes book, which quoted cast member Annie Potts among others. Potts notably went viral after she shared an honest take on Jim Parson's return in the final episode. Now, the Meemaw actor is further explaining her take on Parsons' involvement, while also calling out coverage of her initial comments.\n\nFor those without the time to rewatch Young Sheldon 's finale with a Netflix subscription , the final episodes revealed that adult Sheldon narrated the entire series because he was writing his memoirs in the future. The final scene did show the younger Sheldon arriving at Caltech, but the majority focused on the adult Cooper's transformation into a father.\n\nThis isn't the first time Potts has criticized the CBS sitcom, as readers may remember she was pretty upset about the series ending at all. She didn't understand the need to conclude Young Sheldon at the peak of it popularity, though the book offers some insight into that. Lead actor Iain Armitage was ready to move on from playing Sheldon , and that desire is also why he has y et to return for Georgie & Mandy's First Marriage .\n\nIt's somewhat ironic that Young Sheldon , a series that referenced Star Trek a lot, had an ending that mirrored one of its shows. Potts' complaints mirror what many fans felt when Enterprise ended, as the creators decided to honor the past couple of decades of Trek rather than the specific series. YS 's finale didn't necessarily feel like a celebration of The Big Bang Theory , but certainly Sheldon.\n\nMore recently Potts has appeared on Georgie & Mandy's First Marriage , though perhaps not quite as often as Young Sheldon fans would like. Unfortunately, she's also filming episodes for Fox's Best Medicine , which limits the time she can appear on the sitcom. The good news is we're still seeing her on the 2027 TV schedule and beyond, even if it isn't as Meemaw.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/young-sheldon-star-annie-potts-criticism-jim-parsons-final-appearance",
-      "published_at": "2026-12-13T17:32:36+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/ujQY7z6EABtES3zxEnL2Ub-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 351,
-      "extracted_at": "2026-12-13T17:40:18.136062+00:00",
-      "updated_at": "2026-12-13T17:40:18.136062+00:00"
     }
   ]
 }
