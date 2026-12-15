@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-15T10:02:13.385Z"
+    "updated_at": "2026-12-15T10:08:13.983Z"
   },
   "articles": [
+    {
+      "id": "06ee5f2a-92db-4b38-a095-0542ce904542",
+      "title": "Jed Mercurio Calling Time On 'Line Of Duty' After Season 7",
+      "summary": "Line of Duty will end with Season 7, according to creator Jed Mercurio. After waiting a fair while for Season 6, the storied British showrunner has now said this will definitely be the last, as Line of Duty unveils its latest trailer. “We're all incredibly grateful for the fortunate and privileged position of making a […]",
+      "content": "Line of Duty will end with Season 7, according to creator Jed Mercurio .\n\nAfter waiting a fair while for Season 6, the storied British showrunner has now said this will definitely be the last, as Line of Duty unveils its latest trailer.\n\n&#x201C;We're all incredibly grateful for the fortunate and privileged position of making a piece of television watched by so many people, and series seven feels like the right place creatively to call time,\" said Mercurio. \"The characters come to realise what matters to them most and it makes them go about settling outstanding scores once and for all. I can't promise every character makes it through to the end, but, like the show, they had a good run.&#x201D;",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/line-of-duty-end-season-7-bbc-jed-mercurio-1237250497",
+      "published_at": "2026-12-15T10:06:24+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/11/6.-Adrian-Dunbar-as-Ted-Hastings-in-Line-of-Duty-S7-coming-to-BBC-iPlayer-and-BBC-One.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 121,
+      "extracted_at": "2026-12-15T10:07:58.259776+00:00",
+      "updated_at": "2026-12-15T10:07:58.259776+00:00"
+    },
     {
       "id": "87164698-cf93-4f96-8fca-13b660cecd30",
       "title": "Media Deals Slow This Year Amid \"Market Hesitation Around AI\"",
@@ -742,21 +757,6 @@
       "word_count": 443,
       "extracted_at": "2026-12-15T00:01:33.388309+00:00",
       "updated_at": "2026-12-15T00:01:33.388309+00:00"
-    },
-    {
-      "id": "0c6830a7-78e5-4b8c-bf70-0177be526f59",
-      "title": "Lakers May Need to Find New TV Home as Spectrum Tells Team It Will Shutter SportsNet",
-      "summary": "The cable giant told the team Monday that it will continue to televise the remainder of the regular season, but won't pay the $200 million fee coming due at the end of the year.",
-      "content": "Bob Iger and Josh Kushner's first order of business as the owners of the Los Angeles Lakers might have to be finding a new television home for the team, The Hollywood Reporter has confirmed.\n\nCharter Spectrum on Monday sent a letter to the team, informing them that the cable giant planned to shutter the regional sports network Spectrum SportsNet, and would not be paying the $200 million rights fee coming due at the end of the year.\n\nSpectrum Networks executive VP Michael Bair, who signed the letter, added that Spectrum SportsNet would continue carrying Lakers games through the remainder of the regular season. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nPuck first reported on the letter.\n\nWhat happens next is a jump ball. The Lakers, which will soon be owned by Kushner and led by Iger, could seek a new TV deal elsewhere, or launch their own product. The team could also seek to renegotiate with Spectrum to keep things going a season or two longer (given that the channel will be operating at least into April).\n\nOr, perhaps, the Lakers could attempt to exit the deal early once Spectrum misses its fee payment, though such a move seems unlikely given that the season would be halfway over, and it could get messy for fans.\n\nIger is expected to have a hands-on operational role with the team, likely including management of its media rights. Kushner will be the owner and team governor.\n\nThe RSN business has been in turmoil for years, but the decision to shutter Spectrum SportsNet nonetheless carries significant implications. Until now it was almost exclusively RSNs in smaller TV markets that succumbed to the pressures of cord-cutting. Big markets like New York, Los Angeles and Chicago had mostly been insulated and, generally profitable. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nBlair however wrote that the rich deal no longer made economic sense for the company.\n\nWith RSNs collapsing, many MLB, NBA and NHL teams have opted to partner with local broadcast networks in their region, bringing more games to free TV, while also launching their own standalone streaming offerings. Some of those offerings have been in conjunction with the leagues, while others have been in partnership with third parties like Amazon or DAZN.\n\nSurely those partners would covet the Lakers, and the enormous southern California fanbase they own. But first, the team has to manage that ownership transition, and figure out what to do once that fee due date passes without a payment.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/spectrum-sportsnet-shutting-down-lakers-rights-limbo-1236776605",
-      "published_at": "2026-12-14T23:52:33+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 444,
-      "extracted_at": "2026-12-14T23:53:34.270454+00:00",
-      "updated_at": "2026-12-14T23:53:34.270454+00:00"
     }
   ]
 }
