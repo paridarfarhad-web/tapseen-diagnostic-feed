@@ -1,9 +1,55 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-15T11:46:17.016Z
+Last Updated: 2026-12-15T11:48:22.529Z
 Website: https://tapseen.com
 
 ============================================================
-[1] 'La Bola Negra' Leads Spain's Goya Nominations With 20 as Oscar Hopeful Equals Record
+[1] BBC Chair Says "We Should Talk To Public More About How We Spend Our Money" As Funding Debate Rages
+Source: Deadline | Status: expanded | Words: 732
+Published: 2026-12-15T11:47:47+00:00
+URL: https://deadline.com/2026/12/bbc-chair-on-licence-fee-netflix-tax-levy-future-funding-1237249524
+------------------------------------------------------------
+SUMMARY:
+With debate raging over the BBC's future funding model, its chair has said "we should talk to the public more about how we spend our money." Samir Shah said the corporation could be "more open, transparent" and "more of a listening organization than we have been." That, he figures, could include being more transparent with […]
+
+CONTENT / EXTRACTED DETAILS:
+With debate raging over the BBC 's future funding model, its chair has said "we should talk to the public more about how we spend our money."
+
+Samir Shah said the corporation could be "more open, transparent" and "more of a listening organization than we have been."
+
+That, he figures, could include being more transparent with its audience over how its circa-&#xA3;4B ($5.1B) annual income is spent on content, radio, news and beyond.
+
+"There is a culture like this," said Shah, pointing to his mouth as he made a zipping motion. "And we need to be more open and find ways of engaging, especially now the audience is so fragmented." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News Jed Mercurio Calling Time On 'Line Of Duty' After Season 7 News 'Adolescence' Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: "The Best Intervention In The History Of Television"
+
+Once the BBC finally has a new charter complete with fresh funding model, which will come into force in just over a year's time, Shah said either he or his successor will examine how BBC board members can be "allocated particular responsibilities" including being more public facing. "Something coming through today is the importance of communicating with our audience and engaging with them," added Shah. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+A decision on the BBC's future funding via a government White Paper has been the subject of headlines for weeks following the leak that its preferred option was a so-called " Netflix tax ," which would mean streamer subs paying the &#xA3;180 fee to watch non-live content even if they don't watch the BBC.
+
+Speaking today at the Voice of the Listener & Viewer conference, Shah repeatedly said it is for the government to decide over future funding but the model needs to be sustainable.
+
+He described his conversations with the culture department as "positive and constructive" and commended the government for "actually trying to wrestle with" the question of how the BBC is funded in a digital world.
+
+The "Netflix tax" has been all-but scotched by Prime Minister Andy Burnham , who is instead arguing for a &#xA3;150 household levy possibly on council tax, a model previously dismissed.
+
+Shah wouldn't be drawn on the merits of the latter or why the government has ditched the former but said there is a recognition that the BBC needs to "broaden the base" of people paying the licence fee . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Amid fierce public debate, he noted that "whenever this was announced, it would have created a bit of a storm." "These are not easy things," he added. "If you believe in the BBC as a public service then you have to wrestle with these difficult issues and part of that wrestling is to handle this."
+
+Bigger iPlayer a "perfect intervention"
+
+Shah's tone was somewhat more cheery than Director General Matt Brittin, who said over the weekend that a chaotic couple of weeks of public debate "haven&#x2019;t been particularly helpful."
+
+This morning, Shah made his case for universality, calling the BBC an "antidote" to "misinformation, disinformation, and downright untruths."
+
+Assembling a "strong BBC iPlayer at scale" would be a perfect "intervention," Shah added, helping prevent "access to what we see and hear largely be determined by half a dozen powerful American and Chinese companies."
+
+"A strong BBC iPlayer at scale, open to all the UK&#x2019;s creative talent and storytelling, is that intervention," he said. "These are the true tenets of public service. The BBC is a public good we can all be proud of. Stable, long-term and universal funding &#x2013; however that is delivered &#x2013; will allow the BBC to continue that public service mission."
+
+The government's White Paper should "reaffirm that we are a public service, a public good," said Shah.
+
+He was speaking after Adolescence creator Jack Thorne called the BBC the "best intervention in the history of television."
+
+============================================================
+[2] 'La Bola Negra' Leads Spain's Goya Nominations With 20 as Oscar Hopeful Equals Record
 Source: The Hollywood Reporter | Status: expanded | Words: 391
 Published: 2026-12-15T11:44:56+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/spain-oscar-la-bola-negra-tops-goya-nominations-2027-record-1236777046
@@ -25,7 +71,7 @@ Bitter Christmas , the latest from iconic Spanish filmmaker Pedro Almod&#xF3;var
 The best film category nominations feature La Bola Negra , The Beloved , Javier Ruiz Caldera's 5 More Minutes , Dani de la Orden's El director and Isabel Coixet's Three Goodbyes .
 
 ============================================================
-[2] Brazil’s Oscar Entry 'Gugu’s World' Sells to Several Territories (EXCLUSIVE)
+[3] Brazil’s Oscar Entry 'Gugu’s World' Sells to Several Territories (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 486
 Published: 2026-12-15T11:31:19+00:00
 URL: https://variety.com/2026/film/global/brazil-oscar-entry-gugus-world-sales-1236975018
@@ -55,7 +101,7 @@ The cast also features Brazilian star L&#xE1;zaro Ramos as Gugu&#x2019;s father,
 The film is distributed in Latin America by Paris Filmes, one of Brazil&#x2019;s leading film distributors.
 
 ============================================================
-[3] What Marvel Superheroes Can Beat Doom? 4 Avengers That Should Win in Doomsday
+[4] What Marvel Superheroes Can Beat Doom? 4 Avengers That Should Win in Doomsday
 Source: ComicBook.com | Status: expanded | Words: 1114
 Published: 2026-12-15T11:21:00+00:00
 URL: https://comicbook.com/movies/list/what-marvel-superheroes-can-beat-doom-4-avengers-that-should-win-in-doomsday
@@ -91,7 +137,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] Karan Johar Plots Directing Return With an 'Intense Love Story': 'Everything Else Is a Side Hobby'
+[5] Karan Johar Plots Directing Return With an 'Intense Love Story': 'Everything Else Is a Side Hobby'
 Source: Variety | Status: expanded | Words: 1955
 Published: 2026-12-15T11:20:38+00:00
 URL: https://variety.com/2026/film/news/karan-johar-directing-return-love-story-1236974970
@@ -175,7 +221,7 @@ Nobody needs to offer him a directing job, though.
 "Everything else is a side hobby. Seeing your dreams realized right in front of your eyes &#x2014; there's no bigger joy for me than being on a film set as a filmmaker, as a director." he says. "I don't think anything can replace that feeling that you have between 'action' and 'cut.'"
 
 ============================================================
-[5] Turkish Horror Franchise ‘Dabbe’ Returns After 12 Year Hiatus With Seventh Installment ‘Dabbe 7: El-Nazar’
+[6] Turkish Horror Franchise ‘Dabbe’ Returns After 12 Year Hiatus With Seventh Installment ‘Dabbe 7: El-Nazar’
 Source: Deadline | Status: expanded | Words: 355
 Published: 2026-12-15T11:05:03+00:00
 URL: https://deadline.com/2026/12/dabbe-7-el-nazar-release-1237250515
@@ -199,7 +245,7 @@ International distribution and sales will be handled by Filmarti.
 Check out the film's poster below.
 
 ============================================================
-[6] Olly Alexander, Stuart Thompson to Play Marlowe and Shakespeare in Royal Shakespeare Company Staging of 'Born With Teeth'
+[7] Olly Alexander, Stuart Thompson to Play Marlowe and Shakespeare in Royal Shakespeare Company Staging of 'Born With Teeth'
 Source: Variety | Status: expanded | Words: 721
 Published: 2026-12-15T10:44:10+00:00
 URL: https://variety.com/2026/theater/news/olly-alexander-stuart-thompson-rsc-born-with-teeth-1236975008
@@ -231,7 +277,7 @@ Evans' creative team includes set and costume designer Joanna Scotcher, lighting
 An earlier version of the play premiered at the Alley Theater in Texas and picked up an Edgerton Foundation New Play Award. Adams, who splits her time between New York City and Western Massachusetts, is now writing "Lunacy or, The Emperor and Empress of the Moon" for the Alley, with NASA scientists consulting. It is set to be staged there in the 2028-29 season.
 
 ============================================================
-[7] This Forgotten '70s Christmas Special Set the Stage for The Star Wars Holiday Special
+[8] This Forgotten '70s Christmas Special Set the Stage for The Star Wars Holiday Special
 Source: ComicBook.com | Status: expanded | Words: 872
 Published: 2026-12-15T10:37:00+00:00
 URL: https://comicbook.com/tv-shows/feature/this-forgotten-70s-christmas-special-set-the-stage-for-the-star-wars-holiday-special
@@ -257,7 +303,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] Autentic's Rescue Of Gedeon Continues With 440Hz Music Catalog Deal
+[9] Autentic's Rescue Of Gedeon Continues With 440Hz Music Catalog Deal
 Source: Deadline | Status: expanded | Words: 404
 Published: 2026-12-15T10:32:56+00:00
 URL: https://deadline.com/2026/12/autentic-gedeon-440hz-music-catalog-deal-1237250504
@@ -281,7 +327,7 @@ This comes soon after factual specialist Beta Film-owned Autentic acquired the r
 Autentic's deal for GMG's assets included a 3,000-hour catalog, which is being subsumed into Autentic Distribution, and a digital channels division that went into Autentic&#x2019;s channel management unit. Gedeon is one of France's most-storied docs and unscripted producers, but it ran into trouble amid the tough trading environment for European producers.
 
 ============================================================
-[9] Sam Pollard Set For Tribute At 2027 Full Frame Documentary Film Festival
+[10] Sam Pollard Set For Tribute At 2027 Full Frame Documentary Film Festival
 Source: Deadline | Status: expanded | Words: 525
 Published: 2026-12-15T10:31:05+00:00
 URL: https://deadline.com/2026/12/sam-pollard-2027-full-frame-documentary-film-festival-1237250506
@@ -309,7 +355,7 @@ Full Frame&#x2019;s annual film festival lineup is composed of four programs. Al
 The 29th annual Full Frame Documentary Film Festival takes place April 1&#x2013;4, 2027, in Durham, NC.
 
 ============================================================
-[10] 'Line of Duty' to End With Season 7
+[11] 'Line of Duty' to End With Season 7
 Source: The Hollywood Reporter | Status: expanded | Words: 480
 Published: 2026-12-15T10:17:45+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/line-of-duty-final-season-7-ending-vicky-mcclure-bbc-show-1236777052
@@ -333,7 +379,7 @@ The new series sees AC-12 disbanded and now rebranded as the Inspectorate of Pro
 BAFTA-winning actor Robert Carlyle ( Trainspotting , 28 Weeks Later ) is the guest lead. He plays Police Constable Shaun Massie, a Specialist Rifle Officer (SRO), a veteran marksman, operating with Tactical Operations Unit 7 (TO-7) to take down organized crime groups. A gruff loner, Massie keeps himself to himself, but when his boss, TO-7's commanding officer DI Dominic Gough (Tom Weston-Jones), is accused of being a sexual predator, Massie's otherwise detached demeanour changes drastically.
 
 ============================================================
-[11] 'Line of Duty' to End With Season 7
+[12] 'Line of Duty' to End With Season 7
 Source: Variety | Status: expanded | Words: 186
 Published: 2026-12-15T10:12:24+00:00
 URL: https://variety.com/2026/tv/global/line-of-duty-end-season-7-1236974992
@@ -351,7 +397,7 @@ Creator, writer and executive producer Jed Mercurio confirmed on Tuesday that th
 The final season of "Line of Duty" will premiere next year on BBC One and iPlayer. Watch the teaser below.
 
 ============================================================
-[12] Independent Talent Group Adds Several Agents &#038; Ups Revenue 15% In Year Of Sienna Private Equity Deal
+[13] Independent Talent Group Adds Several Agents &#038; Ups Revenue 15% In Year Of Sienna Private Equity Deal
 Source: Deadline | Status: expanded | Words: 463
 Published: 2026-12-15T10:10:10+00:00
 URL: https://deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478
@@ -377,7 +423,7 @@ The results also teased potential M&A in the coming months, saying the agency wi
 Deadline has reached out to ITG for further comment on the results.
 
 ============================================================
-[13] Jed Mercurio Calling Time On 'Line Of Duty' After Season 7
+[14] Jed Mercurio Calling Time On 'Line Of Duty' After Season 7
 Source: Deadline | Status: expanded | Words: 121
 Published: 2026-12-15T10:06:24+00:00
 URL: https://deadline.com/2026/12/line-of-duty-end-season-7-bbc-jed-mercurio-1237250497
@@ -393,7 +439,7 @@ After waiting a fair while for Season 6, the storied British showrunner has now 
 &#x201C;We're all incredibly grateful for the fortunate and privileged position of making a piece of television watched by so many people, and series seven feels like the right place creatively to call time," said Mercurio. "The characters come to realise what matters to them most and it makes them go about settling outstanding scores once and for all. I can't promise every character makes it through to the end, but, like the show, they had a good run.&#x201D;
 
 ============================================================
-[14] Media Deals Slow This Year Amid "Market Hesitation Around AI"
+[15] Media Deals Slow This Year Amid "Market Hesitation Around AI"
 Source: The Hollywood Reporter | Status: expanded | Words: 1251
 Published: 2026-12-15T10:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/media-entertainment-deals-review-2026-pwc-2027-outlook-1236775893
@@ -433,7 +479,7 @@ With gaming so hot, could Hollywood giants look at possible deals for them? "Abs
 Since we are talking box office, its rise this year after years of struggles post-COVID has been in Hollywood's focus. But this may not lead to cinema chains looking for M&A opportunities quite yet. "We are in a very fluid period with box office results," PwC's Spiegel says. "This has been a very positive year for this subsector, with improved economics and audience attendance. However, I think many players want to see this success replicated over a couple of years before anyone starts to make aggressive moves in the market." His conclusion: "I do believe that if the box office can continue generating positive results year over year, there may be a return to M&A in the future, but not in the immediate term."
 
 ============================================================
-[15] 5 Movie Superheroes Who Stole The Show From the Main Character
+[16] 5 Movie Superheroes Who Stole The Show From the Main Character
 Source: ComicBook.com | Status: expanded | Words: 1112
 Published: 2026-12-15T09:53:00+00:00
 URL: https://comicbook.com/movies/list/5-movie-superheroes-who-stole-the-show-from-the-main-character
@@ -471,7 +517,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[16] 'Emily in Paris' Says Au Revoir With a Tearful Lily Collins, Glamorous Runway Show and Darren Star's Hope to Make Another Series in the City
+[17] 'Emily in Paris' Says Au Revoir With a Tearful Lily Collins, Glamorous Runway Show and Darren Star's Hope to Make Another Series in the City
 Source: Variety | Status: expanded | Words: 1237
 Published: 2026-12-15T09:52:53+00:00
 URL: https://variety.com/2026/tv/global/emily-in-paris-says-au-revoir-tearful-lily-collins-darren-star-1236974963
@@ -527,7 +573,7 @@ Park, meanwhile, said many of her closest friends are now French. "I like to pre
 Since launching in 2020, "Emily in Paris" has become a global pop culture phenomenon, sparking debates in France over its depiction of Parisian life while turning some of the capital&#x2019;s lesser-known streets, restaurants and caf&#xE9;s into tourist destinations. Beyond its impact on fashion and tourism, "Emily in Paris" also became an unlikely source of French soft power, even sparking a playful diplomatic spat between French President Emmanuel Macron and Rome Mayor Roberto Gualtieri when Emily ventured to the Italian capital in Season 4. Macron famously told Variety in a 2024 cover interview that he would "fight" to keep the series in Paris, prompting Gualtieri to publicly push back. France's first lady, Brigitte Macron, also made a cameo as herself in the fourth season. According to Netflix, the first five seasons reached No. 1 in 90 countries and generated more than 290 million views between the first half of 2023 and the first half of 2026.
 
 ============================================================
-[17] How The X-Files and Buffy the Vampire Slayer Changed TV Horror Forever
+[18] How The X-Files and Buffy the Vampire Slayer Changed TV Horror Forever
 Source: ComicBook.com | Status: expanded | Words: 1266
 Published: 2026-12-15T09:12:00+00:00
 URL: https://comicbook.com/tv-shows/feature/how-the-x-files-and-buffy-the-vampire-slayer-changed-tv-horror-forever
@@ -565,7 +611,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas
+[19] Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas
 Source: Deadline | Status: expanded | Words: 585
 Published: 2026-12-15T08:52:54+00:00
 URL: https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475
@@ -599,7 +645,7 @@ Scanbox entertainment, the Scandinavian distribution powerhouse behind releases 
 Paradise City Sales&#x2019; current slate also includes upcoming French director Margaux Elouagari&#x2019;s Sundance-bound debut Something Precious as well as completed titles The Echo Chamber , My Notes on Mars and Falling House .
 
 ============================================================
-[19] 4 1990s Christmas Movies That Every Millennial Saw, But Are Virtually Unwatchable in the Modern Day
+[20] 4 1990s Christmas Movies That Every Millennial Saw, But Are Virtually Unwatchable in the Modern Day
 Source: ComicBook.com | Status: expanded | Words: 1034
 Published: 2026-12-15T08:32:00+00:00
 URL: https://comicbook.com/movies/list/4-1990s-christmas-movies-that-every-millennial-saw-but-are-virtually-unwatchable-in-the-modern-day
@@ -635,7 +681,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] U.K. Vows to "Pioneer AI People Can Trust" and Keep It From "Those Who Would Do Us Harm"
+[21] U.K. Vows to "Pioneer AI People Can Trust" and Keep It From "Those Who Would Do Us Harm"
 Source: The Hollywood Reporter | Status: expanded | Words: 527
 Published: 2026-12-15T08:30:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/uk-sets-out-ai-plan-for-britain-andy-burnham-1236777029
@@ -663,7 +709,7 @@ Said Burnham: "AI will shape our future, socially and economically. It is an imm
 He added: "AI is not a single sector &#x2013; it will be a foundational layer of our economy and our public services in the decade ahead, and it must be built on principles that make it worthy of trust. Britain will pioneer that trusted AI, and we will make sure its benefits reach every region, not just a few postcodes.&#x201D;
 
 ============================================================
-[21] Foo Fighters, Weezer Celebrate at KROQ's 35th Almost Acoustic Christmas
+[22] Foo Fighters, Weezer Celebrate at KROQ's 35th Almost Acoustic Christmas
 Source: The Hollywood Reporter | Status: expanded | Words: 413
 Published: 2026-12-15T08:17:23+00:00
 URL: https://www.hollywoodreporter.com/music/music-news/foo-fighters-weezer-sublime-almost-acoustic-christmas-1236777016
@@ -687,7 +733,7 @@ Sublime's performance began with footage of late singer Bradley Nowell, who died
 Nowell's son, Jakob Nowell, has performed lead vocals for Sublime since late 2023. "Not a day goes by we don't wish it was my father Bradley who was singing you these songs," Jakob Nowell said from the stage on Saturday. "So think of those loved ones that you wish were here, too, and I promise you, they're still alive in your heart."
 
 ============================================================
-[22] 'The Hunger Games: Sunrise on the Reaping' Leads U.K., Ireland Box Office as 'Avengers: Doomsday' and 'Dune: Part Three' Loom
+[23] 'The Hunger Games: Sunrise on the Reaping' Leads U.K., Ireland Box Office as 'Avengers: Doomsday' and 'Dune: Part Three' Loom
 Source: Variety | Status: expanded | Words: 646
 Published: 2026-12-15T08:11:04+00:00
 URL: https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956
@@ -715,7 +761,7 @@ On Friday, Warner Bros. unleashes Denis Villeneuve's sci-fi epic " Dune: Part Th
 Also opening Friday are Mubi's Locarno Golden Leopard winner "Two Seasons, Two Strangers," directed by Sho Miyake and starring Shim Eun-kyung, Yuumi Kawai, and Shinichi Tsutsumi; and Park Circus' festive animated double-bill "Timmy Time: Timmy's Christmas Surprise" (directed by Liz Whitaker and featuring Ben Whitehead) paired with "Shaun the Sheep: The Flight Before Christmas" (directed by Steve Cox and featuring Justin Fletcher, John Sparkes, and Laura Aikman).
 
 ============================================================
-[23] 'Sunshine Girls' Review: Netflix's Thoroughly Generic Coming-of-Age Microdrama
+[24] 'Sunshine Girls' Review: Netflix's Thoroughly Generic Coming-of-Age Microdrama
 Source: The Hollywood Reporter | Status: expanded | Words: 1435
 Published: 2026-12-15T08:01:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-reviews/sunshine-girls-review-netflix-1236776613
@@ -763,7 +809,7 @@ Nothing in the scripts or direction could possibly assist the inexperienced youn
 Those actual social media stars will presumably draw some young viewers to this production &#x2014; definitely more than any TV critic calling the efficient episode running times "tolerable." At no point was I entertained by Sunshine Girls , but no episode overstayed its welcome.
 
 ============================================================
-[24] 'Adolescence' Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: "The Best Intervention In The History Of Television"
+[25] 'Adolescence' Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: "The Best Intervention In The History Of Television"
 Source: Deadline | Status: expanded | Words: 672
 Published: 2026-12-15T07:31:22+00:00
 URL: https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766
@@ -793,7 +839,7 @@ Matt Brittin, the BBC director general, appeared on Sky News' The Cathy Newman S
 "It could be delayed. I mean, we just don't know. I would urge the government to get on with its typing or whatever it's doing to kind of finalize the white paper," Brittin said.
 
 ============================================================
-[25] Nick Gehlfuss Talks Bill's Dark Turn On 'CIA'; Remembers 'Chicago Med' Co-Star Marlyne Barrett
+[26] Nick Gehlfuss Talks Bill's Dark Turn On 'CIA'; Remembers 'Chicago Med' Co-Star Marlyne Barrett
 Source: Deadline | Status: expanded | Words: 1154
 Published: 2026-12-15T07:09:03+00:00
 URL: https://deadline.com/2026/12/nick-gehlfuss-cia-season-2-chicago-med-marlyne-barrett-1237250375
@@ -853,7 +899,7 @@ DEADLINE: We were so sad to hear about the loss of your costar Marlyne Barrett. 
 GEHLFUSS: I was totally blindsided by it, and it's heartbreaking. I'm still processing it. She loved to tell stories. I'll never forget all the times we talked about the craft, and told each other our favorite things we were watching. She always tried to make the scenes better. We lost a really great friend.
 
 ============================================================
-[26] Tenerife's Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof
+[27] Tenerife's Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof
 Source: Variety | Status: expanded | Words: 948
 Published: 2026-12-15T07:00:00+00:00
 URL: https://variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725
@@ -899,7 +945,7 @@ With the call for accreditation opening Dec. 15, Cornill&#xF3;n is expecting a s
 The Quirino Awards were recently honored by the Council of Tenerife, which chose the event as the winner in the Culture and External Promotion category of the first Premios Acci&#xF3;n Exterior de Tenerife. The award, accepted on Dec. 10 by Jos&#xE9; Luis Farias , recognizes the people, companies and institutions whose work strengthens the island's links with other territories and projects its talent and capabilities abroad.
 
 ============================================================
-[27] Shah Rukh Khan Unveils Action Packed Trailer for 'King'
+[28] Shah Rukh Khan Unveils Action Packed Trailer for 'King'
 Source: Variety | Status: expanded | Words: 292
 Published: 2026-12-15T06:54:40+00:00
 URL: https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926
@@ -923,7 +969,7 @@ Dubai-based Phars Film is handling the film's release outside India. It will rel
 "King" will open a week after Hollywood tentpoles "Avengers: Doomsday" and "Dune: Part Three," both set for Dec. 18, making the Christmas corridor one of the most crowded of the year for international exhibitors.
 
 ============================================================
-[28] Avengers: Doomsday Early Reactions Are Positive But Not Without “Disappointment”
+[29] Avengers: Doomsday Early Reactions Are Positive But Not Without “Disappointment”
 Source: ComicBook.com | Status: expanded | Words: 602
 Published: 2026-12-15T06:33:18+00:00
 URL: https://comicbook.com/movies/news/avengers-doomsday-early-reactions-are-positive-but-not-without-disappointment
@@ -953,7 +999,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] ‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,' ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom
+[30] ‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,' ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom
 Source: Variety | Status: expanded | Words: 986
 Published: 2026-12-15T06:27:05+00:00
 URL: https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793
@@ -989,7 +1035,7 @@ The duo added, "Some of the moments in this film have been protected for years. 
 The movie had its supersized world premiere in Los Angeles at the Intuit Dome, a venue more accustomed to hosting sporting events and concerts than movie screenings. "Doomsday" opens in theaters Dec. 18. Check out first reactions below:
 
 ============================================================
-[30] 'Avengers: Doomsday': First Reactions From the Premiere
+[31] 'Avengers: Doomsday': First Reactions From the Premiere
 Source: The Hollywood Reporter | Status: expanded | Words: 511
 Published: 2026-12-15T06:00:59+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874
@@ -1015,7 +1061,7 @@ Disney and Marvel have a lot riding on the financial success of Doomsday , thoug
 Read on for early social media reaction to Avengers: Doomsday .
 
 ============================================================
-[31] Jesse Eisenberg Says Julianne Moore Told Him She Was ‘Really Scared’ After Reading ‘The Debut’ Script: ‘I Thought She Was Rejecting Me’
+[32] Jesse Eisenberg Says Julianne Moore Told Him She Was ‘Really Scared’ After Reading ‘The Debut’ Script: ‘I Thought She Was Rejecting Me’
 Source: Variety | Status: expanded | Words: 616
 Published: 2026-12-15T05:46:29+00:00
 URL: https://variety.com/2026/film/news/jesse-eisenberg-julianne-moore-scared-the-debut-script-1236974899
@@ -1045,7 +1091,7 @@ The film also earned five Critics Choice Awards nominations, but missed the best
 &#x201C;The Debut&#x201D; is currently in select theaters in New York and Los Angeles and opens nationwide Christmas Day.
 
 ============================================================
-[32] Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set
+[33] Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set
 Source: Variety | Status: expanded | Words: 414
 Published: 2026-12-15T05:35:53+00:00
 URL: https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896
@@ -1071,7 +1117,7 @@ He added, &#x201C;It was great. It&#x2019;s a real privilege to say, &#x2018;Oh,
 Later on, Kimmel had Evans and Hemsworth surprise a family by posing with them for a Christmas photo.
 
 ============================================================
-[33] Marvel Pays Tribute To Patrick Stewart Ahead Of 'Avengers: Doomsday' Movie Release
+[34] Marvel Pays Tribute To Patrick Stewart Ahead Of 'Avengers: Doomsday' Movie Release
 Source: Deadline | Status: expanded | Words: 342
 Published: 2026-12-15T05:07:06+00:00
 URL: https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439
@@ -1099,7 +1145,7 @@ The moment from Stewart's last day on set of Avengers: Doomsday was also feature
 Watch the emotional tribute in the video below.
 
 ============================================================
-[34] Zendaya Reveals the "Ongoing Battle" Between Her and Tom Holland
+[35] Zendaya Reveals the "Ongoing Battle" Between Her and Tom Holland
 Source: The Hollywood Reporter | Status: expanded | Words: 451
 Published: 2026-12-15T05:03:37+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872
@@ -1129,7 +1175,7 @@ The pair, whose love story reportedly began while they were playing Peter Parker
 They reportedly got engaged around Christmas 2024 and tied the knot in early 2026 , as Zendaya's longtime stylist revealed in March , &#x201C;The wedding has already happened. You missed it.&#x201D; Holland also confirmed during an interview with Esquire in June that they already got married.
 
 ============================================================
-[35] 3 Anime to Watch If You Miss Inuyasha
+[36] 3 Anime to Watch If You Miss Inuyasha
 Source: ComicBook.com | Status: expanded | Words: 773
 Published: 2026-12-15T04:08:57+00:00
 URL: https://comicbook.com/anime/list/3-anime-to-watch-if-you-miss-inuyasha
@@ -1161,7 +1207,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] Marvel Shares Heartfelt Patrick Stewart Tribute During 'Avengers: Doomsday' World Premiere: 'We Got to Work With Our Hero'
+[37] Marvel Shares Heartfelt Patrick Stewart Tribute During 'Avengers: Doomsday' World Premiere: 'We Got to Work With Our Hero'
 Source: Variety | Status: expanded | Words: 592
 Published: 2026-12-15T04:04:04+00:00
 URL: https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223
@@ -1193,7 +1239,7 @@ The stars of &#x201C;Fantastic Four: First Steps&#x201D; &#x2014; Pedro Pascal (
 "Avengers: Doomsday" opens on Dec. 18.
 
 ============================================================
-[37] Marvel's Emotional Patrick Stewart Tribute Revealed at Avengers: Doomsday Premiere - WATCH
+[38] Marvel's Emotional Patrick Stewart Tribute Revealed at Avengers: Doomsday Premiere - WATCH
 Source: ComicBook.com | Status: expanded | Words: 176
 Published: 2026-12-15T03:51:28+00:00
 URL: https://comicbook.com/movies/news/marvels-emotional-patrick-stewart-tribute-revealed-at-avengers-doomsday-premiere-watch
@@ -1213,7 +1259,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] The Lord of the Rings Franchise Had Its Phantom Menace Moment 14 Years Ago
+[39] The Lord of the Rings Franchise Had Its Phantom Menace Moment 14 Years Ago
 Source: ComicBook.com | Status: expanded | Words: 872
 Published: 2026-12-15T03:37:00+00:00
 URL: https://comicbook.com/tv-shows/feature/the-lord-of-the-rings-franchise-had-its-phantom-menace-moment-14-years-ago
@@ -1241,7 +1287,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] 2000s Dark Fantasy Anime Confirms Season 2 Return to Netflix in New Streaming Update
+[40] 2000s Dark Fantasy Anime Confirms Season 2 Return to Netflix in New Streaming Update
 Source: ComicBook.com | Status: expanded | Words: 566
 Published: 2026-12-15T03:04:48+00:00
 URL: https://comicbook.com/anime/news/2000s-dark-fantasy-anime-confirms-season-2-return-to-netflix-in-new-streaming-update
@@ -1269,7 +1315,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[40] 25 Years Later, Tom Cruise's Most Surreal Sci-Fi Movie Deserves Another Look
+[41] 25 Years Later, Tom Cruise's Most Surreal Sci-Fi Movie Deserves Another Look
 Source: ComicBook.com | Status: expanded | Words: 1083
 Published: 2026-12-15T02:52:00+00:00
 URL: https://comicbook.com/movies/feature/25-years-later-tom-cruises-most-surreal-sci-fi-movie-deserves-another-look
@@ -1307,7 +1353,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] Thunderbolts Star Confirms He Shot MCU Return for Doomsday, But Doesn't Know If He's in the Movie
+[42] Thunderbolts Star Confirms He Shot MCU Return for Doomsday, But Doesn't Know If He's in the Movie
 Source: ComicBook.com | Status: expanded | Words: 617
 Published: 2026-12-15T02:40:38+00:00
 URL: https://comicbook.com/movies/news/thunderbolts-star-confirms-he-shot-mcu-return-for-doomsday-but-doesnt-know-if-hes-in-the-movie
@@ -1335,7 +1381,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Shonen Jump Cancels Its Most Promising Series Before It Got a Chance
+[43] Shonen Jump Cancels Its Most Promising Series Before It Got a Chance
 Source: ComicBook.com | Status: expanded | Words: 565
 Published: 2026-12-15T02:20:54+00:00
 URL: https://comicbook.com/anime/news/shonen-jump-cancels-its-most-promising-series-before-it-got-a-chance
@@ -1363,7 +1409,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down
+[44] Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down
 Source: Variety | Status: expanded | Words: 597
 Published: 2026-12-15T02:08:35+00:00
 URL: https://variety.com/2026/tv/news/lakers-los-angeles-spectrum-sportsnet-tv-rights-1236974690
@@ -1393,7 +1439,7 @@ Time Warner Cable's SportsNet launched on Oct. 1, 2012, along with Spanish-lingo
 Charter completed its purchase of Time Warner Cable in May 2016. The regional sports network was rebranded Spectrum SportsNet soon after.
 
 ============================================================
-[44] Christopher Abbott Says ‘I Haven’t’ Been Asked to Return for ‘Girls’ Reboot, but Lena Dunham and I Text ‘About Other S— All the Time’
+[45] Christopher Abbott Says ‘I Haven’t’ Been Asked to Return for ‘Girls’ Reboot, but Lena Dunham and I Text ‘About Other S— All the Time’
 Source: Variety | Status: expanded | Words: 587
 Published: 2026-12-15T02:02:41+00:00
 URL: https://variety.com/2026/tv/news/christopher-abbott-girls-reboot-lena-dunham-1236974750
@@ -1421,7 +1467,7 @@ Fellow &#x201C;Girls&#x201D; star Adam Driver recently said he wouldn&#x2019;t b
 Back in October, it was announced that HBO had greenlit a revival of &#x201C;Girls&#x201D; that will return for a limited, five-episode run with production beginning in 2027. All four core cast members are returning for the revival: Dunham as Hannah Horvath, Williams as Marnie Michaels, Jemima Kirke as Jessa Johansson and Zosia Mamet as Shoshanna Shapiro. Additionally, Andrew Rannells will reprise the role of Elijah Krantz.
 
 ============================================================
-[45] L.A. Lakers Face TV Crisis As Charter's Spectrum SportsNet Halts $200M Annual Rights Payments
+[46] L.A. Lakers Face TV Crisis As Charter's Spectrum SportsNet Halts $200M Annual Rights Payments
 Source: Deadline | Status: expanded | Words: 690
 Published: 2026-12-15T01:59:45+00:00
 URL: https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173
@@ -1447,7 +1493,7 @@ Like other leagues, the NBA is looking to solve the broken RSN model by creating
 NBA Commissioner Adam Silver offered thoughts about the Lakers and the media landscape last week in an appearance at the Paley Center for Media in New York, though he did not touch on Spectrum SportsNet. He noted that cable revenue for years drove franchise valuations but he noted that the conversation was taking place "not in the Paley Center for Television and Radio; it's the Paley Center for Media ." While traditional media is starting to take more of a back seat to digital and streaming, he said, team valuations like that of the Lakers are "being driven still by media, but in a broader way."
 
 ============================================================
-[46] Dionne Warwick Is Retiring: "My Feet Are Getting a Little Tired"
+[47] Dionne Warwick Is Retiring: "My Feet Are Getting a Little Tired"
 Source: The Hollywood Reporter | Status: expanded | Words: 564
 Published: 2026-12-15T01:58:09+00:00
 URL: https://www.hollywoodreporter.com/music/music-news/dionne-warwick-retiring-1236776717
@@ -1473,7 +1519,7 @@ In recent years, she's had to cancel multiple shows due to health reasons. In Oc
 She also canceled her performance at Soul Town Festival in London in September 2025 to undergo emergency leg surgery.
 
 ============================================================
-[47] Star Trek Officially Changing Leadership As Controversial Boss Leaves Franchise
+[48] Star Trek Officially Changing Leadership As Controversial Boss Leaves Franchise
 Source: ComicBook.com | Status: expanded | Words: 758
 Published: 2026-12-15T01:57:28+00:00
 URL: https://comicbook.com/tv-shows/news/star-trek-officially-changing-leadership-as-controversial-boss-leaves-franchise
@@ -1507,7 +1553,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[48] ‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble
+[49] ‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble
 Source: Variety | Status: expanded | Words: 235
 Published: 2026-12-15T01:31:29+00:00
 URL: https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans
@@ -1527,7 +1573,7 @@ Seven years after the release of “Endgame,” “Doomsday” brings together v
 Wyatt Russell attends the world premiere of Marvel Studios' "Avengers: Doomsday."
 
 ============================================================
-[49] Oscar Predictions via Feinberg Forecast: Scott's Updated Picks Ahead of Christmas Break
+[50] Oscar Predictions via Feinberg Forecast: Scott's Updated Picks Ahead of Christmas Break
 Source: The Hollywood Reporter | Status: expanded | Words: 8047
 Published: 2026-12-15T01:20:34+00:00
 URL: https://www.hollywoodreporter.com/lists/oscar-predictions-2027-feinberg-forecast-ahead-christmas
@@ -1717,42 +1763,4 @@ Among the top contenders… Anyone Lived in a Pretty How Town — Daniel Kreizbe
 Among the top contenders… Allies in Exile ( The New Yorker ) — Fadi Al Halabi & Hasan Kattan The Baddest Speechwriter of All (Netflix) — Stephen Curry & Ben Proudfoot Bloodlines, Mississippi – Crystal Kayiza Boomerang Atomic — Rachid Bouchareb The Boys and the Bees (POV/ Switchboard Magazine / Time ) — Arielle Knight Buckskin — Mars Verrone The Buffalo Miracle — Ben Proudfoot Cosmic Symphony ( Billboard ) — Laura Karpman Couture to the Max — Dori Berinstein Daylight ( The New Yorker ) — Andrea A. Walter A Derailment — Nathan Truesdell Fear Fokol ( The New Yorker ) — Tuva Björk First They Came for My College — Patrick Bresnan Free Joan Little — Yoruba Richen The Grandfather Puzzle ( Switchboard Magazine & Yahoo) — Ora DeKornfield Green Lava — Ali Mahir Aksu & Lia Beltrami I Got My Brother — Victor Gabriel I Wanted to Hear Your Voice — James Pellerito In the Morning Sun — Serville Poblete Listen ( New York Times Op-Docs) — Taliesin Black-Brown Maurice and Marvin — David Friend Mon Taxi — Meriem Sakrouhi Musk. Check One Two . — Julia Jänsch New York Never Let Me Down — Charlotte Wells The Oath — Liane Aviram & Louis Hollis Oh Whale ( The New Yorker / Switchboard Magazine ) — Winslow Crane-Murdoch One Last Order (Netflix) — Lauren DeFilippo & Sam Soko An Open Field (Netflix) — Teboho Edkins Outposts: Nothing Here Is Yours — Hilla Medalia Panther Pat ( Switchboard Magazine & Yahoo) — Ash Brandon Postcards — Freyja Kristinsottir La Retaguardia (The Ones Who Stay) ( New York Times Op-Docs) — Jean-François Bouchard & Olivier Côté Maybe Tomorrow — Waad Al Kateab & Wafa Mustafa The Revolution Against Death ( New York Times Op-Docs) — Joshua Oppenheimer The Righteous Road Trip — Vanessa Roth Room of the Absolute — Elizabeth Baudouin & Natalie Shirinian Sanyi Kakas (Sanyi the Rooster) ( New York Times Op-Docs) — Lotte Salomon The Second Life of Freddie Nole ( Switchboard Magazine ) — Dana Nachman The Ship That Turned Back — Allie Light A Short Documentary About a Giant Pencil — Daniel Straub Some Kind of Refuge — Alexandra Kern Son ( New York Times Op-Docs) — Leona Cauklija A Song for the Snow Lion — Pawo Choyning Dorji South of Tehran — Kleber Mendonça Filho Stalin Boys ( New York Times Op-Docs) — Ora DeKornfeld & Bianca Giaever Still Standing — Livia Albeck-Ripka & Víctor Tadashi Suárez Swim Sistas — Cat White Thank You for Listening: A Singer’s Life After a Cancer Diagnosis (Yahoo) — Bob Ray & Gene Gallerano They’re Here — Rachel Lauren Mueller & Laura Poitras La Tierra del Valor (The Home of the Brave) — Cristina Costantini The Time My Grandmother Was Held Hostage by Bank Robbers — Rosella Tursi Top of the World (CNN) — Julie Cohen & Betsy West The Tuners (New York Times Op-Docs) — Paweł Piotr Chorzepa The Hotline (HBO) — Ricki Stern & Jesse Sweet The Vanishing Song — Ruby Yang Water Cooler — Emma V.F. Witt v. Air Force — Ben Proudfoot A Wolf in the Suburbs ( New York Times Op-Docs) — Amélie Hardy Women Laughing ( The New Yorker ) — Liza Donnelly & Kathleen Hughes
 
 Among the top contenders… AGAPITO — Arvin Belarmino & Kyla Danelle Romero Agnès — Nora Arnezeder Basement People — Christine Swanson The Birthday Gift — Arianna Ortiz Blood Money — Ellen Gavin Buah (Fruit) — Jen Nee Lim Callback ( Switchboard Magazine ) — Matthew Puccini Candy Bar — Nash Egerton The Catcher — Luka Galle Crisis Actor — Lily Platt The Death Notice of Eamonn McCarty — Aaron Chalke DISC — Blake Rice A Donkey Who Wanted to Be a Unicorn — J. Felipe Orozco The Dragon Letter — Stanzin Jigmet Echoes — Alex Lanipekun A Family Woman — Anna Arden & Linnea Arden Fat — Dolores Rice Fatal Negligence — Juliette Fairley Flesh Impact — Maggie Gyllenhaal G.S.W. — Jonny Durgan Getar Hero — Teddy Stern Godpower — Geoff Browne Houston, We Have a Crush ( The New Yorker ) — Omer Ben Shachar How Brief — Kelly McCormack I Am the Prize — Sai Karan Talwar I Will Be Alright — Cyrus Neshvad Inherited Silence — Mariam Khatchvani The Intimacy Coordinator — Louisa Connolly-Burnham Jazz Infernal — Will Niava Kasandra — Giordona Aviv Kiloran Bay — Michael Bruce The Last Day of Byron Bray — Michael Borrelli Life Goes On — Daniel Audritt & Kat Butterfield Lightning Bug — Zane Pais Liquor Bank — Marcellus Cox Magan’s Fare — Christopher Knoblock & Dana White Magid/Zafar — Luís Hindman The Man That I Wave At — Ben S. Hyland Mary Is Missing — Aisling Byrne Mary the Widow ( Switchboard Magazine ) — Ryan Noufer Mine For a Moment — Kristian Lever My Plastic Mother — Amar Haikal Never Give Up! — Tamás Yvan Topolánszky Nightfaces — Stefan Langthaler & Martin Winter Nostalgie — Kathryn Ferguson Odessa — Harald Swinkels Pankaja — Anooya Swamy Paper Plane — Saoirse Ronan Playing Shakespeare — Emik David Power Trip — Patrick Willems Rotation ( The New Yorker ) — Maryna Er Gorbach Rule Britannia — Max Fisher Run Wild — Roxanna Lewis Sense of Water ( The New Yorker ) — Mohammad Rasoulof The Sentry — Jake Wachtel Sūnna — Radha Mehta Super Afghan Gym ( The New Yorker ) — Shahrbanoo Sadat Tadji — Mahdi Borjian Them That’s Not — Mekhai Lee This Is Private ( Switchboard Magazine ) — LeAndre Thomas Trio — Morten Borgestad & Fridtjof Stensæth Josefsen Volklore — Viktorie Štěpánová Vultures — Dian Weys Watching Walter — Mitch Yapko We Were Here ( The New Yorker ) — Pranav Bhasin Whispers of a Burning Scent ( The New Yorker ) — Mo Harawe Zero, Infinity — Mar Sudac
-
-============================================================
-[50] You Can Rob Banks in GTA 6 With Manure to Avoid Cops &#038; Alarms, Here's How
-Source: ComicBook.com | Status: expanded | Words: 1038
-Published: 2026-12-15T01:13:51+00:00
-URL: https://comicbook.com/gaming/news/you-can-rob-banks-in-gta-6-with-manure-to-avoid-cops-alarms-heres-how
-------------------------------------------------------------
-SUMMARY:
-Courtesy of Rockstar Games The number of exploits and glitches in Grand Theft Auto 6 that players have found is only growing, with one tied to manure being a popular way of completing heists without issue. Although it sounds disgusting at first, gathering enough manure fertilizer in Leonida can help you manipulate random character AI in Rockstar's latest megahit, […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google The number of exploits and glitches in Grand Theft Auto 6 that players have found is only growing, with one tied to manure being a popular way of completing heists without issue. Although it sounds disgusting at first, gathering enough manure fertilizer in Leonida can help you manipulate random character AI in Rockstar's latest megahit, causing NPCs to flee without fighting or calling the cops. Clearing out places you want to rob can prevent a lot of unpredictable elements from ruining your heist, so this strategy is a great way to earn a professional reputation in the game.
-
-Players have discovered that GTA 6 requires you to meticulously plan different robberies to maintain the highest professional scores tied to your reputation. Killing NPCs recklessly or getting into shootouts with cops that were called on you can easily lower your reputation, causing you to be labeled as a "Psycho" or "Irredeemable" if you let things go too far. This can impact not just the various endings of GTA 6 , but also introduce further hardships in an otherwise simple heist, forcing you to evade police chases or avoid getting shot by cops, security guards, and other potential enemies.
-
-The trick of this exploit involves some farming equipment, including a tractor and its attachment typically used to fertilize fields of crops. Right to the north of Belville, an area in South Leonard County, you can find different farms with the tools you need. Once here, all you have to do is take a tractor (Jack Sheepe '99 Fieldmaster) with a hook attachment on its back, then back up into one of the manure troughs usually located near the vehicle. Before whatever farmer you stole from can call the cops on you, drive the tractor and attached trough out of the area to lower any wanted level.
-
-You might notice that bringing up the weapons wheel while driving the tractor and trough together will bring up the option to equip the "Manure Spray" from the attachment. Selecting this spray turns your weapon fire input into a way to shoot manure from the side of your tractor's attachment, laterally on one side going outward. This is the key to the exploit, as shooting this spray isn't technically considered an illegal act when done in areas of a larger population.
-
-To see how this exploit works, and where to find the tractor/attachment you need, go ahead and check out one of the original X posts highlighting the manure spray strategy below:
-
-YOU CAN USE MANURE TO ROB ANY STORE IN GTA 6! This SECRET Trick Lets You Loot Everything With NO COPS! 😳🔥 #GTA6 #GTAVI #GTA pic.twitter.com/4XhzP36ZnI
-
-When you have the right vehicle, simply go up to whatever store you want to rob, then use the Manure Spray to shoot manure into the store or around its entrance. Doing this will cause the NPCs within the area to panic and flee, even the security guards working at the store location. Everyone from vendors, customers, guards, and even owners will just run out the door the second you enter after using the Manure Spray. This reflects a slight glitch in the AI coding of these NPCs, where manure just causes them to leave whatever place they were in as soon as possible.
-
-Almost acting like one of GTA 6 's many money glitches , this strategy empties a traditional store by removing all the NPCs without a fight. For a place like your standard Jewelry store, even the tellers and guards are gone, leaving the whole location to yourself. After getting rid of all NPCs, you can take out the cameras and disable the alarms without having to worry about anyone calling the cops, or questioning what you're doing. You can also just take everything you're able to grab, including valuable goods for sale, cash from a register, or other expensive items from whatever safe the shop has in the back.
-
-For most places, you're able to use the same strategy over and over to get NPCs to leave, but certain locations are a bit more resilient to this trick. For example, Illegal Operations or gang hideouts may have secluded locations deep inside certain stores where the Manure Spray can't reach. This prevents the AI from triggering those NPCs to flee due to the spray, only working on those guarding the area outside and whatever workers are immediately past the front doors. This can be still useful though, as it drastically reduces the numbers of enemies you have to face.
-
-Workers in PayDay Loans are a bit easier to deter with the Manure Spray, but to access cash in those locations, you'll have to pick locks to get into the "Staff Only" restricted areas. Banks are another matter altogether, as the guards and tellers are programmed to stay put regardless of what happens. Spraying Manure in these locations will flush out any regular NPCs trying to visit the bank, but the workers and guards will immediately be put on high alert to your presence. It might be easier to use another strategy for a bank, as using Manure Spray just alerts guards to your location.
-
-This isn't quite the biggest secret in GTA 6 for you to figure out, as this exploit is merely one of the many clever ways you can make robberies easier across the game's vast map. While it doesn't work 100% of the time, the Manure Spray glitch is a fantastic way to earn some quick cash from places that are less defended than banks, but equally as tedious to plan for. When you're trying to do a heist, this is one option to consider in GTA 6 , no matter how gross it may seem in the moment to execute properly.
-
-What has been your preferred method for robbing stores in GTA 6 ? Let us know in the comments below!
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
