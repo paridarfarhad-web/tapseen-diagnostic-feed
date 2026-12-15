@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-15T18:24:40.954Z"
+    "updated_at": "2026-12-15T18:28:35.248Z"
   },
   "articles": [
     {
@@ -37,6 +37,21 @@
       "word_count": 1042,
       "extracted_at": "2026-12-15T18:24:19.819647+00:00",
       "updated_at": "2026-12-15T18:24:19.819647+00:00"
+    },
+    {
+      "id": "c831f926-bfa2-405d-aa26-8ab7db9a2051",
+      "title": "I Just Learned Tom Cruise Got Help From An Office Alum While Prepping For One Audition",
+      "summary": "But did he get the part?",
+      "content": "In what sounds like the premise of a sitcom, Jeff Meacham and Joel Johnstone have teamed up for a niche podcast. In it, they’re searching for epic Tom Cruise encounters, like Michael B. Jordan showing Cruise the Sinners trailer . By now, I shouldn’t be surprised to learn the six degrees of separation thing is real in Hollywood, and yet I keep finding out random celebrities know one another. I just learned that Cruise got help from an Office alum while prepping for a big audition.\n\nThe movie was the first major role for Cruise, and the first ever film role of Penn. It's fondly remember enough that we just got a recent BTS photo from i t, and it followed a group of military students trying to save their school from closing. Let’s just say things get a little dramatic.\n\nThe chance encounter with Cruise was thanks to a nearby filming location. The academy where it was shot was about a mile and a half from her high school. So she and other girls from her school went to audition to be extras, and about 6 or 8 of them got picked. Luckily for Flannery, they “were with these guys all the time.”\n\nNowadays, it’s hard to believe a show would ever pass on Tom Cruise! Even ones he’s not on, like NCIS : Origins , love having him stop by for a visit . He did get other chances to sing, such as in the movie Rock of Ages , where he played rock star Stacee Jaxx or Magnolia.\n\nThe weirdest part of the story is that years later when she landed her role on The Office , she learned that one of the set decorators was a cadet extra in Taps . In fact, he was in the room when she played piano for Cruise. Sadly, she has yet to see the Top Gun star again. Though the hosting duo have fan-casted her playing keyboard on Late Night with Cruise, which would be a real pinch-me moment.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/tom-cruise-kate-flannery-office-alum-audition-prep-taps-before-fame",
+      "published_at": "2026-12-15T18:21:50+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jGohsSLc5CMH2rzb24Dt4m-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 340,
+      "extracted_at": "2026-12-15T18:28:19.414764+00:00",
+      "updated_at": "2026-12-15T18:28:19.414764+00:00"
     },
     {
       "id": "30c98fd7-6c7a-493b-af35-c7a308ed8bc9",
@@ -742,21 +757,6 @@
       "word_count": 592,
       "extracted_at": "2026-12-15T17:02:15.654476+00:00",
       "updated_at": "2026-12-15T17:02:15.654476+00:00"
-    },
-    {
-      "id": "b4df9370-0028-44cb-87ba-2ae5012c0107",
-      "title": "NBCUniversal Unveils Ad Innovations Focused On Fandom And Live Events, Touts YouTube Team-Up",
-      "summary": "Heading into next month’s CES, now a major venue for advertising negotiations, NBCUniversal is introducing a set of ad innovations touching on live programming, viral events and fandom. At a press briefing Tuesday, Mark Marshall, Chairman, Global Advertising &#38; Partnerships, NBCUniversal, also highlighted the company's landmark partnership with YouTube. Previously, he said, \"we had linear […]",
-      "content": "Heading into next month&#x2019;s CES , now a major venue for advertising negotiations, NBCUniversal is introducing a set of ad innovations touching on live programming, viral events and fandom.\n\nAt a press briefing Tuesday, Mark Marshall, Chairman, Global Advertising & Partnerships, NBCUniversal, also highlighted the company's landmark partnership with YouTube . Previously, he said, \"we had linear and digital all on the same plan but there was one hole we didn't have solved for and that was YouTube . We couldn't solve for the viewing on YouTube, and our content on YouTube until now.\" Related Stories Cancellations and Renewals 'Crystal Lake' Renewed For Season 2 At Peacock News Canadian Sports Stars Assemble For CBC Series 'Kid Meets Pro'\n\nThe agreement, he added, starts in early 2027 and will encompass clips circulating on both YouTube and YouTube TV. With Peacock 's Premium tier being made available to millions of YouTube Premium subscribers, as Marshall sees it, will make NBCU's audience younger and newly available to advertisers. (One of YouTube Premium's benefits is that it is ad-free.) NBCU can \"reach this audience that, for the first time, will actually be seeing ads,\" Marshall said. \"So, it's a new product.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nAt the briefing, President of Advertising and Partnerships Alison Levin reviewed results from recently introduced options for advertisers. \"Arrival ads,\" which greet viewers as soon as they fire up Peacock, went live during the current quarter and have already sold out inventory to 25 partners in 10 categories. They have generated a 29% lift in unaided brand awareness.\n\nLive Total Impact, an initiative that aims to help ad buyers take advantage of NBCU's significant swath of live programming, from sports to news to holiday events to Saturday Night Live . One unnamed tech advertiser, Levin said, wanted to target \"lean-in moments\" during a college football game (a turnover, a touchdown, etc.) and saw 71% lift in search engagement.\n\nBased on positive early momentum, Levin said, NBCU is expanding the program to its footprints on Meta and TikTok.\n\nRyan McConville, EVP and Chief Product Officer of Advertising Products and Solutions, highlighted several other initiatives geared toward live programming, fandom and viral moments. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nFandom First lets advertisers secure the first ad position within commercial breaks across linear and streaming for select NBCUniversal shows, along with access to related social content, in a single buy. On Peacock, NBCU says, first-in-break ads get 20% more attention and recall compared with streaming competitors.\n\nPowered by AI, NBCUniversal's new Viral Moments capability is designed to harvest signals from social platforms to see where fandom is building and then enable ads to target those surges. The new offering showcases more than 500 NBCU titles. McConville cited the \"conversation around Thanksgiving tables by the SNL elder-care sketch \"Sister\" as a case where monitoring the traction it got in the days following premiere would enable advertisers to improve their targeting.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/nbcuniversal-ad-innovations-fandom-live-events-youtube-1237250610",
-      "published_at": "2026-12-15T16:58:16+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2023/09/NBCuniversal.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 572,
-      "extracted_at": "2026-12-15T17:00:21.345685+00:00",
-      "updated_at": "2026-12-15T17:00:21.345685+00:00"
     }
   ]
 }
