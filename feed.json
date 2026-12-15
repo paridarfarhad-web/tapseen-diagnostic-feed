@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-15T16:06:33.672Z"
+    "updated_at": "2026-12-15T16:16:32.552Z"
   },
   "articles": [
+    {
+      "id": "fc40999d-a3e6-45e9-89f2-b3eef3761992",
+      "title": "Brad Bird’s 30-Year Journey to Bring ‘Ray Gunn’ to the Screen",
+      "summary": "The long-delayed animated noir from the director of 'The Incredibles' and 'Ratatouille' is the most ambitious expression yet of his career-long effort to push animation beyond the kids’ table — and make Hollywood see it as a medium for mainstream audiences.",
+      "content": "The long-delayed animated noir from the director of 'The Incredibles' and 'Ratatouille' is the most ambitious expression yet of his career-long effort to push animation beyond the kids’ table — and make Hollywood see it as a medium for mainstream audiences.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-features/brad-bird-ray-gunn-animation-30-year-journey-screen-1236775872",
+      "published_at": "2026-12-15T16:15:00+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 41,
+      "extracted_at": "2026-12-15T16:16:14.124487+00:00",
+      "updated_at": "2026-12-15T16:16:14.124487+00:00"
+    },
     {
       "id": "8a48625b-666d-4007-bc6b-0fa133716b38",
       "title": "Channing Tatum Brought His Daughter To Avengers: Doomsday’s Premiere, & The Resemblance Is So Real",
@@ -742,21 +757,6 @@
       "word_count": 490,
       "extracted_at": "2026-12-15T14:02:08.452385+00:00",
       "updated_at": "2026-12-15T14:02:08.452385+00:00"
-    },
-    {
-      "id": "f7f091b1-2b5a-4f4e-abdd-5b2afe9a623f",
-      "title": "‘Summer Of Three’ Writer &#038; Director Carlitos Ruiz-Ruiz Signs With Time Train",
-      "summary": "EXCLUSIVE: Puerto Rican writer, director and producer Carlitos Ruiz-Ruiz has signed with Adam Rejwan’s management and production company Time Train for representation. Ruiz-Ruiz’s latest feature, Summer Of Three, won Best Screenplay and Best Performance at the 2026 Tribeca Festival, followed by Best Director at the 2026 SCAD Savannah Film Festival. Co-written by Ruiz-Ruiz, Marcel Ruiz […]",
-      "content": "EXCLUSIVE: Puerto Rican writer, director and producer Carlitos Ruiz-Ruiz has signed with Adam Rejwan&#x2019;s management and production company Time Train for representation.\n\nRuiz-Ruiz&#x2019;s latest feature, Summer Of Three , won Best Screenplay and Best Performance at the 2026 Tribeca Festival, followed by Best Director at the 2026 SCAD Savannah Film Festival.\n\nCo-written by Ruiz-Ruiz, Marcel Ruiz and Mariana S. Belaval, the coming-of-age feature stars Marcel Ruiz ( The Body ), Paolo Schoene and Kiki Montilla. The film's synopsis reads: Following the death of his beloved grandfather, Javi returns home to his native Puerto Rico for the funeral. Upon arrival, he reunites with old family and friends but discovers something new along the way: Luife and Kiki, two social misfits who run through the island like they own it. A burgeoning love triangle begins as the trio go on a run of adventures that would make even the greatest influencers jealous. But the majesty of Puerto Rico&#x2019;s lush trees and vibrant sky also makes way for challenges to Javi&#x2019;s own notions of love, friendship and loss. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News REJ Entertainment, Management & Production Company Of Adam Rejwan, Rebrands As Time Train Books 'Narnia: The Magician's Nephew' Trailer: Greta Gerwig's Punk Rock Adaptation Of The C. S. Lewis Classic\n\nRuiz-Ruiz made his feature directorial debut with Maldeamores , which he co-directed with Mariem P&#xE9;rez Riera. The film premiered at Tribeca and was selected as Puerto Rico&#x2019;s official submission for the International Oscar. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n&#x201C;I&#x2019;ve always been drawn to artists with a singular point of view whose creative ambitions extend beyond any one discipline, and Carlitos embodies that,&#x201D; Rejwan said in a statement. &#x201C;His ability to tell deeply personal stories with universal resonance is what makes him such an exciting creative voice. I&#x2019;m excited to build on his momentum and help realize his ambitions across film and television.&#x201D;\n\nFounded in 2016, Time Train is a Los Angeles-based management and production company. The company represents writers, directors and actors across film and television while actively developing, packaging and producing original projects.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/carlitos-ruiz-ruiz-time-train-1237250511",
-      "published_at": "2026-12-15T14:00:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Carlitos-Foto-e1797331133447.jpeg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 409,
-      "extracted_at": "2026-12-15T14:10:08.668438+00:00",
-      "updated_at": "2026-12-15T14:10:08.668438+00:00"
     }
   ]
 }
