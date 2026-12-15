@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-15T01:05:49.875Z"
+    "updated_at": "2026-12-15T01:09:50.035Z"
   },
   "articles": [
+    {
+      "id": "c9f0c442-76aa-4775-9dc3-28d4872db1f2",
+      "title": "Mandy Moore’s Disneyland Moment Is So Cute Amidst Live-Action Remake",
+      "summary": "Mandy Moore's family shared a sweet moment at the Happiest Place on Earth.",
+      "content": "Actress and singer Mandy Moore gave fans a glimpse into an incredibly cute recent Disneyland family getaway with her husband and their three children that included a fun meet-and-greet with Tangled 's Rapunzel. It’s especially sweet because their mom has her own personal connection with the Disney princess, a fact that Moore joked they didn’t quite make the connection with. And the notion of the Disney remake being on the way makes this even more precious.\n\nFrom the moment it was announced that Milo Manheim and Teagan Croft were cast as Flynn and Rapunzel , and we learned that Kathryn Hahn is playing Mother Gothel , excitement has been growing. We’ve been hearing about a live-action Tangled since 2024 , but with filming having wrapped, it makes it all more real and the hype is growing.\n\nThe family also went on a boat ride through It’s A Small World , took a spin on the teacups, traveled “Under the Sea” on The Little Mermaid , and went on the Dumbo and Cars rides, meeting Cinderella and Spider-Man along the way. It was such a full experience that little Lou fell asleep in her stroller from the exhaustion of it all. Which only means they must have had a great time making “core memories,” as Moore calls them.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/mandy-moore-disneyland-moment-amidst-live-action-tangled-remake",
+      "published_at": "2026-12-15T01:06:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/k8RjSsXjPDsVLtifKGdN37-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 217,
+      "extracted_at": "2026-12-15T01:09:35.991217+00:00",
+      "updated_at": "2026-12-15T01:09:35.991217+00:00"
+    },
     {
       "id": "301f2dc6-0bd8-437a-9385-ab49b6a995cd",
       "title": "In 3 Words, Star Wars: Starfighter Just Confirmed It's Breaking a Major Franchise Trend in 2027",
@@ -742,21 +757,6 @@
       "word_count": 382,
       "extracted_at": "2026-12-14T21:25:30.930679+00:00",
       "updated_at": "2026-12-14T21:25:30.930679+00:00"
-    },
-    {
-      "id": "90a1130d-2394-4698-8a31-e2e3ef56a233",
-      "title": "Gerry Cardinale and RedBird Have Been Snapping Up Millions More Skydance Shares in the Open Market",
-      "summary": "The investor and his firm have quietly acquired nearly $30 million in Skydance shares over the past month, filings show, on top of the billions they have already poured into the David Ellison-led company.",
-      "content": "One of Skydance 's biggest backers has been quietly pouring millions of dollars more into the David Ellison and Ynon Kreiz-led entertainment giant.\n\nGerry Cardinale and a fund associated with his investment firm RedBird Capital have acquired nearly $30 million in Skydance stock on the open market over the past month, according to filings with the Securities and Exchange Commission.\n\nThe purchases are on top of the $6 billion that RedBird has already committed to the company, including a $4 billion investment just a few months ago connected to the company's takeover of Warner Bros. Discovery. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nThe filings show that between Nov. 11 and Dec. 9, Cardinale purchased close to $3 million worth of shares for himself, while one of his funds, RedBird Legends Aggregator, L.P., acquired about $25 million worth of shares.\n\nThe purchases came as Skydance shares slipped to below $7 each over the past few weeks, suggesting that Cardinale believes that they are being undervalued. The shares have since recovered somewhat, and are trading at $7.74 each as of writing.\n\nIn addition to being an investor in the company, Cardinale sits on Skydance's board of directors.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/gerry-cardinale-redbird-buying-more-skydance-stock-1236776176",
-      "published_at": "2026-12-14T21:19:08+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 210,
-      "extracted_at": "2026-12-14T21:19:27.537878+00:00",
-      "updated_at": "2026-12-14T21:19:27.537878+00:00"
     }
   ]
 }
