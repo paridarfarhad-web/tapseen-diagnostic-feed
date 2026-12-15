@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-15T13:34:20.106Z"
+    "updated_at": "2026-12-15T13:46:20.814Z"
   },
   "articles": [
+    {
+      "id": "fcb673f2-0f28-4aba-bd80-54c886aa9455",
+      "title": "Why Star Wars: Starfighter’s Director Now Has Me Questioning THAT Theory About Ryan Gosling’s Kade",
+      "summary": "Well, that has me rethinking everything.",
+      "content": "Star Wars: Starfighter director Shawn Levy has been careful not to divulge to much about the movie. Nevertheless, his latest comments may just have people rethinking a popular theory making waves about Ryan Gosling 's Kade Auberon. As we wait for the film's arrival on the 2027 movie schedule , I have to wonder if Levy just ruled out the chances of Kade being connected to a famous SW character.\n\nIt seems that, despite this movie taking place about five years after Star Wars: The Rise of Skywalker , people won't need to know anything about it or previous films to understand what's going on in Starfighter. To me, that would suggest that despite the hint that Kade possesses a lightsaber, he doesn't have some famous dad.\n\nOf course, with Star Wars nearing its 50th anniversary (celebrating with the theatrical re-release of A New Hope ), I would question how much of the mainstream needs a crash course on who Luke Skywalker is. Perhaps you won't need homework going into the movie, but once you're done, you'll be needing to check out some previous movies!",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/star-wars-starfighter-director-comments-questioning-ryan-gosling-kade-theory",
+      "published_at": "2026-12-15T13:41:44+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yB8ahApAtiuBfverUmSg25-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 185,
+      "extracted_at": "2026-12-15T13:46:07.476482+00:00",
+      "updated_at": "2026-12-15T13:46:07.476482+00:00"
+    },
     {
       "id": "3f6bea9e-5033-4ca6-af2c-fdfa978f1174",
       "title": "5 Frank Miller Storylines to Celebrate the Iconic Creator's Career, Including 1 That Changed Comics Forever",
@@ -490,7 +505,7 @@
     },
     {
       "id": "97ab6b5d-98c7-4038-b58f-8d2d30e7948d",
-      "title": "U.K. Vows to \"Pioneer AI People Can Trust\" and Keep It From \"Those Who Would Do Us Harm\"",
+      "title": "U.K. Prime Minister Vows to \"Pioneer AI People Can Trust,\" Keep It From \"Those Who Would Do Us Harm\"",
       "summary": "Under its \"Plan for Britain,\" the country will treat AI as \"foundational to the whole economy\" and champion four guardrails, including independent verification, at home and abroad.",
       "content": "The U.K. wants to &#x201C;pioneer AI people can trust,&#x201D; Prime Minister Andy Burnham said on Tuesday. Under its &#x201C;Plan for Britain,&#x201D; the country will treat AI as &#x201C;foundational to the whole economy and every public service, using it to make public services more personal &#x2013; and freeing up doctors, teachers and police officers to spend more time with the people they serve.&#x201D;\n\nThe current Labour government also unveiled four guardrails , or shared principles, for trusted AI: human control, transparency, independent verification and &#x201C;keeping AI from those who would do harm.&#x201D; Burnham vowed to champion them at home and abroad. Related Stories News Rosie O'Donnell Reveals She's Returned to the U.S. After Moving to Ireland Ahead of Trump's Second Term Beyond the Book 'Unaccustomed Earth' Showrunner on the Thanksgiving Table That Turned Jhumpa Lahiri's Short Stories Into One Family Saga\n\nUnder the human control principle, \"AI must do what people want, and humans must be able to spot when it goes wrong and intervene,\" the government said. In terms of transparency, \"governments and the public must know the risks, with developers sharing what they know and reporting incidents quickly,\" it said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nIndependent verification is another key guardrail, with the U.K. government highlighting that \"independent experts must be able to check that developers are managing these risks.\"\n\nThe fourth AI guardrail unveiled by Burnham is to ensure the technology is \"a force for good,\" adding that \"AI must be kept away from those who would do us harm.\"\n\nThe U.K.&#x2019;s work on AI safety will draw on the work of the British research organization AI Security Institute (AISI), \"the first state-backed organization dedicated to ensuring advanced AI is safe, secure and beneficial.\" In addition to providing independent testing and advice \"at the heart of government decision-making, AISI works directly with the AI developers at the forefront of AI technology and has been evaluating the world&#x2019;s most advanced AI systems since November 2023.\" It has more than 100 technical experts and has tested more than 55 of the most powerful AI systems. The U.K. budget has added a further &#xA3;500 million ($598 million) for testing frontier AI and AI-powered cyber defenses.\n\nThe U.K. on Tuesday also said that it will put AI at the \"top of the agenda\" for its G20 presidency next year.\n\nSaid Burnham: \"AI will shape our future, socially and economically. It is an immense moment, and with our Plan for Britain, this country will be ready to seize it. People the world over need to be reassured that AI is under human control.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nHe added: \"AI is not a single sector &#x2013; it will be a foundational layer of our economy and our public services in the decade ahead, and it must be built on principles that make it worthy of trust. Britain will pioneer that trusted AI, and we will make sure its benefits reach every region, not just a few postcodes.&#x201D;",
       "source": "The Hollywood Reporter",
@@ -500,8 +515,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 527,
-      "extracted_at": "2026-12-15T11:02:00.709372+00:00",
-      "updated_at": "2026-12-15T11:02:00.709372+00:00"
+      "extracted_at": "2026-12-15T13:38:07.265083+00:00",
+      "updated_at": "2026-12-15T13:38:07.265083+00:00"
     },
     {
       "id": "8ab0e99e-5e71-4d73-a3aa-4b5e4bb124d4",
@@ -742,21 +757,6 @@
       "word_count": 592,
       "extracted_at": "2026-12-15T04:11:43.834316+00:00",
       "updated_at": "2026-12-15T04:11:43.834316+00:00"
-    },
-    {
-      "id": "ba92df3a-b261-408b-be0b-390731199acd",
-      "title": "Marvel's Emotional Patrick Stewart Tribute Revealed at Avengers: Doomsday Premiere - WATCH",
-      "summary": "Marvel Studios Avengers: Doomsday won't just be the milestone end to over a quarter-century of Marvel movies; it will be the milestone end to the career of the great Sir Patrick Stewart. Doomsday will be Stewart's final onscreen performance before passing away just before Halloween. Marvel Studios has been running a special tribute video for Patrick Stewart […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday won't just be the milestone end to over a quarter-century of Marvel movies: it will be the milestone end to the career of the great Sir Patrick Stewart. Doomsday will be Stewart's final onscreen performance before passing away. Marvel Studios has been running a special tribute video for Patrick Stewart at various Doomsday promotional events that have been held around the globe; now Marvel Studios is sharing it with the world.\n\nMake sure you're emotionally fortified before pressing play on this one, as the trip back through Stewart's years playing Professor Charles Xavier is a bittersweet one, that only drives home the incredible loss of such an exceptional talent.\n\nAvengers: Doomsday will be in theaters Friday.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/marvels-emotional-patrick-stewart-tribute-revealed-at-avengers-doomsday-premiere-watch",
-      "published_at": "2026-12-15T03:51:28+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 176,
-      "extracted_at": "2026-12-15T04:13:43.078419+00:00",
-      "updated_at": "2026-12-15T04:13:43.078419+00:00"
     }
   ]
 }
