@@ -1,15 +1,41 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-15T10:08:13.984Z
+Last Updated: 2026-12-15T10:12:15.138Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Jed Mercurio Calling Time On 'Line Of Duty' After Season 7
+[1] Independent Talent Group Adds Several Agents &#038; Ups Revenue 15% In Year Of Sienna Private Equity Deal
+Source: Deadline | Status: expanded | Words: 463
+Published: 2026-12-15T10:10:10+00:00
+URL: https://deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478
+------------------------------------------------------------
+SUMMARY:
+EXCLUSIVE: Independent Talent Group (ITG) upped its number of agents and saw revenue shoot up 15% in the year it landed big investment from Sienna Private Equity (SPE). Profits were down, however, at the storied British agency that reps the likes of Daniel Craig, Jodie Comer, Sophie Turner and Anthony Hopkins. For the year to […]
+
+CONTENT / EXTRACTED DETAILS:
+EXCLUSIVE: Independent Talent Group (ITG) upped its number of agents and saw revenue shoot up 15% in the year it landed big investment from Sienna Private Equity (SPE) .
+
+Profits were down, however, at the storied British agency that reps the likes of Daniel Craig, Jodie Comer, Sophie Turner and Anthony Hopkins.
+
+For the year to March 31 2026, the Duncan Heath -led shop saw revenue rise by just shy of 15% to &#xA3;52.9M ($68.2M). A major contributor was revenue from television programme production, which skyrocketed nearly 800% from &#xA3;680,000 to &#xA3;6M. Notably, this increase came prior to ITG hiring ex-BBC News boss Deborah Turness to launch a creative studio . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News UTA Moving To New London HQ With Curtis Brown & Soccer Agency ROOF For First Time News Entertainment 360 Acquires Max Stein's Brigade
+
+ITG's gross profit was virtually flat at &#xA3;43M but pre-tax profit slipped by 77% to &#xA3;1.7M. ITG flagged that the prior year included around &#xA3;3.4M of deferred consideration from the sale of its stake in Killing Eve maker Sid Gentle Films , which made ITG &#xA3;7.3M in total. The results also revealed ITG bought out the remaining 20% of digital arm Independent Talent Digital that it didn't previously own. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+In the year that it finally landed big investment after years of rumor, ITG increased its average number of "key agents" from 61 to 68, it said, although overall staff numbers remained flat. One established ITG agent, Claire Maroussas, who reps the likes of Josh O'Connor and Kelly Macdonald, became an ITG director over the summer.
+
+The results, which were filed last week on Companise House, claimed ITG has a "long-term, supportive shareholder and the capital to pursue its growth strategy" since SPE took a majority shareholding. This deal saw Ron Burkle&#x2019;s Yucaipa Companies exit. Financial terms were not disclosed but we understand from sources at the time that the deal valued the company at north of $100M.
+
+The results also teased potential M&A in the coming months, saying the agency will "pursue selective acquisitions of complementary businesses." A few weeks ago it bought UK sport talent agency Tongue Tied Management. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Deadline has reached out to ITG for further comment on the results.
+
+============================================================
+[2] Jed Mercurio Calling Time On 'Line Of Duty' After Season 7
 Source: Deadline | Status: expanded | Words: 121
 Published: 2026-12-15T10:06:24+00:00
 URL: https://deadline.com/2026/12/line-of-duty-end-season-7-bbc-jed-mercurio-1237250497
 ------------------------------------------------------------
 SUMMARY:
-Line of Duty will end with Season 7, according to creator Jed Mercurio. After waiting a fair while for Season 6, the storied British showrunner has now said this will definitely be the last, as Line of Duty unveils its latest trailer. “We're all incredibly grateful for the fortunate and privileged position of making a […]
+Line of Duty will end with Season 7, according to creator Jed Mercurio. After waiting a fair while once Season 6 had concluded, the storied British showrunner has now said this will definitely be the last, as Line of Duty unveils its latest trailer, which can be viewed below. “We're all incredibly grateful for the […]
 
 CONTENT / EXTRACTED DETAILS:
 Line of Duty will end with Season 7, according to creator Jed Mercurio .
@@ -19,7 +45,7 @@ After waiting a fair while for Season 6, the storied British showrunner has now 
 &#x201C;We're all incredibly grateful for the fortunate and privileged position of making a piece of television watched by so many people, and series seven feels like the right place creatively to call time," said Mercurio. "The characters come to realise what matters to them most and it makes them go about settling outstanding scores once and for all. I can't promise every character makes it through to the end, but, like the show, they had a good run.&#x201D;
 
 ============================================================
-[2] Media Deals Slow This Year Amid "Market Hesitation Around AI"
+[3] Media Deals Slow This Year Amid "Market Hesitation Around AI"
 Source: The Hollywood Reporter | Status: expanded | Words: 1251
 Published: 2026-12-15T10:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/media-entertainment-deals-review-2026-pwc-2027-outlook-1236775893
@@ -59,7 +85,7 @@ With gaming so hot, could Hollywood giants look at possible deals for them? "Abs
 Since we are talking box office, its rise this year after years of struggles post-COVID has been in Hollywood's focus. But this may not lead to cinema chains looking for M&A opportunities quite yet. "We are in a very fluid period with box office results," PwC's Spiegel says. "This has been a very positive year for this subsector, with improved economics and audience attendance. However, I think many players want to see this success replicated over a couple of years before anyone starts to make aggressive moves in the market." His conclusion: "I do believe that if the box office can continue generating positive results year over year, there may be a return to M&A in the future, but not in the immediate term."
 
 ============================================================
-[3] 5 Movie Superheroes Who Stole The Show From the Main Character
+[4] 5 Movie Superheroes Who Stole The Show From the Main Character
 Source: ComicBook.com | Status: expanded | Words: 1112
 Published: 2026-12-15T09:53:00+00:00
 URL: https://comicbook.com/movies/list/5-movie-superheroes-who-stole-the-show-from-the-main-character
@@ -97,7 +123,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] 'Emily in Paris' Says Au Revoir With a Tearful Lily Collins, a Glamorous Runway Show and Darren Star's Hope to Make Another Series in the City
+[5] 'Emily in Paris' Says Au Revoir With a Tearful Lily Collins, a Glamorous Runway Show and Darren Star's Hope to Make Another Series in the City
 Source: Variety | Status: expanded | Words: 1237
 Published: 2026-12-15T09:52:53+00:00
 URL: https://variety.com/2026/tv/global/emily-in-paris-says-au-revoir-tearful-lily-collins-darren-star-1236974963
@@ -153,7 +179,7 @@ Park, meanwhile, said many of her closest friends are now French. "I like to pre
 Since launching in 2020, "Emily in Paris" has become a global pop culture phenomenon, sparking debates in France over its depiction of Parisian life while turning some of the capital&#x2019;s lesser-known streets, restaurants and caf&#xE9;s into tourist destinations. Beyond its impact on fashion and tourism, "Emily in Paris" also became an unlikely source of French soft power, even sparking a playful diplomatic spat between French President Emmanuel Macron and Rome Mayor Roberto Gualtieri when Emily ventured to the Italian capital in Season 4. Macron famously told Variety in a 2024 cover interview that he would "fight" to keep the series in Paris, prompting Gualtieri to publicly push back. France's first lady, Brigitte Macron, also made a cameo as herself in the fourth season. According to Netflix, the first five seasons reached No. 1 in 90 countries and generated more than 290 million views between the first half of 2023 and the first half of 2026.
 
 ============================================================
-[5] How The X-Files and Buffy the Vampire Slayer Changed TV Horror Forever
+[6] How The X-Files and Buffy the Vampire Slayer Changed TV Horror Forever
 Source: ComicBook.com | Status: expanded | Words: 1266
 Published: 2026-12-15T09:12:00+00:00
 URL: https://comicbook.com/tv-shows/feature/how-the-x-files-and-buffy-the-vampire-slayer-changed-tv-horror-forever
@@ -191,7 +217,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas
+[7] Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas
 Source: Deadline | Status: expanded | Words: 585
 Published: 2026-12-15T08:52:54+00:00
 URL: https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475
@@ -225,7 +251,7 @@ Scanbox entertainment, the Scandinavian distribution powerhouse behind releases 
 Paradise City Sales&#x2019; current slate also includes upcoming French director Margaux Elouagari&#x2019;s Sundance-bound debut Something Precious as well as completed titles The Echo Chamber , My Notes on Mars and Falling House .
 
 ============================================================
-[7] 4 1990s Christmas Movies That Every Millennial Saw, But Are Virtually Unwatchable in the Modern Day
+[8] 4 1990s Christmas Movies That Every Millennial Saw, But Are Virtually Unwatchable in the Modern Day
 Source: ComicBook.com | Status: expanded | Words: 1034
 Published: 2026-12-15T08:32:00+00:00
 URL: https://comicbook.com/movies/list/4-1990s-christmas-movies-that-every-millennial-saw-but-are-virtually-unwatchable-in-the-modern-day
@@ -261,7 +287,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] U.K. Wants to "Pioneer AI People Can Trust" and Keep It From "Those Who Would Do Us Harm"
+[9] U.K. Wants to "Pioneer AI People Can Trust" and Keep It From "Those Who Would Do Us Harm"
 Source: The Hollywood Reporter | Status: expanded | Words: 527
 Published: 2026-12-15T08:30:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/uk-sets-out-ai-plan-for-britain-andy-burnham-1236777029
@@ -289,7 +315,7 @@ Said Burnham: "AI will shape our future, socially and economically. It is an imm
 He added: "AI is not a single sector &#x2013; it will be a foundational layer of our economy and our public services in the decade ahead, and it must be built on principles that make it worthy of trust. Britain will pioneer that trusted AI, and we will make sure its benefits reach every region, not just a few postcodes.&#x201D;
 
 ============================================================
-[9] Foo Fighters, Weezer Celebrate at KROQ's 35th Almost Acoustic Christmas
+[10] Foo Fighters, Weezer Celebrate at KROQ's 35th Almost Acoustic Christmas
 Source: The Hollywood Reporter | Status: expanded | Words: 413
 Published: 2026-12-15T08:17:23+00:00
 URL: https://www.hollywoodreporter.com/music/music-news/foo-fighters-weezer-sublime-almost-acoustic-christmas-1236777016
@@ -313,7 +339,7 @@ Sublime's performance began with footage of late singer Bradley Nowell, who died
 Nowell's son, Jakob Nowell, has performed lead vocals for Sublime since late 2023. "Not a day goes by we don't wish it was my father Bradley who was singing you these songs," Jakob Nowell said from the stage on Saturday. "So think of those loved ones that you wish were here, too, and I promise you, they're still alive in your heart."
 
 ============================================================
-[10] 'The Hunger Games: Sunrise on the Reaping' Leads U.K., Ireland Box Office as 'Avengers: Doomsday' and 'Dune: Part Three' Loom
+[11] 'The Hunger Games: Sunrise on the Reaping' Leads U.K., Ireland Box Office as 'Avengers: Doomsday' and 'Dune: Part Three' Loom
 Source: Variety | Status: expanded | Words: 646
 Published: 2026-12-15T08:11:04+00:00
 URL: https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956
@@ -341,7 +367,7 @@ On Friday, Warner Bros. unleashes Denis Villeneuve's sci-fi epic " Dune: Part Th
 Also opening Friday are Mubi's Locarno Golden Leopard winner "Two Seasons, Two Strangers," directed by Sho Miyake and starring Shim Eun-kyung, Yuumi Kawai, and Shinichi Tsutsumi; and Park Circus' festive animated double-bill "Timmy Time: Timmy's Christmas Surprise" (directed by Liz Whitaker and featuring Ben Whitehead) paired with "Shaun the Sheep: The Flight Before Christmas" (directed by Steve Cox and featuring Justin Fletcher, John Sparkes, and Laura Aikman).
 
 ============================================================
-[11] 'Sunshine Girls' Review: Netflix's Thoroughly Generic Coming-of-Age Microdrama
+[12] 'Sunshine Girls' Review: Netflix's Thoroughly Generic Coming-of-Age Microdrama
 Source: The Hollywood Reporter | Status: expanded | Words: 1435
 Published: 2026-12-15T08:01:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-reviews/sunshine-girls-review-netflix-1236776613
@@ -389,7 +415,7 @@ Nothing in the scripts or direction could possibly assist the inexperienced youn
 Those actual social media stars will presumably draw some young viewers to this production &#x2014; definitely more than any TV critic calling the efficient episode running times "tolerable." At no point was I entertained by Sunshine Girls , but no episode overstayed its welcome.
 
 ============================================================
-[12] 'Adolescence' Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: "The Best Intervention In The History Of Television"
+[13] 'Adolescence' Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: "The Best Intervention In The History Of Television"
 Source: Deadline | Status: expanded | Words: 672
 Published: 2026-12-15T07:31:22+00:00
 URL: https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766
@@ -419,7 +445,7 @@ Matt Brittin, the BBC director general, appeared on Sky News' The Cathy Newman S
 "It could be delayed. I mean, we just don't know. I would urge the government to get on with its typing or whatever it's doing to kind of finalize the white paper," Brittin said.
 
 ============================================================
-[13] Nick Gehlfuss Talks Bill's Dark Turn On 'CIA'; Remembers 'Chicago Med' Co-Star Marlyne Barrett
+[14] Nick Gehlfuss Talks Bill's Dark Turn On 'CIA'; Remembers 'Chicago Med' Co-Star Marlyne Barrett
 Source: Deadline | Status: expanded | Words: 1154
 Published: 2026-12-15T07:09:03+00:00
 URL: https://deadline.com/2026/12/nick-gehlfuss-cia-season-2-chicago-med-marlyne-barrett-1237250375
@@ -479,7 +505,7 @@ DEADLINE: We were so sad to hear about the loss of your costar Marlyne Barrett. 
 GEHLFUSS: I was totally blindsided by it, and it's heartbreaking. I'm still processing it. She loved to tell stories. I'll never forget all the times we talked about the craft, and told each other our favorite things we were watching. She always tried to make the scenes better. We lost a really great friend.
 
 ============================================================
-[14] Tenerife's Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof
+[15] Tenerife's Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof
 Source: Variety | Status: expanded | Words: 948
 Published: 2026-12-15T07:00:00+00:00
 URL: https://variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725
@@ -525,7 +551,7 @@ With the call for accreditation opening Dec. 15, Cornill&#xF3;n is expecting a s
 The Quirino Awards were recently honored by the Council of Tenerife, which chose the event as the winner in the Culture and External Promotion category of the first Premios Acci&#xF3;n Exterior de Tenerife. The award, accepted on Dec. 10 by Jos&#xE9; Luis Farias , recognizes the people, companies and institutions whose work strengthens the island's links with other territories and projects its talent and capabilities abroad.
 
 ============================================================
-[15] Shah Rukh Khan Unveils Action Packed Trailer for 'King'
+[16] Shah Rukh Khan Unveils Action Packed Trailer for 'King'
 Source: Variety | Status: expanded | Words: 292
 Published: 2026-12-15T06:54:40+00:00
 URL: https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926
@@ -549,7 +575,7 @@ Dubai-based Phars Film is handling the film's release outside India. It will rel
 "King" will open a week after Hollywood tentpoles "Avengers: Doomsday" and "Dune: Part Three," both set for Dec. 18, making the Christmas corridor one of the most crowded of the year for international exhibitors.
 
 ============================================================
-[16] Avengers: Doomsday Early Reactions Are Positive But Not Without “Disappointment”
+[17] Avengers: Doomsday Early Reactions Are Positive But Not Without “Disappointment”
 Source: ComicBook.com | Status: expanded | Words: 602
 Published: 2026-12-15T06:33:18+00:00
 URL: https://comicbook.com/movies/news/avengers-doomsday-early-reactions-are-positive-but-not-without-disappointment
@@ -579,7 +605,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[17] ‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,' ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom
+[18] ‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,' ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom
 Source: Variety | Status: expanded | Words: 986
 Published: 2026-12-15T06:27:05+00:00
 URL: https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793
@@ -615,7 +641,7 @@ The duo added, "Some of the moments in this film have been protected for years. 
 The movie had its supersized world premiere in Los Angeles at the Intuit Dome, a venue more accustomed to hosting sporting events and concerts than movie screenings. "Doomsday" opens in theaters Dec. 18. Check out first reactions below:
 
 ============================================================
-[18] 'Avengers: Doomsday': First Reactions From the Premiere
+[19] 'Avengers: Doomsday': First Reactions From the Premiere
 Source: The Hollywood Reporter | Status: expanded | Words: 511
 Published: 2026-12-15T06:00:59+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874
@@ -641,7 +667,7 @@ Disney and Marvel have a lot riding on the financial success of Doomsday , thoug
 Read on for early social media reaction to Avengers: Doomsday .
 
 ============================================================
-[19] Jesse Eisenberg Says Julianne Moore Told Him She Was ‘Really Scared’ After Reading ‘The Debut’ Script: ‘I Thought She Was Rejecting Me’
+[20] Jesse Eisenberg Says Julianne Moore Told Him She Was ‘Really Scared’ After Reading ‘The Debut’ Script: ‘I Thought She Was Rejecting Me’
 Source: Variety | Status: expanded | Words: 616
 Published: 2026-12-15T05:46:29+00:00
 URL: https://variety.com/2026/film/news/jesse-eisenberg-julianne-moore-scared-the-debut-script-1236974899
@@ -671,7 +697,7 @@ The film also earned five Critics Choice Awards nominations, but missed the best
 &#x201C;The Debut&#x201D; is currently in select theaters in New York and Los Angeles and opens nationwide Christmas Day.
 
 ============================================================
-[20] Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set
+[21] Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set
 Source: Variety | Status: expanded | Words: 414
 Published: 2026-12-15T05:35:53+00:00
 URL: https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896
@@ -697,7 +723,7 @@ He added, &#x201C;It was great. It&#x2019;s a real privilege to say, &#x2018;Oh,
 Later on, Kimmel had Evans and Hemsworth surprise a family by posing with them for a Christmas photo.
 
 ============================================================
-[21] Marvel Pays Tribute To Patrick Stewart Ahead Of 'Avengers: Doomsday' Movie Release
+[22] Marvel Pays Tribute To Patrick Stewart Ahead Of 'Avengers: Doomsday' Movie Release
 Source: Deadline | Status: expanded | Words: 342
 Published: 2026-12-15T05:07:06+00:00
 URL: https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439
@@ -725,7 +751,7 @@ The moment from Stewart's last day on set of Avengers: Doomsday was also feature
 Watch the emotional tribute in the video below.
 
 ============================================================
-[22] Zendaya Reveals the "Ongoing Battle" Between Her and Tom Holland
+[23] Zendaya Reveals the "Ongoing Battle" Between Her and Tom Holland
 Source: The Hollywood Reporter | Status: expanded | Words: 451
 Published: 2026-12-15T05:03:37+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872
@@ -755,7 +781,7 @@ The pair, whose love story reportedly began while they were playing Peter Parker
 They reportedly got engaged around Christmas 2024 and tied the knot in early 2026 , as Zendaya's longtime stylist revealed in March , &#x201C;The wedding has already happened. You missed it.&#x201D; Holland also confirmed during an interview with Esquire in June that they already got married.
 
 ============================================================
-[23] 3 Anime to Watch If You Miss Inuyasha
+[24] 3 Anime to Watch If You Miss Inuyasha
 Source: ComicBook.com | Status: expanded | Words: 773
 Published: 2026-12-15T04:08:57+00:00
 URL: https://comicbook.com/anime/list/3-anime-to-watch-if-you-miss-inuyasha
@@ -787,7 +813,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[24] Marvel Shares Heartfelt Patrick Stewart Tribute During 'Avengers: Doomsday' World Premiere: 'We Got to Work With Our Hero'
+[25] Marvel Shares Heartfelt Patrick Stewart Tribute During 'Avengers: Doomsday' World Premiere: 'We Got to Work With Our Hero'
 Source: Variety | Status: expanded | Words: 592
 Published: 2026-12-15T04:04:04+00:00
 URL: https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223
@@ -819,7 +845,7 @@ The stars of &#x201C;Fantastic Four: First Steps&#x201D; &#x2014; Pedro Pascal (
 "Avengers: Doomsday" opens on Dec. 18.
 
 ============================================================
-[25] Marvel's Emotional Patrick Stewart Tribute Revealed at Avengers: Doomsday Premiere - WATCH
+[26] Marvel's Emotional Patrick Stewart Tribute Revealed at Avengers: Doomsday Premiere - WATCH
 Source: ComicBook.com | Status: expanded | Words: 176
 Published: 2026-12-15T03:51:28+00:00
 URL: https://comicbook.com/movies/news/marvels-emotional-patrick-stewart-tribute-revealed-at-avengers-doomsday-premiere-watch
@@ -839,7 +865,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[26] The Lord of the Rings Franchise Had Its Phantom Menace Moment 14 Years Ago
+[27] The Lord of the Rings Franchise Had Its Phantom Menace Moment 14 Years Ago
 Source: ComicBook.com | Status: expanded | Words: 872
 Published: 2026-12-15T03:37:00+00:00
 URL: https://comicbook.com/tv-shows/feature/the-lord-of-the-rings-franchise-had-its-phantom-menace-moment-14-years-ago
@@ -867,7 +893,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] 2000s Dark Fantasy Anime Confirms Season 2 Return to Netflix in New Streaming Update
+[28] 2000s Dark Fantasy Anime Confirms Season 2 Return to Netflix in New Streaming Update
 Source: ComicBook.com | Status: expanded | Words: 566
 Published: 2026-12-15T03:04:48+00:00
 URL: https://comicbook.com/anime/news/2000s-dark-fantasy-anime-confirms-season-2-return-to-netflix-in-new-streaming-update
@@ -895,7 +921,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] 25 Years Later, Tom Cruise's Most Surreal Sci-Fi Movie Deserves Another Look
+[29] 25 Years Later, Tom Cruise's Most Surreal Sci-Fi Movie Deserves Another Look
 Source: ComicBook.com | Status: expanded | Words: 1083
 Published: 2026-12-15T02:52:00+00:00
 URL: https://comicbook.com/movies/feature/25-years-later-tom-cruises-most-surreal-sci-fi-movie-deserves-another-look
@@ -933,7 +959,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] Thunderbolts Star Confirms He Shot MCU Return for Doomsday, But Doesn't Know If He's in the Movie
+[30] Thunderbolts Star Confirms He Shot MCU Return for Doomsday, But Doesn't Know If He's in the Movie
 Source: ComicBook.com | Status: expanded | Words: 617
 Published: 2026-12-15T02:40:38+00:00
 URL: https://comicbook.com/movies/news/thunderbolts-star-confirms-he-shot-mcu-return-for-doomsday-but-doesnt-know-if-hes-in-the-movie
@@ -961,7 +987,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] Shonen Jump Cancels Its Most Promising Series Before It Got a Chance
+[31] Shonen Jump Cancels Its Most Promising Series Before It Got a Chance
 Source: ComicBook.com | Status: expanded | Words: 565
 Published: 2026-12-15T02:20:54+00:00
 URL: https://comicbook.com/anime/news/shonen-jump-cancels-its-most-promising-series-before-it-got-a-chance
@@ -989,7 +1015,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down
+[32] Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down
 Source: Variety | Status: expanded | Words: 597
 Published: 2026-12-15T02:08:35+00:00
 URL: https://variety.com/2026/tv/news/lakers-los-angeles-spectrum-sportsnet-tv-rights-1236974690
@@ -1019,7 +1045,7 @@ Time Warner Cable's SportsNet launched on Oct. 1, 2012, along with Spanish-lingo
 Charter completed its purchase of Time Warner Cable in May 2016. The regional sports network was rebranded Spectrum SportsNet soon after.
 
 ============================================================
-[32] Christopher Abbott Says ‘I Haven’t’ Been Asked to Return for ‘Girls’ Reboot, but Lena Dunham and I Text ‘About Other S— All the Time’
+[33] Christopher Abbott Says ‘I Haven’t’ Been Asked to Return for ‘Girls’ Reboot, but Lena Dunham and I Text ‘About Other S— All the Time’
 Source: Variety | Status: expanded | Words: 587
 Published: 2026-12-15T02:02:41+00:00
 URL: https://variety.com/2026/tv/news/christopher-abbott-girls-reboot-lena-dunham-1236974750
@@ -1047,7 +1073,7 @@ Fellow &#x201C;Girls&#x201D; star Adam Driver recently said he wouldn&#x2019;t b
 Back in October, it was announced that HBO had greenlit a revival of &#x201C;Girls&#x201D; that will return for a limited, five-episode run with production beginning in 2027. All four core cast members are returning for the revival: Dunham as Hannah Horvath, Williams as Marnie Michaels, Jemima Kirke as Jessa Johansson and Zosia Mamet as Shoshanna Shapiro. Additionally, Andrew Rannells will reprise the role of Elijah Krantz.
 
 ============================================================
-[33] L.A. Lakers Face TV Crisis As Charter's Spectrum SportsNet Halts $200M Annual Rights Payments
+[34] L.A. Lakers Face TV Crisis As Charter's Spectrum SportsNet Halts $200M Annual Rights Payments
 Source: Deadline | Status: expanded | Words: 690
 Published: 2026-12-15T01:59:45+00:00
 URL: https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173
@@ -1073,7 +1099,7 @@ Like other leagues, the NBA is looking to solve the broken RSN model by creating
 NBA Commissioner Adam Silver offered thoughts about the Lakers and the media landscape last week in an appearance at the Paley Center for Media in New York, though he did not touch on Spectrum SportsNet. He noted that cable revenue for years drove franchise valuations but he noted that the conversation was taking place "not in the Paley Center for Television and Radio; it's the Paley Center for Media ." While traditional media is starting to take more of a back seat to digital and streaming, he said, team valuations like that of the Lakers are "being driven still by media, but in a broader way."
 
 ============================================================
-[34] Dionne Warwick Is Retiring: "My Feet Are Getting a Little Tired"
+[35] Dionne Warwick Is Retiring: "My Feet Are Getting a Little Tired"
 Source: The Hollywood Reporter | Status: expanded | Words: 564
 Published: 2026-12-15T01:58:09+00:00
 URL: https://www.hollywoodreporter.com/music/music-news/dionne-warwick-retiring-1236776717
@@ -1099,7 +1125,7 @@ In recent years, she's had to cancel multiple shows due to health reasons. In Oc
 She also canceled her performance at Soul Town Festival in London in September 2025 to undergo emergency leg surgery.
 
 ============================================================
-[35] Star Trek Officially Changing Leadership As Controversial Boss Leaves Franchise
+[36] Star Trek Officially Changing Leadership As Controversial Boss Leaves Franchise
 Source: ComicBook.com | Status: expanded | Words: 758
 Published: 2026-12-15T01:57:28+00:00
 URL: https://comicbook.com/tv-shows/news/star-trek-officially-changing-leadership-as-controversial-boss-leaves-franchise
@@ -1133,7 +1159,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] ‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble
+[37] ‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble
 Source: Variety | Status: expanded | Words: 235
 Published: 2026-12-15T01:31:29+00:00
 URL: https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans
@@ -1153,7 +1179,7 @@ Seven years after the release of “Endgame,” “Doomsday” brings together v
 Wyatt Russell attends the world premiere of Marvel Studios' "Avengers: Doomsday."
 
 ============================================================
-[37] Oscar Predictions via Feinberg Forecast: Scott's Updated Picks Ahead of Christmas Break
+[38] Oscar Predictions via Feinberg Forecast: Scott's Updated Picks Ahead of Christmas Break
 Source: The Hollywood Reporter | Status: expanded | Words: 8047
 Published: 2026-12-15T01:20:34+00:00
 URL: https://www.hollywoodreporter.com/lists/oscar-predictions-2027-feinberg-forecast-ahead-christmas
@@ -1345,7 +1371,7 @@ Among the top contenders… Allies in Exile ( The New Yorker ) — Fadi Al Halab
 Among the top contenders… AGAPITO — Arvin Belarmino & Kyla Danelle Romero Agnès — Nora Arnezeder Basement People — Christine Swanson The Birthday Gift — Arianna Ortiz Blood Money — Ellen Gavin Buah (Fruit) — Jen Nee Lim Callback ( Switchboard Magazine ) — Matthew Puccini Candy Bar — Nash Egerton The Catcher — Luka Galle Crisis Actor — Lily Platt The Death Notice of Eamonn McCarty — Aaron Chalke DISC — Blake Rice A Donkey Who Wanted to Be a Unicorn — J. Felipe Orozco The Dragon Letter — Stanzin Jigmet Echoes — Alex Lanipekun A Family Woman — Anna Arden & Linnea Arden Fat — Dolores Rice Fatal Negligence — Juliette Fairley Flesh Impact — Maggie Gyllenhaal G.S.W. — Jonny Durgan Getar Hero — Teddy Stern Godpower — Geoff Browne Houston, We Have a Crush ( The New Yorker ) — Omer Ben Shachar How Brief — Kelly McCormack I Am the Prize — Sai Karan Talwar I Will Be Alright — Cyrus Neshvad Inherited Silence — Mariam Khatchvani The Intimacy Coordinator — Louisa Connolly-Burnham Jazz Infernal — Will Niava Kasandra — Giordona Aviv Kiloran Bay — Michael Bruce The Last Day of Byron Bray — Michael Borrelli Life Goes On — Daniel Audritt & Kat Butterfield Lightning Bug — Zane Pais Liquor Bank — Marcellus Cox Magan’s Fare — Christopher Knoblock & Dana White Magid/Zafar — Luís Hindman The Man That I Wave At — Ben S. Hyland Mary Is Missing — Aisling Byrne Mary the Widow ( Switchboard Magazine ) — Ryan Noufer Mine For a Moment — Kristian Lever My Plastic Mother — Amar Haikal Never Give Up! — Tamás Yvan Topolánszky Nightfaces — Stefan Langthaler & Martin Winter Nostalgie — Kathryn Ferguson Odessa — Harald Swinkels Pankaja — Anooya Swamy Paper Plane — Saoirse Ronan Playing Shakespeare — Emik David Power Trip — Patrick Willems Rotation ( The New Yorker ) — Maryna Er Gorbach Rule Britannia — Max Fisher Run Wild — Roxanna Lewis Sense of Water ( The New Yorker ) — Mohammad Rasoulof The Sentry — Jake Wachtel Sūnna — Radha Mehta Super Afghan Gym ( The New Yorker ) — Shahrbanoo Sadat Tadji — Mahdi Borjian Them That’s Not — Mekhai Lee This Is Private ( Switchboard Magazine ) — LeAndre Thomas Trio — Morten Borgestad & Fridtjof Stensæth Josefsen Volklore — Viktorie Štěpánová Vultures — Dian Weys Watching Walter — Mitch Yapko We Were Here ( The New Yorker ) — Pranav Bhasin Whispers of a Burning Scent ( The New Yorker ) — Mo Harawe Zero, Infinity — Mar Sudac
 
 ============================================================
-[38] You Can Rob Banks in GTA 6 With Manure to Avoid Cops &#038; Alarms, Here's How
+[39] You Can Rob Banks in GTA 6 With Manure to Avoid Cops &#038; Alarms, Here's How
 Source: ComicBook.com | Status: expanded | Words: 1038
 Published: 2026-12-15T01:13:51+00:00
 URL: https://comicbook.com/gaming/news/you-can-rob-banks-in-gta-6-with-manure-to-avoid-cops-alarms-heres-how
@@ -1383,7 +1409,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] Mandy Moore’s Disneyland Moment Is So Cute Amidst Live-Action Remake
+[40] Mandy Moore’s Disneyland Moment Is So Cute Amidst Live-Action Remake
 Source: CinemaBlend | Status: expanded | Words: 217
 Published: 2026-12-15T01:06:00+00:00
 URL: https://www.cinemablend.com/movies/mandy-moore-disneyland-moment-amidst-live-action-tangled-remake
@@ -1399,7 +1425,7 @@ From the moment it was announced that Milo Manheim and Teagan Croft were cast as
 The family also went on a boat ride through It’s A Small World , took a spin on the teacups, traveled “Under the Sea” on The Little Mermaid , and went on the Dumbo and Cars rides, meeting Cinderella and Spider-Man along the way. It was such a full experience that little Lou fell asleep in her stroller from the exhaustion of it all. Which only means they must have had a great time making “core memories,” as Moore calls them.
 
 ============================================================
-[40] In 3 Words, Star Wars: Starfighter Just Confirmed It's Breaking a Major Franchise Trend in 2027
+[41] In 3 Words, Star Wars: Starfighter Just Confirmed It's Breaking a Major Franchise Trend in 2027
 Source: ComicBook.com | Status: expanded | Words: 590
 Published: 2026-12-15T01:04:04+00:00
 URL: https://comicbook.com/movies/news/in-3-words-star-wars-starfighter-just-confirmed-its-breaking-a-major-franchise-trend-in-2027
@@ -1427,7 +1453,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] 32 Years Later, The "Greatest Movie of All Time" Makes a Comeback on Free Streaming
+[42] 32 Years Later, The "Greatest Movie of All Time" Makes a Comeback on Free Streaming
 Source: ComicBook.com | Status: expanded | Words: 668
 Published: 2026-12-15T01:00:00+00:00
 URL: https://comicbook.com/movies/news/32-years-later-the-greatest-movie-of-all-time-makes-a-comeback-on-free-streaming
@@ -1451,7 +1477,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Carrie Coon Slams Claim Actresses Aren’t Supporting Female Directors: ‘Most Of Us’ Are Not ‘Stars’ and Our ‘Attachment Does Not Guarantee Financing’
+[43] Carrie Coon Slams Claim Actresses Aren’t Supporting Female Directors: ‘Most Of Us’ Are Not ‘Stars’ and Our ‘Attachment Does Not Guarantee Financing’
 Source: Variety | Status: expanded | Words: 447
 Published: 2026-12-15T00:45:22+00:00
 URL: https://variety.com/2026/film/news/carrie-coon-actresses-not-supporting-women-directors-1236974598
@@ -1475,7 +1501,7 @@ As pointed out, Kidman has long been outspoken about her commitment to working w
 Coon currently stars in HBO's " The Gilded Age ," now in its fourth season. The historical drama scored an early Season 5 renewal last month.
 
 ============================================================
-[43] Urgent Care: WBTV Takes 'The Pitt' Dispute To California Supreme Court To Halt Crichton Estate Trial Bid
+[44] Urgent Care: WBTV Takes 'The Pitt' Dispute To California Supreme Court To Halt Crichton Estate Trial Bid
 Source: Deadline | Status: expanded | Words: 671
 Published: 2026-12-15T00:39:00+00:00
 URL: https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039
@@ -1503,7 +1529,7 @@ If you have been watching The Pitt so much on HBO Max that you missed it: over t
 Fronted by ER vet Wyle as a emergency room physician, the real-time The Pitt launched in early 2025, months after the widow Crichton took the team to court. Partially because of the timing of going after a show that wasn't even on yet, WBTV and the producers pushed back hard on what they saw as a clear case of a money grab.
 
 ============================================================
-[44] Warner Bros. Warns 'The Pitt' Lawsuit Could Chill Hollywood's Creative Process
+[45] Warner Bros. Warns 'The Pitt' Lawsuit Could Chill Hollywood's Creative Process
 Source: The Hollywood Reporter | Status: expanded | Words: 604
 Published: 2026-12-15T00:36:21+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725
@@ -1531,7 +1557,7 @@ A caveat: Roadrunner, which holds the rights to Crichton&#x2019;s ER under a 199
 The estate enforced those rights, leading to an agreement from Wells to include a credit that acknowledges Crichton as the creator of the series. This was backed by a $5 million personal guarantee from him and his production company in the event the show didn&#x2019;t move forward. WBTV, however, allegedly reneged on the deal and pressed for another with less favorable financial terms for the estate.
 
 ============================================================
-[45] Warner Bros. Urges California Supreme Court to Overturn 'Pitt' Decision
+[46] Warner Bros. Urges California Supreme Court to Overturn 'Pitt' Decision
 Source: Variety | Status: expanded | Words: 332
 Published: 2026-12-15T00:31:46+00:00
 URL: https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571
@@ -1557,7 +1583,7 @@ Sherri Crichton, the author's widow, hailed the decision at the time.
 &#x201C;I am deeply gratified by the Court of Appeal decision and look forward to discovery and to our case, which affects writers, creators, and their families and estates, being presented to a jury,&#x201D; she said.
 
 ============================================================
-[46] Wait, Did Manni L. Perez Actually Play Lucia In A Show Before Grand Theft Auto VI?
+[47] Wait, Did Manni L. Perez Actually Play Lucia In A Show Before Grand Theft Auto VI?
 Source: CinemaBlend | Status: expanded | Words: 262
 Published: 2026-12-15T00:21:00+00:00
 URL: https://www.cinemablend.com/television/did-manni-l-perez-play-lucia-before-grand-theft-auto-vi-east-new-york
@@ -1575,7 +1601,7 @@ Manni L. Perez may not be as recognizable a face as fellow GTA cast member Bobby
 What's even funnier is she's also credited voice actor for Grand Theft Auto V , though she doesn't voice anyone of note. She lent her vocal talent to someone in a club as well as a Blackjack dealer. Who would've thought that would lead to her role as Lucia, and the amount of hype she's receiving at the moment?
 
 ============================================================
-[47] Rosie O'Donnell Reveals She's Returned to the U.S. After Moving to Ireland Ahead of Trump's Second Term
+[48] Rosie O'Donnell Reveals She's Returned to the U.S. After Moving to Ireland Ahead of Trump's Second Term
 Source: The Hollywood Reporter | Status: expanded | Words: 1042
 Published: 2026-12-15T00:14:56+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/rosie-odonnell-returns-us-ireland-trump-second-term-1236776641
@@ -1627,7 +1653,7 @@ After the 2026 midterm elections, O'Donnell was among those celebrating Democrat
 &#x201C;It&#x2019;s a beautiful morning in the world. The Trump regime is over,&#x201D; she declared. &#x201C;Thank you, America. We gave a very loud and clear message to Trump and his sycophants, his criminal friends: We&#x2019;ve had enough. I&#x2019;m so proud of our country. Let the investigations begin, people. This is a glorious day. You don&#x2019;t get to define us, you madman. I love you, America.&#x201D;
 
 ============================================================
-[48] I Didn’t Expect Joe Jonas To Pitch A Wedding Crashers Sequel To Vince Vaughn (But I Dig His Idea)
+[49] I Didn’t Expect Joe Jonas To Pitch A Wedding Crashers Sequel To Vince Vaughn (But I Dig His Idea)
 Source: CinemaBlend | Status: expanded | Words: 248
 Published: 2026-12-15T00:06:00+00:00
 URL: https://www.cinemablend.com/movies/i-didnt-expect-joe-jonas-pitch-wedding-crashers-sequel-vince-vaughn
@@ -1645,7 +1671,7 @@ The Jonas Bros aren’t the only ones who have been thinking about a sequel. The
 The actor and the brothers swapped some ideas for themes, such as healing the father-daughter relationship and trying to prevent her from getting stuck in a bad relationship. Ultimately, the movie would be about trying to figure out what went wrong, and how to “win her over and also stop it.” This is a classic girl dad idea, and I’m loving where it’s going.
 
 ============================================================
-[49] How 'Nocturne' Star &#038; EP Zazie Beetz Took A Deep Dive Into The Psychology Of Sociopaths And Psychopaths
+[50] How 'Nocturne' Star &#038; EP Zazie Beetz Took A Deep Dive Into The Psychology Of Sociopaths And Psychopaths
 Source: Deadline | Status: expanded | Words: 2489
 Published: 2026-12-15T00:00:00+00:00
 URL: https://deadline.com/2026/12/nocturne-zazie-beetz-stephen-graham-interview-1237249940
@@ -1709,32 +1735,4 @@ BEETZ: Interesting. I would really like to champion the dirtier parts of humanit
 I don't know if I feel empathetic for Jurek, but I just think the potential attempt at, "Oh, this is what led to that," is an interesting thing to explore. And I think I would like to do that maybe on more intimate scales as well, like family, women and children and mothering and relationships, and how we all impact each other, and how we've all been someone's villain in someone else's life when we think of ourselves as the hero. I just think it's always interesting for me. I like having my mind expanded in that way and challenged in that way, because I think it opens my heart more and more, and I like that feeling.
 
 Nocturne is currently streaming on Apple TV with the finale episode set for December 23rd.
-
-============================================================
-[50] Star Trek TV Reboot Reportedly Moving to HBO, With the Perfect Team Replacing Controversial Franchise Boss
-Source: ComicBook.com | Status: expanded | Words: 443
-Published: 2026-12-14T23:59:33+00:00
-URL: https://comicbook.com/tv-shows/news/hbo-star-trek-development-sorry-paramount-plus-cbs-studios
-------------------------------------------------------------
-SUMMARY:
-HBO Originals mark above Star Trek logo against a space background. (HBO / CBS Studios) One of the marquee franchises of Paramount Skydance is the Star Trek franchise, and now that the acquisition of Warner Bros. Discovery is complete, Star Trek is going to be one of the first out of spacedock in this new era. Get ready for HBO's Star Trek. Longtime HBO boss Casey Bloys is now in […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google One of the marquee franchises of Paramount Skydance is the Star Trek franchise, and now that the acquisition of Warner Bros. Discovery is complete, Star Trek is going to be one of the first out of spacedock in this new era. Get ready for HBO 's Star Trek.
-
-Longtime HBO boss Casey Bloys is now in charge of both HBO and Paramount+, and with that he's moving Star Trek over to his longtime home, as Deadline reports a new, as-yet-untitled Star Trek live-action series is in development to air on HBO and HBO Max.
-
-The Star Trek TV franchise has been a sacred jewel in the crown of the Paramount+ streaming service since it launched in 2021, but those jewels are now reportedly being moved as Bloys' HBO team is running point on developing this new series.
-
-According to the report, Bloys has decided not to include CBS Studios as part of the HBO Star Trek series to date, but expects them to be added at some point. There's not just a few meetings though, as reportedly there have been "lots of meetings" including reaching out to as-yet-unnamed established writers, and tapping agents they trust to solicit pitches from their clients. One name pointed to call out as not being invited to this pitch battle is Alex Kurtzman, who has been the lead on the franchise for the past 11 years. At this time, he remains in charge of the last two series under his tenure, which is the upcoming final seasons of Star Trek: Strange New Worlds and Starfleet Academy .
-
-Instead, Bloys has tapped longtime co-worker Francesca Orsi on this, as president of HBO's drama series and movies and a key person in the development of the Game of Thrones prequels as well as The Last of Us . She has by her side former Apple TV exec Chris Parnell (no, not the comedy actor), who is a deep, deep Star Trek fan and seems very equipped for this particular assignment.
-
-No mention was made of the previously-announced Star Trek movie , which was previously announced from writer/directors John Francis Daley and Jonathan Goldstein.
-
-What comes to mind when you see the words "HBO's Star Trek "? How about that HBO intro music before the Star Trek theme? Tell us in the comments.
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
