@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-15T05:04:07.300Z"
+    "updated_at": "2026-12-15T05:07:56.798Z"
   },
   "articles": [
+    {
+      "id": "bba46f30-1ffd-43b8-9a42-5bd6b48c04d7",
+      "title": "Marvel Pays Tribute To Patrick Stewart Ahead Of 'Avengers: Doomsday' Movie Release",
+      "summary": "Marvel released a video honoring the late Patrick Stewart ahead of the release of Avengers: Doomsday. During the world premiere of the superhero movie, a tribute video for Stewart was shared on social media to honor the late actor who played Charles Xavier (Professor X) across the Marvel Cinematic Universe. Stewart, who died on October […]",
+      "content": "Marvel released a video honoring the late Patrick Stewart ahead of the release of Avengers: Doomsday .\n\nDuring the world premiere of the superhero movie, a tribute video for Stewart was shared on social media to honor the late actor who played Charles Xavier (Professor X) across the Marvel Cinematic Universe.\n\nStewart, who died on October 28, played Professor X one last time in the upcoming film.\n\n\"This is what life looks like. People who love each other, a home. You should take a moment, feel it,\" Stewart is heard saying in the tribute video.\n\nHe continued, \"Playing Charles since 1999 has been a delightful and entertaining experience, and I hope for all of us it will be a legacy. What brought us together was X-Men. We're sitting in the trailer, thinking, Why have we not worked together before?' Because we were practically the same person.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nKevin Feige said that \"one of the highlights\" of his career was \"getting to be on set with [Stewart] and see him bring a level of craftsmanship and dedication and love to the characters the way he did.\"\n\nThe moment from Stewart's last day on set of Avengers: Doomsday was also featured, with the cast and crew giving him a standing ovation.\n\n\"The work that has been happening on this project is extraordinary,\" Stewart said on his last day. \"And even though I've only been here for a few days, it somehow injected me because I found myself thinking in a way I don't usually think, and letting something take over my body. So thank you.\"\n\nWatch the emotional tribute in the video below.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439",
+      "published_at": "2026-12-15T05:07:06+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/patrick-stewart-avengers-doomsday.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 342,
+      "extracted_at": "2026-12-15T05:07:45.81688+00:00",
+      "updated_at": "2026-12-15T05:07:45.81688+00:00"
+    },
     {
       "id": "c231b1df-11a8-40db-8e98-386737f59f2d",
       "title": "Zendaya Reveals the \"Ongoing Battle\" Between Her and Tom Holland",
@@ -742,21 +757,6 @@
       "word_count": 548,
       "extracted_at": "2026-12-14T22:13:28.87688+00:00",
       "updated_at": "2026-12-14T22:13:28.87688+00:00"
-    },
-    {
-      "id": "7f2a22ea-2d35-45b4-91f4-c18cee6acf7c",
-      "title": "Turns Out One Of Love Actually's Most Emotional Scenes Exists Because Of Alan Rickman",
-      "summary": "I can't imagine the movie without it.",
-      "content": "If someone were to ask me what the most emotional scene from Richard Curtis' Love Actually is, my mind would go right to the moment Emma Thompson 's Karen realizes that her husband might be cheating on her. Coming in second would be the scene that comes not long after, when Karen confronts Harry. It's this scene that Alan Rickman requested be added to the movie.\n\nOk, let's recap the relevant sequences that led to this scene, as there are a lot of different character stories going on in Love Actually . At one point in the movie, Harry (Rickman) must've gone back to the department store and picked up that necklace he was eyeing for Mia (Heike Makatsch), the coworker who's made her interest in him very well known by this point.\n\nAfter the recital, while they're still surrounded by people and it seems like she's about to make casual chit-chat with Harry, she decides to confront him.\n\nHarry responds by looking ashamed and calling himself a \"classic fool,\" to which Karen responds:\n\nBeing cheated on is a terrible situation, but I really think it's this line that drives home the impact Harry's actions have had on Karen. And then seeing her put on a smile and approach her children is a mark of her strength and how much her family means to her.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/love-actually-emotional-scenes-exists-alan-rickman",
-      "published_at": "2026-12-14T22:12:14+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/uEBE38E7qeEUkfTxtPyA2A-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 225,
-      "extracted_at": "2026-12-14T22:15:28.728834+00:00",
-      "updated_at": "2026-12-14T22:15:28.728834+00:00"
     }
   ]
 }
