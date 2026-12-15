@@ -5,7 +5,15 @@
     <link>https://tapseen.com</link>
     <description>Latest 50 verified cinema and TV news articles aggregated by TapSeen.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:12:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:16:22 GMT</lastBuildDate>
+    <item>
+      <title>The 10 Best TV Episodes of 2026</title>
+      <link>https://www.hollywoodreporter.com/lists/best-tv-episodes-2026</link>
+      <guid isPermaLink="false">dd51988e-1a5e-4f13-a768-04ed08481b50</guid>
+      <pubDate>Tue, 15 Dec 2026 14:15:00 GMT</pubDate>
+      <source url="https://www.hollywoodreporter.com/lists/best-tv-episodes-2026">The Hollywood Reporter</source>
+      <description>A darkly comic dissection of American health care, a series premiere that’s cringey perfection and a wondrous one-off pairing a pop star with popular puppets.</description>
+    </item>
     <item>
       <title>I Liked Avengers: Doomsday, But I Get Why The First Reactions Are Polarizing</title>
       <link>https://www.cinemablend.com/movies/i-liked-avengers-doomsday-i-get-why-the-first-reactions-polarizing</link>
@@ -397,14 +405,6 @@
       <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
       <source url="https://variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725">Variety</source>
       <description>The Quirino Awards have set up a new industry arm that encompasses all of the event’s related business and training programs, focusing on Ibero-American animation. The introduction of the new Quirino Industria comes as the Santa Cruz de Tenerife-based Quirino Awards gear up for their 10th edition, which has seen the highest number of entries […]</description>
-    </item>
-    <item>
-      <title>Shah Rukh Khan Unveils Action Packed Trailer for &apos;King&apos;</title>
-      <link>https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926</link>
-      <guid isPermaLink="false">ba50a314-e5cd-42d3-adf9-221a2c0e9c50</guid>
-      <pubDate>Tue, 15 Dec 2026 06:54:40 GMT</pubDate>
-      <source url="https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926">Variety</source>
-      <description>Shah Rukh Khan has released the first trailer for &quot;King,&quot; Siddharth Anand&apos;s action thriller that pairs the Bollywood superstar with his daughter Suhana Khan, nine days before the film opens in cinemas worldwide on Dec. 24. The trailer, which went live Tuesday, is action packed, replete with bone-crunching fights and exploding planes. It sets up […]</description>
     </item>
   </channel>
 </rss>
