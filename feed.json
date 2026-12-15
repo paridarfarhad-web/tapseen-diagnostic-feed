@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-15T00:15:50.250Z"
+    "updated_at": "2026-12-15T00:23:45.188Z"
   },
   "articles": [
+    {
+      "id": "e88e0aa3-968c-4210-996d-9bda63e55f33",
+      "title": "Wait, Did Manni L. Perez Actually Play Lucia In A Show Before Grand Theft Auto VI?",
+      "summary": "Fans are digging into her past roles.",
+      "content": "Manni L. Perez is the face and voice behind Lucia in Grand Theft Auto VI , and she's received praise for her portrayal of the character. Now, it would seem fans are looking into her other roles, and it seems she might've played her iconic character in a previous role. As we look ahead to the 2027 TV schedule and what shows we may appear on it, many are taking note of one of Perez's past roles, which is going viral because of the character's name.\n\nGamers can't help but point out that the award-winning actress has now played Lucia twice, but there's also the New York connection. Lucia is from Liberty City in the game, which is the fictional stand-in for New York in the GTA universe. Does this mean the Lucia from East New York fled her state and linked up with Jason sometime later?\n\nManni L. Perez may not be as recognizable a face as fellow GTA cast member Bobby Moynihan , but she's been around Hollywood for quite a while. A quick look at her IMDB page will show she's had guest roles in shows like The Blacklist , Jessica Jones and Law & Order: Special Victims Unit .\n\nWhat's even funnier is she's also credited voice actor for Grand Theft Auto V , though she doesn't voice anyone of note. She lent her vocal talent to someone in a club as well as a Blackjack dealer. Who would've thought that would lead to her role as Lucia, and the amount of hype she's receiving at the moment?",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/did-manni-l-perez-play-lucia-before-grand-theft-auto-vi-east-new-york",
+      "published_at": "2026-12-15T00:21:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yAnkfSNzA6uDVEZf9oT9qF-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 262,
+      "extracted_at": "2026-12-15T00:23:34.149406+00:00",
+      "updated_at": "2026-12-15T00:23:34.149406+00:00"
+    },
     {
       "id": "f6d6d539-32b3-4ae5-8a9c-d6de9bc4efe6",
       "title": "Rosie O'Donnell Reveals She's Returned to the U.S. After Moving to Ireland Ahead of Trump's Second Term",
@@ -742,21 +757,6 @@
       "word_count": 755,
       "extracted_at": "2026-12-14T23:15:32.903612+00:00",
       "updated_at": "2026-12-14T23:15:32.903612+00:00"
-    },
-    {
-      "id": "d51c6d31-9462-4d40-8b6e-9aedf3d329f3",
-      "title": "Karen Gillan Was Fiery In Red, But It’s The Cute Lizard At Her Hip That’s Perfect For Jumanji",
-      "summary": "She's bringing a sidekick this time.",
-      "content": "The Jumanji : Open World press tour has been in full force, with our jungle crew bidding farewell to the film series that began with Robin Williams . At this point, I can say the press tour has been everything I could want and more as a fan. Naturally, Karen Gillan has been dressed to impress, and was downright fiery in red ensemble. What stood out even more, though, was the cute lizard at her hip, which was perfect for this franchise.\n\nThis is the perfect way for the star to say goodbye to Ruby Roundhouse, and this is starting to make me more emotional than when Gillan said farewell to Amy Pond. But that lizard (who I’ve been calling Rory) has to be one of the cutest accessories I've seen. The little fleck of gold against the deep red is a subtle accent that not only works, but is a unique and adorable way to represent the jungle. The antique paired with her loose ways and faux fur wrap is giving old Hollywood, which is seemingly what Gillan has been going for during this tour.\n\nThey aren’t wrong. Gillan's elegant look is a slight detour from the tour’s previous hijinks and humor. Just recently, the cast celebrated Thanksgiving with a post that saw Kevin Hart having a temper tantrum . Then we had Jack Black attempting to get in on the movie nickname fun by pairing Jumanji ’s title with Avengers: Doomsday and calling them “Doomanji.”",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/karen-gillan-red-outfit-lizard-accessory-jumanji",
-      "published_at": "2026-12-14T21:02:02+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/fqLNFt3BWS6Q7yM2SKf5XL-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 247,
-      "extracted_at": "2026-12-14T21:07:25.922506+00:00",
-      "updated_at": "2026-12-14T21:07:25.922506+00:00"
     }
   ]
 }
