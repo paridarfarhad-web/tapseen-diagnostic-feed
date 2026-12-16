@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T21:33:41.084Z"
+    "updated_at": "2026-12-16T21:35:39.780Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 664,
       "extracted_at": "2026-12-16T21:33:26.418026+00:00",
       "updated_at": "2026-12-16T21:33:26.418026+00:00"
+    },
+    {
+      "id": "eb449ca4-1a13-4dcc-adcf-e4083e97e199",
+      "title": "A Key Detail Apparently ‘Changed The Trajectory’ Of A Knight Of The Seven Kingdoms Season 2",
+      "summary": "I can't wait for Dunk and Egg to return!",
+      "content": "While Game of Thrones ' ending is still controversial years later, fans have been able to slip back into Westeros thanks to two book to screen adaptations of George R.R. Martin 's prequels. While we wait for the fourth and final season of House of the Dragon , the comedy-focused series A Knight of the Seven Kingdom s will return for Season 2 in February. It turns out that an unexpected detail ended up changing the trajectory of its sophomore outing on HBO (and streaming with a HBO Max subscription ).\n\nHonestly, I love this. While Game of Thrones shows have the freedom to take narrative risks apart from what George R.R. Martin established, it sounds like Parker is allowing the 78 year-old author to greatly inform decisions for A Knight of the Seven Kingdom 's narrative. That includes giving Parker access to writing that hasn't been published in the Tales of Dunk and Egg.\n\nWhile George R.R. Martin has been open about his issues with House of the Dragon , it sounds like he's fully co-signing what Parker and company have been doing with a A Knight of the Seven Kingdoms . I haven't personally read Dunk and Egg's adventures on the page, but the fact that Martin is giving the show access to new material is a huge sign of confidence. Plus, the show's first season earned a Golden Globe nomination for Best Television Series – Drama.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/key-detail-changed-trajectory-a-knight-of-the-seven-kingdoms-season-2",
+      "published_at": "2026-12-16T21:31:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/JTREfg56Mpq8ydde6gvp6K-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 239,
+      "extracted_at": "2026-12-16T21:35:26.156693+00:00",
+      "updated_at": "2026-12-16T21:35:26.156693+00:00"
     },
     {
       "id": "e99693f3-ac64-4c99-9248-915cc1169919",
@@ -742,21 +757,6 @@
       "word_count": 379,
       "extracted_at": "2026-12-16T19:07:21.453947+00:00",
       "updated_at": "2026-12-16T19:07:21.453947+00:00"
-    },
-    {
-      "id": "5aeea1e3-c537-4dca-8d6b-861e3cab78d7",
-      "title": "'Carrie' Star Summer H. Howell &#038; More Join Hugh Jackman In 'Treasure Island' Helmed By Ridley Scott",
-      "summary": "\" Carrie \" star Summer H. Howell is the latest addition to Ridley Scott and Sony Pictures ' \" Treasure Island \" and will be playing an undisclosed part in the new movie, based on the iconic pirate tale by Robert Louis Stevenson , which has been adapted in a slew of TV and film projects. A role breakdown mentioned in the casting update from Deadline reveals that others are joining the project. Continue reading 'Carrie' Star Summer H. Howell & More Join Hugh Jackman In 'Treasure Island' Helmed By Ridley Scott at The Playlist.",
-      "content": "\" Carrie \" star Summer H. Howell is the latest addition to Ridley Scott and Sony Pictures ' \" Treasure Island \" and will be playing an undisclosed part in the new movie, based on the iconic pirate tale by Robert Louis Stevenson , which has been adapted in a slew of TV and film projects. A role breakdown mentioned in the casting update from Deadline reveals that others are joining the project. Continue reading 'Carrie' Star Summer H. Howell & More Join Hugh Jackman In 'Treasure Island' Helmed By Ridley Scott at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/carrie-summer-h-howell-hugh-jackman-treasure-island-ridley-scott-20261216",
-      "published_at": "2026-12-16T19:05:16+00:00",
-      "image_url": "https://www.youtube.com/embed/ez7_3UviUMs",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 95,
-      "extracted_at": "2026-12-16T19:07:21.314456+00:00",
-      "updated_at": "2026-12-16T19:07:21.314456+00:00"
     }
   ]
 }
