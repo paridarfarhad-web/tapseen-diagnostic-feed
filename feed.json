@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T20:39:44.073Z"
+    "updated_at": "2026-12-16T20:41:38.181Z"
   },
   "articles": [
+    {
+      "id": "6ca44248-6dbd-452d-b43f-300303babf63",
+      "title": "Google To Pay $1 Billion To Settle FTC Claims Of Violation of Children’s Privacy Law",
+      "summary": "Google has agreed to pay $1 billion to settle Federal Trade Commission claims that it violated a children's privacy law, the agency said on Wednesday. The FTC alleged that Google \"deceptively and unfairly\" integrated Gemini chatbot features into Google Search for children without parents’ ability to turn off the AI feature. The agency cited a […]",
+      "content": "Google has agreed to pay $1 billion to settle Federal Trade Commission claims that it violated a children's privacy law, the agency said on Wednesday.\n\nThe FTC alleged that Google \"deceptively and unfairly\" integrated Gemini chatbot features into Google Search for children without parents&#x2019; ability to turn off the AI feature. The agency cited a provision of the Children&#x2019;s Online Privacy Protection Act of 1998, which requires parental consent for the collection of personal information from children under 13.\n\nAlthough Google in 2025 updated its notice to parents creating Google accounts for children, it \"failed to clearly tell parents that Google&#x2019;s Gemini chatbot would be turned on by default for users under the age of 13,\" per the FTC. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories Legal Google Will Pay $1 Billion To Settle With FTC In Children's Privacy Suit News Film Accelerator Open Cities, Run By Ex-Sundance CEO Joana Vicente & Producer Jason Kliot, Reveals First Projects\n\n\"The only notice Google provided to parents who had already created accounts for their children was an email that never explicitly indicated the service would be turned on by default,\" the agency said. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nA judge still has to sign off on the settlement. The Google payment will be made to a civil penalty fund, subject to the jurisdiction of the FTC and the court, according to the proposed order . Earlier this month, The New York Times first reported that the Trump administration has used more than $300 million from a Justice Department settlement with TikTok to fund President Donald Trump&#x2019;s projects around D.C. That settlement also was of alleged violations of the children&#x2019;s privacy law.\n\nGoogle published a blog post on the FTC settlement, saying that as \"part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom.\"\n\nThe FTC alleged that Google&#x2019;s internal testing showed that the Gemini version would allow children to \"seek and get information on such topics as vaping and sexual encounters.\" The settlement also includes requirements that Google provide parents and schools with a version of search that does not include AI-powered chatbots for users under 13. It also requires parental controls, deletion of personal information and program compliance with the children&#x2019;s privacy law.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/google-ftc-settlement-child-privacy-1237252530",
+      "published_at": "2026-12-16T20:39:43+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2025/05/google-brand-mark-update-logo.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 455,
+      "extracted_at": "2026-12-16T20:41:25.297366+00:00",
+      "updated_at": "2026-12-16T20:41:25.297366+00:00"
+    },
     {
       "id": "f875fa03-f27d-4578-83af-8eaeab7d1c4e",
       "title": "I Thought Robert Downey Jr. Crushed It As Doctor Doom, But How Difficult Was It To Film Him In A Mask?",
@@ -742,21 +757,6 @@
       "word_count": 529,
       "extracted_at": "2026-12-16T18:35:21.142925+00:00",
       "updated_at": "2026-12-16T18:35:21.142925+00:00"
-    },
-    {
-      "id": "4bc94c77-dc9c-4675-9031-f160a1cdc727",
-      "title": "E. Jean Carroll's Defamation Verdict Against Trump to be Heard by Supreme Court",
-      "summary": "The justices' decision to review the case will explore whether the federal government should've been the defendant rather than Trump.",
-      "content": "The Supreme Court agreed on Wednesday to review the $83.3 million jury award against President Trump for defaming E. Jean Carroll, who alleged she was raped in a department store in the mid-1990s.\n\nThe justices will consider whether the government, rather than Trump, should've been the defendant in the case since it revolves around comments he made in 2019 during his first term accusing Carroll of lying about the incident. The Justice Department pointed to a law that shields federal officials from actions carried out as part of their jobs, stressing that the judgment against Trump was the \"first in our nation's history in which a court has imposed damages liability on a president for his conduct in office.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories News Rosie O'Donnell Reveals She's Returned to the U.S. After Moving to Ireland Ahead of Trump's Second Term News Jimmy Kimmel Calls Trump the \"Biggest, Fattest Hypocrite\" Over Mar-a-Lago's Foreign Worker Hiring\n\nThe decision to take up the appeal sets up a politically charged battle exploring whether Trump's remarks were made as part of his duties as president. The verdict could be tossed.\n\nA jury in 2023 awarded Carroll $18.3 million in compensatory damages and $65 million in punitive damages, which was intended to punish Trump and deter future defamatory statements. A federal appeals court upheld the judgment, finding that the damages were \"reasonable in light of the extraordinary and egregious facts of this case.&#x201D;\n\nIn its petition to the Supreme Court, lawyers for the president argued that the decision, if allowed to stand, will harm future presidents by exposing them to lawsuits over official White House communications based on political turnover. They cited former Attorney General William Barr's Justice Department certifying that Trump's comments about Carroll were made as part of his presidential duties. That certification was later withdrawn, allowing the case to proceed against Trump. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe justices will explore whether the federal law known as the Westfall Act, which protects federal workers from personal liability over conduct within the scope of their employment for the government, applies to Carroll's lawsuit.\n\nIn the trial, the jury saw excerpts from a video deposition of Trump, who called Carroll a \"liar\" and \"sick\" person. In response to Carroll's allegations, he said in a statement, \"I've never met this person in my life. She is trying to sell a new book &#x2014; that should indicate her motivation. It should be sold in the fiction section.\"",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/news/general-news/jean-carrolls-defamation-verdict-trump-heard-supreme-court-1236778584",
-      "published_at": "2026-12-16T18:34:48+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 446,
-      "extracted_at": "2026-12-16T18:35:20.807366+00:00",
-      "updated_at": "2026-12-16T18:35:20.807366+00:00"
     }
   ]
 }
