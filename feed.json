@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T04:14:55.725Z"
+    "updated_at": "2026-12-16T04:16:55.968Z"
   },
   "articles": [
+    {
+      "id": "e7a52e58-821b-4530-84ae-19d59d47c3c2",
+      "title": "Charlie Cox On Why Disney+ 'Daredevil: Born Again' Cancellation Differs From Netflix",
+      "summary": "Disney+ has canceled Daredevil: Born Again, and its upcoming third season will be its last. Star Charlie Cox is now reflecting on why this cancellation differs from when Netflix didn't move forward after three seasons. \"The nice thing is that we knew it would be our final season,\" Cox told Empire. \"When we were cancelled […]",
+      "content": "Disney+ has canceled Daredevil : Born Again , and its upcoming third season will be its last.\n\nStar Charlie Cox is now reflecting on why this cancellation differs from when Netflix didn't move forward after three seasons.\n\n\"The nice thing is that we knew it would be our final season,\" Cox told Empire . \"When we were cancelled [on Netflix] in 2018, I already knew [that incarnation&#x2019;s] whole Season 4 story, I knew what characters were coming in.\"\n\nHe continued, \"So that did feel like the rug was pulled out. But this time we could make sure we ended on our terms.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News 'Possible Love': Read The Screenplay For Lee Chang-dong's Drama That Turns The Camera On Class, Privilege And Human Desire News Netflix's 'The Murder of JonBenét Ramsey' Debuts At No. 3 Among English TV\n\nCox was hopeful that Daredevil could possibly make an appearance elsewhere in the Marvel Cinematic Universe, telling the publication, \"I love the character. It&#x2019;s been such a joy playing him on any show, movie, whatever. I would jump at any chance I get to pop up here and there.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nCharlie Cox played Matt Murdock (Daredevil) for three seasons on Netflix, from 2015 until 2018. Although a fourth season was expected, the streamer didn't move forward with it and canceled it after three seasons. Daredevil was \"born again\" on Disney+ in 2025, and its upcoming third season, expected to start streaming in 2027, will wrap things up.\n\nDaredevil: Born Again follows Mayor Wilson Fisk as he crushes New York City underfoot while hunting down public enemy number one: the Hell&#x2019;s Kitchen vigilante known as Daredevil. But, beneath the horned mask, Matt Murdock will try to fight back from the shadows to tear down the Kingpin&#x2019;s corrupt empire and redeem his home. Resist. Rebel. Rebuild.\n\nCox's co-stars include Vincent D&#x2019;Onofrio, Wilson Bethel, Deborah Ann Woll, Margarita Levieva, Krysten Ritter, Matthew Lillard, Ayelet Zurer, among others.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/charlie-cox-daredevil-born-cancellation-disney-netflix-1237251781",
+      "published_at": "2026-12-16T04:15:02+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/daredevil-born-again-disney-plus.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 393,
+      "extracted_at": "2026-12-16T04:16:44.169521+00:00",
+      "updated_at": "2026-12-16T04:16:44.169521+00:00"
+    },
     {
       "id": "782ed981-4a1a-465d-a287-cae37a817e90",
       "title": "Disney Confirms Doomsday Post-Credits Scene Is Exclusive to Infinity Vision Screenings",
@@ -742,21 +757,6 @@
       "word_count": 322,
       "extracted_at": "2026-12-15T23:00:40.133479+00:00",
       "updated_at": "2026-12-15T23:00:40.133479+00:00"
-    },
-    {
-      "id": "5048e047-7323-48f0-9590-ff7e681bbc4f",
-      "title": "'Expeditionary Force: The Animated Series' in Production From Intelligent Animation (EXCLUSIVE)",
-      "summary": "The sci-fi book series “Expeditionary Force” is getting ready to blast off the page. Craig Alanson’s sci-fi saga, which includes 20 books, is getting the animated pilot treatment from technology-forward Intelligent Animation. Alanson's series, known to fans as ExForce, includes 20 books, with the final installment, “The Last Ride,” published on Dec. 8. The author […]",
-      "content": "The sci-fi book series “Expeditionary Force” is getting ready to blast off the page. Craig Alanson’s sci-fi saga, which includes 20 books, is getting the animated pilot treatment from technology-forward Intelligent Animation. Alanson's series, known to fans as ExForce, includes 20 books, with the final installment, “The Last Ride,” published on Dec. 8. The author […]",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/expeditionary-force-the-animated-series-1236975936",
-      "published_at": "2026-12-15T23:00:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/ExForce-Title-Treatment-White-Text-with-Planet-Background.png",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 56,
-      "extracted_at": "2026-12-15T23:00:40.725834+00:00",
-      "updated_at": "2026-12-15T23:00:40.725834+00:00"
     }
   ]
 }
