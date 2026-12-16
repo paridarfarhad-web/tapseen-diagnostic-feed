@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T22:23:48.683Z"
+    "updated_at": "2026-12-16T22:33:41.717Z"
   },
   "articles": [
+    {
+      "id": "caa35e26-c544-4aec-bcf9-c2bde6f6a9e7",
+      "title": "'Cobra Kai' Creators To Adapt Grady Hendrix Novella 'BadAsstronauts', Josh Heald To Also Direct",
+      "summary": "EXCLUSIVE: The big screen version of Grady Hendrix's 2022 sci-fi comedy novella continues to move forward at Paramount with the Cobra Kai creators of Josh Heald, Jon Hurwitz and Hayden Schlossberg now adapting and producing. Heald will also direct, marking his feature directorial debut on the blue-collar space odyssey which follows an unlikely hero who […]",
+      "content": "EXCLUSIVE: The big screen version of Grady Hendrix's 2022 sci-fi comedy novella continues to move forward at Paramount with the Cobra Kai creators of Josh Heald , Jon Hurwitz and Hayden Schlossberg now adapting and producing.\n\nHeald will also direct, marking his feature directorial debut on the blue-collar space odyssey which follows an unlikely hero who sets out to do the impossible: Build a homemade rocket and rescue a family member stranded in orbit.\n\nTodd Garner of Broken Road and Adam Goldworm of Aperture Entertainment are also producing. Hendrix will executive produce. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories Festivals Susanne Daniels Says YouTube Didn't Know What To Do With 'Cobra Kai,' But Predicts It Will Return To Originals Acquisitions Disney Lands 'In Real Life' Spec From Cathy Yuspa & Josh Goldsmith; 'Cobra Kai' Trio Among Producers\n\nHeald, Hurwitz and Schlossberg created, executive produced, and showran Netflix's Emmy-nominated hit series Cobra Kai , which reimagined The Karate Kid for a new generation, as well as Netflix's action-comedy series Obliterated , which also reached the No. 1 spot on the streamer. Hurwitz and Schlossberg were behind New Line's popular Harold & Kumar film franchise, of which a fourth installment was just announced, as well as the hit comedies Blockers and American Reunion for Universal Pictures. Heald penned the Hot Tub Time Machine franchise for MGM. The team also produced the feature film Plan B for Hulu, to critical acclaim. Additionally, Hurwitz and Schlossberg wrote 72 Hours , starring Kevin Hart, which they produced alongside Heald under their Counterbalance Entertainment banner. The film debuted at No. 1 on Netflix this past summer. Currently, the team is producing Resolution for Blumhouse Atomic/Universal, a horror movie starring Dave Franco, Alison Brie, and Jessica Rothe, helmed by Chris Landon. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nHendrix is a New York Times bestselling novelist and screenwriter. His books have sold more than 3 million copies worldwide and have been translated into more than 20 languages. In addition to BadAsstronauts , he has several projects set up at major studios and streamers, including How to Sell a Haunted House , The Southern Book Club&#x2019;s Guide to Slaying Vampires , The Blanks, Final Girl Support Group, and Ankle Snatcher. He is represented by Aperture Entertainment, JABberwocky Literary Agency and Gang, Tyre, Ramer. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nHeald is repped by CAA and Behr Abramson Levy Johnson. Schlossberg and Hurwitz are repped by CAA and Hansen, Jacobson, Teller etc.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/cobra-kai-creators-badasstronauts-grady-hendrix-paramount-1237252593",
+      "published_at": "2026-12-16T22:31:25+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/L-R-Hayden-Schlossberg-Jon-Hurwitz-Josh-Heald-.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 489,
+      "extracted_at": "2026-12-16T22:33:28.764376+00:00",
+      "updated_at": "2026-12-16T22:33:28.764376+00:00"
+    },
     {
       "id": "b9785232-1d50-4ccf-afdd-748216c5a4b7",
       "title": "Dragon Ball Is Missing Out on Bardock's Full Origin Story",
@@ -742,21 +757,6 @@
       "word_count": 372,
       "extracted_at": "2026-12-16T19:57:23.285112+00:00",
       "updated_at": "2026-12-16T19:57:23.285112+00:00"
-    },
-    {
-      "id": "e79eb264-551c-4039-93e7-a0a0aa544a1f",
-      "title": "House Democrats’ AI Bill Of Rights Calls For Protection \"From Bots That Scrape Content Without Permission\"",
-      "summary": "Hakeem Jeffries, poised to become House speaker when Democrats take control of Congress next month, unveiled an \"AI Bill of Rights\" that includes a call for protections against \"scraping\" of content for use in training AI systems. The set of principles will help drive the Democrats’ agenda, per members of Jeffries’ commission, including Rep. Ted […]",
-      "content": "Hakeem Jeffries , poised to become House speaker when Democrats take control of Congress next month, unveiled an \" AI Bill of Rights\" that includes a call for protections against \"scraping\" of content for use in training AI systems.\n\nThe set of principles will help drive the Democrats&#x2019; agenda, per members of Jeffries&#x2019; commission, including Rep. Ted Lieu (D-CA), Rep. Josh Gottheimer (D-NJ) and Rep. Valerie Foushee (D-NC).\n\n\"Your intellectual property must be protected from bots that scrape content without permission. Creators, artists and journalists must not have their work stolen by AI,\" read one of the provisions in the AI Bill of Rights . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News MPA Renews Charles Rivkin's Contract To Lead Trade Association News Supreme Court To Take Up Donald Trump's Appeal Of E. Jean Carroll Judgment\n\nAlthough the statement is a rather general sentence in a long list of priorities, it&#x2019;s a signal that Democrats want to take a harder line toward the unauthorized use of copyrighted material in training models. That has been at the center of a long debate among content creators, largely playing out in courts, with a number of AI companies claiming that they are engaging in a fair use of the protected material. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nPresident Donald Trump has characterized requirements that AI companies license copyrighted material for training models as \"not doable.\"\n\nOther provisions have to do with AI safety threats, civil rights, data centers, job protections, child safety, healthcare and privacy. The list of principles also addresses the use of deepfakes, although it does not specifically call for establishing a right to authorize the use of their voice and likeness in digital replication. That is the centerpiece of the No Fakes Act, legislation that is backed by unions and studios, as well as some tech firms, yet has yet to make it to the floor.\n\n\"Our country will not fully benefit from AI unless the existential risks facing the American people are addressed with urgency,\" Jeffries said in a statement.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/democrats-ai-bill-of-rights-copyright-1237252495",
-      "published_at": "2026-12-16T19:44:05+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2025/03/GettyImages-2203037679.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 402,
-      "extracted_at": "2026-12-16T19:45:22.364345+00:00",
-      "updated_at": "2026-12-16T19:45:22.364345+00:00"
     }
   ]
 }
