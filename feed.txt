@@ -1,9 +1,47 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-16T13:07:23.215Z
+Last Updated: 2026-12-16T13:09:21.577Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Gerry Cardinale: The Mogul Who Ate the Media
+[1] BBC Funding Details Revealed After "Shambolic" Negotiations Over Corporation's Future
+Source: Deadline | Status: expanded | Words: 894
+Published: 2026-12-16T13:08:09+00:00
+URL: https://deadline.com/2026/12/bbc-funding-details-revealed-lisa-nandy-shambolic-talks-1237251937
+------------------------------------------------------------
+SUMMARY:
+The British government has provided further detail on a historic new funding deal for the BBC after a chaotic couple of weeks of negotiations over the corporation's future. UK Culture Secretary Lisa Nandy was on her feet in the House of Commons on Wednesday, confirming to Parliament what her boss, Andy Burnham, had told journalists […]
+
+CONTENT / EXTRACTED DETAILS:
+The British government has provided further detail on a historic new funding deal for the BBC after a chaotic couple of weeks of negotiations over the corporation's future.
+
+UK Culture Secretary Lisa Nandy was on her feet in the House of Commons on Wednesday, confirming to Parliament what her boss, Andy Burnham, had told journalists overnight : That the BBC would move from a licence fee to a universal household levy, dubbed the "National Media Licence," from 2028.
+
+Nandy told lawmakers that the &#xA3;180 ($230) fee for the BBC's services will be cut by around 17% to &#xA3;150, but every household in the UK will be liable to pay the levy, which is being described by detractors as a new "tax" on hardworking Brits. The Conservative Party called it a "pig's ear" of a policy. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News BBC To Be Funded By Household Levy After Ditching "Netflix Tax," Prime Minister Confirms News Donald Trump Deposition In $10 Billion BBC Lawsuit Scheduled For Next Month
+
+Under the BBC's current funding model, the licence fee only covers households that watch live television, an outdated mechanism that does not include on-demand content on streaming services like Netflix. Changing viewing habits, combined with falling trust in the BBC, have seen the corporation hemorrhage more than two million licence fee payers since 2020.
+
+Telling journalists about the move to a household levy, Burnham indicated that it will be down to the BBC to continue collecting its revenue. He was, however, light on specifics about how the corporation will enforce payment and whether the levy will be frozen at &#xA3;150 indefinitely.
+
+Nandy provided a bit more meat on the bone in Parliament. She told lawmakers that the government will "retain the licence fee model" and that TV Licensing, which collects funding on behalf of the BBC, will remain responsible for gathering the new levy. Nandy estimates that collection costs will be halved from &#xA3;190 million a year because every household has to pay. She added that the government will explore concessions, including a &#xA3;100 fee, for those from lower-income households.
+
+Nandy said the "long overdue" reforms would provide "breathing space for 23 million households." She added that the funding changes were vital to protect the corporation, otherwise, a "British institution … will die." She added: "We have kicked the can down the road repeatedly, but we&#x2019;ve run out of road." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Nandy also revealed that the licence fee will not rise with inflation in 2027. The fee was expected to rise by &#xA3;5 to &#xA3;185 from April. This will likely require the BBC to find further savings amid an existing plan to cut costs by &#xA3;500 million over the coming years.
+
+Deadline understands that the BBC had not been briefed about the government's decision before it was announced by Burnham, nor had it seen the white paper, a policy document that will provide a blueprint for the broadcaster's future. A BBC insider said the corporation would usually expect to be kept in the loop on such matters by ministers, and it was indicative of a "shambolic" process run by the Department for Digital, Culture, Media and Sport.
+
+The BBC and government officials have been locked in talks for months about funding reforms. The government's preferred model was a so-called "Netflix tax," which would have involved extending the licence fee to commercial streaming services. The government even drafted a white paper detailing this proposal, according to two sources.
+
+But the "Netflix tax" was dramatically ditched after the government's embrace of the idea was leaked to The Sunday Times late last month, sparking a furious backlash. More than a million Brits signed a petition demanding that the government scrap the proposal. Nandy said the government recognized that the "Netflix tax" would be "hard to enforce."
+
+Since then, Burnham's government has been scrambling for alternatives. Ministers revisited the household levy, despite previously ruling out the idea. They have been examining how to collect the levy, including examining proposals to link it to council tax, a domestic bill that helps fund local services in UK communities. Ultimately, the government has passed this thorny issue over to the BBC.
+
+The BBC has been supportive of the household levy, but this was predicated on it being relieved of the burden of collecting the revenue from UK households.
+
+Speaking to Parliament's Digital, Culture, Media and Sport Committee in July, BBC boss Matt Brittin said: "The advantages are that universal collection can be simple. In different places it is done through utility bills. You can imagine broadband or mobile or electricity being ways to do that. That gives you universality, which is one of the things we need on behalf of our audiences … It can reduce the costs for us to collect the licence fee, which are currently about &#xA3;190 million a year."
+
+============================================================
+[2] Gerry Cardinale: The Mogul Who Ate the Media
 Source: The Hollywood Reporter | Status: expanded | Words: 3563
 Published: 2026-12-16T13:05:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/gerry-cardinale-interview-redbird-skydance-1236777694
@@ -123,7 +161,23 @@ Winston Cho, Erik Hayden, Katie Kilkenny, Ethan Millman, Rick Porter, Georg Szal
 This story appeared in the Dec. 16 issue of The Hollywood Reporter magazine. Click here to subscribe.
 
 ============================================================
-[2] Electronic Arts to Combine With Saudi Arabia’s Savvy Games Group to Form Savvy Entertainment, EA’s Andrew Wilson Set as CEO
+[3] LOTR Fans Are Already Throwing Out Nicknames For Avengers: Secret Wars Coinciding With The Hunt For Gollum
+Source: CinemaBlend | Status: expanded | Words: 265
+Published: 2026-12-16T13:04:44+00:00
+URL: https://www.cinemablend.com/movies/lotr-fans-already-throwing-out-nicknames-avengers-secret-wars-coinciding-the-hunt-for-gollum
+------------------------------------------------------------
+SUMMARY:
+We've got another double feature coming.
+
+CONTENT / EXTRACTED DETAILS:
+A few years ago, Oppenheimer hit theaters , with the double feature going viral and result in box office success for both Oppenheimer and Barbie . This year we are treated to Dunesday , as both Dune : Part Three and Avengers: Doomsday are being released December 18th. Another one is already coming for 2027, as Avengers: Secret Wars and The Lord of the Rings : The Hunt for Gollum will both be released on December 17th of next year. Yes, fans have already found a nickname for this big screen event.
+
+Honestly, I love all of these options. Fans are clearly having a good time thinking about what the next double feature name should be, and the above suggestions are all hilariously bonkers. We'll just have to see if The Russo Brothers and Andy Serkis weigh in on the discourse and help nail down an official title for 2027's pair of late December movies.
+
+Middle Earth is so back, ya'll. While it'll have some competition with The Russo Brothers' Avengers: Secret Wars , there's already a ton of excitement surrounding The Hunt for Gollum , which is set between the Hobbit trilogy and The Fellowship of the Ring (both of which are streaming with a HBO Max subscription ). On top of the returning actors, fans are also hyped to see Kate Winslet , Anya Taylor-Joy , Jamie Dornan, and more make their entrance in the fantasy series. As for Secret Wars , not much is known but Doomsday 's release will no doubt have fans counting down the days until it hits theaters.
+
+============================================================
+[4] Electronic Arts to Combine With Saudi Arabia’s Savvy Games Group to Form Savvy Entertainment, EA’s Andrew Wilson Set as CEO
 Source: Variety | Status: expanded | Words: 576
 Published: 2026-12-16T13:02:00+00:00
 URL: https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095
@@ -155,7 +209,7 @@ Amid the proposed Savvy Entertainment deal, Variety has confirmed Silver Lake an
 &#x201C;Savvy Entertainment brings together extraordinary creative teams, beloved IP, and some of the largest communities of players and fans in the world,&#x201D; Wilson said. &#x201C;With world-class IP, technology, and global distribution, Savvy Entertainment will scale to drive growth for existing businesses and invest in creating new forms of entertainment. I am honored to lead Savvy Entertainment and excited for what we collectively can build together in the future.&#x201D;
 
 ============================================================
-[3] Sphere, Universal Resorts Eyeing Orlando Venue
+[5] Sphere, Universal Resorts Eyeing Orlando Venue
 Source: Deadline | Status: expanded | Words: 567
 Published: 2026-12-16T13:00:00+00:00
 URL: https://deadline.com/2026/12/sphere-entertainmnent-universal-resorts-orlando-venue-1237251748
@@ -185,7 +239,7 @@ Sphere is planning venues in Abu Dhabi and National Harbor, Maryland, just outsi
 The proposed venue would support some 2,000 jobs during construction, and 3,000 jobs once operational, the companies said., anticipating the annual economic impact of Sphere at Universal Orlando at more than $3.6 billion annually.
 
 ============================================================
-[4] Broadway's Controversial 'Downstate' To Close A Month Early In January
+[6] Broadway's Controversial 'Downstate' To Close A Month Early In January
 Source: Deadline | Status: expanded | Words: 462
 Published: 2026-12-16T13:00:00+00:00
 URL: https://deadline.com/2026/12/downstate-broadway-closing-date-1237251802
@@ -213,7 +267,7 @@ The Broadway cast includes K. Todd Freeman, Francis Guinan, Thomas Sadoski, Al&#
 Today's announcement marks the second early Broadway closing this week: On Tuesday, producers of the $23 million musical Galileo announced that the show would close on January 10, just a month after its official opening. Unlike Downstate, Galileo was universally panned by critics .
 
 ============================================================
-[5] Netflix Canada Bosses On What's Next After Josh Hartnett's 'Below' &#038; Casting 'Heated Rivalry' Star Sophie Nélisse In Big YA Bet 'This Summer Will Be Different'
+[7] Netflix Canada Bosses On What's Next After Josh Hartnett's 'Below' &#038; Casting 'Heated Rivalry' Star Sophie Nélisse In Big YA Bet 'This Summer Will Be Different'
 Source: Deadline | Status: expanded | Words: 2314
 Published: 2026-12-16T13:00:00+00:00
 URL: https://deadline.com/2026/12/netflix-canada-below-future-this-summer-will-be-different-1237249467
@@ -305,7 +359,7 @@ While series orders have been the priority, Woodbury and Woodrow also have green
 In Canada, Netflix is clearly starting to tell a defining element of its own story.
 
 ============================================================
-[6] 'Downstate' Set to Close on Broadway In January
+[8] 'Downstate' Set to Close on Broadway In January
 Source: The Hollywood Reporter | Status: expanded | Words: 384
 Published: 2026-12-16T13:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/downstate-closure-broadway-1236778053
@@ -329,7 +383,7 @@ The Broadway cast includes two-time Tony Award nominee K. Todd Freeman, Francis 
 This is the second show to announce a Jan. 10 closing, following new musica l Galileo.
 
 ============================================================
-[7] The Sphere Is Coming to Orlando: NBCUniversal Developing 18,000-Seat Venue Next to Epic Universe
+[9] The Sphere Is Coming to Orlando: NBCUniversal Developing 18,000-Seat Venue Next to Epic Universe
 Source: The Hollywood Reporter | Status: expanded | Words: 540
 Published: 2026-12-16T13:00:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/new-sphere-orlando-universal-epic-universe-1236777953
@@ -357,7 +411,7 @@ Orlando is already a frequent stop for concert tours, and with a tourism rate th
 " Universal Epic Universe redefined the theme park experience through immersive worlds and technological innovation, much like Sphere has redefined how bringing visually stunning content transforms an entertainment venue," adds Mark&#x2004;Woodbury,&#x2004;chairman&#x2004;and&#x2004;CEO of&#x2004;Universal&#x2004;Destinations & Experiences. "The opportunity to collaborate with Sphere Entertainment and blend these two world-class assets reflects our approach to continually innovate and expand immersive entertainment, attract new audiences, and create more reasons for guests to visit and stay longer. This will be a force multiplier for Universal Orlando Resort and furthers our commitment to drive economic growth and position Orlando as the premier global entertainment destination.&#x201D;
 
 ============================================================
-[8] Sphere Entertainment and Universal Orlando Unveil Plan to Build Immersive Venue Next to Epic Universe Theme Park
+[10] Sphere Entertainment and Universal Orlando Unveil Plan to Build Immersive Venue Next to Epic Universe Theme Park
 Source: Variety | Status: expanded | Words: 875
 Published: 2026-12-16T13:00:00+00:00
 URL: https://variety.com/2026/biz/news/sphere-universal-orlando-epic-universe-immersive-venue-1236976313
@@ -393,7 +447,7 @@ Mike Cavanagh, the Comcast co-CEO who is set to become NBCUniversal&#x2019;s CEO
 &#x201C;Our plan for NBCUniversal and Sky is to build and invest for growth. We have the ambition to pursue opportunities that keep us ahead of evolving consumer behavior and audience demands,&#x201D; Cavanagh told investors in June. &#x201C;We have the freedom now to explore adjacent businesses where we have the right to play. That&#x2019;s thanks to the stability of our company and management team and a strong balance sheet. And we will continue to build these businesses from what we believe is a position of strength.&#x201D;
 
 ============================================================
-[9] 5 Forgotten DC Heroes That Should Come Back in 2027
+[11] 5 Forgotten DC Heroes That Should Come Back in 2027
 Source: ComicBook.com | Status: expanded | Words: 1205
 Published: 2026-12-16T12:52:00+00:00
 URL: https://comicbook.com/comics/list/5-forgotten-dc-heroes-that-should-come-back-in-2027
@@ -431,7 +485,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] The '90s Best Cartoon Answer to Batman Abruptly Ended 34 Years Ago, But It's Coming Back Soon
+[12] The '90s Best Cartoon Answer to Batman Abruptly Ended 34 Years Ago, But It's Coming Back Soon
 Source: ComicBook.com | Status: expanded | Words: 911
 Published: 2026-12-16T12:12:00+00:00
 URL: https://comicbook.com/tv-shows/feature/the-90s-best-cartoon-answer-to-batman-abruptly-ended-34-years-ago-but-its-coming-back-soon
@@ -465,7 +519,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[11] Fremantle Sells Jamie Oliver Shows Into Netherlands, Australia (EXCLUSIVE)
+[13] Fremantle Sells Jamie Oliver Shows Into Netherlands, Australia (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 289
 Published: 2026-12-16T12:00:00+00:00
 URL: https://variety.com/2026/tv/global/jamie-oliver-fremantle-sales-netherlands-australia-1236976419
@@ -487,7 +541,7 @@ Alison Corfield, chief commercial officer at the Jamie Oliver Group, said: &#x20
 Fremantle has been Jamie Oliver&#x2019;s TV distribution partner since 2002, selling Oliver&#x2019;s portfolio to to more than 100 clients across 200 territories worldwide.
 
 ============================================================
-[12] 'Liminal' Is an Atmospheric DIY Film Shot Guerrilla-Style in Barcelona (Exclusive Rotterdam First Look)
+[14] 'Liminal' Is an Atmospheric DIY Film Shot Guerrilla-Style in Barcelona (Exclusive Rotterdam First Look)
 Source: The Hollywood Reporter | Status: expanded | Words: 691
 Published: 2026-12-16T11:45:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/rotterdam-2027-iffr-liminal-diy-film-barcelona-first-look-1236777048
@@ -519,7 +573,7 @@ All in all, Liminal is rooted in what the filmmaker describes as "a DIY ethos an
 The IFFR's 56th edition runs Jan. 28 -Feb. 7.
 
 ============================================================
-[13] Avengers: Doomsday Has a Problem No Marvel Movie Has Ever Faced Before
+[15] Avengers: Doomsday Has a Problem No Marvel Movie Has Ever Faced Before
 Source: ComicBook.com | Status: expanded | Words: 795
 Published: 2026-12-16T11:30:00+00:00
 URL: https://comicbook.com/movies/feature/avengers-doomsday-has-a-problem-no-marvel-movie-has-ever-faced-before
@@ -547,7 +601,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] Michel Hazanavicius Details AI Use In Making Of ‘The Third Hand’: "I Would Hate For AI To Take The Pleasure Of Making A Movie" - Les Arcs
+[16] Michel Hazanavicius Details AI Use In Making Of ‘The Third Hand’: "I Would Hate For AI To Take The Pleasure Of Making A Movie" - Les Arcs
 Source: Deadline | Status: expanded | Words: 1646
 Published: 2026-12-16T11:30:00+00:00
 URL: https://deadline.com/2026/12/michel-hazanavicius-ai-third-hand-1237250072
@@ -635,7 +689,7 @@ Hazanavicius had no predictions for on how AI would impact cinema in the future 
 &#x201C;My first movie was 33 years ago. I would hate for AI to take away the pleasure of making a movie. What I love is the process. There is no point for me to say I want to make a movie, to push a button and to have this movie.&#x201D;
 
 ============================================================
-[15] Canal+ Blasts French Government Over Tax Hike, Putting $1.1 Billion Cinema Deal at Risk
+[17] Canal+ Blasts French Government Over Tax Hike, Putting $1.1 Billion Cinema Deal at Risk
 Source: Variety | Status: expanded | Words: 910
 Published: 2026-12-16T11:28:28+00:00
 URL: https://variety.com/2026/film/global/canal-blasts-french-government-tax-hike-putting-cinema-deal-1236976402
@@ -681,7 +735,7 @@ Other high profile French filmmakers and talent such as Jacques Audiard, Justine
 Canal+ still has several avenues to fight back. It could rally at least 60 senators or 60 members of the National Assembly to refer the budget to France&#x2019;s Constitutional Council before it becomes law. Given the Senate&#x2019;s unanimous rejection of the tax hike, Canal+ could find plenty of allies there. The group could also mount a legal challenge once the legislation takes effect.
 
 ============================================================
-[16] ‘The Seaside Mysteries’ With Alex Jennings &#038; Jack Davenport Brings Cozy Crime To Cape Town &#038; South African Drama To A Wider Audience
+[18] ‘The Seaside Mysteries’ With Alex Jennings &#038; Jack Davenport Brings Cozy Crime To Cape Town &#038; South African Drama To A Wider Audience
 Source: Deadline | Status: expanded | Words: 1015
 Published: 2026-12-16T11:24:52+00:00
 URL: https://deadline.com/2026/12/jack-davenport-alex-jennings-seaside-mysteries-acorn-tv-1237251922
@@ -729,7 +783,7 @@ There is also the prospect of the rebate system fully reopening to applications,
 &#x201C;There's been a huge industry lobby and organization and pressure being brought to bear to reopen that incentive for new applications,&#x201D; Geva explains. &#x201C;I think there is the political will to get that done.&#x201D;
 
 ============================================================
-[17] Kit Harington Says 'Heartthrob' Label Is 'Demeaning' and Some Sex Scenes Feel Like 'Getting My Arse Out for No Reason'
+[19] Kit Harington Says 'Heartthrob' Label Is 'Demeaning' and Some Sex Scenes Feel Like 'Getting My Arse Out for No Reason'
 Source: Variety | Status: expanded | Words: 398
 Published: 2026-12-16T11:08:25+00:00
 URL: https://variety.com/2026/tv/global/kit-harington-heartthrob-label-sex-scenes-no-reason-1236976395
@@ -759,7 +813,7 @@ He also hasn't given up hope on returning to his most famous character, "Game of
 Read Harington's full Times interview here .
 
 ============================================================
-[18] Marvel Studios Used MF DOOM'S Music In A Doomsday Teaser. Why That's A Big Deal
+[20] Marvel Studios Used MF DOOM'S Music In A Doomsday Teaser. Why That's A Big Deal
 Source: CinemaBlend | Status: expanded | Words: 206
 Published: 2026-12-16T11:05:00+00:00
 URL: https://www.cinemablend.com/superheroes/marvel-cinematic-universe/marvel-studios-used-mf-doom-music-in-doomsday-teaser-why-big-deal
@@ -775,7 +829,7 @@ Now, one thing I immediately saw when I went online to gush about this teaser wa
 Secondly, it’s not even like the MCU is new to infusing hip-hop into its projects, as even in the very first MCU movie, Iron Man , they ALMOST included a deep cut reference. You see, the Wu-Tang Clan rapper, Ghostface Killah, actually has a deleted scene in the first movie, where Tony Stark meets him. And, do you know why?
 
 ============================================================
-[19] Recasting the Original Ferris Bueller's Day Off for 2026
+[21] Recasting the Original Ferris Bueller's Day Off for 2026
 Source: ComicBook.com | Status: expanded | Words: 1193
 Published: 2026-12-16T10:47:00+00:00
 URL: https://comicbook.com/movies/list/recasting-the-original-ferris-buellers-day-off-for-2026
@@ -815,7 +869,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] Lee Sang-Yeob, Leo Of K-Pop Group VIXX &#038; Ki Eun-Se Lead Korean Horror Film From Abner Pastoll
+[22] Lee Sang-Yeob, Leo Of K-Pop Group VIXX &#038; Ki Eun-Se Lead Korean Horror Film From Abner Pastoll
 Source: Deadline | Status: expanded | Words: 403
 Published: 2026-12-16T10:30:12+00:00
 URL: https://deadline.com/2026/12/korean-horror-film-lee-sang-yeob-leo-vixx-ki-eun-se-cast-1237251914
@@ -843,7 +897,7 @@ Pastoll's earlier films include thriller A Good Woman Is Hard to Find , also sta
 Lee Sang-yeob is represented by Management Ledo. Ki Eun-se and Jung Taek-woon are represented by Sublime. Abner Pastoll is represented by Anonymous Content.
 
 ============================================================
-[21] Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel 'Angel and Samurai,' Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)
+[23] Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel 'Angel and Samurai,' Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 647
 Published: 2026-12-16T10:30:00+00:00
 URL: https://variety.com/2026/film/news/marilyn-monroe-kurosawa-novel-angel-samurai-ai-film-1236976408
@@ -873,7 +927,7 @@ The company's mentor roster of 15 includes directors Sam Raimi, Jon M. Chu, Alan
 The Monroe-Kurosawa project fits a larger plan. Stars Collective is also putting together an AI-native studio that pairs Hollywood filmmakers with generative technology.
 
 ============================================================
-[22] ‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere
+[24] ‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere
 Source: Variety | Status: expanded | Words: 352
 Published: 2026-12-16T10:27:08+00:00
 URL: https://variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393
@@ -897,7 +951,7 @@ The premiere is expected to be one of the biggest seen in London for some time, 
 One person not hitting the red carpet, however, is author J.K. Rowling, who said she was missing the event for family reasons and not related to her controversial views when it comes to transgender rights &#x2014;&#xA0;views that have been a constant topic of discussion throughout the making of the new series. Replying to suggestions on social media that she had been prevented from attending, she wrote that she "could have gone," adding: "There was no banishment!
 
 ============================================================
-[23] Berlin Film Festival To Fete Gus Van Sant With Honorary Golden Bear
+[25] Berlin Film Festival To Fete Gus Van Sant With Honorary Golden Bear
 Source: Deadline | Status: expanded | Words: 562
 Published: 2026-12-16T10:16:04+00:00
 URL: https://deadline.com/2026/12/berlin-film-festival-gus-van-sant-honorary-golden-bear-1237251875
@@ -929,7 +983,7 @@ His feature debut Mala Noche was screened in the Panorama section in 1986, prior
 In 2009, Milk screened in Panorama. In 2013, Promised Land celebrated its international premiere in the Competition and received a Special Mention from the International Jury. Van Sant returned to the Competition in 2018 with the biographical drama Don&#x2019;t Worry, He Won&#x2019;t Get Far on Foot .
 
 ============================================================
-[24] Gus Van Sant to Be Honored With Berlin Golden Bear
+[26] Gus Van Sant to Be Honored With Berlin Golden Bear
 Source: The Hollywood Reporter | Status: expanded | Words: 385
 Published: 2026-12-16T10:15:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/gus-van-sant-to-receive-berlin-golden-bear-lifetime-honor-1236778127
@@ -951,7 +1005,7 @@ Van Sant has been a Berlinale regular ever since. His 1990 breakout Drugstore Co
 Gus van Sant will receive his honorary Golden Bear at the opening ceremony of the Berlinale on Feb. 10, 2027. The 77th Berlinale runs Feb. 10-21.
 
 ============================================================
-[25] Gus Van Sant to Receive Berlinale's Honorary Golden Bear
+[27] Gus Van Sant to Receive Berlinale's Honorary Golden Bear
 Source: Variety | Status: expanded | Words: 435
 Published: 2026-12-16T10:15:00+00:00
 URL: https://variety.com/2026/film/global/gus-van-sant-berlinale-honorary-golden-bear-1236975696
@@ -979,7 +1033,7 @@ The following year, he received a Teddy Award for his short films &#x201C;Five W
 He returned to compete for the Golden Bear in 2001 with &#x201C;Finding Forrester.&#x201D; In 2009, &#x201C;Milk&#x201D; screened in Panorama. In 2013, &#x201C;Promised Land&#x201D; celebrated its international premiere in the competition and received a Special Mention from the international jury. Van Sant returned to the competition in 2018 with the biographical drama &#x201C;Don&#x2019;t Worry, He Won&#x2019;t Get Far on Foot.&#x201D;
 
 ============================================================
-[26] Marvel’s Avengers: Doomsday Promos Are Creating the "Superhero Fatigue" Everyone Talks About
+[28] Marvel’s Avengers: Doomsday Promos Are Creating the "Superhero Fatigue" Everyone Talks About
 Source: ComicBook.com | Status: expanded | Words: 1320
 Published: 2026-12-16T10:02:00+00:00
 URL: https://comicbook.com/movies/feature/marvels-avengers-doomsday-promos-are-creating-the-superhero-fatigue-everyone-talks-about
@@ -1013,7 +1067,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Rotterdam International Film Festival Unveils 2027 Lineup Featuring Tim Heidecker Dark Comedy 'Raccoon' In Competition
+[29] Rotterdam International Film Festival Unveils 2027 Lineup Featuring Tim Heidecker Dark Comedy 'Raccoon' In Competition
 Source: Deadline | Status: expanded | Words: 480
 Published: 2026-12-16T10:01:43+00:00
 URL: https://deadline.com/2026/12/rotterdam-international-film-festival-2027-lineup-1237251906
@@ -1043,7 +1097,7 @@ The full IFFR 2027 program will showcase 448 features and shorts, nearly 90 prod
 The line-up also features a strong Asian footprint, including 20 credited works for Japan and 13 for Indonesia, alongside a range of titles from Latin America, including 12 from Brazil and nine from Argentina.
 
 ============================================================
-[28] French TV Export Awards: ‘Montmartre,’ ‘Miffy And Friends’ &#038; Hayao Miyazaki Doc Take Top Honors
+[30] French TV Export Awards: ‘Montmartre,’ ‘Miffy And Friends’ &#038; Hayao Miyazaki Doc Take Top Honors
 Source: Deadline | Status: expanded | Words: 401
 Published: 2026-12-16T10:00:13+00:00
 URL: https://deadline.com/2026/12/montmartre-miffy-miyazaki-french-tv-export-awards-1237251883
@@ -1069,7 +1123,7 @@ The picture for French producers and distributors is mixed. The latest export fi
 The export awards, however, are a moment to celebrate the international success of French TV shows. The winners enjoyed their moment in the spotlight at the ceremony at the iconic Paris concert hall the Trianon.
 
 ============================================================
-[29] Media Addiction, Police Violence and Corruption: Rotterdam Film Fest Sets Tiger Competition Lineup
+[31] Media Addiction, Police Violence and Corruption: Rotterdam Film Fest Sets Tiger Competition Lineup
 Source: The Hollywood Reporter | Status: expanded | Words: 1416
 Published: 2026-12-16T10:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/rotterdam-film-festival-iffr-2027-lineup-tiger-competition-1236777089
@@ -1095,7 +1149,7 @@ Tiger Competition Confession , director Camilla Figenschou (Norway) I Don't Want
 Displacement Film Fund Deconstruction , dir. Annemarie Jacir (Palestine) How to Ride a Bike , dir. Bao Nguyen (United States) No One&#x2019;s Land , dir. Rithy Panh (France/Cambodia) Return to Sender , dir. Mohammed Amer (Palestine/United States) Tracing Broken Lines , dir. Akuol de Mabior (South Africa/South Sudan)
 
 ============================================================
-[30] Rotterdam Film Festival Unveils Tiger, Big Screen and Tiger Short Competitions, as Well as Bright Future Strand
+[32] Rotterdam Film Festival Unveils Tiger, Big Screen and Tiger Short Competitions, as Well as Bright Future Strand
 Source: Variety | Status: expanded | Words: 1228
 Published: 2026-12-16T10:00:00+00:00
 URL: https://variety.com/2026/film/global/rotterdam-film-festival-tiger-competition-2-1236975246
@@ -1135,7 +1189,7 @@ Tiger Short Competition &#x25CF; 5000 Years of Counting Sheep dir. Lilli Carr&#x
 Bright Future &#x25CF; About Colors dir. Siavash Farhadi (Iran, United Kingdom) &#x25CF; The Book of High Wisdom of the World and Nature dir. L&#x101;sma B&#x113;rtule (Latvia) &#x25CF; Earbug dir. Kim Hyo-mi (South Korea) &#x25CF; In the Name of Galeela dir. Mohamed El Zayat (Egypt) &#x25CF; Jani Be Good dir. Ariani Darmawan (Indonesia) &#x25CF; Je suis fleur dir. Olivia Baes (France, Spain, Belgium) &#x25CF; Kaktarua dir. Yudhajit Basu and Prithvijoy Ganguly (India, Taiwan) &#x25CF; Kids Go Free dir. Ben Hicks (United States, Taiwan, Japan) &#x25CF; Light, No Light dir. Matthias van Baaren (Austria) &#x25CF; Liminal dir. Alberto Garc&#xED;a Ballesteros (Spain) &#x25CF; Mad Rush dir. Maddelin McKenna (Australia) &#x25CF; The Muglur dir. Lucila Las Heras (Mexico, Agentina) &#x25CF; One Sky Is Not Enough dir. Hussam Jlilaty (Syria) &#x25CF; Outer Heavens dir. Calvin Doyle (Ireland) &#x25CF; Por arte de magia dir. Melissa Saavedra Gil (Colombia, Argentina, Uruguay) &#x25CF; Portrait of a Young Criminal dir. Parbat Chapagai (Nepal, United States) &#x25CF; Rozalina dir. Sa&#x161;a Po&#x161;ti&#x107; (Croatia) &#x25CF; When Ready, the Hay Sings dir. Letizia Buoso (Italy) &#x25CF; The Whole Picture dir. Monika Wahlgren (Sweden) &#x25CF; The Zero dir. Mustafa Efelti (Turkey)
 
 ============================================================
-[31] SAG-AFTRA Members Ratify New Netflix Contract
+[33] SAG-AFTRA Members Ratify New Netflix Contract
 Source: Deadline | Status: expanded | Words: 432
 Published: 2026-12-16T09:54:16+00:00
 URL: https://deadline.com/2026/12/sag-aftra-ratify-new-netflix-contract-1237251894
@@ -1161,7 +1215,7 @@ The performers&#x2019; union has had a standalone contract with Netflix Studios 
 The Netflix agreement applies to scripted, dramatic episodic and feature-length productions made by Netflix Studios, LLC.
 
 ============================================================
-[32] Muay Thai World Champion Liam 'The Hitman' Harrison Getting Movie Biopic
+[34] Muay Thai World Champion Liam 'The Hitman' Harrison Getting Movie Biopic
 Source: Deadline | Status: expanded | Words: 656
 Published: 2026-12-16T09:49:05+00:00
 URL: https://deadline.com/2026/12/muay-thai-world-champion-liam-harrison-movie-biopic-1237250531
@@ -1191,7 +1245,7 @@ Ben Charles Edwards added: &#x201C;Liam's story has everything you want from cin
 Coz Greenop noted: &#x201C;As a Yorkshire filmmaker, bringing Liam's story to the screen is particularly personal to me. I want to capture where he comes from, the extraordinary culture of Muay Thai and, above all, the human being behind the fighter. This isn't simply a film about winning world titles. It's about everything that happens along the way.&#x201D;
 
 ============================================================
-[33] ‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return
+[35] ‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return
 Source: Deadline | Status: expanded | Words: 686
 Published: 2026-12-16T09:44:36+00:00
 URL: https://deadline.com/2026/12/avengers-doomsday-what-the-critics-are-saying-marvel-1237251886
@@ -1237,7 +1291,7 @@ Deadline&#x2019;s Pete Hammond also praised the film, particularly Robert Downey
 Avengers: Doomsday is in U.K cinemas now and from December 18 in the United States.
 
 ============================================================
-[34] HBO's 'Harry Potter' Release Will Include American and British Sign Language Versions
+[36] HBO's 'Harry Potter' Release Will Include American and British Sign Language Versions
 Source: Variety | Status: expanded | Words: 295
 Published: 2026-12-16T09:40:31+00:00
 URL: https://variety.com/2026/tv/global/hbo-harry-potter-american-british-sign-language-1236976384
@@ -1261,7 +1315,7 @@ While HBO have had an established international sign language program since 2023
 The news comes as HBO Max also confirmed it has launched on YouTube Primetime Channels in the U.K. and Australia with Germany to follow later this week. The streamer will launch on YouTube Primetime Channels in France, Italy and Spain in 2027.
 
 ============================================================
-[35] Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: 'This Year Has Been Extremely Difficult'
+[37] Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: 'This Year Has Been Extremely Difficult'
 Source: Variety | Status: expanded | Words: 672
 Published: 2026-12-16T09:34:02+00:00
 URL: https://variety.com/2026/film/news/justin-kurzel-penelope-mcdonald-afi-board-miller-exit-1236976388
@@ -1299,7 +1353,7 @@ Miller withdrew as patron last week after 25 years, saying he had lost confidenc
 The 2027 AACTA Awards, where "Tenzing" and "My Brilliant Career" lead the nominations , will be presented on the Gold Coast in early February.
 
 ============================================================
-[36] Insanity Signs 'Pride And Prejudice' Showrunner Dolly Alderton For Commercial &#038; Adds Three Agents
+[38] Insanity Signs 'Pride And Prejudice' Showrunner Dolly Alderton For Commercial &#038; Adds Three Agents
 Source: Deadline | Status: expanded | Words: 405
 Published: 2026-12-16T09:30:28+00:00
 URL: https://deadline.com/2026/12/dolly-alderton-signs-insanity-pride-and-prejudice-1237251870
@@ -1323,7 +1377,7 @@ Insanity has been growing this past year and recently hired agents from Curtis B
 Insanity boss Andy Varley said of the new hires: "The most exciting opportunities in entertainment are being created at the intersection of the creator economy, brand partnerships, television, music and podcasting. We&#x2019;re just as likely to be talking to an established broadcast talent about launching a series on YouTube as we are to a creator about their first television commission. We look for managers who are commercially astute and creatively ambitious. Knowing your client well enough to advise them when to turn an opportunity down is just as important. Abbie, Lauren and Evie share those qualities, and I&#x2019;m delighted to welcome them to Insanity.&#x201D;
 
 ============================================================
-[37] ‘Dune’ Filming Base Hungary Allocates $192 Million to Production Incentive, Appoints New Film Institute Chief
+[39] ‘Dune’ Filming Base Hungary Allocates $192 Million to Production Incentive, Appoints New Film Institute Chief
 Source: Variety | Status: expanded | Words: 769
 Published: 2026-12-16T09:30:25+00:00
 URL: https://variety.com/2026/film/global/dune-hungary-production-incentive-film-institute-chief-1236976378
@@ -1369,7 +1423,7 @@ Hungary has seen further investment it its production infrastructure recently. S
 Hungary is also making significant investments in training and professional development initiatives. &#x201C;Key priorities include strengthening the industry&#x2019;s talent pipeline, building on the successful internship program that has been running for the past decade, addressing periodic workforce shortages, supporting career guidance and pathways into the industry, advancing sustainability, and promoting film industry research,&#x201D; the NFI said.
 
 ============================================================
-[38] Peter Jackson's King Kong Is Still the Best Version of the Story, And It's Time to Admit It
+[40] Peter Jackson's King Kong Is Still the Best Version of the Story, And It's Time to Admit It
 Source: ComicBook.com | Status: expanded | Words: 867
 Published: 2026-12-16T09:20:00+00:00
 URL: https://comicbook.com/movies/feature/peter-jacksons-king-kong-is-still-the-best-version-of-the-story-and-its-time-to-admit-it
@@ -1395,7 +1449,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] ‘Evil Dead Burn’ Director Sébastien Vaniček to Make Next ‘Alien’ Movie
+[41] ‘Evil Dead Burn’ Director Sébastien Vaniček to Make Next ‘Alien’ Movie
 Source: Variety | Status: expanded | Words: 303
 Published: 2026-12-16T09:18:44+00:00
 URL: https://variety.com/2026/film/global/sebastien-vanicek-alien-movie-1236965690
@@ -1423,7 +1477,7 @@ Scott first launched the franchise, which features the Giger-designed extra-terr
 The film has since had three sequels helmed by directors including James Cameron (1986's "Aliens") and David Fincher (1992's "Alien 3") as well as numerous spin-offs, including a spin-off franchise in &#x201C;Alien vs. Predator.&#x201D;
 
 ============================================================
-[40] In Time for 'Harry Potter' Series, HBO Max Launches on YouTube Primetime Channels in U.K., Australia
+[42] In Time for 'Harry Potter' Series, HBO Max Launches on YouTube Primetime Channels in U.K., Australia
 Source: The Hollywood Reporter | Status: expanded | Words: 241
 Published: 2026-12-16T09:16:52+00:00
 URL: https://www.hollywoodreporter.com/business/digital/hbo-max-launch-youtube-primetime-channels-uk-harry-potter-1236778112
@@ -1435,7 +1489,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO Max has launched on YouTube Primetime Channels in the U.K. and Australia on Wednesday, with Germany to follow later this week. The Skydance streamer also said that it will join YouTube 's third-party subscription streaming services hub in France, Italy and Spain in 2027. "Following a successful launch of HBO Max on YouTube Primetime Channels in the U.S., the partnership is expanding to cover the U.K., Australia and Germany ahead of the much-anticipated release of HBO original series Harry Potter and the Philosopher's Stone coming to HBO Max on Christmas Day," the company said. "The partnership will make HBO Max accessible to millions of YouTube Primetime Channels users, helping to connect with existing fans and bringing new audiences to the streaming service&#x2019;s high-quality programming." Customers of YouTube Primetime Channels in the U.K., Australia, Germany, France, Italy and Spain will be able to subscribe to the HBO Max Standard plan to also watch the likes of The Pitt , A Knight of the Seven Kingdoms and The White Lotus , all returning next year, as well as House of the Dragon , The Last of Us and True Detective . Subscribers can also catch such local originals as Paolo, 4 Blocks Zero, and Rage , and a library of movies from Warner Bros. Pictures, including One Battle After Another, Dune: Part One, Wuthering Heights and The End of Oak Street, as well as DC Studios movies including Superman and Supergirl .
 
 ============================================================
-[41] 'Harry Potter And The Philosopher's Stone' To Be Streamed In British Sign Language In Franchise &#038; HBO Max First
+[43] 'Harry Potter And The Philosopher's Stone' To Be Streamed In British Sign Language In Franchise &#038; HBO Max First
 Source: Deadline | Status: expanded | Words: 372
 Published: 2026-12-16T09:00:16+00:00
 URL: https://deadline.com/2026/12/harry-potter-philosophers-stone-british-sign-language-1237251857
@@ -1457,7 +1511,7 @@ The move represents the first time an HBO Max show has had BSL in-vision, repres
 The news comes with London's Leicester Square gearing up for the Harry Potter and the Philosopher's Stone premiere, before it launches on Christmas day. The show is one of the most expensive of all time and will last for a decade.
 
 ============================================================
-[42] Justin Kurzel &#038; Producer Penelope McDonald To Replace George Miller As Directors Of Australian Film Institute
+[44] Justin Kurzel &#038; Producer Penelope McDonald To Replace George Miller As Directors Of Australian Film Institute
 Source: Deadline | Status: expanded | Words: 454
 Published: 2026-12-16T08:45:17+00:00
 URL: https://deadline.com/2026/12/justin-kurzel-replace-george-miller-australia-afi-1237251859
@@ -1489,7 +1543,7 @@ Mr Kurzel said: &#x201C;I&#x2019;m excited to be part of the conversations shapi
 Ms McDonald said: &#x201C;Australian stories have a unique ability to tell us who we are and show the world what makes us different. I&#x2019;m incredibly proud to join the Board of AFI/AACTA and to play a part in celebrating our creative excellence and ensuring Australian storytelling continues to thrive for generations to come.&#x201D;
 
 ============================================================
-[43] How Can the Avengers Beat Doom? 4 Marvel Weapons That Will Help Win the Fight
+[45] How Can the Avengers Beat Doom? 4 Marvel Weapons That Will Help Win the Fight
 Source: ComicBook.com | Status: expanded | Words: 971
 Published: 2026-12-16T08:39:00+00:00
 URL: https://comicbook.com/movies/list/how-can-the-avengers-beat-doom-4-marvel-weapons-that-will-help-win-the-fight
@@ -1517,7 +1571,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] 'Harry Potter' Star Lox Pratt On Draco Malfoy's Daddy Issues, Meeting J.K. Rowling &#038; His Initial Fears About Joining Wizarding World
+[46] 'Harry Potter' Star Lox Pratt On Draco Malfoy's Daddy Issues, Meeting J.K. Rowling &#038; His Initial Fears About Joining Wizarding World
 Source: Deadline | Status: expanded | Words: 3899
 Published: 2026-12-16T08:30:00+00:00
 URL: https://deadline.com/2026/12/harry-potter-lox-pratt-draco-malfoy-interview-jk-rowling-1237249510
@@ -1711,7 +1765,7 @@ Are you at the point where people are coming up to you in the street already?
 Yeah, it happens a bit. I'm quite noticeable because of the hair and stuff. I'll also be able to blend in if I try, if I put my hat on or just keep my head down or something. Hopefully, we'll all be able to blend in quite well, despite being quite striking-looking kids. But yeah, I was chatting to Dom about that the other day. I think it'll be all right. It'll be good.
 
 ============================================================
-[45] BBC's New Funding Plan: Netflix Tax Out, Household Levy In, U.K. Gov't Touts First Cut in History
+[47] BBC's New Funding Plan: Netflix Tax Out, Household Levy In, U.K. Gov't Touts First Cut in History
 Source: The Hollywood Reporter | Status: expanded | Words: 435
 Published: 2026-12-16T08:06:10+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/bbc-funding-netflix-tax-out-household-levy-in-first-cut-1236778096
@@ -1735,7 +1789,7 @@ But expect opposition. After all, people in the U.K. are currently exempt from p
 The government will present its new funding model plans later in the day. Culture Secretary Lisa Nandy is set to unveil and discuss them in the London parliament on Wednesday afternoon. The government will also publish a white paper, an official policy document on the plans. The changes need the approval of parliament and are expected to go into effect in 2028.
 
 ============================================================
-[46] ‘Give Me Some Sugah’ Review: Taraji P. Henson and Joey Bada$$ Lead Netflix's Cavity-Inducing Tyler Perry-Produced Drama
+[48] ‘Give Me Some Sugah’ Review: Taraji P. Henson and Joey Bada$$ Lead Netflix's Cavity-Inducing Tyler Perry-Produced Drama
 Source: The Hollywood Reporter | Status: expanded | Words: 1064
 Published: 2026-12-16T08:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-reviews/give-me-some-sugah-review-taraji-p-henson-netflix-1236777587
@@ -1769,7 +1823,7 @@ And yet. The movie's assumption that any number of lumps or gaps might be forgiv
 The story may have its basis in truth (and thank goodness for that, since you will come out determined to try one of Lenore&#x2019;s famous potato chip cookies the next time you&#x2019;re in Chicago), but by the time we get to the corn-syrup ending, it feels as much like a fairy tale as anything a Hollywood fabulist would have cooked up. It might not challenge you with its thematic complexities or startle you with its emotional honesty. But if all you want is a bit of simple, uncomplicated sweetness, Sugah is more than happy to deliver.
 
 ============================================================
-[47] ‘Filipiñana’ &#038; ‘Agapito’ Become First Philippine Films To Make Oscars Shortlists
+[49] ‘Filipiñana’ &#038; ‘Agapito’ Become First Philippine Films To Make Oscars Shortlists
 Source: Deadline | Status: expanded | Words: 889
 Published: 2026-12-16T07:36:49+00:00
 URL: https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838
@@ -1807,7 +1861,7 @@ Paolo Villaluna, Director General of the Film Academy of the Philippines, said: 
 In recent years, other films submitted by the Philippines in the Best International Feature category have included Lav Diaz&#x2019; Magellan , Ramona S. Diaz&#x2019; And So It Begins , Carl Joseph Papa&#x2019;s The Missing and Erik Matti&#x2019;s On The Job: The Missing .
 
 ============================================================
-[48] Andy Burnham Confirms Compulsory BBC Fee for Every U.K. Household: 'A New Deal for the British Public'
+[50] Andy Burnham Confirms Compulsory BBC Fee for Every U.K. Household: 'A New Deal for the British Public'
 Source: Variety | Status: expanded | Words: 589
 Published: 2026-12-16T07:15:52+00:00
 URL: https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375
@@ -1833,52 +1887,4 @@ Leader of the opposition Kemi Badenoch, posted "Andy Burnham&#x2019;s &#xA3;150 
 The money is still tight. Analysts at Ampere estimated that, on 2025-26 figures, a &#xA3;150 fee under the current system would have cost the BBC &#xA3;550 million ($705 million) in license income. Reports suggest the government expects the wider pool of payers to cover the reduction.
 
 Nandy's White Paper will show how the BBC is to be governed and paid for under its next charter, which takes over in 2028.
-
-============================================================
-[49] BBC To Be Funded By Household Levy After Ditching "Netflix Tax," Prime Minister Confirms
-Source: Deadline | Status: expanded | Words: 312
-Published: 2026-12-16T06:37:46+00:00
-URL: https://deadline.com/2026/12/bbc-funded-household-levy-netflix-tax-andy-burnham-1237251831
-------------------------------------------------------------
-SUMMARY:
-The UK Prime Minister has confirmed that the BBC will be funded by a £150 ($192) household levy from 2028. Andy Burnham told BBC News he plans to introduce a "universal fee" for households, replacing the current licence fee, which has funded the corporation in various forms for 100 years. Burnham spoke ahead of the […]
-
-CONTENT / EXTRACTED DETAILS:
-The UK Prime Minister has confirmed that the BBC will be funded by a &#xA3;150 ($192) household levy.
-
-Andy Burnham told BBC News he plans to introduce a "universal fee" for households, replacing the current licence fee.
-
-Later, the government will unveil its White Paper, which will set out the preferred option.
-
-The news comes after a topsy turvy few weeks of headlines and backlash. The government had initially preferred a so-called " Netflix tax ," for which viewers of non-live content on streamers would have had to pay the &#xA3;180 annual licence fee.
-
-However, a fierce backlash led Burnham to have a rethink, and over the weekend he said the "Netflix tax" idea was all-but dead. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
-
-"The deal in the future is everyone has to contribute, but a permanently lower licence fee in return," Burnham told BBC News from Miami, where he is at the G20 Summit with world leaders including Donald Trump. Trump is currently suing the BBC for $10B and will give evidence under oath.
-
-The BBC, which is undergoing its toughest period of cuts for a generation, has repeatedly argued that 94% of the country use its services but only 80% pay for it, and this needs to change for it to be sustainable in the future. However, it remains to be seen how a household levy will truly be seen by a public, some of whom are against the idea of funding a public broadcaster.
-
-============================================================
-[50] The Best of Nike's Holiday Gift Shop, From Archival 'Space Jam' Tees to NikeSkims Sneakers
-Source: The Hollywood Reporter | Status: expanded | Words: 271
-Published: 2026-12-16T06:25:07+00:00
-URL: https://www.hollywoodreporter.com/lifestyle/shopping/best-nike-christmas-gifts-2026-shoes-clothing-for-him-her-1236777856
-------------------------------------------------------------
-SUMMARY:
-Fresh fleeces, classic trainers and the latest Takashi Murakami Dodgers drop are also among Nike's last-minute gifting goldmine.
-
-CONTENT / EXTRACTED DETAILS:
-With 10 days to go till the 25th, we've officially entered Christmas crunch time , which means a one-stop shop for everyone on your list is essential. So as shipping cutoffs quickly approach, Nike's Holiday Shop is a simple solution.
-
-But beyond Nike 's curated gift guides for women , men and kids , the sportswear company recently unveiled a number of seasonal launches and limited-run collabs with holiday gifting written all over them. Perhaps the most exciting of the bunch, Nike just dropped the Jordan Brand x Space Jam 30th Anniversary Collection in celebration of the the 1996 Michael Jordan and Looney Tunes movie. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization("minsize") ; }); Related Stories Lifestyle The Best Last-Minute Christmas Gifts for Every Kind of Boyfriend, Whether He's a Situationship or Soulmate Lifestyle Handbags for the Holidays: 6 Essential Coach Styles From Work Totes to Weekenders
-
-Nike also launched a fresh lineup of fleece and puffer jackets for the whole family, new NikeSkims trainers and the latest iteration of Takashi Murakami's designs the LA Dodgers .
-
-To aim for delivery by Dec. 24, Nike specifies the following deadlines:
-
-At checkout, Nike will provide an estimated delivery date for every item in your bag based on shipping speed selection, delivery address and where the item or items ship from. Note that expedited and express shipping may not be available for every order.
-
-Below, 10 more of our top Nike gifts for 2026 for him and her.
-
-Related: 21 Tried-and-True Holiday Gifts for Dad, From Sentimental Keepsakes to Big-Ticket Buys
 
