@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T08:47:13.657Z"
+    "updated_at": "2026-12-16T09:01:13.301Z"
   },
   "articles": [
+    {
+      "id": "77d5af8b-b14f-4aed-a754-5d7dd0fef39c",
+      "title": "'Harry Potter And The Philosopher's Stone' To Be Streamed In British Sign Language In Franchise &#038; HBO Max First",
+      "summary": "EXCLUSIVE: Harry Potter and the Philsopher's Stone will be the first-ever HBO Max show to be streamed with in-vision British Sign Language (BSL). The BSL and American Sign Language (ASL) versions will stream day-and-date once the highly-anticipated show launches at Christmas. It also marks the first time any Harry Potter movie or series has been […]",
+      "content": "EXCLUSIVE: Harry Potter and the Philsopher's Stone will be the first-ever HBO Max show to be streamed with in-vision British Sign Language (BSL).\n\nThe BSL and American Sign Language (ASL) versions will stream day-and-date once the highly-anticipated show launches at Christmas. It also marks the first time any Harry Potter movie or series has been available with BSL. Previously, Deaf audiences would have had to follow via captions or subtitles.\n\nElissa Rubane-Vace will perform the BSL version available in the UK and Ireland, with Idy Fass doing the same in the U.S. and some other EMEA markets. Rubane-Vace will work alongside director Gavin Lilley, a British Deaf sign language consultant and performer, whose experience spans television, public services and Deaf advocacy including work as a sign language consultant on Prime Video's The Wheel of Time. The ASL version will be directed by Jonaz McMillan. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News 'Harry Potter' Star Lox Pratt On Draco Malfoy's Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World News 'Harry Potter' Premiere: HBO Urges Fans To Stay Away From London Event\n\nHBO Max has run a sign language progamme for three years, beginning with Barbie in ASL. It has since expanded to the likes of The Pitt, Sinners and IT: Welcome to Derry, alongside offerings in Brazilian Sign Language (Libras), Norwegian Sign Language and German Sign Language (DGS). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe move represents the first time an HBO Max show has had BSL in-vision, representing a \"significant step forward in HBO Max&#x2019;s commitment to accessibility and inclusive storytelling,\" the streamer said.\n\nThe news comes with London's Leicester Square gearing up for the Harry Potter and the Philosopher's Stone premiere, before it launches on Christmas day. The show is one of the most expensive of all time and will last for a decade.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/harry-potter-philosophers-stone-british-sign-language-1237251857",
+      "published_at": "2026-12-16T09:00:16+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/harry-potter.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 372,
+      "extracted_at": "2026-12-16T09:00:55.420498+00:00",
+      "updated_at": "2026-12-16T09:00:55.420498+00:00"
+    },
     {
       "id": "80538677-de7d-458f-bb9b-c82451619f01",
       "title": "Justin Kurzel &#038; Producer Penelope McDonald To Replace George Miller As Directors Of Australian Film Institute",
@@ -742,21 +757,6 @@
       "word_count": 614,
       "extracted_at": "2026-12-15T23:54:32.95965+00:00",
       "updated_at": "2026-12-15T23:54:32.95965+00:00"
-    },
-    {
-      "id": "f4b92bd7-2557-4dc4-b3c8-fd2b8cf2fd48",
-      "title": "Doomsday’s Rotten Tomatoes Debut Is a Record-Breaking Low for The Avengers &#038; Narrowly Avoids the MCU’s Worst Scores",
-      "summary": "Marvel Studios And there would come a day unlike any other, when Earth's Mightiest Heroes would no longer hold both critical acclaim and box office dominance… and that day is now. And that film is Doomsday. As we write this, the first reviews for Avengers: Doomsday are crashing in like incursions from all over the Internet, and […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google And there would come a day unlike any other, when Earth's Mightiest Heroes would no longer hold both critical acclaim and box office dominance… and that day is now. And that film is Doomsday . As we write this, the first reviews for Avengers: Doomsday are crashing in like incursions from all over the Internet, and they are not great .\n\nAvengers: Doomsday currently holds a Rotten Tomatoes score of less than 50%, and the news gets worse as that score is being tallied from over 80 reviews from critics. That's a pretty strong indication that the score will hold at the current level, if not get worse as more divisive reviews come in.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/doomsdays-rotten-tomatoes-debut-is-a-record-breaking-low-for-the-avengers-narrowly-avoids-the-mcus-worst-scores",
-      "published_at": "2026-12-15T23:51:37+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 172,
-      "extracted_at": "2026-12-15T23:52:33.366311+00:00",
-      "updated_at": "2026-12-15T23:52:33.366311+00:00"
     }
   ]
 }
