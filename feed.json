@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T17:47:32.428Z"
+    "updated_at": "2026-12-16T17:51:29.035Z"
   },
   "articles": [
+    {
+      "id": "c4b9315b-a00f-48d8-aa41-99ecde6fd800",
+      "title": "‘La Gradiva’: Marine Atlan On Youth, Political Awakening &#038; The Weight Of History [Interview]",
+      "summary": "Few films sneak up on you with as much devastating power and tender warmth as Marine Atlan’s feature directorial debut, “La Gradiva.” The film follows a group of French high school students as they explore the ruins of Pompeii. The town’s eclectic locals, unearthed histories, and bedrock of cosmic tragedy intertwine with their own lives in unexpected ways. Places can activate memories, both those we actively recall and those that have formed us in unspoken ways. Continue reading ‘La Gradiva’: Marine Atlan On Youth, Political Awakening & The Weight Of History [Interview] at The Playlist.",
+      "content": "Few films sneak up on you with as much devastating power and tender warmth as Marine Atlan’s feature directorial debut, “La Gradiva.” The film follows a group of French high school students as they explore the ruins of Pompeii. The town’s eclectic locals, unearthed histories, and bedrock of cosmic tragedy intertwine with their own lives in unexpected ways. Places can activate memories, both those we actively recall and those that have formed us in unspoken ways. Continue reading ‘La Gradiva’: Marine Atlan On Youth, Political Awakening & The Weight Of History [Interview] at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/marine-atlan-la-gradiva-interview-20261216",
+      "published_at": "2026-12-16T17:50:45+00:00",
+      "image_url": "https://www.youtube.com/embed/5yY6V9MbEoE",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 95,
+      "extracted_at": "2026-12-16T17:51:16.90277+00:00",
+      "updated_at": "2026-12-16T17:51:16.90277+00:00"
+    },
     {
       "id": "862e658f-1553-4970-819c-d4af260794df",
       "title": "Leonardo DiCaprio &#038; Angelina Jolie On Board Doc About \"Guardian Of The Amazon\"",
@@ -161,7 +176,7 @@
     {
       "id": "9853a639-83c6-4c0f-9137-4b28542a0556",
       "title": "Trans Rights Protest Bubbles Up Next To Red Carpet For 'Harry Potter' Series Premiere; See Videos",
-      "summary": "A small protest has bubbled up ahead of the London premiere of HBO's Harry Potter and the Philosopher's Stone series in London's Leicester Square. Around a dozen trans rights protesters have positioned themselves near the entrance to the red carpet with placards and a megaphone. Deadline's Jake Kanter is on the scene and has sent […]",
+      "summary": "A small protest has bubbled up ahead of the London premiere of HBO's Harry Potter and the Philosopher's Stone series. Around a dozen trans rights protesters have positioned themselves near the entrance to the Leicester Square red carpet with placards and a megaphone. Deadline's Jake Kanter is on the scene and has sent the embedded […]",
       "content": "A small protest has bubbled up ahead of the London premiere of HBO's Harry Potter And The Philosopher's Stone series in London's Leicester Square.\n\nAround a dozen trans rights protesters have positioned themselves near the entrance to the red carpet with placards and a megaphone. Deadline's Jake Kanter is on the scene and has sent the imbedded videos.\n\nThe protest, aimed at Potter creator JK Rowling , has been widely anticipated; the same group previously took action at the opening of the Harry Potter Oxford Street store in London. Related Stories News 'Harry Potter And The Philosopher's Stone' To Be Streamed In British Sign Language In Franchise & HBO Max First News 'Harry Potter' Star Lox Pratt On Draco Malfoy's Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World\n\nHBO this week urged admirers of Rowling &#x2018;s franchise to stay away from Leicester Square on Wednesday: &#x201C;In the interest of everyone&#x2019;s safety, we urge fans not to travel to the premiere or gather in the surrounding area. Those without official invitations will not be permitted to enter under any circumstances.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nDeadline understands that HBO has been making security arrangements for premiere. Harry Potter remains a lightning rod for the trans rights debate. In October, protesters stormed the red carpet ahead of a gala performance of the Harry Potter and the Cursed Child stage show, which Rowling&#x2019;s agent told Deadline put guests at risk .\n\nRowling will also skip the premiere for family reasons. She denied that her absence was related to her views on transgender rights, saying &#x201C;there was no banishment.&#x201D;",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/harry-potter-series-premiere-red-carpet-trans-protest-1237252212",
@@ -170,8 +185,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 337,
-      "extracted_at": "2026-12-16T17:37:18.003083+00:00",
-      "updated_at": "2026-12-16T17:37:18.003083+00:00"
+      "extracted_at": "2026-12-16T17:49:16.676035+00:00",
+      "updated_at": "2026-12-16T17:49:16.676035+00:00"
     },
     {
       "id": "10eabeb8-83f7-4563-80f9-e4bc4daeb430",
@@ -742,21 +757,6 @@
       "word_count": 235,
       "extracted_at": "2026-12-16T16:17:12.98343+00:00",
       "updated_at": "2026-12-16T16:17:12.98343+00:00"
-    },
-    {
-      "id": "db75a65d-8421-4f99-ab29-366e726d0d9f",
-      "title": "How ‘Downstate’ Got Broadway Audiences to Applaud a Sex Offender",
-      "summary": "Set in a group home for men convicted of sex crimes, the controversial drama, produced by Scott Rudin, is a possible Tony contender.",
-      "content": "A strange phenomenon has been unfolding at Broadway &#x2019;s Booth Theatre lately: Theatergoers are spontaneously breaking into a round of applause for a convicted sex offender. It happens during a scene in Bruce Norris&#x2019; Downstate in which Gio (Al&#x2019;Jaleel McGhee), one of four men sharing a group home in rural Illinois after serving out sentences for sex crimes against minors, describes earning an online college degree and working his way up to a management position at Staples.\n\n&#x201C;And the audience applauds. They applaud,&#x201D; marvels Francis Guinan, who has been acting in the play since its 2018 premiere at Chicago&#x2019;s Steppenwolf Theatre Company. &#x201C;It&#x2019;s just the weirdest thing. That has not happened in any other production of it.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nWhere audiences&#x2019; sympathies lie has been a source of considerable controversy since Downstate premiered in Chicago. The debate has followed the play to London&#x2019;s National Theatre in 2019, off-Broadway&#x2019;s Playwrights Horizons in 2022, Washington, D.C.&#x2019;s Studio Theatre in 2025 and now Broadway, where it opened Nov. 15 and is now closing Jan. 10.\n\nA rave 2022 review of the off-Broadway production in The Washington Post (&#x201C; Downstate is a play about pedophiles. It&#x2019;s also brilliant,&#x201D; read the headline) drew the attention of Texas Sen. Ted Cruz, who tweeted, &#x201C;So now the corporate media is praising pedophilia.&#x201D; But the critical establishment rallied behind the play. Downstate won the New York Drama Critics&#x2019; Circle Award for best play in 2023, the first time in 14 years the honor was decided on the first ballot. The Broadway production has drawn strong reviews, too, making it a possible Tony contender. On Dec. 10, Tony Awards officials ruled that the play will be eligible for best revival of a play despite making its Broadway debut. All eight members of its ensemble, including The Bear Emmy winner Liza Col&#xF3;n-Zayas, will be eligible in the featured acting categories. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe material is a provocative choice for producer Scott Rudin, who is in the midst of a Broadway comeback following a 2021 Hollywood Reporter expos&#xE9; detailing his abusive treatment of underlings. Earlier this year, his revival of Death of a Salesman starring Nathan Lane and Laurie Metcalf won six Tonys and played to sold-out crowds at the Winter Garden Theatre, which seats 1,471. Directed by Joe Mantello, who also helmed Salesman , and co-produced by Barry Diller, Downstate has not been a box office draw like the Arthur Miller classic. In the week ending Dec. 6, it played to 75 percent capacity, grossing $348,504 at the 754-seat Booth Theatre, and the weekly average ticket prices point to many comped tickets.\n\nThe subject matter initially put off Col&#xF3;n-Zayas, who plays Ivy, the men&#x2019;s parole officer. &#x201C;I was one of those people who just wrote off the topic,&#x201D; she tells THR . &#x201C;When this opportunity came up, I was like, &#x2018;I don&#x2019;t care about those people.&#x2019; &#x201D; She was persuaded to read the script. Her reaction? &#x201C;We need this. We need to have these conversations.&#x201D;\n\nNorris wrote the part of Dee &#x2014; a former musical theater actor who served 15 years for sexually abusing a 14-year-old castmate on a national tour of Peter Pan &#x2014; for K. Todd Freeman, a fellow member of Chicago&#x2019;s Steppenwolf ensemble. Freeman, who won a Lucille Lortel Award for playing the unrepentant Dee (he insists the crime was a love affair), shrugs off the challenges of playing a pedophile whom audiences might actually like. &#x201C;People play Macbeth all the time,&#x201D; he says. &#x201C;There&#x2019;s Dexter. Actors love playing bad guys because they&#x2019;re juicier, they&#x2019;re fun, they&#x2019;re much more complex.&#x201D; He also says the reactions have been overwhelmingly positive, including from several survivors of sexual abuse who have told him, &#x201C;This was so healing.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', [\"btf\",\"mid-articleX\",\"mid\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-articleX\") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization(\"minsize\") ; });\n\nThe Newsroom star Thomas Sadoski represents the only one of the men&#x2019;s victims to appear onstage. He plays Andy, a former piano student whom Fred sexually assaulted when the boy was 12. (The play&#x2019;s print ad campaign features a childhood photo of Sadoski.) Andy is someone, Sadoski says, &#x201C;you would be immediately drawn to offer your support.&#x201D; But in a subversion by Norris, &#x201C;He kind of turns out to be an insufferable prick.&#x201D; Guinan (who plays Fred), for his part, draws a hard line offstage: &#x201C;I would be completely unforgiving of someone who had molested a child of mine,&#x201D; he says. Rudin, who backed the Broadway project, declined an interview, writing in an email that he would rather &#x201C;let the play speak for itself. I don&#x2019;t want to diminish what it is by trying to quantify it.&#x201D;\n\nThis story appeared in the Dec. 16 issue of The Hollywood Reporter magazine. Click here to subscribe.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/lifestyle/arts/downstate-broadway-1236778221",
-      "published_at": "2026-12-16T16:15:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 831,
-      "extracted_at": "2026-12-16T16:17:13.641721+00:00",
-      "updated_at": "2026-12-16T16:17:13.641721+00:00"
     }
   ]
 }
