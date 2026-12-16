@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T17:31:32.610Z"
+    "updated_at": "2026-12-16T17:37:33.515Z"
   },
   "articles": [
+    {
+      "id": "68959fd9-9316-47c2-be73-8ca1ad4e178c",
+      "title": "High Potential's Season 3 Trailer Seemingly Spoiled The Cliffhanger (And I'm Honestly Bummed)",
+      "summary": "Jan 5 couldn't come soon enough.",
+      "content": "‘Tis the season to start getting excited for 2027 winter TV premieres . Yes, that means one of my absolute favorites, High Potential , is about to come back. Unfortunately, the trailer just dropped after the ABC drama was renewed for Season 3 , and I have to be honest: I am NOT here for this!\n\nI know it’s been awhile, so let me just walk you through the High Potential Season 2 finale. Basically, there was a hotel case that allowed Karadec (Daniel Sunjata) and Morgan (Kaitlin Olson) to grow closer and share a bit of trauma. Karadec was betrayed by Lucia , the woman he had been dating, and he and Morgan had bonded by the end of the episode over their shared inability to see the bad parts of the people they loved.\n\nMeanwhile, Wagner (Steve Howey) had been helping Morgan with her Roman problem, and had been using his connections to his dad to do so. That got sticky, and by the end of the episode Wagner had seemingly been betrayed. She found him in the final moments of the finale bleeding out on a bench. This was obviously very concerning.\n\nThe first trailer for Season 3 of High Potential just dropped, and it’s very Wagner and Morgan-centric. We see some highlights from Season 2, and then we see what feels to be very early scenes from Episode 1 of Season 3 in which Morgan is getting questioned about why she happened upon Wagner. Furthermore, she gets fired, after which she blithely responds, ‘OK, we’re ignoring that,” in traditional Morgan fashion.\n\nThe problem with all of these is that High Potential spent an entire season making Wagner into an intriguing character. When Wagner showed up at the precinct, Morgan didn’t like him. Her instincts are usually reasonably good, and she basically thought he was the villain of this series. Instead, the writers carefully crafted an arc where he turned out to be a good guy with an interesting family history. It's way more interesting than the Karadec stuff, even if the Karadec stuff is endgame.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/high-potential-season-3-trailer-spoiled-wagner-cliffhanger-bummer",
+      "published_at": "2026-12-16T17:35:14+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/RTxnADAAh2QpJFrs846M7E-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 349,
+      "extracted_at": "2026-12-16T17:37:16.223613+00:00",
+      "updated_at": "2026-12-16T17:37:16.223613+00:00"
+    },
     {
       "id": "af6c36d3-7749-4f8b-b784-2aba29d2e7ee",
       "title": "Soledad O’Brien Productions Announces Slate Of Short Docs Tackling Consent And Sexual Assault, ICE Watchers, and Right-Wing Extremists",
@@ -71,7 +86,7 @@
     {
       "id": "9853a639-83c6-4c0f-9137-4b28542a0556",
       "title": "Trans Rights Protest Bubbles Up Next To Red Carpet For 'Harry Potter' Series Premiere; See Videos",
-      "summary": "A small protest has bubbled up ahead of the London premiere of HBO's Harry Potter And The Philosopher's Stone series in London's Leicester Square. Around a dozen trans rights protesters have positioned themselves near the entrance to the red carpet with placards and a megaphone. Deadline's Jake Kanter is on the scene and has sent […]",
+      "summary": "A small protest has bubbled up ahead of the London premiere of HBO's Harry Potter and the Philosopher's Stone series in London's Leicester Square. Around a dozen trans rights protesters have positioned themselves near the entrance to the red carpet with placards and a megaphone. Deadline's Jake Kanter is on the scene and has sent […]",
       "content": "A small protest has bubbled up ahead of the London premiere of HBO's Harry Potter And The Philosopher's Stone series in London's Leicester Square.\n\nAround a dozen trans rights protesters have positioned themselves near the entrance to the red carpet with placards and a megaphone. Deadline's Jake Kanter is on the scene and has sent the imbedded videos.\n\nThe protest, aimed at Potter creator JK Rowling , has been widely anticipated; the same group previously took action at the opening of the Harry Potter Oxford Street store in London. Related Stories News 'Harry Potter And The Philosopher's Stone' To Be Streamed In British Sign Language In Franchise & HBO Max First News 'Harry Potter' Star Lox Pratt On Draco Malfoy's Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World\n\nHBO this week urged admirers of Rowling &#x2018;s franchise to stay away from Leicester Square on Wednesday: &#x201C;In the interest of everyone&#x2019;s safety, we urge fans not to travel to the premiere or gather in the surrounding area. Those without official invitations will not be permitted to enter under any circumstances.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nDeadline understands that HBO has been making security arrangements for premiere. Harry Potter remains a lightning rod for the trans rights debate. In October, protesters stormed the red carpet ahead of a gala performance of the Harry Potter and the Cursed Child stage show, which Rowling&#x2019;s agent told Deadline put guests at risk .\n\nRowling will also skip the premiere for family reasons. She denied that her absence was related to her views on transgender rights, saying &#x201C;there was no banishment.&#x201D;",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/harry-potter-series-premiere-red-carpet-trans-protest-1237252212",
@@ -80,8 +95,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 337,
-      "extracted_at": "2026-12-16T17:23:15.60393+00:00",
-      "updated_at": "2026-12-16T17:23:15.60393+00:00"
+      "extracted_at": "2026-12-16T17:37:18.003083+00:00",
+      "updated_at": "2026-12-16T17:37:18.003083+00:00"
     },
     {
       "id": "10eabeb8-83f7-4563-80f9-e4bc4daeb430",
@@ -742,21 +757,6 @@
       "word_count": 532,
       "extracted_at": "2026-12-16T16:01:14.878465+00:00",
       "updated_at": "2026-12-16T16:01:14.878465+00:00"
-    },
-    {
-      "id": "8cee5860-1ba3-4ac7-8cb3-9778c52c9ca1",
-      "title": "Ed Helms to Host New Original Series for CNN (Exclusive)",
-      "summary": "The series, based on his podcast and book 'SNAFU,' is from Universal Alternative Television and will debut on CNN in 2027.",
-      "content": "Ed Helms will host a new original series for CNN , The Hollywood Reporter has learned.\n\nThe actor and comedian will lead the still-untitled project, based on his podcast and book SNAFU , when it debuts in 2027.\n\nThe series \"will explore the extraordinary mistakes, miscalculations and unintended consequences that have shaped history &#x2013; and what they reveal about the people and systems behind them,\" per the show's logline. SNAFU is a military acronym for &#x201C;Situation Normal: All Fu**** Up.\"\n\nThe show is from NBCUniversal's Universal Television Alternative Studio in association with Helms' Pacific Electric and FilmNation Entertainment. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nCNN of course has a long history of tapping well-known names to host its original series, which serve to complement its core newscasts. Stanley Tucci, Eva Longoria, David Chang, and Craig Ferguson have all hosted travel or food shows for the brand while Tom Hanks has produced a number of history shows exploring decades and other moments from pop culture.\n\n\"I&#x2019;m thrilled that SNAFU&#x2019;s unique blend of comedy and history has found a home at CNN, because at our core, we&#x2019;re both in the news business,\" Helms said in a statement. \"SNAFU just has the luxury of waiting until it&#x2019;s funny.\"\n\n&#x201C;Our audiences love discovering the surprising stories behind pivotal moments in history, and Ed brings a sharp wit and boundless curiosity to that exploration,&#x201D; added Amy Entelis, executive VP of talent, CNN Originals and creative development for CNN Worldwide. &#x201C;Bringing SNAFU to television builds on CNN Originals&#x2019; commitment to exploring our world through smart, entertaining storytelling and talent with a singular point of view.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\n&#x201C;SNAFU is original, ambitious and wildly entertaining. Ed Helms is the perfect guide to history&#x2019;s most fascinating and occasionally terrifying screw-ups, bringing the intelligence, humor and curiosity that made the podcast such a standout,&#x201D; said Toby Gorman, president, Universal Television Alternative Studio. &#x201C;We couldn&#x2019;t be more excited to partner with this incredible creative team to bring the wonderfully absurd world of SNAFU to CNN.&#x201D;\n\nExecutive producers for the series are Ed Helms and Mike Falbo for Pacific Electric; Alyssa Martino and Tory Smith for FilmNation Entertainment; Michael Steed; and Amy Entelis, Lyle Gamm and Katie Hinman for CNN Original Series. Executive producer Stuart Miller will serve as showrunner.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/ed-helms-cnn-series-snafu-coming-2027-podcast-book-1236774302",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 413,
-      "extracted_at": "2026-12-16T16:01:14.995466+00:00",
-      "updated_at": "2026-12-16T16:01:14.995466+00:00"
     }
   ]
 }
