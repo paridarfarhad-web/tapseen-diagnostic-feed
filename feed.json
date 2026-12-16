@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T00:28:49.054Z"
+    "updated_at": "2026-12-16T00:36:47.605Z"
   },
   "articles": [
+    {
+      "id": "861ca29e-5810-4a92-849a-0de2ad71a42c",
+      "title": "90 Day Fiancé’s Catie And Josh Shared An Update, And Now I’m Wondering What’s In Store For 2027",
+      "summary": "It seems like they're going to be busy in the new year.",
+      "content": "90 Day Fiancé 's Catie Norboe and Joshua Atkins are on the move at the end of 2026, and I think it means big things for them in regard to the 2027 TV schedule . While it was a rough road to marriage for them amid Season 12, it looks like they're off to new adventures and opening the door to potential spinoff appearances.\n\nCatie and Josh are both in the UK and likely going to spend the holidays with his family, possibly watching the best Christmas movies and celebrating the holiday. That said, this feels like the perfect setup for a 90 Day spinoff, where we see them adjusting to life overseas and maybe even discussing a move abroad.\n\nWe've seen married couples take this trip many times in Happily Ever After? , usually under the guise of having a \"second wedding\" for friends and family who couldn't make the trip to America. The fact that this is happening over the holidays, however, could just be a good enough backdrop, and hopefully, not one in which the question of having an open marriage comes up during family dinner.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/90-day-fiance-catie-josh-shared-update-wondering-future-plans",
+      "published_at": "2026-12-16T00:31:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/3sQcFqAmszmmq22fSJKxQG-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 189,
+      "extracted_at": "2026-12-16T00:36:34.535077+00:00",
+      "updated_at": "2026-12-16T00:36:34.535077+00:00"
+    },
     {
       "id": "bb09f273-3ad6-46c4-9681-003cfc8cba7b",
       "title": "Timothy Busfield Child Sex Abuse Charges Refiled",
@@ -742,21 +757,6 @@
       "word_count": 263,
       "extracted_at": "2026-12-15T21:16:28.133426+00:00",
       "updated_at": "2026-12-15T21:16:28.133426+00:00"
-    },
-    {
-      "id": "7a84c4d9-6920-4c4f-b514-d98cff5067d7",
-      "title": "'Spaceship Earth' Pilot Casts Alixandra Fuchs &#038; Robert Buckley",
-      "summary": "EXCLUSIVE: Alixandra Fuchs (IT: Welcome to Derry) and Robert Buckley (One Tree Hill, iZombie) have joined the cast of the Disney+ pilot Spaceship Earth inspired by the Disney World EPCOT attraction of the same name. From Jason Fuchs (IT: Welcome to Derry) and Michael Waldron (Loki): When a mission to avert an imminent global cataclysm […]",
-      "content": "EXCLUSIVE: Alixandra Fuchs ( IT: Welcome to Derry ) and Robert Buckley ( One Tree Hill , iZombie ) have joined the cast of the Disney+ pilot Spaceship Earth inspired by the Disney World EPCOT attraction of the same name.\n\nFrom Jason Fuchs ( IT: Welcome to Derry ) and Michael Waldron ( Loki ): When a mission to avert an imminent global cataclysm goes awry, a small band of teenagers from Earth's past and future must join forces to confront a threat as vast and mysterious as time itself.\n\nThe previously announced cast includes Catherine Laga&#x2019;aia, Deacon Phillippe, Maeve Touhey, Ta&#x2019;Imua, Freddie O&#x2019;Donahue, and Luke Evans. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Disney+ Strikes Deal For Portuguese Telenovela 'Family Secrets' News Disney+ UK Shows To Be Preserved By BFI\n\nCharacter descriptions are currently under wraps. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nFuchs serves as writer, showrunner and executive producer through his Five Ten Productions. Waldron is writer and executive producer. Lee Toland Krieger will direct and EP. Executive producers also include Adam Fishbach for Fishbach Productions and Adam Fasullo for Anomaly Pictures. 20th Television is the studio.\n\nBuckley is best known for his roles on the CW's One Tree Hill and iZombie , as well as Chesapeake Shores from the Hallmark Channel. He is repped by Gail Cowan Management.\n\nFuchs was most recently seen in a recurring role on season 1 of HBO&#x2019;s IT: Welcome to Derry . She is the co-chief of FiveTen Productions, the Jason Fuchs-led outfit from which the pilot hails. She is repped by Goodman, Genow, Schenkman, Smelkinson & Christopher LLP.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/spaceship-earth-pilot-cast-alixandra-fuchs-robert-buckley-1237251094",
-      "published_at": "2026-12-15T21:12:54+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/spaceship-earth.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 329,
-      "extracted_at": "2026-12-15T21:14:29.821064+00:00",
-      "updated_at": "2026-12-15T21:14:29.821064+00:00"
     }
   ]
 }
