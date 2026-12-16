@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T05:43:00.316Z"
+    "updated_at": "2026-12-16T06:27:03.816Z"
   },
   "articles": [
+    {
+      "id": "5a1f4654-aa98-4aa5-bf52-79790ab2eb9d",
+      "title": "The Best of Nike's Holiday Gift Shop, From Archival 'Space Jam' Tees to NikeSkims Sneakers",
+      "summary": "Fresh fleeces, classic trainers and the latest Takashi Murakami Dodgers drop are also among Nike's last-minute gifting goldmine.",
+      "content": "With 10 days to go till the 25th, we've officially entered Christmas crunch time , which means a one-stop shop for everyone on your list is essential. So as shipping cutoffs quickly approach, Nike's Holiday Shop is a simple solution.\n\nBut beyond Nike 's curated gift guides for women , men and kids , the sportswear company recently unveiled a number of seasonal launches and limited-run collabs with holiday gifting written all over them. Perhaps the most exciting of the bunch, Nike just dropped the Jordan Brand x Space Jam 30th Anniversary Collection in celebration of the the 1996 Michael Jordan and Looney Tunes movie. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Lifestyle The Best Last-Minute Christmas Gifts for Every Kind of Boyfriend, Whether He's a Situationship or Soulmate Lifestyle Handbags for the Holidays: 6 Essential Coach Styles From Work Totes to Weekenders\n\nNike also launched a fresh lineup of fleece and puffer jackets for the whole family, new NikeSkims trainers and the latest iteration of Takashi Murakami's designs the LA Dodgers .\n\nTo aim for delivery by Dec. 24, Nike specifies the following deadlines:\n\nAt checkout, Nike will provide an estimated delivery date for every item in your bag based on shipping speed selection, delivery address and where the item or items ship from. Note that expedited and express shipping may not be available for every order.\n\nBelow, 10 more of our top Nike gifts for 2026 for him and her.\n\nRelated: 21 Tried-and-True Holiday Gifts for Dad, From Sentimental Keepsakes to Big-Ticket Buys",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/lifestyle/shopping/best-nike-christmas-gifts-2026-shoes-clothing-for-him-her-1236777856",
+      "published_at": "2026-12-16T06:25:07+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 271,
+      "extracted_at": "2026-12-16T06:26:49.18222+00:00",
+      "updated_at": "2026-12-16T06:26:49.18222+00:00"
+    },
     {
       "id": "89dea378-0234-4704-82a5-e621e42f3785",
       "title": "Keke Palmer to Host SAG-AFTRA's Actor Awards",
@@ -742,21 +757,6 @@
       "word_count": 1178,
       "extracted_at": "2026-12-16T00:20:33.995009+00:00",
       "updated_at": "2026-12-16T00:20:33.995009+00:00"
-    },
-    {
-      "id": "ebb365c6-6fa7-448e-8c75-9acd7b043efe",
-      "title": "I Needed To Hear John Leguizamo Set The Record Straight On The Odyssey’s Cliff-Tossing Puppy Scene",
-      "summary": "The actor clears things up.",
-      "content": "There are a lot of jaw-dropping scenes in Christopher Nolan 's The Odyssey , but the most unexpected of them all is when John Leguizamo's Eumaeus throws a puppy clear off a cliff. The actor has been asked about it a few times, but this week it got to the point where he went out of his way to clear something up. No puppies were harmed during the making of The Odyssey ! I figured the cast and crew wouldn't put animals in danger on set, but I know I appreciate the extra assurance.\n\nThe idea of puppies being thrown anywhere near a cliff is daunting, and Leguizamo said he was \"not happy\" about having the scene in The Odyssey . If you were a little worried about his words, the actor got even more specific about how the scene was filmed in these new comments to Variety :\n\nWhew! I figured The Odyssey was a safe set, but I appreciate all the care Leguizamo took to assure everyone how the scene was shot. Based on his comments, it sounds like there were two setups. One was a close-up where Eumaeus has a real puppy in his hand that he lightly tossed to a blanket nearby, and another was where he was more vigorously throwing a plastic puppy down a cliff.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/john-leguizamo-record-straight-odyssey-cliff-tossing-puppy-scene",
-      "published_at": "2026-12-15T23:01:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/Ub4Vao2vuAJf3YYeBdWErS-1920-80.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 221,
-      "extracted_at": "2026-12-15T23:06:31.160306+00:00",
-      "updated_at": "2026-12-15T23:06:31.160306+00:00"
     }
   ]
 }
