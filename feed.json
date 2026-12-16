@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-16T16:11:28.354Z"
+    "updated_at": "2026-12-16T16:13:30.054Z"
   },
   "articles": [
+    {
+      "id": "a0f6a6cb-66f6-400a-94b4-a1af363b0b0c",
+      "title": "'Landman' Reveals Season 3 First-Look Photos, Oil Industry Drama to Return in Early 2027",
+      "summary": "Paramount+ has dropped new first-look photos for \"Landman\" Season 3. The photos, which can be seen below, reveal the first look at returning stars like Billy Bob Thornton, Ali Larter, Demi Moore, and Sam Elliott, as well as a first look at Michael Kelly, who joined the third season back in September. No official premiere […]",
+      "content": "Paramount+ has dropped new first-look photos for \" Landman \" Season 3.\n\nThe photos, which can be seen below, reveal the first look at returning stars like Billy Bob Thornton, Ali Larter, Demi Moore, and Sam Elliott, as well as a first look at Michael Kelly, who joined the third season back in September .\n\nNo official premiere date has been set for \"Landman's\" third season, but the show will return in early 2027. Related Stories 'Dune: Part Three' Review: Colossal Spectacle Enthralls in Denis Villeneuve's Trilogy Closer, Even When the Story Ices Us Out 'Zero A.D.: The Birth of Christ' Review: A Handsome but Dreary Nativity Story\n\nThe official logline for Season 3 states, \"Tommy (Thornton) fights to secure his family's future in a business where one good strike can make a fortune and one bad move can cost everything. But as the oil starts flowing, money and danger follow. In West Texas, striking it big is only the beginning.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nAlong with the cast members mentioned above, Season 3 also stars Andy Garcia, Jacob Lofland, Michelle Randolph, Colm Feore, Paulina Ch&#xE1;vez, Kayla Wallace, Mark Collie, James Jordan, Mustafa Speaks, Bobbi Salv&#xF6;r Menuez, and Francesca Xuereb.\n\nThe show has proven to be a major hit for Paramount+. According to Nielsen multiplatform data, the series averaged over 14 million viewers an episode in the first five weeks of 2026. Taylor Sheridan co-created the series with Christian Wallace. Both are executive producers along with David C. Glasser, David Hutkin, Ron Burkle, Bob Yari, Christian Wallace, Thornton, Geyer Kosinski, Michael Friedman and Stephen Kay. Dan Friedkin and Jason Hoch executive produce for Imperative Entertainment, and J.K. Nickell and Megan Creydt for Texas Monthly also executive produce. &#x201C;Landman&#x201D; is produced by Paramount Television Studios ( soon to be Warner Bros. Television Studios ), 101 Studios, and Sheridan&#x2019;s Bosque Ranch Productions.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/landman-season-3-first-look-2027-1236976626",
+      "published_at": "2026-12-16T16:12:20+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/Landman_S3_EM_1117_00147_RT2.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 327,
+      "extracted_at": "2026-12-16T16:13:14.089699+00:00",
+      "updated_at": "2026-12-16T16:13:14.089699+00:00"
+    },
     {
       "id": "6e4c6387-fff3-4449-a034-44a2c43cf5fa",
       "title": "MrBeast Told Us How He Feels About The Backlash Over Beast Games Filming At The Colosseum",
@@ -742,21 +757,6 @@
       "word_count": 579,
       "extracted_at": "2026-12-16T14:39:16.432542+00:00",
       "updated_at": "2026-12-16T14:39:16.432542+00:00"
-    },
-    {
-      "id": "89595155-5133-4382-8d91-f57e56033f25",
-      "title": "‘Run Amok’ Trailer: A Teen Stages A Musical About A School Shooting In NB Mager’s Sundance Dark Comedy",
-      "summary": "How do you make a dark comedy about the aftermath of a school shooting? Better yet, how do you turn one into a musical? That’s the rather audacious premise behind NB Mager’s feature directorial debut, “Run Amok.” The film premiered in the U.S. Dramatic Competition at Sundance earlier this year. Now, Greenwich Entertainment is bringing it to theaters in February. Mager expands her 2023 short of the same name, with newcomer Alyssa Marvin reprising her lead role. Continue reading ‘Run Amok’ Trailer: A Teen Stages A Musical About A School Shooting In NB Mager’s Sundance Dark Comedy at The Playlist.",
-      "content": "How do you make a dark comedy about the aftermath of a school shooting? Better yet, how do you turn one into a musical? That’s the rather audacious premise behind NB Mager’s feature directorial debut, “Run Amok.” The film premiered in the U.S. Dramatic Competition at Sundance earlier this year. Now, Greenwich Entertainment is bringing it to theaters in February. Mager expands her 2023 short of the same name, with newcomer Alyssa Marvin reprising her lead role. Continue reading ‘Run Amok’ Trailer: A Teen Stages A Musical About A School Shooting In NB Mager’s Sundance Dark Comedy at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/run-amok-patrick-wilson-margaret-cho-alyssa-marvin-trailer-20261216",
-      "published_at": "2026-12-16T14:33:00+00:00",
-      "image_url": "https://www.youtube.com/embed/k8P6DuEQyxA",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 100,
-      "extracted_at": "2026-12-16T14:37:09.418632+00:00",
-      "updated_at": "2026-12-16T14:37:09.418632+00:00"
     }
   ]
 }
