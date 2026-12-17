@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T09:48:09.961Z"
+    "updated_at": "2026-12-17T09:52:08.278Z"
   },
   "articles": [
+    {
+      "id": "4ae1b822-9a22-4ae0-a3ef-22bb6efc32fd",
+      "title": "Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment",
+      "summary": "Sky Italia has appointed Fabrizio Salini, a former CEO of Italian state broadcaster RAI, as its executive vice president of sport, news, and entertainment starting in January 2027. Salini is a veteran high-ranking Italian TV executive who, besides RAI, previously also held posts at Sky, Fox International Channels, and Discovery Italy. In his new Sky […]",
+      "content": "Sky Italia has appointed Fabrizio Salini , a former CEO of Italian state broadcaster RAI, as its executive vice president of sport, news, and entertainment starting in January 2027.\n\nSalini is a veteran high-ranking Italian TV executive who, besides RAI, previously also held posts at Sky, Fox International Channels, and Discovery Italy. In his new Sky Italia post Salini is replacing Giuseppe De Bellis who has been appointed editor-in-chief of Italian financial daily Il Sole 24 Ore. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Fox Comedy Series 'Mammoth' Casts Chris Kleckner in Lead Role Michael McKean Joins Edie Falco in Fox Legal Drama 'Katie Greaves'\n\nAt RAI, where he served as CEO between 2019 and 2021, Salini was instrumental to boosting the numbers of its RAI Play streaming platform and broadening its range of programming.\n\nAt Sky Italia, &#x201C;His deep, comprehensive knowledge of the television industry is a significant asset for ensuring the continued development of our editorial strategy,\" said Sky Italia CEO Andrea Duilio in a statement. \"With his vision and experience, he will help evolve our offering through projects that highlight the quality of our content and reach ever-wider audiences,&#x201D; Duilio added.\n\nAt the Italian unit of the Comcast-owned pay-TV service, Salini will lead the unit comprising Sky Sport, its news division Sky TG24, and Sky Italia&#x2019;s entire content portfolio, which ranges from original unscripted productions to film to TV series, and documentaries. He is also in charge of Sky's free-to-air channels that include TV8 and Cielo.\n\nSalini's mandate is to try to bolster Sky&#x2019;s market position &#x2013; which is currently quite stable at roughly 4 million subscribers &#x2013; while \"nurturing internal talent and expertise, and continuing to foster cross-functional collaboration among the various editorial teams,\" the statement said.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/global/sky-italia-italian-broadcaster-rai-fabrizio-salini-evp-1236977729",
+      "published_at": "2026-12-17T09:50:14+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/Fabrizio-Salini.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 307,
+      "extracted_at": "2026-12-17T09:51:56.271117+00:00",
+      "updated_at": "2026-12-17T09:51:56.271117+00:00"
+    },
     {
       "id": "c348bf48-6b17-4c14-b51f-9d38c7876348",
       "title": "'Dune: Part Three' Spicing Up $17M+ U.S. Previews - Box Office Update",
@@ -742,21 +757,6 @@
       "word_count": 538,
       "extracted_at": "2026-12-17T00:49:35.221342+00:00",
       "updated_at": "2026-12-17T00:49:35.221342+00:00"
-    },
-    {
-      "id": "7fdfd7b2-7913-498f-a15e-efb9e7d86880",
-      "title": "Impractical Jokers’ Joe Gatto Celebrated The Show’s 15th Anniversary, And Fans Keep Asking Him The Same Thing",
-      "summary": "It's not if there's a \"Grandfather Flesh\" in the office.",
-      "content": "It's wild to think that Impractical Jokers has reached its 15th anniversary. With that, series alum Joe Gatto has fans riled up amid the commemoration of that benchmark. Gatto hasn't been a part of the main cast since his abrupt departure in 2022 , but that hasn't stopped people from begging for him to return.\n\nIt's a sweet response, and an acknowledgment of how the continued success of the series has helped propel Gatto's separate comedy career. Of course, fans were ready to pounce in the comments, as they read the caption with the hope that Gatto would announce that he was returning for a future season of the beloved show:\n\nEarlier this year, Joe Gatto was impressed that Saturday Night Live shouted out Impractical Jokers , but that doesn't mean he wants to return to the TBS show on a full-time basis. In fact, he went on the record back in August and said he had no interest in making a comeback, despite his continued friendship with his longtime friends Sal, Murr and Q.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/impractical-jokers-joe-gatto-celebrated-the-shows-15th-anniversary-and-fans-keep-asking-him-the-same-thing",
-      "published_at": "2026-12-17T00:31:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/49oi3VnSgwDPJoDsucWzWf-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 175,
-      "extracted_at": "2026-12-17T00:37:33.550531+00:00",
-      "updated_at": "2026-12-17T00:37:33.550531+00:00"
     }
   ]
 }
