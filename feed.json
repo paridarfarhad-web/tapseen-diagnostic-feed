@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T20:18:40.401Z"
+    "updated_at": "2026-12-17T20:22:46.573Z"
   },
   "articles": [
+    {
+      "id": "bc89c782-a131-4b93-b2c2-9fac32bf26e9",
+      "title": "Léa Seydoux Cast in 'Heatwave' Limited Series at Hulu",
+      "summary": "Léa Seydoux has been cast in \"Heatwave,\" an upcoming limited series at Hulu. The series is set in Ibiza and follows \"the buried secrets of two families on a life-changing vacation,\" according to the official logline, which continues: \"The series lays bare the knotty conflicts of midlife through the eyes of two couples — Daisy […]",
+      "content": "L&#xE9;a Seydoux has been cast in \" Heatwave ,\" an upcoming limited series at Hulu .\n\nThe series is set in Ibiza and follows \"the buried secrets of two families on a life-changing vacation,\" according to the official logline, which continues: \"The series lays bare the knotty conflicts of midlife through the eyes of two couples &#x2014; Daisy (Seydoux) and Andy, Mac and Clare &#x2014; whose reunion after years of lost contact threatens to destroy everything.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nSeydoux is best known for starring opposite Ad&#xE8;le Exarchopoulos in the 2013 film \"Blue is the Warmest Color\" (and reunited with her co-star in a recent episode of Variety 's Actors on Actors ).",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/lea-seydoux-heatwave-hulu-1236978305",
+      "published_at": "2026-12-17T20:20:24+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/05/lea-seydoux-Variety-2.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 131,
+      "extracted_at": "2026-12-17T20:22:27.28426+00:00",
+      "updated_at": "2026-12-17T20:22:27.28426+00:00"
+    },
     {
       "id": "da27fa5a-c9cc-4d62-ba03-0b8b7ffac43c",
       "title": "Where to Watch iHeartRadio Jingle Ball 2026 Holiday Special With Sombr, Olivia Rodrigo and More",
@@ -727,21 +742,6 @@
       "word_count": 1063,
       "extracted_at": "2026-12-17T18:30:22.119289+00:00",
       "updated_at": "2026-12-17T18:30:22.119289+00:00"
-    },
-    {
-      "id": "2340854d-0475-46ea-b4f9-be4c7087ee29",
-      "title": "NBCUniversal and National Wildlife Federation Partner to Create Green Spaces for Students as Part of NBC100 Celebration",
-      "summary": "NBCUniversal and the National Wildlife Federation are partnering to cultivate lasting green spaces for students in honor of the network’s 100-year anniversary. The effort builds on NWF’s Schoolyard Habitats program, which provides schools with the resources, expertise and support that allows them to transform outdoor spaces into thriving habitats where students can learn, explore and […]",
-      "content": "NBCUniversal and the National Wildlife Federation are partnering to cultivate lasting green spaces for students in honor of the network&#x2019;s 100-year anniversary.\n\nThe effort builds on NWF&#x2019;s Schoolyard Habitats program, which provides schools with the resources, expertise and support that allows them to transform outdoor spaces into thriving habitats where students can learn, explore and connect with nature. Related Stories Katie Couric’s Barolo Films Options Her Book Club Pick ‘Fetal Position’ for TV Rights (EXCLUSIVE)\n\n&#x201C;For 90 years, the National Wildlife Federation has brought Americans together to safeguard wildlife and restore habitat,&#x201D; Carey Stanton, head of innovation and partnerships at NFW, said. &#x201C;Our expanded partnership with NBCUniversal will transform schoolyards into living classrooms where young people can experience the wonders of the outdoors, learn firsthand the importance of nature and discover how working together to care for the environment can benefit them and their entire community.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe partnership is an extension of Universal Entertainment&#x2019;s GreenerLight program, which focuses on sustainability from script to screen across the studio&#x2019;s creative slate. The program has supported film and TV titles, including &#x201C;Wicked,&#x201D; &#x201C;The Wild Robot,&#x201D; &#x201C;All Her Fault&#x201D; and &#x201C;Dig.&#x201D;\n\nThe announcement comes on the heels of the network&#x2019;s special &#x201C;NBC100: The Live Celebration.\" As NBC enters its next century, it aims to remain invested in the next generation and committed to sustainability across its productions, operations and storytelling, while inviting viewers to help protect and nurture the green spaces around them.\n\n&#x201C;We&#x2019;re proud to partner with the National Wildlife Federation to help students grow the spaces where they&#x2019;ll learn, play and discover the natural world,&#x201D; Kimberly Burnick, vice president of sustainable content and partnerships at NBCUniversal, said. &#x201C;Legacy isn&#x2019;t only what we leave behind; it&#x2019;s our continued commitment to sustainability and creating a better future for the next generation.&#x201D;",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/nbcuniversal-national-wildlife-federation-green-spaces-1236978121",
-      "published_at": "2026-12-17T18:21:02+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/08/Dig.1.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 318,
-      "extracted_at": "2026-12-17T18:22:23.828579+00:00",
-      "updated_at": "2026-12-17T18:22:23.828579+00:00"
     },
     {
       "id": "4a028223-2afd-4711-93c2-175064b8d03b",
