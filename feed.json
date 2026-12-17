@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T20:54:41.331Z"
+    "updated_at": "2026-12-17T21:00:49.654Z"
   },
   "articles": [
+    {
+      "id": "55a5e20f-1436-41a5-9eac-06c4508b7791",
+      "title": "'Elsbeth' Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)",
+      "summary": "\"Elsbeth\" has added a few more suspects in Season 4. Ben Platt, Cynthia Nixon and Joel McHale have joined the CBS crime drama as guest stars. According to the character descriptions, \"Ben Platt stars as Byron Reed, a rich young man who wants to be a rock star so bad, he buys a band. Unfortunately, […]",
+      "content": "\" Elsbeth \" has added a few more suspects in Season 4.\n\nBen Platt , Cynthia Nixon and Joel McHale have joined the CBS crime drama as guest stars.\n\nAccording to the character descriptions, \"Ben Platt stars as Byron Reed, a rich young man who wants to be a rock star so bad, he buys a band. Unfortunately, some things, like the fans&#x2019; love, can&#x2019;t be bought. Cynthia Nixon appears as Felicia Bard, director of one of New York&#x2019;s top auction houses, who acquires and sells rare artifacts. When the sale of a 50-million-dollar Tyrannosaurus Rex is threatened, she takes care of it. Joel McHale stars as Jared Feltz, a once-popular YouTube content creator, now stuck in canceled jail. Only one person is stopping him from making a comeback so that person has to go.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories 'Dune: Part Three' Review: Colossal Spectacle Enthralls in Denis Villeneuve's Trilogy Closer, Even When the Story Ices Us Out ‘Unaccustomed Earth’ Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship\n\n\"Elsbeth\" stars Carrie Preston as Elsbeth, the brilliant and unconventional attorney who works with the NYPD to track down New York&#x2019;s most entitled murderers. The majority of the show functions as a &#x201C;howcatchem&#x201D; mystery, rather than a &#x201C;whodunit&#x201D; &#x2014; in other words, the audience typically knows who the murderer is at the beginning of each episode. The fourth season of &#x201C;The Good Wife&#x201D; and &#x201C;The Good Fight&#x201D; spinoff premiered in October and will continue into the new year.\n\nThe series is produced by CBS Studios and executive produced by Robert King, Michelle King, Jonathan Tolins, Liz Glotzer, Erica Shelton Kodish, Bryan Goluboff, Gail Barringer and Leah Nanako Winkler.\n\nPlatt is managed by Adam Mersel at Immersive and Jason Weinberg at Untitled, and repped by CAA and Jackoway Austen Tyerman Wertheimer, P.C. Nixon is repped by UTA and Untitled. McHale is repped by UTA and Ziffren Brittenham",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089",
+      "published_at": "2026-12-17T21:00:00+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/The-79th-Annual-Tony-Awards-Arrivals-THE-GREAT-INDOORS-1000.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 337,
+      "extracted_at": "2026-12-17T21:00:32.090028+00:00",
+      "updated_at": "2026-12-17T21:00:32.090028+00:00"
+    },
+    {
+      "id": "44cf27fb-4c9c-47d6-a62f-f674df13d74b",
+      "title": "Grand Theft Auto Fans Have STRONG Feelings About The Rock Wanting To Make A Movie Adaptation",
+      "summary": "They aren't holding back how they feel about this idea.",
+      "content": "The Rock is on the Jumanji: Open World press tour and is seemingly setting his sights on securing jobs for roles to be discussed during the 2027 movie schedule . With the video game tie-in, it was only a matter of time before someone would ask him about a Grand Theft Auto movie , and Dwayne Johnson is making it clear he's open to being in it.\n\nI don't think any star would openly turn down an opportunity to appear in a Grand Theft Auto movie, especially now when it's making more money than The Eras Tour . I'm not going to drag Dwayne \"The Rock\" Johnson over the coals for expressing interest in wanting to appear in a hugely successful franchise after being prompted, but others are, and for more reasons than one:\n\nI also will admit I raised my eyebrows at the comment that he played Grand Theft Auto with any of his daughters, given the game is largely single-player. That said, he might've just meant he's watched his daughters play the game, or was referring to the online mode in GTA V .",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/grand-theft-auto-fans-strong-feelings-the-rock-wanting-make-movie-adaptation-dwayne-johnson",
+      "published_at": "2026-12-17T20:53:45+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/eJRMp6FfsCxxa4cQkAbixA-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 186,
+      "extracted_at": "2026-12-17T20:56:27.468684+00:00",
+      "updated_at": "2026-12-17T20:56:27.468684+00:00"
+    },
     {
       "id": "cea82ae2-0152-43f1-b113-3e657e02e83a",
       "title": "5 Great Films Where the Hero Became the Villain (or Vice Versa)",
@@ -712,36 +742,6 @@
       "word_count": 1378,
       "extracted_at": "2026-12-17T18:58:22.837906+00:00",
       "updated_at": "2026-12-17T18:58:22.837906+00:00"
-    },
-    {
-      "id": "c9984dc3-6bea-4053-904a-651d1da4ac09",
-      "title": "PlayStation Boss Shares New PS6 Release Update That May Rule Out a Launch in 2027",
-      "summary": "PlayStation boss Hiroki Totoki has shared a new statement on the upcoming arrival of the PlayStation 6, and it may have just ruled out the console's potential arrival in 2027. For years at this point, those in charge at PlayStation haven't shied away from the fact that they're already working on a successor to the […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google PlayStation boss Hiroki Totoki has shared a new statement on the upcoming arrival of the PlayStation 6 , and it may have just ruled out the console's potential arrival in 2027. For years at this point, those in charge at PlayStation haven't shied away from the fact that they're already working on a successor to the PS 5. While the PS6, as this future hardware is presumed to be called, hasn't been shown off in any capacity just yet, reports have suggested that it could end up hitting store shelves in as early as 2027 . Based on new comments from Sony's CEO, though, it doesn't sound like the PS6 may launch in the coming year after all.\n\nIn a new conversation posted to Sony's official website, Totoki spoke about the future of PlayStation while also talking about the current performance of the PS5. Despite raising prices for the PS5 over the course of the past year and a half, Totoki said that sales for hardware are continuing to do quite well, with engagement for the console also being incredibly high. Because of this ongoing momentum with the PS5, Totoki said that he and PlayStation leadership aren't looking to usher in the next generation of hardware sooner than they need to, which suggests that the PS6 could be a bit further off than once anticipated.\n\n\"We’ve sold 100 million units to date, and engagement on the platform is very high,\" Totoki said of the PS5. \"We’re not in a position where we really need to push a generational transition aggressively or chase hardware penetration. We’d like to take players’ feedback into account as we consider what to do.\"\n\nOn paper, it's easy to see why PlayStation wouldn't want to make the shift to the PS6 before it has to. Given that the cost of manufacturing tech products has shot up substantially over the past two years, reports have indicated that Sony may be forced to release the PS6 at a price of $1,000 at a minimum . Such a cost could greatly hurt Sony's ability to sell the PS6 out of the gate, which could negate all of the momentum that it has built up across the PS4 and PS5 generations. By waiting to release the PS6, prices for manufacturing could fall a bit, which would allow Sony to sell its next PlayStation hardware at a more reasonable cost upon its arrive.\n\nNot only this, but the PS5 also looks to already have a strong lineup of games from PlayStation planned for 2027. Not only will Until Dawn 2 and God of War Laufey be launching in the first half of the year, but reports indicate that Naughty Dog's Intergalactic: The Heretic Prophet will release later in 2027 . Assuming that these games all launch within this calendar year, it would give PlayStation one of its best lineups of exclusives that has been seen throughout the PS5 generation and would further negate the need to bring the PS6 out sooner than it has to.\n\nFor now, we continue to have more questions than answers when it comes to the PS6, but what do you think about these new comments from PlayStation's head honcho? And when do you expect that the PS6 will actually release? Be sure to let me know down in the comments section.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/ps6-playstation-6-release-sony-ceo-comments-2027",
-      "published_at": "2026-12-17T18:45:24+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 613,
-      "extracted_at": "2026-12-17T18:46:22.910249+00:00",
-      "updated_at": "2026-12-17T18:46:22.910249+00:00"
-    },
-    {
-      "id": "f9624f1d-0966-479f-b7d4-57732d77a5e1",
-      "title": "Andrew Garfield On Sam Altman &#038; Jensen Huang: \"It's Shocking To Me That We Have Given Power To Such A Small Group Of Dudes In Leather Jackets And Silly Glasses\"",
-      "summary": "Andrew Garfield has always worn his passion for his characters, his roles, on his sleeve. When he cares about a project, you know it. And yesterday, over the course of just 10 minutes, he conveyed an urgency regarding the central figures in Luca Guadagnino's \"Artificial.\" A drama that chronicles the rise and corruption of one-time AI leader OpenAI and its now-controversial CEO, Sam Altman , a tech billionaire - played by Garfield - with some of the scariest moral takes this side of Elon Musk . Continue reading Andrew Garfield On Sam Altman & Jensen Huang: \"It's Shocking To Me That We Have Given Power To Such A Small Group Of Dudes In Leather Jackets And Silly Glasses\" at The Playlist.",
-      "content": "Andrew Garfield has always worn his passion for his characters, his roles, on his sleeve. When he cares about a project, you know it. And yesterday, over the course of just 10 minutes, he conveyed an urgency regarding the central figures in Luca Guadagnino's \"Artificial.\" A drama that chronicles the rise and corruption of one-time AI leader OpenAI and its now-controversial CEO, Sam Altman , a tech billionaire - played by Garfield - with some of the scariest moral takes this side of Elon Musk . Continue reading Andrew Garfield On Sam Altman & Jensen Huang: \"It's Shocking To Me That We Have Given Power To Such A Small Group Of Dudes In Leather Jackets And Silly Glasses\" at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/andrew-garfield-on-sam-altman-jensen-huang-its-shocking-to-me-that-we-have-given-power-to-such-a-small-group-of-dudes-in-leather-jackets-and-silly-glasses-20261217",
-      "published_at": "2026-12-17T18:40:04+00:00",
-      "image_url": "https://www.youtube.com/embed/kHU6xA3l_Fw",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 121,
-      "extracted_at": "2026-12-17T18:40:22.534331+00:00",
-      "updated_at": "2026-12-17T18:40:22.534331+00:00"
     },
     {
       "id": "4a028223-2afd-4711-93c2-175064b8d03b",
