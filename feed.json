@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T16:36:34.933Z"
+    "updated_at": "2026-12-17T16:40:38.215Z"
   },
   "articles": [
+    {
+      "id": "cd7a7c11-a2d9-4f46-97a3-722e1516e829",
+      "title": "How HBO's 'Harry Potter' Could Break Spell Cast By Netflix's NFL Christmas",
+      "summary": "Can HBO's highly-anticipated Harry Potter magic away Netflix's NFL Christmas monopoly? That is the question probed by new research from UK ratings firm Digital-i, which spotlighted how Christmas Day has become a crucial one for the streamers since they moved into the live sports game. In fact, December 25 is now the most-watched day for […]",
+      "content": "Can HBO 's highly-anticipated Harry Potter magic away Netflix 's NFL Christmas monopoly?\n\nThat is the question probed by new research from UK ratings firm Digital-i, which spotlighted how Christmas Day has become a crucial one for the streamers since they moved into the live sports game.\n\nIn fact, December 25 is now the most-watched day for streaming of the year, the firm said, followed by three other days in December and January.\n\nAccording to Digital-i, which uses an SVoD tracker measuring audiences in 20 markets including the U.S., Christmas Day viewing on the streamers surged by 48% between 2023 and 2025, which is \"unmistakeably\" due to live sports. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories Festivals Oklou Recounts Journey Behind 'In Waves' Original Soundtrack: \"I Had To Step Out Of My Bubble\" -- Les Arcs News Netflix Greenlights Series Adaptation Of Ana Huang's 'Twisted Love' Books\n\nNetflix&#x2019;s entry into Christmas Day NFL broadcasts accounted for 26% of all global SVoD viewing on December 25, 2024, and 24% in 2025, the tracker found. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nLast year, there were 751 million hours of streaming watched on Christmas Day, with the Cowboys vs. Commanders and Lions vs. Vikings games drawing hundreds of millions. This was paired with the opener of the new Stranger Things, which alone landed 62.2 million viewers across the 20 markets. Those markets include nations like the UK, Germany, Brazil and Japan and account for an estimated 80%-90% of global SVoD revenue.\n\nLast year's streaming figure would have been even higher but Digital-i doesn't measure live sports on Prime Video and therefore couldn't include the Broncos vs. Chiefs.\n\nThis year, Netflix is not launching a tentpole show on Christmas Day. It may lean heavily on second-day binge viewing of the latest season of Emily in Paris but will face stiff competition from the first two eps of Harry Potter and the Philosopher's Stone, one of the most expensive and talked-up shows of all time.\n\nThat one is being given a huge dose of marketing firepower across HBO's international markets and could well challenge the power of the NFL.\n\nThat power also has plenty room for improvement.\n\nNetflix made a splash two years ago by signing a three-year deal for annual Christmas Day NFL doubleheaders, but the holiday is still new territory for the NFL and viewership has been modest by the league's blockbuster standards. Similarly, Netflix's Thanksgiving Eve game this year drew just 16.5 million viewers, less than one-third the audience commanded by CBS with its Thanksgiving game the following day. Still, NFL execs have told Deadline they remain committed to the Netflix window. Beyond the holiday period, NFL viewership outside of the U.S. is growing but remains a small fraction of the league's domestic tune-in. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nRegardless, Digital-i Data Analyst Sam Vahdati said NFL has \"rewritten the holiday playbook\" for streaming.\n\n\"Christmas 2026 sets up the ultimate experiment for global streamers: can live sports alone keep Christmas Day at number one without a major Netflix scripted release dropping on Christmas Day itself, or will HBO&#x2019;s global Harry Potter premiere break Netflix&#x2019;s three-year lock on the holiday podium?,\" he added.\n\nDade Hayes contributed reporting .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/hbo-harry-potter-netflix-nfl-christmas-ratings-1237253169",
+      "published_at": "2026-12-17T16:40:02+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-alastair-stout-e1796300620501.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 613,
+      "extracted_at": "2026-12-17T16:40:17.584798+00:00",
+      "updated_at": "2026-12-17T16:40:17.584798+00:00"
+    },
     {
       "id": "aaab32fe-615a-40a6-b635-28554fd1de02",
       "title": "FCC Votes To Ease Local Ownership Limits On Broadcasters",
@@ -22,6 +37,21 @@
       "word_count": 634,
       "extracted_at": "2026-12-17T16:36:19.807902+00:00",
       "updated_at": "2026-12-17T16:36:19.807902+00:00"
+    },
+    {
+      "id": "bd790186-a1db-4603-8748-816a599e54de",
+      "title": "The Avengers: Doomsday Reviews Aren’t What Fans Hoped, But The Ones From Critics Are Especially Brutal",
+      "summary": "Oh wow.",
+      "content": "A few people at CinemaBlend have seen Avengers: Doomsday at the time of this writing and found a lot to like, but even they weren’t surprised about what some of the first reactions were saying. Initial reactions and early reviews were largely mixed, with some claiming it's a fun spectacle and others seeing it as bloated and lengthy. With that in mind, it’s not a surprise reviews have not been what fans hoped. What was a surprise? The top critics' reviews are especially brutal.\n\nThe front page of top critics' reviews has 20 outlets represented. Of those 20 outlets, only 4 reviews are positive, which comes in at a paltry 20%. That’s significantly lower than the 44% who have been positive on the movie so far. That comes with a caveat too. Of the few reviews that were positive, one was only a 2.5 score. Why is this important?\n\nOf the four reviews, The San Francisco Chronicle gave the movie a ⅘, though it even called the upcoming Marvel movie a “messier affair” than previous Avengers films. The Sydney Morning Herald was the next most bullish Top Critic with a 3.5 rating, though they called the movie “lavish yet limited.” Newsday gave the movie 3 stars out of four, and called it a “crowd-pleaser,” with the most fan-driven and generous take:\n\nLet’s talk about that 2.5/4 star review. The semi-positive one came from the Associated Press ’ Mark Kennedy, though unfortunately, Channing Tatum ’s highly-anticipated Gambit return takes some shrapnel. ( More on his accent changes here .)\n\nAs I said, there’s a lot to unpack with these top critics, and these were the ones with positive things to say!\n\nMany of the other top reviews landed in the 1.5 star range, but I do think one of the other critics who gave the movie 2.5 stars but chose more of a splat maybe explained the direction of these reviews the best. That would be Cary Darling at the Houston Chronicle :\n\nOthers were more naughty than nice. Rolling Stone bluntly said of the movie it's \"enough to make you feel doomed.\" The UK outlet The Independent gave it one star, and a long sentence that you have to read to really get the impact.\n\nBecause planets are quite literally \"colliding,\" the New York Times compared the movie to Bocce ball, though said the film is \"not quite as exciting,\" a zinger that will doubtless stick with me forever.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/avengers-doomsday-reviews-not-what-fans-hoped-top-critics-legacy-journalism-brutal-channing-tatum",
+      "published_at": "2026-12-17T16:35:45+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/skTjqHsDEhgZEiM5yPwMnY-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 409,
+      "extracted_at": "2026-12-17T16:38:17.054558+00:00",
+      "updated_at": "2026-12-17T16:38:17.054558+00:00"
     },
     {
       "id": "e168a918-28f1-46cf-8367-55e42de62d05",
@@ -712,36 +742,6 @@
       "word_count": 458,
       "extracted_at": "2026-12-17T14:24:12.985858+00:00",
       "updated_at": "2026-12-17T14:24:12.985858+00:00"
-    },
-    {
-      "id": "24f444cf-fe3f-4389-bcad-59bd6f1e6cd4",
-      "title": "‘The Traveler’: Felicity Jones Joins Chris Pratt In Sci-Fi Adventure From ‘Final Destination: Bloodlines’ Directors",
-      "summary": "Ever since reviving the “ Final Destination ” franchise, filmmakers Zach Lipovsky and Adam Stein have been in high demand. Now, the directing duo is assembling the cast for its next sci-fi adventure, “The Traveler,” at Paramount Pictures . According to Deadline, two-time Oscar nominee Felicity Jones is in final negotiations to join Chris Pratt in the adaptation of Joseph Eckert’s novel, which hit bookshelves this past summer. Continue reading ‘The Traveler’: Felicity Jones Joins Chris Pratt In Sci-Fi Adventure From ‘Final Destination: Bloodlines’ Directors at The Playlist.",
-      "content": "Ever since reviving the “ Final Destination ” franchise, filmmakers Zach Lipovsky and Adam Stein have been in high demand. Now, the directing duo is assembling the cast for its next sci-fi adventure, “The Traveler,” at Paramount Pictures . According to Deadline, two-time Oscar nominee Felicity Jones is in final negotiations to join Chris Pratt in the adaptation of Joseph Eckert’s novel, which hit bookshelves this past summer. Continue reading ‘The Traveler’: Felicity Jones Joins Chris Pratt In Sci-Fi Adventure From ‘Final Destination: Bloodlines’ Directors at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/the-traveler-felicity-jones-chris-pratt-20261217",
-      "published_at": "2026-12-17T14:22:14+00:00",
-      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/17091801/chris-pratt-felicity-jones-the-traveler-1024x623.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 88,
-      "extracted_at": "2026-12-17T14:24:12.156862+00:00",
-      "updated_at": "2026-12-17T14:24:12.156862+00:00"
-    },
-    {
-      "id": "56fcd431-3a5b-4101-b54d-97702c7a831c",
-      "title": "Apple TV’s ‘Bosch’ Meets ‘Mindhunter’ Crime Thriller Officially Renewed for Season 2",
-      "summary": "Apple TV’s new crime thriller with shades of Bosch and Mindhunter has its fate decided two weeks before the Season 1 finale.",
-      "content": "Apple TV’s new crime thriller with shades of Bosch and Mindhunter has its fate decided two weeks before the Season 1 finale.",
-      "source": "Collider",
-      "source_url": "https://collider.com/nocturne-season-2-renewed-apple-tv",
-      "published_at": "2026-12-17T14:21:36+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2026-12-17T16:32:16.858384+00:00",
-      "updated_at": "2026-12-17T16:32:16.858384+00:00"
     },
     {
       "id": "c92336d6-cbb0-45c3-8828-2051216add0d",
