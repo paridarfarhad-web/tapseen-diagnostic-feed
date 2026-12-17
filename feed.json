@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T22:33:05.583Z"
+    "updated_at": "2026-12-17T22:38:44.618Z"
   },
   "articles": [
     {
@@ -127,6 +127,21 @@
       "word_count": 20,
       "extracted_at": "2026-12-17T22:32:31.533927+00:00",
       "updated_at": "2026-12-17T22:32:31.533927+00:00"
+    },
+    {
+      "id": "44b8b85a-6e0a-4e4d-8d30-23a72d71dc49",
+      "title": "Netflix's 'The Sticks' Faces Petition Demanding Cancellation Amid Humboldt Broncos Backlash",
+      "summary": "Netflix is facing another wave of backlash over its upcoming hockey drama \"The Sticks\" ... with a new Change.org petition demanding the streaming giant pull the series before it ever hits the platform. The petition, titled \"Cancel the release of…",
+      "content": "Netflix is facing another wave of backlash over its upcoming hockey drama \"The Sticks\" ... with a new Change.org petition demanding the streaming giant pull the series before it ever hits the platform. The petition, titled \"Cancel the release of…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/17/the-sticks-show-on-netflix-petition-for-cancellation",
+      "published_at": "2026-12-17T22:15:53+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 40,
+      "extracted_at": "2026-12-17T22:38:32.713706+00:00",
+      "updated_at": "2026-12-17T22:38:32.713706+00:00"
     },
     {
       "id": "5d299145-4876-499c-8b5a-6860cfda4779",
@@ -742,21 +757,6 @@
       "word_count": 640,
       "extracted_at": "2026-12-17T20:26:26.936837+00:00",
       "updated_at": "2026-12-17T20:26:26.936837+00:00"
-    },
-    {
-      "id": "4a028223-2afd-4711-93c2-175064b8d03b",
-      "title": "'Superman' Actor David Corenswet Comes to the Rescue After L.A. Car Crash",
-      "summary": "\"Superman\" actor David Corenswet is living proof that not all heroes wear capes -- at least off camera -- because he stopped signing autographs to check on a car crash that happened across the street. After David appeared at a screening of \"Mr.…",
-      "content": "\"Superman\" actor David Corenswet is living proof that not all heroes wear capes -- at least off camera -- because he stopped signing autographs to check on a car crash that happened across the street. After David appeared at a screening of \"Mr.…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/17/david-corenswet-checks-out-car-accident-at-movie-premiere",
-      "published_at": "2026-12-17T18:05:51+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 43,
-      "extracted_at": "2026-12-17T18:26:23.704205+00:00",
-      "updated_at": "2026-12-17T18:26:23.704205+00:00"
     }
   ]
 }
