@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T12:08:19.760Z"
+    "updated_at": "2026-12-17T12:14:19.874Z"
   },
   "articles": [
+    {
+      "id": "28559cd2-f3dd-445c-92ca-30ab594e5c3f",
+      "title": "BBC Warns Jewish Staff Not To Share \"Confidential\" Information With External Antisemitism Inquiry",
+      "summary": "EXCLUSIVE: The BBC has warned Jewish employees not to share \"confidential\" information with an independent investigation into potential antisemitism at the British broadcaster. In an email to Jewish colleagues (see below), Rhodri Talfan Davies, the BBC's deputy director-general, said the corporation is happy for staff to speak about their experiences to John Mann, the UK […]",
+      "content": "EXCLUSIVE : The BBC has warned Jewish employees not to share \"confidential\" information with an independent investigation into potential antisemitism at the British broadcaster.\n\nIn an email to Jewish colleagues (see below), Rhodri Talfan Davies, the BBC's deputy director-general, said the corporation is happy for staff to speak about their experiences to John Mann, the UK government&#x2019;s antisemitism adviser, but he urged them to be careful about what they share.\n\nMann announced his inquiry last month , telling BBC Radio 4's Today show he is investigating whether there is a widespread &#x201C;feeling of discomfort&#x201D; among Jewish employees at the corporation. Mann said his investigation should be complete by March 2027 and he invited &#x201C;anybody who is Jewish inside the BBC past and present with something to say&#x201D; to come forward. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News Five Things We Learned From BBC White Paper: Little Gain From Household Levy, Leaving London & Transforming iPlayer News BBC Ordered To \"Crack Down On Inflated Salaries\" As Part Of New Funding Deal\n\nIn his email, Talfan Davies said: \"The BBC has no role in the management of the review so I can't advise on whether colleagues should take part in it. But, as I said earlier, colleagues are free to speak with Lord Mann if they wish to. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"As always when speaking to anyone outside the organisation, I'd ask all colleagues who decide to take part to ensure they do not share confidential information relating to the BBC, including personal information relating to other colleagues.\"\n\nTalfan Davies met with Jewish employees on Wednesday to discuss their concerns about the BBC, including its working culture and coverage of the conflict in Gaza.\n\nThese issues have spilled out into the open since October 7. Lucie Kon, one of the executive producers behind Oscar-winner Mr. Nobody Against Putin, was reported to have settled with the BBC for &#xA3;400,000 ($523,000) over antisemitism claims, although an internal BBC investigation did not uphold her complaint. After being made redundant in April, she has become a vocal critic of the corporation. &#x201C;The BBC dumped me, isolated me and sent me round the twist,&#x201D; she told The Daily Telegraph . &#x201C;They broke me.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"I appreciate your candour and openness,\" Talfan Davies wrote following the meeting with Jewish employees. \"You'll be aware we have taken a number of steps over the last two years to support colleagues raising concerns, and almost everyone has completed our anti-discrimination training covering both antisemitism and anti-Muslim hostility. But I also know this work is never finished - and no organisation can claim to have eliminated discrimination. So I agree with those of you who said we have more to do.\"\n\nTalfan Davies has previously said he does not think an internal BBC inquiry into antisemitism is &#x201C;necessary.&#x201D; &#x201C;Of course, in any large organisation there can be instances of discrimination, which you deal with when they arise, but there is no evidence of any systemic issue within the BBC that would merit anything like that,&#x201D; he added. &#x201C;I don&#x2019;t believe there is institutional discrimination of any sort in the BBC, but I think as an organisation you always have to look harder and review how you go about identifying issues, and that work is never done.&#x201D;",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/bbc-jewish-staff-confidential-info-antisemitism-inquiry-1237252998",
+      "published_at": "2026-12-17T12:12:39+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2274616607.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 630,
+      "extracted_at": "2026-12-17T12:14:06.794295+00:00",
+      "updated_at": "2026-12-17T12:14:06.794295+00:00"
+    },
     {
       "id": "f9f514c7-aa6f-4fe7-a5a1-626642f70d7d",
       "title": "3 More Movies Within Movies We’d Actually Love To See (#1 Could Easily Be A Christmas Classic)",
@@ -727,21 +742,6 @@
       "word_count": 25,
       "extracted_at": "2026-12-17T10:50:11.722652+00:00",
       "updated_at": "2026-12-17T10:50:11.722652+00:00"
-    },
-    {
-      "id": "c55779d1-8e60-4535-a9b2-e100524fb0d7",
-      "title": "Sonic the Hedgehog Needs To Change Its Formula When It Comes to Jim Carrey",
-      "summary": "Jim Carrey appears to be the villain once again in Sonic the Hedgehog 4, but is this franchise returning to the same well one too many times?",
-      "content": "Jim Carrey appears to be the villain once again in Sonic the Hedgehog 4, but is this franchise returning to the same well one too many times?",
-      "source": "Collider",
-      "source_url": "https://collider.com/sonic-the-hedgehog-4-trailer-jim-carrey-dr-robotnik-villain-again",
-      "published_at": "2026-12-17T04:03:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 27,
-      "extracted_at": "2026-12-17T10:50:11.732539+00:00",
-      "updated_at": "2026-12-17T10:50:11.732539+00:00"
     },
     {
       "id": "c92336d6-cbb0-45c3-8828-2051216add0d",
