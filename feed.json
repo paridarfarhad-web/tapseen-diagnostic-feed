@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T16:32:32.562Z"
+    "updated_at": "2026-12-17T16:36:34.933Z"
   },
   "articles": [
+    {
+      "id": "aaab32fe-615a-40a6-b635-28554fd1de02",
+      "title": "FCC Votes To Ease Local Ownership Limits On Broadcasters",
+      "summary": "The FCC moved to further relax limits on broadcast ownership, this time easing a rule that restricts the number of stations that a company can own in one market. Under the regulatory change approved by the commission on Thursday, TV and radio broadcasters will be allowed to exceed limits on a case-by-case basis and if […]",
+      "content": "The FCC moved to further relax limits on broadcast ownership, this time easing a rule that restricts the number of stations that a company can own in one market.\n\nUnder the regulatory change approved by the commission on Thursday, TV and radio broadcasters will be allowed to exceed limits on a case-by-case basis and if the agency determines that it will \"promote the public interest,\" with criteria including diversity and localism. Currently, a company can own up to two stations in the same market. Companies would no longer have to abide by the \"subcaps\" that restrict the balance of FM and AM stations they can own in a market. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories News House Democrats' AI Bill Of Rights Calls For Protection \"From Bots That Scrape Content Without Permission\" News MPA Renews Charles Rivkin's Contract To Lead Trade Association\n\nThe FCC rule change keeps in place a rule that prohibits any one entity from owning two broadcast networks. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nFCC Chairman Brendan Carr said that the rule will give the agency more flexibility to consider to changes in the marketplace, calling the move long overdue.\n\n\"For too long we focused on competition among broadcasters without adequately accounting for the competition confronting broadcasters,\"\n\nAnna Gomez, the sole Democrat on the FCC, concurred. She called the move a \"measured step\" to updating ownership rules in response to changes in the marketplace.\n\n\"It does not eliminate our local radio and television ownership rules,\" she said. \"Instead, it preserves baseline ownership limits while creating a process for considering, on a case-by-case basis, whether the circumstances of a particular market justify additional common ownership. This approach recognizes that the public interest is not served by a one-size-fits-all framework in a rapidly evolving media marketplace.\" But Gomez said that the regulatory change still needed language to make clear that the full commission would make the determinations.\n\nLast summer, the FCC voted to abandon a rule that limits a company from collectively owning stations covering more than 39% of the country. The regulatory change is being challenged in court, but a group of appellate judges declined to put the FCC revision on hold as the legal case advances. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nLast month, Carr wrote in a blog post that the local ownership change is needed because the \"media marketplace has changed dramatically in recent years, yet many FCC regulations remain stuck in the past.\"\n\nHe wrote, \"This item completes a long overdue effort to modernize those local broadcast ownership rules so that local TV and radio stations can continue to compete into the future. This will empower local broadcasters to grow stronger, invest in their communities, and deliver the news and information Americans rely on every day.\"\n\nWhen the FCC approved Nexstar's merger with Tegna last March, it granted a waiver to allow the combined company to control more than two stations in a number of markets. That merger, though, is being challenged in court on antitrust grounds, and a judge had granted an injunction that requires that the companies be kept separate. An appellate court upheld the injunction last week.\n\nBroadcasters have long been pushing for modification or elimination of the regulations, arguing that they need a larger scale to compete with tech companies that have siphoned local advertising dollars.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/fcc-media-ownership-rule-1237253115",
+      "published_at": "2026-12-17T16:36:07+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/08/GettyImages-2262365040.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 634,
+      "extracted_at": "2026-12-17T16:36:19.807902+00:00",
+      "updated_at": "2026-12-17T16:36:19.807902+00:00"
+    },
     {
       "id": "e168a918-28f1-46cf-8367-55e42de62d05",
       "title": "Ellen Pompeo Joins Cast Of Hulu's Lorena Bobbitt Limited Series She Executive Produces Under 'Good American Family' Banner",
@@ -727,21 +742,6 @@
       "word_count": 22,
       "extracted_at": "2026-12-17T16:32:16.858384+00:00",
       "updated_at": "2026-12-17T16:32:16.858384+00:00"
-    },
-    {
-      "id": "2266323d-7eec-4b8e-b10c-aa115964c972",
-      "title": "I’ve Been Wondering How Spaceballs 2 Parodies Recent Star Wars Movies. Thank Gad For Josh Gad",
-      "summary": "How are they awakening the Force...I mean, the Schwartz?",
-      "content": "When the trailer for Spaceballs: The New One dropped, I was so focused on how Dune -ish it was and that hilarious Avatar gag at the end that I stopped thinking about Star Wars for a second. However, I immediately snapped back into it and began to wonder how exactly this spoof comedy plans to parody the most recent Star Wars movies. Thankfully, Josh Gad answered that question.\n\nBased on the trailer, I had assumed that Keke Palmer ’s character, Destiny, was like Rey. Meanwhile, the trailer left me wondering even more about Lewis Pullman’s character, Starburst.\n\nGad explained that Spaceballs will play with the fact that both Bill Pullman and Lewis Pullman are in this movie. We also know from Spaceballs: The New One’s synopsis that Lewis is playing “Vespa’s undisciplined son, Prince Starburst,” and Palmer is “a mysterious palace advisor named Destiny,” and it’s their job to track down the legacy characters like Lone Starr and Yogurt.\n\nThis is the kind of gag I love to see, and watching DIY clunk around in the trailer legitimately made me laugh out loud.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/wondering-spaceballs-2-parodies-recent-star-wars-movies-josh-gad",
-      "published_at": "2026-12-17T14:21:26+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/jSJZYsCHKg98HZP5HHmoEg-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 183,
-      "extracted_at": "2026-12-17T14:26:12.029193+00:00",
-      "updated_at": "2026-12-17T14:26:12.029193+00:00"
     },
     {
       "id": "c92336d6-cbb0-45c3-8828-2051216add0d",
