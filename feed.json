@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T05:09:57.999Z"
+    "updated_at": "2026-12-17T05:13:58.227Z"
   },
   "articles": [
+    {
+      "id": "6621a884-5e68-4c78-a47a-abe8679da3f6",
+      "title": "‘Avengers: Doomsday’: Joe Russo Shares Message To Fans Amid MCU’s Lowest Rotten Tomatoes Score: “Get Angry. Argue. Take Ownership”",
+      "summary": "Well, this isn’t exactly how Marvel Studios hoped its big comeback would go. With “Avengers: Doomsday” sitting at 44% on Rotten Tomatoes from 193 reviews—the lowest film score in MCU history—co-director Joe Russo has shared a message encouraging fans to make up their own minds. The filmmaker insists that he and his brother, Anthony Russo , didn’t return to Marvel to play it safe. But given the film’s reception so far, it’s worth wondering whether that messaging could backfire. Continue reading ‘Avengers: Doomsday’: Joe Russo Shares Message To Fans Amid MCU’s Lowest Rotten Tomatoes Score: “Get Angry. Argue. Take Ownership” at The Playlist.",
+      "content": "Well, this isn’t exactly how Marvel Studios hoped its big comeback would go. With “Avengers: Doomsday” sitting at 44% on Rotten Tomatoes from 193 reviews—the lowest film score in MCU history—co-director Joe Russo has shared a message encouraging fans to make up their own minds. The filmmaker insists that he and his brother, Anthony Russo , didn’t return to Marvel to play it safe. But given the film’s reception so far, it’s worth wondering whether that messaging could backfire. Continue reading ‘Avengers: Doomsday’: Joe Russo Shares Message To Fans Amid MCU’s Lowest Rotten Tomatoes Score: “Get Angry. Argue. Take Ownership” at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/joe-russo-avengers-doomsday-fan-message-20261217",
+      "published_at": "2026-12-17T05:13:12+00:00",
+      "image_url": "https://www.youtube.com/embed/iUmHyeNfcXo",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 103,
+      "extracted_at": "2026-12-17T05:13:45.111302+00:00",
+      "updated_at": "2026-12-17T05:13:45.111302+00:00"
+    },
     {
       "id": "26f6d465-958f-470e-9182-35d713eb1373",
       "title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”",
@@ -742,21 +757,6 @@
       "word_count": 681,
       "extracted_at": "2026-12-16T23:13:31.286231+00:00",
       "updated_at": "2026-12-16T23:13:31.286231+00:00"
-    },
-    {
-      "id": "cc4ffa00-382a-416a-8942-7e4a959d741b",
-      "title": "See Robert Pattinson’s A+ Reaction After Timothée Chalamet Was Asked About His Favorite Batman Film",
-      "summary": "I appreciate this kind of forwardness.",
-      "content": "Given there are several notable Batman movies , it’s natural that fans would have their favorites. Some may gravitate towards the dark and theatrical nature of Tim Burton ’s Batman , while others may prefer the much more grounded Batman Begins . We can count Timothée Chalamet as someone who enjoys at least one of the Caped Crusader’s big-screen entries. Chalamet was recently asked about his favorite Batman movie in the presence of Dune co-star Robert Pattinson, and Pattinson’s reaction was too perfect.\n\nIn case anyone is for some reason totally confused by Pattinson’s visceral response, it’s due to the fact that he plays the iconic DC hero in The Batman . Matt Reeves’ acclaimed superhero film is excellent (and it’s a personal favorite of mine). However, when it comes to Chalamet, his favorite is Christopher Nolan ’s The Dark Knight , which is hard to argue with. I still, however, love the humorous energy that Pattinson has when trying to plead his case during the segment, which is on YouTube :\n\nIn fairness, this actually isn’t the first time Timothée Chalamet has discussed his love for the second installment in Nolan’s Dark Knight Trilogy . The Call Me by Your Name star previously revealed that the superhero film was what made him want to become an actor. Of course, the jury is still out on whether Chalamet might actually join a comic book movie himself. The Oscar nominee previously revealed that his mentor, Leonardo DiCaprio , advised him against doing superhero movies, though Chalamet said he’d consider one if the director and script were great.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/robert-pattinson-reaction-timothee-chalamet-favorite-batman-film",
-      "published_at": "2026-12-16T23:01:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/uokkTopv8zshYJdYvwPADn-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 266,
-      "extracted_at": "2026-12-16T23:05:29.907525+00:00",
-      "updated_at": "2026-12-16T23:05:29.907525+00:00"
     }
   ]
 }
