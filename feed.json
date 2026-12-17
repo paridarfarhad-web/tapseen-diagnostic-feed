@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T14:32:25.896Z"
+    "updated_at": "2026-12-17T14:40:25.734Z"
   },
   "articles": [
+    {
+      "id": "74b336bf-524b-4516-bb83-0b8435e6f485",
+      "title": "Denis Villeneuve Wants To Bring Humor Back To James Bond, But Not “Silliness,” Says Robert Pattinson Was The “Obvious” Choice",
+      "summary": "If there’s one thing Denis Villeneuve isn’t necessarily known for, it’s his sense of humor. The filmmaker behind “ Prisoners ,” “ Sicario ,” and the increasingly tragic “ Dune ” trilogy tends to gravitate toward the grimmer, darker corners of the human experience. However, the director sounds eager to exercise some different creative muscles with “ Bond 26 ,” starring Robert Pattinson . Continue reading Denis Villeneuve Wants To Bring Humor Back To James Bond, But Not “Silliness,” Says Robert Pattinson Was The “Obvious” Choice at The Playlist.",
+      "content": "If there’s one thing Denis Villeneuve isn’t necessarily known for, it’s his sense of humor. The filmmaker behind “ Prisoners ,” “ Sicario ,” and the increasingly tragic “ Dune ” trilogy tends to gravitate toward the grimmer, darker corners of the human experience. However, the director sounds eager to exercise some different creative muscles with “ Bond 26 ,” starring Robert Pattinson . Continue reading Denis Villeneuve Wants To Bring Humor Back To James Bond, But Not “Silliness,” Says Robert Pattinson Was The “Obvious” Choice at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/bond-26-denis-villeneuve-james-bond-humor-20261217",
+      "published_at": "2026-12-17T14:38:57+00:00",
+      "image_url": "https://www.youtube.com/embed/71p63eaNx2g",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 89,
+      "extracted_at": "2026-12-17T14:40:12.893872+00:00",
+      "updated_at": "2026-12-17T14:40:12.893872+00:00"
+    },
     {
       "id": "84ad136a-48d6-4ab6-9863-29b0ba52d2aa",
       "title": "'Harry Potter': A Reporter's Diary From an Epic Set Visit (That Had Journalists Visibly Emotional)",
@@ -727,21 +742,6 @@
       "word_count": 750,
       "extracted_at": "2026-12-17T09:59:57.16734+00:00",
       "updated_at": "2026-12-17T09:59:57.16734+00:00"
-    },
-    {
-      "id": "4ae1b822-9a22-4ae0-a3ef-22bb6efc32fd",
-      "title": "Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment",
-      "summary": "Sky Italia has appointed Fabrizio Salini, a former CEO of Italian state broadcaster RAI, as its executive vice president of sport, news, and entertainment starting in January 2027. Salini is a veteran high-ranking Italian TV executive who, besides RAI, previously also held posts at Sky, Fox International Channels, and Discovery Italy. In his new Sky […]",
-      "content": "Sky Italia has appointed Fabrizio Salini , a former CEO of Italian state broadcaster RAI, as its executive vice president of sport, news, and entertainment starting in January 2027.\n\nSalini is a veteran high-ranking Italian TV executive who, besides RAI, previously also held posts at Sky, Fox International Channels, and Discovery Italy. In his new Sky Italia post Salini is replacing Giuseppe De Bellis who has been appointed editor-in-chief of Italian financial daily Il Sole 24 Ore. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories Fox Comedy Series 'Mammoth' Casts Chris Kleckner in Lead Role Michael McKean Joins Edie Falco in Fox Legal Drama 'Katie Greaves'\n\nAt RAI, where he served as CEO between 2019 and 2021, Salini was instrumental to boosting the numbers of its RAI Play streaming platform and broadening its range of programming.\n\nAt Sky Italia, &#x201C;His deep, comprehensive knowledge of the television industry is a significant asset for ensuring the continued development of our editorial strategy,\" said Sky Italia CEO Andrea Duilio in a statement. \"With his vision and experience, he will help evolve our offering through projects that highlight the quality of our content and reach ever-wider audiences,&#x201D; Duilio added.\n\nAt the Italian unit of the Comcast-owned pay-TV service, Salini will lead the unit comprising Sky Sport, its news division Sky TG24, and Sky Italia&#x2019;s entire content portfolio, which ranges from original unscripted productions to film to TV series, and documentaries. He is also in charge of Sky's free-to-air channels that include TV8 and Cielo.\n\nSalini's mandate is to try to bolster Sky&#x2019;s market position &#x2013; which is currently quite stable at roughly 4 million subscribers &#x2013; while \"nurturing internal talent and expertise, and continuing to foster cross-functional collaboration among the various editorial teams,\" the statement said.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/global/sky-italia-italian-broadcaster-rai-fabrizio-salini-evp-1236977729",
-      "published_at": "2026-12-17T09:50:14+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Fabrizio-Salini.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 307,
-      "extracted_at": "2026-12-17T09:51:56.271117+00:00",
-      "updated_at": "2026-12-17T09:51:56.271117+00:00"
     },
     {
       "id": "c92336d6-cbb0-45c3-8828-2051216add0d",
