@@ -1,9 +1,33 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-17T11:40:19.427Z
+Last Updated: 2026-12-17T11:56:19.404Z
 Website: https://tapseen.com
 
 ============================================================
-[1] TikTok Hit With Record $2B-Plus Fine as EU Tells It to Scrap "Addictive Features": "The App Functions Like a Slot Machine"
+[1] TikTok Hit With $2B European Union Fine Over 'Addictive Features'
+Source: Deadline | Status: expanded | Words: 367
+Published: 2026-12-17T11:55:04+00:00
+URL: https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028
+------------------------------------------------------------
+SUMMARY:
+The European Union has slapped TikTok with a $2B ( €1.91B) fine and told to address “additive features” of the social media platform, which has some 189 million users in the 27-member political and economic bloc. A statement released by the European Commission pointed to the harmful nature of TikTok's design features such as infinite […]
+
+CONTENT / EXTRACTED DETAILS:
+The European Union has slapped TikTok with a $2B ( &#x20AC;1.91B) fine and told to address &#x201C;additive features&#x201D; of the social media platform, which has some 189 million users in the 27-member political and economic bloc.
+
+A statement released by the European Commission pointed to the harmful nature of TikTok's design features such as infinite scroll, autoplay, short videos and highly personalised feeds, saying they "reinforced the excessive and compulsive" use of it service, "making it extremely difficult for many users to disengage".
+
+&#x201C;We cannot accept that social media platforms put profits over well-being, and today&#x2019;s decision proves it,&#x201D; the commission said in a statement on the ruling. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; }); Related Stories News Former TikTok Europe Boss To Run Commercial For Global News Trump DOJ Says Triumphal Arch Needs To Be Built Or There Will Be "Dramatic Risks Of Harm And Death"
+
+&#x201C;TikTok&#x2019;s addictive design poses serious well-being risks to all users. The app functions like a slot machine, that even minors can access 24/7. To protect EU users&#x2019; well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+The platform, which has challenged the ruling, has until May 2027 to submit an action plan. The EU has said the platform needs disable features such as infinite scroll, and also look at imposing night-time curfews for young people.
+
+The move comes amid growing worldwide government level legislation around social media platforms with a focus on their impact on young people.
+
+Last week, the UK confirmed it would be introducing social media restrictions for under-16s from May 26, 2027, with the legislation covering around 150 platforms. The move follows in the wake of an Australian ban for under-16s, and an attempt by France to bring in restrictions which is currently stuck in the courts.
+
+============================================================
+[2] TikTok Hit With Record $2B-Plus EU Fine, Must Scrap "Addictive" Features: "The App Functions Like a Slot Machine"
 Source: The Hollywood Reporter | Status: expanded | Words: 356
 Published: 2026-12-17T11:38:45+00:00
 URL: https://www.hollywoodreporter.com/business/digital/tiktok-record-eu-fine-scrap-addictive-features-slot-machine-1236779177
@@ -27,7 +51,7 @@ TikTok has an estimated 189 million users in the EU.
 "As required by the DSA, TikTok now has until the end of May 2027 to submit an action plan to the Commission," the EU institution said. "The plan must set out measures to remedy the infringements… Failure to comply with today's non-compliance decision may lead to periodic penalty payments. The Commission continues to engage with TikTok to ensure compliance with the decision and with the DSA more generally."
 
 ============================================================
-[2] RisingJoy Partners With Sockets To Adapt Japanese Stories Into Vertical Micro-Anime
+[3] RisingJoy Partners With Sockets To Adapt Japanese Stories Into Vertical Micro-Anime
 Source: Deadline | Status: expanded | Words: 475
 Published: 2026-12-17T11:25:07+00:00
 URL: https://deadline.com/2026/12/vertical-micro-anime-sockets-risingjoy-japan-1237253013
@@ -53,7 +77,7 @@ RisingJoy CEO, Cassandra Yang, added: &#x201C;Sockets has the data and relations
 RisingJoy currently has a catalogue of more than 700 titles, including micro-anime titles The Master&#x2019;s Secret Lover and Heart Across Time , and 40 formats reaching more than 60 platforms in 40 markets globally. The company&#x2019;s direct-to-consumer service, RJOY, is available in the U.S., Japan and Southeast Asia.
 
 ============================================================
-[3] Doctor Doom Could Make The MCU's Biggest Problem Even Worse After a Decade of Complaints
+[4] Doctor Doom Could Make The MCU's Biggest Problem Even Worse After a Decade of Complaints
 Source: ComicBook.com | Status: expanded | Words: 821
 Published: 2026-12-17T11:23:00+00:00
 URL: https://comicbook.com/movies/feature/doctor-doom-could-make-the-mcus-biggest-problem-even-worse-after-a-decade-of-complaints
@@ -81,7 +105,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] Doctor Foster Is Chasing Her Happily-Ever-After In Trailer For BBC Thriller's Return
+[5] Doctor Foster Is Chasing Her Happily-Ever-After In Trailer For BBC Thriller's Return
 Source: Deadline | Status: expanded | Words: 390
 Published: 2026-12-17T11:22:24+00:00
 URL: https://deadline.com/2026/12/doctor-foster-season-3-trailer-bbc-suranne-jones-1237253008
@@ -103,13 +127,13 @@ Doctor Foster kicks off on the BBC on New Year's Day. It is created and written 
 BBC Studios is handling global sales of the series and the format, which has been licensed for adaptation in 15 territories worldwide.
 
 ============================================================
-[5] Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America'
+[6] Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America'
 Source: Variety | Status: expanded | Words: 3103
 Published: 2026-12-17T11:12:04+00:00
 URL: https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762
 ------------------------------------------------------------
 SUMMARY:
-Weighty PBS doc “Crime and Punishment in America,” from Lynn Novick, Sam Pollard and Ken Burns, plus the latest from “Borgen” showrunner Adam Price and “The Killing” and “The Bridge” producer Piv Bernth have made the cut of 2027’s Berlinale Series Market Selects, a centrepiece part of Berlin Festival’s expansive TV industry spread, already the […]
+Weighty PBS doc “Crime and Punishment in America,” from Lynn Novick, Sam Pollard and Ken Burns, plus the latest from “Borgen” showrunner Adam Price and “The Killing” and “The Bridge” producer Piv Bernth have made the cut of 2027’s Berlinale Series Market Selects, a centerpiece part of the Berlin Festival’s expansive TV industry spread, already […]
 
 CONTENT / EXTRACTED DETAILS:
 Weighty PBS doc &#x201C;Crime and Punishment in America,&#x201D; from Lynn Novick , Sam Pollard and Ken Burns , plus the latest from &#x201C;Borgen&#x201D; showrunner Adam Price and &#x201C;The Killing&#x201D; and &#x201C;The Bridge&#x201D; producer Piv Bernth have made the cut of 2027&#x2019;s Berlinale Series Market Selects, a centrepiece part of Berlin Festival&#x2019;s expansive TV industry spread, already the biggest at any A-list film event.
@@ -239,7 +263,7 @@ An eco thriller/family drama set in southern Chile&#x2019;s dazzling millennial-
 A six-part series created for top Czech domestic streamer One Play based on the true story of Zdenek Koubek, a Czech intersex athlete who in 1934 won the 800 meters at the Women&#x2019;s World Games in London, but gave up fame to live as a man. &#x201C;Our hero doesn't fall apart under hardship but tackles it head-on and never feels sorry for himself. Despite everything he has to go through as a woman, he is glad to be alive and says 'yes' to life,&#x201D; adds writer director Dan Wlodarczyk.
 
 ============================================================
-[6] 'Woman Unknown,' 'Coward' Actors Among 2027 European Shooting Stars
+[7] 'Woman Unknown,' 'Coward' Actors Among 2027 European Shooting Stars
 Source: The Hollywood Reporter | Status: expanded | Words: 552
 Published: 2026-12-17T10:59:46+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/european-shooting-stars-2027-woman-unknown-coward-1236779165
@@ -275,7 +299,7 @@ Another actor/singer from the Baltics, Domantas Starkauskas of Lithuania attract
 And Norwegian actress Sarah Francesca Br&#xE6;nne, whose film credits include Kristoffer Borgli&#x2019;s Sick of Myself (2022) Brwa Vahabpour&#x2019;s My Uncle Jens (2025) and, this year, the starring role in Rikke Gregersen&#x2019;s debut feature Almost There.
 
 ============================================================
-[7] The Santa Clause: 3 Things That Still Don’t Make Sense About Tim Allen's Classic After 32 Years
+[8] The Santa Clause: 3 Things That Still Don’t Make Sense About Tim Allen's Classic After 32 Years
 Source: ComicBook.com | Status: expanded | Words: 831
 Published: 2026-12-17T10:39:00+00:00
 URL: https://comicbook.com/movies/list/the-santa-clause-3-things-that-still-dont-make-sense-about-tim-allens-classic-after-32-years
@@ -307,7 +331,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’
+[9] Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’
 Source: Variety | Status: expanded | Words: 336
 Published: 2026-12-17T10:24:49+00:00
 URL: https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767
@@ -331,7 +355,7 @@ Villeneuve revealed that 1965's &#x201C;Thunderball&#x201D; was his favorite fil
 The next movie in the spy franchise will be written by Steven Knight, and produced by David Heyman and Amy Pascal.
 
 ============================================================
-[9] Owen Cooper Confirmed as Lead in Ridley Scott's 'Treasure Island' Movie With Hugh Jackman, Hugh Grant
+[10] Owen Cooper Confirmed as Lead in Ridley Scott's 'Treasure Island' Movie With Hugh Jackman, Hugh Grant
 Source: The Hollywood Reporter | Status: expanded | Words: 381
 Published: 2026-12-17T10:10:05+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137
@@ -357,7 +381,7 @@ Cooper's rise to stardom has been stratospheric post- Adolescence success. He be
 He's repped by Independent Talent Group, Public Eye Communications and Sloane, Offer, Weber & Dern.
 
 ============================================================
-[10] Netflix’s ‘Yellowstone’ Meets ‘True Detective’ Mystery Officially Removed From Top 10
+[11] Netflix’s ‘Yellowstone’ Meets ‘True Detective’ Mystery Officially Removed From Top 10
 Source: Collider | Status: summary_only | Words: 20
 Published: 2026-12-17T10:00:12+00:00
 URL: https://collider.com/heartland-netflix-mystery-loses-top-10-spot-december-2026
@@ -369,7 +393,7 @@ CONTENT / EXTRACTED DETAILS:
 Netflix's recently released mystery movie starring Jessica Chastain has lost its momentum on the streamer's viewership charts. Find out more.
 
 ============================================================
-[11] Every Movie Fan Needs to Watch HBO's 216 Minute Documentary About 1 Iconic Performer
+[12] Every Movie Fan Needs to Watch HBO's 216 Minute Documentary About 1 Iconic Performer
 Source: ComicBook.com | Status: expanded | Words: 750
 Published: 2026-12-17T09:59:00+00:00
 URL: https://comicbook.com/tv-shows/feature/every-movie-fan-needs-to-watch-hbos-216-minute-documentary-about-1-iconic-performer
@@ -399,7 +423,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[12] Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment
+[13] Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment
 Source: Variety | Status: expanded | Words: 307
 Published: 2026-12-17T09:50:14+00:00
 URL: https://variety.com/2026/tv/global/sky-italia-italian-broadcaster-rai-fabrizio-salini-evp-1236977729
@@ -421,7 +445,7 @@ At the Italian unit of the Comcast-owned pay-TV service, Salini will lead the un
 Salini's mandate is to try to bolster Sky&#x2019;s market position &#x2013; which is currently quite stable at roughly 4 million subscribers &#x2013; while "nurturing internal talent and expertise, and continuing to foster cross-functional collaboration among the various editorial teams," the statement said.
 
 ============================================================
-[13] 'Dune: Part Three' Spicing Up $17M+ U.S. Previews - Box Office Update
+[14] 'Dune: Part Three' Spicing Up $17M+ U.S. Previews - Box Office Update
 Source: Deadline | Status: expanded | Words: 564
 Published: 2026-12-17T09:46:00+00:00
 URL: https://deadline.com/2026/12/box-office-dune-part-three-1237252966
@@ -441,7 +465,7 @@ Critics are enjoying the third storming of the Sandworm better than Doomsday, 78
 Presales for Dune 3 stood at $66.5M in North America and $56M overseas as of late Tuesday. The pic, booked in 79 territories, is expected to open to $100M at the overseas B.O. China will open on Dec. 31. Dune 3 's main spice at the box office this weekend comes from Imax. Warner Bros reported back in April that the initial batch of Imax 70MM tickets sold out in London and North America (at that time one show a day at 19 locations went on sale).
 
 ============================================================
-[14] Dominic Cooper-Led Drama 'The Lightkeeper' Gets Sales Deal Ahead Of EFM
+[15] Dominic Cooper-Led Drama 'The Lightkeeper' Gets Sales Deal Ahead Of EFM
 Source: Deadline | Status: expanded | Words: 558
 Published: 2026-12-17T09:40:03+00:00
 URL: https://deadline.com/2026/12/dominic-cooper-film-lightkeeper-sales-deal-efm-1237252980
@@ -469,7 +493,7 @@ Caroline Stern, Canoe Film, said: &#x201C; The Lightkeeper brings together so ma
 The producers added: &#x201C;Caroline&#x2019;s extensive international experience and understanding of the global independent film marketplace make her a natural partner for The Lightkeeper . Following the film&#x2019;s journey on the international festival circuit, we are excited to be working with Canoe to bring the film to audiences around the world.&#x201D;
 
 ============================================================
-[15] This MCU Movie Had The Best Build-Up For Thanos &#038; He Doesn't Even Appear In It
+[16] This MCU Movie Had The Best Build-Up For Thanos &#038; He Doesn't Even Appear In It
 Source: ComicBook.com | Status: expanded | Words: 878
 Published: 2026-12-17T09:18:00+00:00
 URL: https://comicbook.com/movies/feature/this-mcu-movie-had-the-best-build-up-for-thanos-he-doesnt-even-appear-in-it
@@ -501,7 +525,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[16] Jimmy Kimmel Thanks Trump for ABC Show Renewal: 'Without You, I Would Be at Home Enjoying My Life'
+[17] Jimmy Kimmel Thanks Trump for ABC Show Renewal: 'Without You, I Would Be at Home Enjoying My Life'
 Source: Variety | Status: expanded | Words: 284
 Published: 2026-12-17T09:16:16+00:00
 URL: https://variety.com/2026/tv/global/jimmy-kimmel-thanks-trump-abc-show-renewal-1236977734
@@ -527,7 +551,7 @@ It also comes more than a year after ABC briefly pulled Kimmel off the air over 
 Under the terms of his new deal, Kimmel reportedly took a pay cut, while ABC will stop airing new episodes during his summer break, when guest hosts such as Anthony Anderson and Rosie O'Donnell have typically filled in for him.
 
 ============================================================
-[17] Christopher Nolan Talks British Film &#038; His Relationship With The Local Industry At BFI Q&#038;A
+[18] Christopher Nolan Talks British Film &#038; His Relationship With The Local Industry At BFI Q&#038;A
 Source: Deadline | Status: expanded | Words: 667
 Published: 2026-12-17T09:13:41+00:00
 URL: https://deadline.com/2026/12/christopher-nolan-british-film-bfi-richard-curtis-1237252970
@@ -555,7 +579,7 @@ Nolan continued: &#x201C;Hollywood is just really good at what it does. I don&#x
 In March, the BFI announced that Nolan&#x2019;s Odyssey was now the most successful title at its BFI IMAX venue. At the time, BFI IMAX had sold more than 101,000 admissions for the movie, generating &#xA3;2,683,987 gross in ticket sales from a single screen and achieving a 95% occupancy rate across all showtimes currently on sale &#x2013; making it the cinema&#x2019;s highest-grossing film ever. The film overtook James Cameron&#x2019;s 2009 Avatar to claim the crown at the venue. The BFI IMAX at Waterloo in London is the UK&#x2019;s biggest cinema screen.
 
 ============================================================
-[18] Former TikTok Europe Boss To Run Commercial For Global
+[19] Former TikTok Europe Boss To Run Commercial For Global
 Source: Deadline | Status: expanded | Words: 287
 Published: 2026-12-17T09:00:12+00:00
 URL: https://deadline.com/2026/12/global-chief-commercial-officer-stuart-flint-tiktok-europe-1237252964
@@ -577,7 +601,7 @@ Describing itself as the largest radio company in the UK and Europe, Global owns
 Pitts said: "Stuart is an exceptional commercial leader with a track record of building teams, developing partnerships and growing businesses at scale. He brings experience across both established media and some of the world&#x2019;s most innovative digital platforms, and I&#x2019;m delighted he&#x2019;s joining the Global family."
 
 ============================================================
-[19] 7 Years Ago, The Biggest Live-Action Superhero Crossover Released With Over 60 Different Characters &#038; It's Not Endgame
+[20] 7 Years Ago, The Biggest Live-Action Superhero Crossover Released With Over 60 Different Characters &#038; It's Not Endgame
 Source: ComicBook.com | Status: expanded | Words: 915
 Published: 2026-12-17T08:38:00+00:00
 URL: https://comicbook.com/tv-shows/feature/7-years-ago-the-biggest-live-action-superhero-crossover-released-featured-over-60-different-characters
@@ -611,7 +635,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] The 25 Best Film Performances of 2026
+[21] The 25 Best Film Performances of 2026
 Source: The Hollywood Reporter | Status: expanded | Words: 2756
 Published: 2026-12-17T08:23:13+00:00
 URL: https://www.hollywoodreporter.com/lists/best-film-performances-2026
@@ -709,7 +733,7 @@ Gregg Araki is back in vintage form , and Wilde slides right onto his mischievou
 Wilde — also fantastic in The Invite — is fearless, funny and aggressively sexy as the imperious dominatrix and shameless manipulator. Erika’s revealing outfits are only slightly less confronting than her artworks (an example of the latter: an XL vagina made primarily of chewing gum). Wilde makes the perfect surrogate for Araki and his good-natured intergenerational teasing when the gloriously depraved Erika rolls her eyes at the absurd contradictions of Gen Z’s chronic FOMO and their “retro sex negativity.”
 
 ============================================================
-[21] Netflix’s ‘Unaccustomed Earth’ Quietly Reworks a Bestseller Into a Compelling Adaptation | Review
+[22] Netflix’s ‘Unaccustomed Earth’ Quietly Reworks a Bestseller Into a Compelling Adaptation | Review
 Source: Collider | Status: summary_only | Words: 18
 Published: 2026-12-17T08:01:12+00:00
 URL: https://collider.com/unaccustomed-earth-netflix-review-freida-pinto
@@ -721,7 +745,7 @@ CONTENT / EXTRACTED DETAILS:
 Freida Pinto is the heart of Netflix's Unaccustomed Earth, a compelling drama adaptation about love, family, and secrets.
 
 ============================================================
-[22] 'Unaccustomed Earth' Review: Freida Pinto and Sarayu Blue Lead Netflix's Listless, Graceless Jhumpa Lahiri Adaptation
+[23] 'Unaccustomed Earth' Review: Freida Pinto and Sarayu Blue Lead Netflix's Listless, Graceless Jhumpa Lahiri Adaptation
 Source: The Hollywood Reporter | Status: expanded | Words: 1166
 Published: 2026-12-17T08:01:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775
@@ -757,7 +781,7 @@ It&#x2019;s as if the further Unaccustomed Earth moves from its center of gravit
 Theirs is a relationship built entirely on generically lovelorn gazes and generically steamy make-out scenes, without any of the specificity to make us believe they&#x2019;re uniquely suited for one another, or any of the ease and joy to make us believe they would truly make each other happy. Yet we are meant to believe it&#x2019;s powerful enough to be worth destroying the world, or at least their little corner of Boston&#x2019;s tightly interwoven Indian community. If this is what true love looks like, full of torture but lacking in texture, maybe we&#x2019;d all be better off alone.
 
 ============================================================
-[23] ‘Unaccustomed Earth’ Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship
+[24] ‘Unaccustomed Earth’ Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship
 Source: Variety | Status: expanded | Words: 725
 Published: 2026-12-17T08:01:00+00:00
 URL: https://variety.com/2026/tv/reviews/unaccustomed-earth-review-netflix-1236973989
@@ -771,7 +795,7 @@ The lives we hope to live aren&#x2019;t always the lives we're expected to live.
 &#x201C;Unaccustomed Earth&#x201D; is now streaming on Netflix.
 
 ============================================================
-[24] Cast &#038; Crew On Hugh Bonneville Film 'Tragedy Man' Face Wait For Payment Amid Funding Issues
+[25] Cast &#038; Crew On Hugh Bonneville Film 'Tragedy Man' Face Wait For Payment Amid Funding Issues
 Source: Deadline | Status: expanded | Words: 787
 Published: 2026-12-17T07:50:20+00:00
 URL: https://deadline.com/2026/12/cast-crew-hugh-bonneville-film-tragedy-man-payment-delay-1237251866
@@ -813,7 +837,7 @@ Set against 1960s London and the haunted countryside of East Anglia, Tragedy Man
 Denton plays Reeves, while Downie is attached as Price. Bonneville stars as British producer and distributor Tony Tenser.
 
 ============================================================
-[25] Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi's Farewell Tour in Prime Video Documentary: 'A Truly Precious Opportunity' (EXCLUSIVE)
+[26] Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi's Farewell Tour in Prime Video Documentary: 'A Truly Precious Opportunity' (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 1492
 Published: 2026-12-17T07:42:37+00:00
 URL: https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698
@@ -887,7 +911,7 @@ Kore-eda started out in documentary before moving to fiction.
 "In that sense, the five characters this time were all very distinctive, and I think it was wonderful casting that allowed each of them to be portrayed distinctly," Kore-eda adds.
 
 ============================================================
-[26] Shinkai Makoto Reveals 'Suzume' Follow-Up Is Titled 'Window Between Us,' Sets 2027 Japan Release
+[27] Shinkai Makoto Reveals 'Suzume' Follow-Up Is Titled 'Window Between Us,' Sets 2027 Japan Release
 Source: Variety | Status: expanded | Words: 582
 Published: 2026-12-17T06:59:20+00:00
 URL: https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683
@@ -917,7 +941,7 @@ Shinkai, a native of Nagano Prefecture, started out in 2002 with "Voices of a Di
 Crunchyroll's theatrical arm has released 12 of the 20 highest-grossing anime films in U.S. box office history, among them "Suzume" and "Demon Slayer: Kimetsu no Yaiba Infinity Castle."
 
 ============================================================
-[27] Adivi Sesh's Agent Gopi Look in Spy Sequel 'G2' Unveiled by Emraan Hashmi, Wamiqa Gabbi
+[28] Adivi Sesh's Agent Gopi Look in Spy Sequel 'G2' Unveiled by Emraan Hashmi, Wamiqa Gabbi
 Source: Variety | Status: expanded | Words: 470
 Published: 2026-12-17T06:39:07+00:00
 URL: https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674
@@ -943,7 +967,7 @@ Sesh co-wrote the screenplay with Sirigineedi. T.G. Vishwa Prasad, Abhishek Agar
 "Goodachari" played in Telugu, the language of the southern states of Andhra Pradesh and Telangana. The sequel will be released in both Telugu and Hindi, a move meant to carry the franchise well beyond the audience the original reached.
 
 ============================================================
-[28] Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’
+[29] Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’
 Source: Variety | Status: expanded | Words: 581
 Published: 2026-12-17T06:07:35+00:00
 URL: https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658
@@ -971,7 +995,7 @@ Beyond the &#x201C;Devil Wears Prada&#x201D; actress, the "Narnia" cast is round
 &#x201C;Narnia: The Magician&#x2019;s Nephew&#x201D; will be released exclusively in theaters on Feb. 12 before hitting Netflix on April 2.
 
 ============================================================
-[29] Crunchyroll Reveals Makoto Shinkai's Next Film As 'Window Between Us'
+[30] Crunchyroll Reveals Makoto Shinkai's Next Film As 'Window Between Us'
 Source: Deadline | Status: expanded | Words: 360
 Published: 2026-12-17T05:30:00+00:00
 URL: https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865
@@ -995,7 +1019,7 @@ Makoto said in a statement, "I have visited many countries and connected with so
 Distributed by Crunchyroll and Sony Pictures Entertainment worldwide, North American and international release dates will be announced soon.
 
 ============================================================
-[30] All 4 Quentin Tarantino Crime Thriller Movies, Ranked
+[31] All 4 Quentin Tarantino Crime Thriller Movies, Ranked
 Source: Collider | Status: expanded | Words: 3507
 Published: 2026-12-17T05:26:12+00:00
 URL: https://collider.com/quentin-tarantino-best-crime-thrillers-ranked-list
@@ -1025,7 +1049,7 @@ Image via Miramax Kill Bill may be many cinema-goers' favorite Quentin Tarantino
 Pulp Fiction follows three separate stories that all revolve around one crime syndicate. These stories effortlessly intersect, raising the tension and demonstrating some of the best dialogue that Tarantino has to offer. The movie became a cultural touchstone because of how iconic it became. There would be no Kill Bill without Pulp Fiction , a movie that, no matter how much time has passed, still holds up.
 
 ============================================================
-[31] Crunchyroll Reveals Title of Makoto Shinkai's Next Anime Feature
+[32] Crunchyroll Reveals Title of Makoto Shinkai's Next Anime Feature
 Source: The Hollywood Reporter | Status: expanded | Words: 254
 Published: 2026-12-17T05:24:44+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069
@@ -1043,7 +1067,7 @@ The official synopsis for the film reads: "In a place called Asia, 200 million k
 The producers have announced that Japanese voice role of Inaho is played by Kurumi Inagaki, an up-and-coming 15-year-old Japanese actress. They add that she was selected for the lead role in this film after an audition process involving approximately 1,400 participants.
 
 ============================================================
-[32] ‘Avengers: Doomsday’: Joe Russo Shares Message To Fans Amid MCU’s Lowest Rotten Tomatoes Score: “Get Angry. Argue. Take Ownership”
+[33] ‘Avengers: Doomsday’: Joe Russo Shares Message To Fans Amid MCU’s Lowest Rotten Tomatoes Score: “Get Angry. Argue. Take Ownership”
 Source: The Playlist | Status: summary_only | Words: 103
 Published: 2026-12-17T05:13:12+00:00
 URL: https://theplaylist.net/joe-russo-avengers-doomsday-fan-message-20261217
@@ -1055,7 +1079,7 @@ CONTENT / EXTRACTED DETAILS:
 Well, this isn’t exactly how Marvel Studios hoped its big comeback would go. With “Avengers: Doomsday” sitting at 44% on Rotten Tomatoes from 193 reviews—the lowest film score in MCU history—co-director Joe Russo has shared a message encouraging fans to make up their own minds. The filmmaker insists that he and his brother, Anthony Russo , didn’t return to Marvel to play it safe. But given the film’s reception so far, it’s worth wondering whether that messaging could backfire. Continue reading ‘Avengers: Doomsday’: Joe Russo Shares Message To Fans Amid MCU’s Lowest Rotten Tomatoes Score: “Get Angry. Argue. Take Ownership” at The Playlist.
 
 ============================================================
-[33] Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”
+[34] Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”
 Source: Deadline | Status: expanded | Words: 334
 Published: 2026-12-17T05:07:44+00:00
 URL: https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932
@@ -1081,7 +1105,7 @@ There&#x2019;s also the possibility that Kimmel further extends his reign at the
 As part of today&#x2019;s deal, Kimmel is believed to have taken a pay cut and ABC will no longer air episodes over the summer, when Kimmel is off and has been replaced by guest hosts such as Anthony Anderson and Rosie O&#x2019;Donnell.
 
 ============================================================
-[34] Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’
+[35] Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’
 Source: Variety | Status: expanded | Words: 377
 Published: 2026-12-17T05:02:48+00:00
 URL: https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653
@@ -1105,7 +1129,7 @@ The iconic comedian, who starred in films including &#x201C;Jumanji,&#x201D; &#x
 &#x201C;I think for all of us [Robin&#x2019;s death] was the death of our childhood,&#x201D; Basco said. &#x201C;There&#x2019;s sadness there, also there&#x2019;s a lot of space to kinda celebrate one of the most legendary artists of our time.&#x201D;
 
 ============================================================
-[35] Peacock’s 8-Part Gritty Crime Thriller Is the Perfect Weekend Binge
+[36] Peacock’s 8-Part Gritty Crime Thriller Is the Perfect Weekend Binge
 Source: Collider | Status: summary_only | Words: 20
 Published: 2026-12-17T04:56:12+00:00
 URL: https://collider.com/peacock-best-mystery-thriller-long-bright-river-amanda-seyfried
@@ -1117,7 +1141,7 @@ CONTENT / EXTRACTED DETAILS:
 Amanda Seyfried stars in Peacock’s eight-episode crime thriller Long Bright River as a Philadelphia cop searching for her missing sister.
 
 ============================================================
-[36] Before 'Doomsday,' Paul Rudd Changed This Classic Franchise's Formula
+[37] Before 'Doomsday,' Paul Rudd Changed This Classic Franchise's Formula
 Source: Collider | Status: summary_only | Words: 26
 Published: 2026-12-17T04:53:12+00:00
 URL: https://collider.com/paul-rudd-avengers-doomsday-marvel-halloween-6-streaming-hbo-max-december-2026
@@ -1129,7 +1153,7 @@ CONTENT / EXTRACTED DETAILS:
 Before he was an MCU member, Paul Rudd joined the classic Halloween franchise in Halloween 6: The Curse of Michael Myers, now streaming on HBO Max.
 
 ============================================================
-[37] Disney+’s Overlooked 4-Part Sitcom Revival Is the Perfect Weekend Binge
+[38] Disney+’s Overlooked 4-Part Sitcom Revival Is the Perfect Weekend Binge
 Source: Collider | Status: summary_only | Words: 20
 Published: 2026-12-17T04:43:12+00:00
 URL: https://collider.com/disney-plus-malcolm-in-the-middle-sitcom-revival
@@ -1141,7 +1165,7 @@ CONTENT / EXTRACTED DETAILS:
 Malcolm in the Middle: Life’s Still Unfair revisited the most dysfunctional family in TV history, and it’s worth checking out.
 
 ============================================================
-[38] Marvel's New Setup for Avengers: Doomsday Is An Old Trick, But Does It Actually Work?
+[39] Marvel's New Setup for Avengers: Doomsday Is An Old Trick, But Does It Actually Work?
 Source: ComicBook.com | Status: expanded | Words: 790
 Published: 2026-12-17T04:35:23+00:00
 URL: https://comicbook.com/movies/feature/marvels-new-setup-for-avengers-doomsday-is-an-old-trick-but-does-it-actually-work
@@ -1169,7 +1193,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman
+[40] Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman
 Source: Variety | Status: expanded | Words: 371
 Published: 2026-12-17T04:21:55+00:00
 URL: https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638
@@ -1193,7 +1217,7 @@ Paul King will direct the film, with a script he co-wrote with Steven Levenson b
 &#x201C;Jumanji: Open World,&#x201D; Sony&#x2019;s latest release, opens Christmas Day.
 
 ============================================================
-[40] Doomsday Directors Break Silence On Negative Reviews &#038; Rally Fans: “You Didn't Want Safe”
+[41] Doomsday Directors Break Silence On Negative Reviews &#038; Rally Fans: “You Didn't Want Safe”
 Source: ComicBook.com | Status: expanded | Words: 682
 Published: 2026-12-17T04:19:36+00:00
 URL: https://comicbook.com/movies/news/doomsday-directors-break-silence-on-negative-reviews-rally-fans-you-didnt-want-safe
@@ -1221,7 +1245,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] 5 Superhero Movies That Completely Misunderstood Their Main Characters
+[42] 5 Superhero Movies That Completely Misunderstood Their Main Characters
 Source: ComicBook.com | Status: expanded | Words: 1196
 Published: 2026-12-17T04:15:15+00:00
 URL: https://comicbook.com/movies/list/5-superhero-movies-that-completely-misunderstood-their-main-characters
@@ -1259,7 +1283,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] FX's 7-Episode Thriller Miniseries From 'The OA' Creators Is the Perfect Winter Binge
+[43] FX's 7-Episode Thriller Miniseries From 'The OA' Creators Is the Perfect Winter Binge
 Source: Collider | Status: summary_only | Words: 25
 Published: 2026-12-17T04:15:12+00:00
 URL: https://collider.com/murder-at-the-end-of-the-world-fx-thriller-perfect-winter-binge
@@ -1271,7 +1295,7 @@ CONTENT / EXTRACTED DETAILS:
 FX’s A Murder at the End of the World, from the creators of The OA and starring Emma Corrin, is still the perfect winter binge.
 
 ============================================================
-[43] Sonic the Hedgehog Needs To Change Its Formula When It Comes to Jim Carrey
+[44] Sonic the Hedgehog Needs To Change Its Formula When It Comes to Jim Carrey
 Source: Collider | Status: summary_only | Words: 27
 Published: 2026-12-17T04:03:12+00:00
 URL: https://collider.com/sonic-the-hedgehog-4-trailer-jim-carrey-dr-robotnik-villain-again
@@ -1283,7 +1307,7 @@ CONTENT / EXTRACTED DETAILS:
 Jim Carrey appears to be the villain once again in Sonic the Hedgehog 4, but is this franchise returning to the same well one too many times?
 
 ============================================================
-[44] 'Survivor 52' First Look Revealed Following Season 51 Finale On CBS
+[45] 'Survivor 52' First Look Revealed Following Season 51 Finale On CBS
 Source: Deadline | Status: expanded | Words: 363
 Published: 2026-12-17T04:02:09+00:00
 URL: https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896
@@ -1311,7 +1335,7 @@ Survivor is hosted by Jeff Probst and produced by Amazon MGM Studios. Mark Burne
 Watch the Survivor 52 preview in the video below.
 
 ============================================================
-[45] 5 High Fantasy Shows From the 2010s That Are Perfect From Start to Finish
+[46] 5 High Fantasy Shows From the 2010s That Are Perfect From Start to Finish
 Source: Collider | Status: summary_only | Words: 24
 Published: 2026-12-17T04:01:12+00:00
 URL: https://collider.com/high-fantasy-shows-2010s-perfect-start-to-finish
@@ -1323,7 +1347,7 @@ CONTENT / EXTRACTED DETAILS:
 From the coming-of-age series Adventure Time to animated miniseries Over the Garden Wall, these are the most perfect high fantasy shows of the 2010s.
 
 ============================================================
-[46] Patrick Stewart’s Sci-Fi Masterpiece Is a Streaming Hit Decades After Its Debut
+[47] Patrick Stewart’s Sci-Fi Masterpiece Is a Streaming Hit Decades After Its Debut
 Source: Collider | Status: summary_only | Words: 17
 Published: 2026-12-17T03:59:12+00:00
 URL: https://collider.com/star-trek-the-next-generation-best-series-streaming-hit
@@ -1335,7 +1359,7 @@ CONTENT / EXTRACTED DETAILS:
 Star Trek: The Next Generation is thriving on streaming today thanks to its enduring characters and stories.
 
 ============================================================
-[47] Second 'Narnia' Trailer Sparks Backlash Over Meryl Streep's Aslan
+[48] Second 'Narnia' Trailer Sparks Backlash Over Meryl Streep's Aslan
 Source: The Hollywood Reporter | Status: expanded | Words: 935
 Published: 2026-12-17T03:57:04+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990
@@ -1379,7 +1403,7 @@ And user Mr. Seeb responded directly to "people complaining that aslan is too co
 Narnia: The Magician's Nephew opens in theaters Feb. 12, 2027, with IMAX sneak previews starting Feb. 10, and hits Netflix on April 2 after its theatrical run.
 
 ============================================================
-[48] ‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition
+[49] ‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition
 Source: The Hollywood Reporter | Status: expanded | Words: 3205
 Published: 2026-12-17T03:54:57+00:00
 URL: https://www.hollywoodreporter.com/lists/survivor-all-winners-list
@@ -1535,56 +1559,6 @@ Aubry Bracco was named the winner of Survivor' s landmark 50th season. She first
 After her second place finish, Bracco went on to return to the show for two more times, finally snatching a win on her fourth attempt. She place fifth on season 34 ( Game Changers ) and 16th on season 38 ( Edge of Extinction ), meaning she's had quite a well-rounded Survivor experience.
 
 Sharonda Cox is the first winner of Survivor 's Open Era, winning season 51 in a landslide 9-0 vote.
-
-============================================================
-[49] 'Survivor' Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown
-Source: The Hollywood Reporter | Status: expanded | Words: 1260
-Published: 2026-12-17T03:42:37+00:00
-URL: https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848
-------------------------------------------------------------
-SUMMARY:
-An improbable immunity win upended the endgame before three finalists with vastly different approaches to gameplay made their case for $1 million.
-
-CONTENT / EXTRACTED DETAILS:
-The first season of Survivor &#x2019;s Open Era came to a close Wednesday night, capping a season defined by fake immunity idols, a million-dollar coin flip and &#x201C;weaponized honesty.&#x201D; Yet the finale was as much about genuine relationships as strategic deception, opening with an emotional conversation between Devin Way and Angelica &#x201C;Jelly&#x201D; Loblack before pitting the two against each other in an unprecedented fire-making showdown.
-
-After two immunity challenges and the longest portion of the night devoted to making fire, Sharonda Cox emerged as the Sole Survivor over Way and Eric Macksoud, becoming the first champion of the franchise&#x2019;s newest era winning in a dominating 9-0 vote. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization("minsize") ; }); Related Stories TV 'Survivor 51' Castaway Blames "Survivor Paralysis" for Failed Attempt to Shake Up the Game TV Jamie Newton, Former 'Survivor' Player, Dies at 45
-
-Sharonda played one of the most well-rounded games of Season 51. Her ability to cultivate relationships, earn trust and deceive players without drawing much suspicion made her a formidable social and strategic player. She was instrumental in several pivotal eliminations, won three individual immunity challenges and rarely found herself in serious danger. Perhaps her greatest accomplishment was remaining relatively inconspicuous despite wielding considerable influence over the game.
-
-Few players were as willing to experiment strategically as Devin, whose philosophy of &#x201C;weaponized honesty&#x201D; proved largely effective and produced some of the season&#x2019;s most entertaining moments. His partnership with Jelly was a driving force throughout the game, and his creative use of a fake immunity idol demonstrated his ingenuity. But Devin also played with his heart on his sleeve, and his tendency to let emotion dictate his decisions occasionally left even his closest allies, Jelly and Sharonda, questioning his judgment. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
-
-Eric&#x2019;s game was defined by emotional openness and an unapologetically quirky personality. His talkative nature and endless movie and music references made him entertaining to watch, even if his humor often went over his tribemates&#x2019; heads and his exuberance occasionally wore on them. While rarely viewed as a strategic force, Eric maintained enough relationships to keep himself in the game and delivered his best challenge performance when it mattered most.
-
-The first immunity challenge of the night began with players perched atop poles in the ocean, using buckets to retrieve water and pour it down a chute to release a key. From there, they had to swim back to shore, unlock a long pole and use it to maneuver two balls along a winding, snake-shaped track. Mike took an early lead, but Sharonda edged out Jelly and Mike to claim immunity. She chose Jelly to join her for a reward of steak, wine and cheesecake.
-
-Over dinner, the two debated whether to eliminate Mike or Eric, with the Helicopter Alliance of Devin, Jelly and Sharonda seemingly intent on reaching the final three together. The alliance held firm at the first Tribal Council of the night, where Mike Pinsky was voted out, 4&#x2013;1.
-
-The final immunity challenge was a massive, multi-stage affair that required players to navigate towering obstacles, smash a crate to retrieve a key, unlock a machete, chop a rope and assemble a ladder. At the top awaited an enormous whale puzzle. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
-
-Eric surprisingly jumped out to an early lead and dominated the puzzle to secure the final immunity necklace. &#x201C;Gina, this was for you baby!&#x201D; he shouted before embracing the puzzle and laughingly declaring, &#x201C;I love whales.&#x201D;
-
-With Eric guaranteed a spot in the final three, the Helicopter Alliance scrambled. Sharonda leaned into her relationship with Eric, while Jelly and Devin tried to convince him that putting himself into fire-making would bolster his r&#xE9;sum&#xE9;.
-
-Eric wasn&#x2019;t biting. A frustrated Devin described him as the first-ever &#x201C;Survivor Frankenstein,&#x201D; a player whose confidence in his game far exceeded Devin&#x2019;s assessment of it. Eric ultimately chose Sharonda to join him, forcing Jelly and Devin into the fire-making showdown.
-
-Devin had welcomed the opportunity to make fire, while Jelly had actively tried to avoid it. Neither could have anticipated what followed.
-
-Devin got off to a fast start, but Jelly quickly established a flame of her own. Devin eventually exhausted his materials before his fire went out, while Jelly took a more methodical approach, so much so that members of the jury were shown getting up and stretching. After one hour and 38 minutes, Jelly had also exhausted her materials, forcing an unprecedented restart. It was the longest fire making challenge in Survivor history.
-
-In the second round, Devin again got off to a quick start, with Jelly not far behind. This time, Devin prevailed, making Jelly the final member of the jury. In a touching moment that bookended their emotional conversation at the start of the episode, a tearful Devin expressed his wish that they both could have won. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid3' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
-
-Both Eric and Sharonda drew parallels between their professions and their gameplay during a relatively brief Final Tribal Council. Eric explained how his experience as a licensed mental health counselor helped him form meaningful relationships. Sharonda noted that when she&#x2019;s wearing scrubs, no one necessarily knows whether she&#x2019;s a doctor, nurse or member of the custodial staff, an analogy for her approach to the game. Devin, meanwhile, cited two seemingly disparate players, Joe Hunter and Rick Devens, as his inspirations.
-
-When Mike asked how the finalists believed the jury perceived them, Devin&#x2019;s explanation that he leveraged his reputation as a liability to advance his allies&#x2019; games didn&#x2019;t appear to resonate. Eric acknowledged that he wasn&#x2019;t perceived as much of a player but argued that was intentional, making others comfortable taking him to the end.
-
-Maggie asked what part of themselves they refused to compromise. Devin cited his grandmother&#x2019;s advice to &#x201C;protect your people,&#x201D; emphasizing his loyalty to the Helicopter Alliance, while Eric championed his eccentric authenticity. But it was Sharonda who delivered the funniest line of the night. Explaining that she refused to conceal her profession, she turned to Probst and said, &#x201C;We&#x2019;re birthing a new era, the Open Era. You have to have an OB-GYN sitting here and win it. Who else is gonna catch the milly?&#x201D;
-
-Kilby closed out the questioning by asking when each finalist felt fearless in the game. Sharonda cited her transformative experience on Exile Island, Devin emphasized fearlessness as a guiding principle of his game, and Eric pointed to the final immunity challenge. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid4' ) .setTargeting( 'pos', ["btf","mid-articleX","mid"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .setLazyLoadMultiplier(2) .setClsOptimization("minsize") ; });
-
-What distinguished Sharonda Cox at Final Tribal Council was her ability to articulate the intent behind her decisions. She explained her game with confidence, humor and clarity, demonstrating that her lack of flash was a strategic choice rather than a lack of ambition. While her closest allies were often more vocal about their moves, Sharonda understood that receiving credit at Tribal Council was more important than receiving it at camp. Her victory was a fitting conclusion to a season that challenged conventional notions of what effective Survivor gameplay looks like.
-
-TOMORROW: Exit interviews with the final three players, including Season 51 winner Sharonda Cox.
 
 ============================================================
 [50] Netflix's 'The Sticks' Slammed By Humboldt Broncos Bus Crash Victim's Family
