@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T21:16:43.469Z"
+    "updated_at": "2026-12-17T21:22:43.666Z"
   },
   "articles": [
+    {
+      "id": "22fdf11b-539c-4dc2-84e2-90b8a1c6e48f",
+      "title": "The 21 Best TV Shows of 2026",
+      "summary": "If the best films of 2026 felt like they were meeting the moment—particularly attuned to the anxieties of our current age—well, television also found similarly culturally relevant ground in the messiness of our everyday lives. Things like the sins of our parents, the psychological costs of survival, the corrosive influence of money and power, and the increasingly desperate need for human connection all loomed large. And yet, for all the darkness that permeated the year’s best television, it was heartening to see the medium fulfill its capacity for empathy, humor, and tenderness. Continue reading The 21 Best TV Shows of 2026 at The Playlist.",
+      "content": "If the best films of 2026 felt like they were meeting the moment—particularly attuned to the anxieties of our current age—well, television also found similarly culturally relevant ground in the messiness of our everyday lives. Things like the sins of our parents, the psychological costs of survival, the corrosive influence of money and power, and the increasingly desperate need for human connection all loomed large. And yet, for all the darkness that permeated the year’s best television, it was heartening to see the medium fulfill its capacity for empathy, humor, and tenderness. Continue reading The 21 Best TV Shows of 2026 at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/best-tv-shows-2026-21-series-20261217",
+      "published_at": "2026-12-17T21:22:10+00:00",
+      "image_url": "https://www.youtube.com/embed/FZ3sN5E-mBU",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 104,
+      "extracted_at": "2026-12-17T21:22:29.770272+00:00",
+      "updated_at": "2026-12-17T21:22:29.770272+00:00"
+    },
     {
       "id": "ac7791fb-9b1c-44f9-aa75-8567af557ee5",
       "title": "Gold House Reaches $10 Million Deployment Goal",
@@ -727,21 +742,6 @@
       "word_count": 597,
       "extracted_at": "2026-12-17T19:14:24.055168+00:00",
       "updated_at": "2026-12-17T19:14:24.055168+00:00"
-    },
-    {
-      "id": "a2c028fd-9f33-49a1-a000-2128b8f0826d",
-      "title": "Optimum Stock Ticks Up After Pay-TV And Internet Provider's Bankruptcy Helps It Cut $18B In Debt",
-      "summary": "Shares of Optimum, the distressed pay-TV and broadband provider, surged early Thursday before settling into more modest gains after the company filed for Chapter 11 bankruptcy protection. The pre-packaged bankruptcy process will leave the company once known as Cablevision with $7.4 billion in debt, down from the prior level of $25 billion. As it sought […]",
-      "content": "Shares of Optimum , the distressed pay-TV and broadband provider, surged early Thursday before settling into more modest gains after the company filed for Chapter 11 bankruptcy protection.\n\nThe pre-packaged bankruptcy process will leave the company once known as Cablevision with $7.4 billion in debt, down from the prior level of $25 billion. As it sought to expand in recent years and needed funds for capital expenditures, Optimum took on a lot of debt at favorable interest rates, only to get squeezed when rates rose. A similar turn of events forced Echostar subsidiary Dish into Chapter 11 recently, and broadband provider Brightspeed also filed for bankruptcy this week. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories Legal Hollywood History In Motion: Technicolor Creditors Offering 'Casablanca,' 'Apocalypse Now,' Black Panther' & 'Titanic' Masters & More For Claimants News YouTube TV Raises Price Of Its Base Plan, Citing Increase In Programming Costs\n\nDuring the restructuring, Optimum will continue to operate and says customers will not experience any changes to their plans, pricing, billing or support. CEO Dennis Mathew said the reworking of the debt load is a \"defining moment,\" and he expects Optimum to \"emerge a stronger, more financially resilient company.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nEven after the day's upswing, the company's stock was still at the bargain-bin price of 47 cents, reflecting the turbulence of the past few years, which have involved the company suing its creditors and mounting marketplace pressure.\n\nWhile it is now far smaller than top-tier operators like Comcast and Charter, Optimum has a strong presence in the New York City suburbs. Once a formidable media player with a portfolio including pro sports teams, movie theaters and cable networks alongside its cable systems, Optimum had dwindled to 1.6 million residential video customers at the end of 2025. Another 3.8 million get broadband from the company. While it remains No. 3 among traditional cable distributors, it is well behind the likes of DirecTV, YouTube TV and Fubo.\n\nIn 2016, French telecom giant Altice paid $17.7 billion to acquire Cablevision, the Long Island-based empire run for decades by the Dolan family. It was rebranded as Altice USA and then last year changed its name to Optimum, mirroring its consumer brand for internet, television and wireless services.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/optimum-bankruptcy-cable-tv-internet-1237253324",
-      "published_at": "2026-12-17T19:03:56+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Optimum.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 438,
-      "extracted_at": "2026-12-17T19:10:23.452744+00:00",
-      "updated_at": "2026-12-17T19:10:23.452744+00:00"
     },
     {
       "id": "4a028223-2afd-4711-93c2-175064b8d03b",
