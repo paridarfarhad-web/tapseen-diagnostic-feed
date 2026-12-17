@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T01:27:49.624Z"
+    "updated_at": "2026-12-17T01:39:55.524Z"
   },
   "articles": [
+    {
+      "id": "ac07137f-b491-4693-9542-0dc4acb72ffb",
+      "title": "Guillermo Del Toro’s ‘Frankenstein: The Reborn Cut’ Hits Netflix On January 1 With New Footage &#038; Director’s Commentary",
+      "summary": "Fans of Guillermo del Toro will have something to look forward to on New Year’s Day. Netflix has announced that “ Frankenstein: The Reborn Cut ,” an extended version of the Oscar-winning filmmaker’s gothic horror epic, will begin streaming on January 1, 2027. In addition, the streaming service will offer a version featuring an audio commentary from the director. The extended cut runs 158 minutes, adding roughly eight minutes of footage to the original theatrical version. Continue reading Guillermo Del Toro’s ‘Frankenstein: The Reborn Cut’ Hits Netflix On January 1 With New Footage & Director’s Commentary at The Playlist.",
+      "content": "Fans of Guillermo del Toro will have something to look forward to on New Year’s Day. Netflix has announced that “ Frankenstein: The Reborn Cut ,” an extended version of the Oscar-winning filmmaker’s gothic horror epic, will begin streaming on January 1, 2027. In addition, the streaming service will offer a version featuring an audio commentary from the director. The extended cut runs 158 minutes, adding roughly eight minutes of footage to the original theatrical version. Continue reading Guillermo Del Toro’s ‘Frankenstein: The Reborn Cut’ Hits Netflix On January 1 With New Footage & Director’s Commentary at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/guillermo-del-toro-frankenstein-reborn-cut-netflix-20261216",
+      "published_at": "2026-12-17T01:38:53+00:00",
+      "image_url": "https://www.youtube.com/embed/8aulMPhE12g",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 99,
+      "extracted_at": "2026-12-17T01:39:36.89438+00:00",
+      "updated_at": "2026-12-17T01:39:36.89438+00:00"
+    },
     {
       "id": "07968a14-501d-4a69-9b67-fc0ce596d735",
       "title": "5 Terrible Spider-Man Villains That Are 1 Upgrade Away From Being Terrifying",
@@ -742,21 +757,6 @@
       "word_count": 423,
       "extracted_at": "2026-12-16T21:31:26.344773+00:00",
       "updated_at": "2026-12-16T21:31:26.344773+00:00"
-    },
-    {
-      "id": "2ab8af5e-eb96-42df-b70d-7e997b36741e",
-      "title": "Netflix Greenlights Adaptation of Ana Huang's Romance Novel 'Twisted Love'",
-      "summary": "The book is the first in the author's 'Twisted' series, a favorite in the world of BookTok.",
-      "content": "Netflix is bringing yet another romance novel to the screen. Netflix has given a greenlight to a series adaptation of Ana Huang 's popular novel Twisted Love , the streamer announced Wednesday.\n\nKelli Breslin ( You , Gossip Girl ) has signed on to showrun, write and executive produce the seven-episode drama series, based on the first book in Huang's Twisted series. The logline reads, \"When Ava's overprotective brother leaves the country for a year, he trusts one man to keep her safe: his best friend Alex Volkov, whom Ava can&#x2019;t stand. Forced proximity breaks down their icy exterior, leading to a white-hot, forbidden romance. But Alex has a secret darker than his heart that just may destroy them both.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; }); Related Stories Movies Focus Features Boards Aneesh Chaganty's 'Citizen' Heist Film TV 'Maxton Hall' Season 3 Stars Harriet Herbig-Matten and Damian Hardung Unpack That Emotional Lake Scene\n\nTwisted Love is the latest romance novel to land at Netflix. The streamer has Carly Fortune's This Summer Will Be Different and Grace Hannah's Icebreaker also coming down the pipeline.\n\n\"Adapting Twisted Love for Netflix has been the swoon-worthy ride of a lifetime,&#x201D; Breslin told Netflix's Tudum. &#x201C;As an avid spicy romance reader myself, it&#x2019;s a dream to be able to bring this genre to life &#x2014; and to be so lovingly welcomed into the Ana Huang universe.\"\n\nShe adds, \"This series has had romance fans in a&#x2026; chokehold for years and I&#x2019;m honored to have a hand in getting that grip around the throats of a wider audience.\"\n\nEmily Levitan for Chapter Two Productions and Huang will executive produce. Breslin is represented by Independent Artist Group and Sloane, Offer, Weber and Dern. Huang is represented by Independent Artist Group.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670",
-      "published_at": "2026-12-16T21:26:34+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 308,
-      "extracted_at": "2026-12-16T21:27:27.11852+00:00",
-      "updated_at": "2026-12-16T21:27:27.11852+00:00"
     }
   ]
 }
