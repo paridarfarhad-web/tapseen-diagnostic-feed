@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T18:16:37.039Z"
+    "updated_at": "2026-12-17T18:20:37.984Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 617,
       "extracted_at": "2026-12-17T18:16:22.049621+00:00",
       "updated_at": "2026-12-17T18:16:22.049621+00:00"
+    },
+    {
+      "id": "ab61d16a-c053-4dcb-9816-23c87dffd0db",
+      "title": "Patrick Stewart Did A Holiday Special Before His Passing, And You Can Watch It Right Now",
+      "summary": "I can't wait to check this out.",
+      "content": "Patrick Stewart's passing was a devastating blow to the acting world, but because he dedicated his life to his work, there are still things coming out with his name attached. There's the obvious headline-making appearance in Avengers: Doomsday , but for those looking for something more in line with the holidays, we also have a Christmas special!\n\nIt was confirmed ahead of release that Ted: The Animated Series would feature Patrick Stewart on the show. Co-creator Brad Walsh talked to Animation Magazine about bringing him in and noted that the Christmas episode he's featured in is \"really special.\" Here's what he said:\n\nSeth MacFarlane was one of many to share a heartfelt tribute to Patrick Stewart, as someone who went from being a big Trekkie to an eventual collaborator with the legend. It's good to hear they were able to rope him into doing an episode for Ted: The Animated Series .\n\nEight episodes of Ted: The Animated Series are available right now with a Peacock subscription . The series is a sequel to the movies and picks up with Ted and John navigating their lives with families while still doing all the wild antics they got up to as best friends. I still can't get over the fact that a stuffed bear has a wife and family, but am so excited to see how that all plays out.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/patrick-stewart-did-holiday-special-before-his-passing-you-can-watch-it-right-now",
+      "published_at": "2026-12-17T18:13:20+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/o7x9hdjt7rs5eEnRA7m3hf-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 229,
+      "extracted_at": "2026-12-17T18:20:21.430965+00:00",
+      "updated_at": "2026-12-17T18:20:21.430965+00:00"
     },
     {
       "id": "73b2b24a-bd52-4691-8737-82433dd4fdb0",
@@ -727,21 +742,6 @@
       "word_count": 788,
       "extracted_at": "2026-12-17T17:02:20.274404+00:00",
       "updated_at": "2026-12-17T17:02:20.274404+00:00"
-    },
-    {
-      "id": "4ff4ad06-6f51-425a-93fb-2cd7e6304dbd",
-      "title": "Tom Brady To Narrate 'Escape From Extinction: Regenesis' Documentary From Global Humane Society",
-      "summary": "EXCLUSIVE: Tom Brady is lending his voice to the Global Humane Society's latest documentary on the efforts to save at-risk, critically endangered and even extinct species. Escape from Extinction: Regenesis, which is targeting an Earth Day 2027 release date, is the third installment in the Escape from Extinction documentary series. It follows a global cohort […]",
-      "content": "EXCLUSIVE: Tom Brady is lending his voice to the Global Humane Society's latest documentary on the efforts to save at-risk, critically endangered and even extinct species.\n\nEscape from Extinction: Regenesis , which is targeting an Earth Day 2027 release date, is the third installment in the Escape from Extinction documentary series. It follows a global cohort of scientists, technology leaders and veterinary behaviorists united by one mission: saving endangered species.\n\nFrom bespoke healthcare devices and innovative vaccine protocols to genome editing and de-extinction, the film showcases the remarkable possibilities emerging at the intersection of science, technology and conservation, and makes the case for urgent investment in these innovations to protect global biodiversity. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; }); Related Stories Documentary Dubai Basketball Doc In Works From Tom Brady's Shadow Lion News Comedian Jeff Ross Talks Roast Culture Evolution, Lessons In Manifesting From Jim Carrey & How Broadway Debut With 'Take A Banana For The Ride' \"Helped Cure\" Him Of Cancer\n\n&#x201C;I want my kids to grow up in a world where extraordinary animals are part of their lives, not just something they see in old footage,&#x201D; seven-time Super Bowl champ Brady said in a statement. &#x201C;That&#x2019;s why I wanted to help tell this story. The people in this film are taking on enormous challenges with ingenuity and heart. I hope audiences leave inspired by what&#x2019;s possible&#x2014;and ready to help.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nRegenesis features leading innovators in the field, including Vantara and Colossal Biosciences, whose pioneering work demonstrates how specialized animal care and advancements in science can be applied to the challenge of species survival.\n\nIt arrives as roughly one million species are currently threatened with extinction, and scientists warn that the pace of loss is accelerating. Regenesis also aims to underscore that technology and compassionate animal care can be powerful allies in turning the tide.\n\n&#x201C;Extinction is not inevitable, and innovation is giving us tools we never had before to prevent it and, in some cases, even reverse it,&#x201D; Dr. Robin Ganzert, President and CEO of Global Humane Society and creator of the Escape from Extinction series said in a statement. &#x201C;Scientific discoveries are opening a path to bring species back from the brink. This film shows that these breakthroughs are within reach, but only if we invest in them. We hope this film inspires audiences to become part of the solution.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nAdds Ben Lamm, Co-Founder and CEO of Colossal Biosciences: &#x201C;American Humane Society understands that scientific ambition and animal welfare must advance together. We&#x2019;re proud to work alongside a team that shares our commitment to protecting animals and exploring what innovation can make possible. We&#x2019;re the first generation with the technology to give some of the species we&#x2019;ve lost a second chance&#x2014;and use those same breakthroughs to protect animals still fighting for survival. This film brings that mission to life, introduces the people doing that work, and challenges all of us to think bigger about what conservation can achieve.&#x201D;\n\nEscape from Extinction: Regenesis is directed and produced by Matthew Brady through his MRB Productions shingle and is in association with Tom Brady&#x2019;s Shadow Lion Productions.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/tom-brady-narrate-escape-from-extinction-regenesis-doc-1237252986",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-17T104924.385.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 603,
-      "extracted_at": "2026-12-17T17:02:21.222862+00:00",
-      "updated_at": "2026-12-17T17:02:21.222862+00:00"
     },
     {
       "id": "c92336d6-cbb0-45c3-8828-2051216add0d",
