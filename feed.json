@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T12:14:19.874Z"
+    "updated_at": "2026-12-17T12:40:20.965Z"
   },
   "articles": [
+    {
+      "id": "6fb33e39-ad6a-4c56-81b7-fd49b12f6cb0",
+      "title": "Germany's Far Right AfD Takes First Step Toward Dismantling Public Broadcasting System",
+      "summary": "Germany’s far-right political party AfD has taken its first step in dismantling the country’s public broadcasting system. Last week, AfD took control of the government for Saxony-Anhalt - the first time since the Nazi era that a far-right party has gained power in one of Germany’s 16 federal states. The state parliament in Magdeburg on […]",
+      "content": "Germany&#x2019;s far-right political party AfD has taken its first step in dismantling the country&#x2019;s public broadcasting system.\n\nLast week, AfD took control of the government for Saxony-Anhalt - the first time since the Nazi era that a far-right party has gained power in one of Germany&#x2019;s 16 federal states.\n\nThe state parliament in Magdeburg on Wednesday voted to scrap its contract with the public broadcasters when the current version runs out at the end of 2029. AfD pushed through the measure with the support of the left-wing party BSW. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; }); Related Stories 'Practical Magical 2' Sets HBO Max Streaming Release Date\n\nThe contract defines the terms of funding for the national public broadcasters, ARD and ZDF , the public radio broadcaster Deutschlandradio, and regional broadcasters, such as MDR, which serves the eastern states of Saxony-Anhalt, Saxony and Thuringia.\n\nThe heads of ARD, ZDF and Deutschlandradio issued a joint statement before the vote, stating, \"This decision would send a wrong signal for the entire German media system. It is an attempt to switch off the public's voice.\" It added that the move was an attack on \"people's right to form their own opinions freely and independently.\"\n\nThe newly elected state premier in Saxony-Anhalt, Ulrich Siegmund, said, \"Terminating these treaties is the only real way to kick-start fundamental reform across Germany.\"\n\nThe AfD wants to replace the current public broadcasting structures with a much smaller system it calls \"Grundfunk,\" which roughly translates as \"basic broadcasting.\"\n\nIt says the public broadcasters are bloated, its management is overpaid, and they produce content that the public does not want and that some cannot afford. The AfD also accuses broadcasters of political bias and of censoring opinions they disagree with. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nEach household in Germany is required to pay a monthly fee of &#x20AC;18.36 ($19.65) to pay for the public broadcasters. The AfD would lower that fee and would make it optional and based on a subscription model.\n\nGermany's constitution, however, dictates that some form of public-service broadcasting be maintained, so any attempt to dismantle the present system will very likely be challenged in the courts.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/global/germany-afd-public-broadcasters-1236977837",
+      "published_at": "2026-12-17T12:38:57+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/GERMANY-POLITICS-PARLIAMENT-SAXONY-ANHALT-1000.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 390,
+      "extracted_at": "2026-12-17T12:40:07.829914+00:00",
+      "updated_at": "2026-12-17T12:40:07.829914+00:00"
+    },
     {
       "id": "28559cd2-f3dd-445c-92ca-30ab594e5c3f",
       "title": "BBC Warns Jewish Staff Not To Share \"Confidential\" Information With External Antisemitism Inquiry",
@@ -727,21 +742,6 @@
       "word_count": 1196,
       "extracted_at": "2026-12-17T04:15:42.788905+00:00",
       "updated_at": "2026-12-17T04:15:42.788905+00:00"
-    },
-    {
-      "id": "1601c240-16e2-452c-84b6-47f9f98fc4c2",
-      "title": "FX's 7-Episode Thriller Miniseries From 'The OA' Creators Is the Perfect Winter Binge",
-      "summary": "FX’s A Murder at the End of the World, from the creators of The OA and starring Emma Corrin, is still the perfect winter binge.",
-      "content": "FX’s A Murder at the End of the World, from the creators of The OA and starring Emma Corrin, is still the perfect winter binge.",
-      "source": "Collider",
-      "source_url": "https://collider.com/murder-at-the-end-of-the-world-fx-thriller-perfect-winter-binge",
-      "published_at": "2026-12-17T04:15:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 25,
-      "extracted_at": "2026-12-17T10:50:11.722652+00:00",
-      "updated_at": "2026-12-17T10:50:11.722652+00:00"
     },
     {
       "id": "c92336d6-cbb0-45c3-8828-2051216add0d",
