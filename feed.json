@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T00:19:47.315Z"
+    "updated_at": "2026-12-17T00:21:46.759Z"
   },
   "articles": [
+    {
+      "id": "372c0992-f1ae-40a3-9c71-1d25439a45eb",
+      "title": "Sex Pistols' Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
+      "summary": "The Sex Pistols' Steve Jones was rushed to a hospital on Tuesday in Portsmouth, England as he reportedly suffered heart issues moments before the band was set to perform. Around 45 minutes before the punk band was scheduled to take the stage at Portsmouth Guildhall, lead singer Frank Carter told the audience that the guitarist […]",
+      "content": "The Sex Pistols ' Steve Jones was rushed to a hospital on Tuesday in Portsmouth, England as he reportedly suffered heart issues moments before the band was set to perform.\n\nAround 45 minutes before the punk band was scheduled to take the stage at Portsmouth Guildhall, lead singer Frank Carter told the audience that the guitarist had been hospitalized, to which a fan asked if Jones was alright.\n\n\"I don't know. He's going to hospital. He's going to be in hospital overnight at least,\" Carter told fans, according to Metro . \"I'm gutted for you, I'm gutted for him, I'm gutted for all of us.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nJones' hospitalization comes after he suffered a heart attack in 2019. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nCarter added, \"I hope he gets better soon too.\"\n\nMarking Carter's last performance with the Pistols, standing in for Johnny Rotten, he said , \"Thank you. For the last two-and-a-half years, you've been amazing. From me, and from them, I'm very sorry. We love you all.\"\n\nThe Sex Pistols' Lap of Honour UK Tour kicked off earlier this month in Leeds, celebrating 50 years of punk. With Wednesday's Bristol show canceled as well, the tour is scheduled to resume Friday in London.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695",
+      "published_at": "2026-12-17T00:21:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1398891735.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 270,
+      "extracted_at": "2026-12-17T00:21:34.814484+00:00",
+      "updated_at": "2026-12-17T00:21:34.814484+00:00"
+    },
     {
       "id": "ce459592-c88b-4f1c-ac9b-34ee3253f64d",
       "title": "Five Things to Know About the States’ Lawsuit Against the AI Giants",
@@ -742,21 +757,6 @@
       "word_count": 455,
       "extracted_at": "2026-12-16T20:41:25.297366+00:00",
       "updated_at": "2026-12-16T20:41:25.297366+00:00"
-    },
-    {
-      "id": "f875fa03-f27d-4578-83af-8eaeab7d1c4e",
-      "title": "I Thought Robert Downey Jr. Crushed It As Doctor Doom, But How Difficult Was It To Film Him In A Mask?",
-      "summary": "Doomsday's biggest name is hiding behind a mask.",
-      "content": "I was lucky enough to catch Avengers: Doomsday at the Los Angeles World Premiere on Monday, and I can’t stop thinking about everything that goes down in the latest of new Marvel movies . The MCU epic is full of awesome action and surprises, but one major highlight is Robert Downey Jr .’s performance as Doctor Doom. It crossed my mind that it couldn’t have been easy for the Russo Brothers to film the masked villain, and CinemaBlend spoke to the filmmakers about the unique challenge.\n\nIt really is impressive how much Downey Jr. is able to accomplish with his eyes alone as Doctor Doom. The directors made sure to dial in on this when framing the shots for the character’s scenes. The decision to shoot Doom up close makes for some really intriguing sequences. As Joe Russo added:\n\nAs Joe Russo says, Doctor Doom’s performance is somewhat reminiscent of a classical form of Japanese theater called Kabuki, where its performers wear elaborate makeup or masks when performing. RDJ’s role as Doom allows the Iron Man actor to transform into a completely different character in the MCU the Avengers don’t recognize.\n\nVictor Von Doom wears the mask because his face has become heavily disfigured after surviving a catastrophic experiment. Anthony Russo also said this about filming the character for Doomsday :\n\nI was a fan of Avengers: Doomsday , but it’s unsurprising to me that it’s been met with polarizing reactions so far . There’s a lot of characters to juggle, confusing timelines to keep track of and its the 39th film in the Marvel Cinematic Universe. But if you’ve been a longtime fan of the franchise I wouldn’t stop yourself from checking it out. There’s a lot of exciting scenes to uncover, many of which involving our favorite characters interacting with Doctor Doom.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/i-thought-robert-downey-jr-crushed-doctor-doom-how-difficult-film-mask-russos-interview",
-      "published_at": "2026-12-16T20:37:43+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/vAuMyFniMvz9Eih7mg4taE-1920-80.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 304,
-      "extracted_at": "2026-12-16T20:39:23.888908+00:00",
-      "updated_at": "2026-12-16T20:39:23.888908+00:00"
     }
   ]
 }
