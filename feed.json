@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-17T18:58:43.748Z"
+    "updated_at": "2026-12-17T19:02:42.627Z"
   },
   "articles": [
+    {
+      "id": "3260c6f0-8e90-4df6-a56a-0f6e8ee89ba6",
+      "title": "Matthew McConaughey Sets Rom-Com Return to Play President for Netflix's 'Affairs of State' With Rosamund Pike",
+      "summary": "Emma Holly Jones helms the feature from a script by former Obama staffer Pat Cunnane.",
+      "content": "Matthew McConaughey is returning to the world of romantic comedy, this time as the commander in chief.\n\nMcConaughey and Rosamund Pike are set to star in Netflix 's Affairs of the State from filmmaker Emma Holly Jones. Pat Cunnane, a former staffer in the Obama administration, penned the script for the project that counts Eric Fellner and Tim Bevan for Working Title and Tim and Trevor White for Star Thrower as producers.\n\nAffairs of the State centers on McConaughey as the U.S. president and Pike as the new British Prime Minister, with the public unaware that the pair used to be in love. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .setClsOptimization(\"minsize\") ; });\n\nMcConaughey is known for popular rom-coms such as How to Lose a Guy in 10 Days and The Wedding Planner but has not returned to the genre in many years.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/matthew-mcconaughey-rom-com-netflix-affairs-of-state-pike-1236779401",
+      "published_at": "2026-12-17T19:00:33+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 154,
+      "extracted_at": "2026-12-17T19:02:24.112463+00:00",
+      "updated_at": "2026-12-17T19:02:24.112463+00:00"
+    },
     {
       "id": "7361cf8a-9486-4437-a23a-5306d6eac61e",
       "title": "Michael Durrell, 'Beverly Hills, 90210' and 'Matlock' Actor, Dies at 87",
@@ -727,21 +742,6 @@
       "word_count": 537,
       "extracted_at": "2026-12-17T17:32:20.350834+00:00",
       "updated_at": "2026-12-17T17:32:20.350834+00:00"
-    },
-    {
-      "id": "a86f9d80-7882-475b-89f8-0e1a05880f6d",
-      "title": "Denis Villeneuve Says That Robert Pattinson's James Bond Will Be \"A Rock And Roll Star\" Who's \"Extremely Magnetic\" With An \"Inner Darkness\"",
-      "summary": "It's been a month since Robert Pattinson was officially cast as James Bond in Denis Villeneuve 's upcoming twenty-sixth film in the storied franchise, and the consensus response is overall pretty positive. If anything, Pattinson as Bond is intriguing, and that's a quality that, say, Callum Turner , didn't bring to the proceedings. Some of us like Villeneuve's original choice better, but Pattinson will bring a deliberately different energy to the iconic character. Continue reading Denis Villeneuve Says That Robert Pattinson's James Bond Will Be \"A Rock And Roll Star\" Who's \"Extremely Magnetic\" With An \"Inner Darkness\" at The Playlist.",
-      "content": "It's been a month since Robert Pattinson was officially cast as James Bond in Denis Villeneuve 's upcoming twenty-sixth film in the storied franchise, and the consensus response is overall pretty positive. If anything, Pattinson as Bond is intriguing, and that's a quality that, say, Callum Turner , didn't bring to the proceedings. Some of us like Villeneuve's original choice better, but Pattinson will bring a deliberately different energy to the iconic character. Continue reading Denis Villeneuve Says That Robert Pattinson's James Bond Will Be \"A Rock And Roll Star\" Who's \"Extremely Magnetic\" With An \"Inner Darkness\" at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/denis-villeneuve-james-bond-inner-darkness-rock-and-roll-star-20261217",
-      "published_at": "2026-12-17T17:23:38+00:00",
-      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/11/17104341/robert-pattinson-denis-villenueve-dune-james-bond-bond-26-1024x623.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 100,
-      "extracted_at": "2026-12-17T17:24:20.216877+00:00",
-      "updated_at": "2026-12-17T17:24:20.216877+00:00"
     },
     {
       "id": "846e99a1-689c-46a2-980c-bb2b7e277604",
