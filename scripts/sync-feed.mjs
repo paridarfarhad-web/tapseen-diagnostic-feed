@@ -5,6 +5,7 @@ import crypto from "node:crypto";
 const PRIMARY_API = "https://tapseen.com/api/news/feed.json?limit=50";
 const FALLBACK_API = "https://tapseen.ir/api/news/feed.json?limit=50";
 const MAX_ARTICLES = 50;
+const NEW_SOURCE_SLUGS = ["collider", "tmz"];
 const USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36";
 
 async function fetchWithTimeout(url, timeoutMs = 15000) {
@@ -147,7 +148,7 @@ async function loadRawNews() {
     const data = await fetchWithTimeout(PRIMARY_API);
     if (data?.items && Array.isArray(data.items) && data.items.length > 0) {
       console.log(`[sync] Received ${data.items.length} items from primary API.`);
-      return data.items;
+      return await includeNewSourceCandidates(data.items);
     }
     throw new Error("Invalid payload or empty items array from primary API");
   } catch (err) {
@@ -155,10 +156,29 @@ async function loadRawNews() {
     const data = await fetchWithTimeout(FALLBACK_API);
     if (data?.items && Array.isArray(data.items) && data.items.length > 0) {
       console.log(`[sync] Received ${data.items.length} items from fallback API.`);
-      return data.items;
+      return await includeNewSourceCandidates(data.items);
     }
     throw new Error("Both primary and fallback APIs failed to return news items.");
   }
+}
+
+async function includeNewSourceCandidates(items) {
+  const result = [...items];
+  for (const slug of NEW_SOURCE_SLUGS) {
+    if (result.some((item) => item.source?.slug === slug)) continue;
+    const url = new URL(FALLBACK_API);
+    url.searchParams.set("source", slug);
+    url.searchParams.set("limit", "1");
+    try {
+      const sourceData = await fetchWithTimeout(url.toString());
+      if (Array.isArray(sourceData?.items) && sourceData.items[0]?.source?.slug === slug) {
+        result.push(sourceData.items[0]);
+      }
+    } catch (error) {
+      console.warn(`[sync] Could not supplement ${slug}: ${error.message}`);
+    }
+  }
+  return result;
 }
 
 function escapeXml(unsafe) {
@@ -292,6 +312,18 @@ async function main() {
   );
 
   const top50 = candidateArticles.slice(0, MAX_ARTICLES);
+  for (const slug of NEW_SOURCE_SLUGS) {
+    if (top50.some((item) => item.source?.slug === slug)) continue;
+    const latest = candidateArticles.find((item) => item.source?.slug === slug);
+    if (latest) {
+      if (top50.length === MAX_ARTICLES) top50.pop();
+      top50.push(latest);
+    }
+  }
+  top50.sort((a, b) =>
+    new Date(b.publishedAt || b.published_at).getTime() -
+    new Date(a.publishedAt || a.published_at).getTime()
+  );
   console.log(`[sync] Processing ${top50.length} articles for full content enrichment...`);
 
   const finalArticles = [];
@@ -316,6 +348,9 @@ async function main() {
       contentText = cached.content;
       contentStatus = cached.content_status || "expanded";
       extractedAt = cached.extracted_at || extractedAt;
+    } else if (NEW_SOURCE_SLUGS.includes(sourceSlug)) {
+      contentText = summaryText;
+      contentStatus = "summary_only";
     } else {
       // Attempt live extraction from source
       console.log(`[sync] Enriching article (${i + 1}/${top50.length}): [${sourceSlug}] ${raw.title.slice(0, 50)}...`);
