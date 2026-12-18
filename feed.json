@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T04:47:08.018Z"
+    "updated_at": "2026-12-18T04:49:00.455Z"
   },
   "articles": [
+    {
+      "id": "22c65024-0af0-4875-8ad9-3964df52623e",
+      "title": "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+ U.S.; 'Dune 3' Rises To $19M+ - Box Office Update",
+      "summary": "EXCLUSIVE: Disney/Marvel Studio's Avengers: Doomsday has broken its first major domestic record at the box office according to sources tonight with the Russo Brothers directed movie counting the best preview night ever with $72M+. While Sony/Marvel Studio's Spider-Man: Brand New Day set the previous record high with previews this past summer with $72M, we're told […]",
+      "content": "EXCLUSIVE : Disney/Marvel Studio's Avengers: Doomsday has broken its first major domestic record at the box office according to sources tonight with the Russo Brothers directed movie counting the best preview night ever with $72M+ .\n\nWhile Sony/Marvel Studio's Spider-Man: Brand New Day set the previous record high with previews this past summer with $72M, we're told that the Marvel all-stars movie here is well ahead of that possibly as high as $75M . More footnotes, Doomsday 's Thursday is pure $72M+ where as Brand New Day was juiced with $4M in mutant money from Prime fan Wednesday screenings. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nMeanwhile, Warner Bros/Legendary's Dune: Part Three ain't dusty in any way shape or worm with its week long previews now up to $19M+ (versus the $17M we spotted last night). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065",
+      "published_at": "2026-12-18T04:48:24+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 202,
+      "extracted_at": "2026-12-18T04:48:48.086057+00:00",
+      "updated_at": "2026-12-18T04:48:48.086057+00:00"
+    },
     {
       "id": "f4df463b-5104-4ead-a3d1-ea54ac3b49bf",
       "title": "5 Robert Pattinson Movies That Broke Him Out of His Twilight Phase Leading Into James Bond",
@@ -727,21 +742,6 @@
       "word_count": 204,
       "extracted_at": "2026-12-18T00:32:36.340384+00:00",
       "updated_at": "2026-12-18T00:32:36.340384+00:00"
-    },
-    {
-      "id": "f6774a9d-08a1-4d63-abe0-ce3293946beb",
-      "title": "Hans Beimler, Star Trek: The Next Generation &#038; Deep Space Nine Writer-Producer, Dead at 73",
-      "summary": "Image Courtesy of CBS Hans Beimler, a writer-producer who worked on Star Trek: The Next Generation and Star Trek: Deep Space Nine, died at the age of 73. Beimler had a television career that included both of those beloved sci-fi shows, as well as the musical drama series Fame and the syndicated sci-fi series Beyond Reality. Although it was […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Hans Beimler, a writer-producer who worked on Star Trek: The Next Generation and Star Trek: Deep Space Nine , died at the age of 73. Beimler had a television career that included both of those beloved sci-fi shows, as well as the musical drama series Fame and the syndicated sci-fi series Beyond Reality . Although it was just reported, Beimler actually died on November 7 at the Motion Picture & Television Country House and Hospital in Woodland Hills, California.\n\nBeimler's ex-wife, Bridget, told The Hollywood Reporter that he died after a lengthy battle with Parkinson's disease. The two were married from 1990 until 2015, but they remained close even after their divorce. They shared two children, son Hans Jr. and daughter Tess.\n\nThis story is developing. Please check back for more.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/tv-shows/news/hans-beimler-star-trek-the-next-generation-deep-space-nine-writer-producer-dead-at-73",
-      "published_at": "2026-12-18T00:26:27+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 189,
-      "extracted_at": "2026-12-18T00:26:37.844856+00:00",
-      "updated_at": "2026-12-18T00:26:37.844856+00:00"
     },
     {
       "id": "44b8b85a-6e0a-4e4d-8d30-23a72d71dc49",
