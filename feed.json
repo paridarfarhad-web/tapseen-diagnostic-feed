@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T00:02:51.343Z"
+    "updated_at": "2026-12-18T00:08:55.611Z"
   },
   "articles": [
+    {
+      "id": "ec65cf73-e123-40b6-84fb-9882b46ec354",
+      "title": "Avengers: Doomsday Made A Reference To Its Credits Scene You Might Have Missed",
+      "summary": "The MCU will never be the same.",
+      "content": "Major spoilers ahead for Avengers: Doomsday .\n\nSpider-Man: Brand New Day 's credits scene quickly went viral, and smart money says the same will go for Avengers: Doomsday . After watching Doom create his own reality from the fragments of the final two universes, the post-credits scene teased something that's coming: Savage Land. We see a number of Red Hulks riding dinosaurs, possibly teasing the entrance of the character Devil Dinosaur in upcoming Marvel movies . This is sure to shock moviegoers, but Doom actually mentioned it before the credits rolled.\n\nTowards the end of the latest Avengers movie, Doctor Doom makes the chilling decision to sacrifice Steve Rogers' son to complete his spell and craft a wholly new universe. While explaining his plan, he mentions Savage Land, which at first seemed like just a nod to the comics. Then came Doomsday 's credits scene, and the first footage of that setting in live-action.\n\nSavage Land is most typically associated with the X-Men, who are often transported there in various Marvel media. Unfortunately, the new team of heroes from Jake Schreier's developing movie has yet to be introduced, with the exception of Sadie Sink 's Jean Grey. Perhaps the OG stars of the X-Men movies could once again return, although most of them seemingly perished before Doomsday 's conclusion, and didn't end up being put in Doctor Doom's collection of characters.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/avengers-doomsday-made-reference-credits-scene-you-might-have-missed-savage-land",
+      "published_at": "2026-12-18T00:05:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/WrzZ4aZmErWUVGTLFFwLM-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 231,
+      "extracted_at": "2026-12-18T00:08:35.399965+00:00",
+      "updated_at": "2026-12-18T00:08:35.399965+00:00"
+    },
     {
       "id": "f0db828e-7fdc-4420-b2b2-65f220f50374",
       "title": "See A Plaza Hotel Employee Get Tipped In Gum, And Get The Home Alone Reference Immediately",
@@ -742,21 +757,6 @@
       "word_count": 303,
       "extracted_at": "2026-12-17T21:42:30.899231+00:00",
       "updated_at": "2026-12-17T21:42:30.899231+00:00"
-    },
-    {
-      "id": "4a8bd126-4053-4f28-8921-3e432ae334b8",
-      "title": "Sonia Ammar, Asha Banks, Shak Benjamin, Oliver Edis, Fernando Lindez and Loki Olin Cast in Prime Video's 'Rally'",
-      "summary": "The drama series, set at an elite tennis academy, hails from YA darling Julie Plec and Universal Television in association with Entertainment 360 and Amazon MGM Studios.",
-      "content": "The drama series, set at an elite tennis academy, hails from YA darling Julie Plec and Universal Television in association with Entertainment 360 and Amazon MGM Studios.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/prime-video-rally-casts-six-actors-julie-plec-tennis-1236779541",
-      "published_at": "2026-12-17T21:41:14+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 27,
-      "extracted_at": "2026-12-17T21:42:31.065887+00:00",
-      "updated_at": "2026-12-17T21:42:31.065887+00:00"
     }
   ]
 }
