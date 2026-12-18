@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T14:49:31.812Z"
+    "updated_at": "2026-12-18T14:51:32.035Z"
   },
   "articles": [
+    {
+      "id": "2bec92ac-c7b9-4aa4-a991-24895d1df417",
+      "title": "Amazon Nearing International Deal For Jeremy Renner &#038; Thunder Road Action-Thriller '12 Bullets'",
+      "summary": "EXCLUSIVE: Amazon MGM Studios is nearing a lucrative deal for international rights — excluding the UK — to Jeremy Renner action-thriller 12 Bullets, which the two-time Oscar nominee is due to shoot next year in London. Renner is set to do battle with London gangs in the new movie from John Wick producer Thunder Road […]",
+      "content": "EXCLUSIVE : Amazon MGM Studios is nearing a lucrative deal for international rights — excluding the UK — to Jeremy Renner action-thriller 12 Bullets , which the two-time Oscar nominee is due to shoot next year in London.\n\nRenner is set to do battle with London gangs in the new movie from John Wick producer Thunder Road and Comcast-owned UK broadcaster Sky.\n\nThe film, which becomes a streaming play for Amazon internationally, will see Renner play &#x201C;a mysterious American who must wage a one-man war against rival criminal gangs tearing through London&#x2019;s supposedly gun-free streets while armed with only a single gun. With only twelve bullets, every shot must count.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News 'Mayor Of Kingstown' Final Season Trailer: Jeremy Renner Is Pushed To The Brink News After House Hearing, Advocates Of Film Tax Credit Still Hold Out Hope For Passage This Year, But Also Look To Next Congress\n\nSean Ellis ( Anthropoid ) is directing from a script written by Tim Walker. The film will be produced by Basil Iwanyk and Erica Lee for Thunder Road, and Untravelled Worlds&#x2019; Steve Klinsky ( The Surgeon ). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nPic was developed by Sky and Thunder Road and will be released in UK and Ireland as a Sky Original and by Prime Video elsewhere internationally. We understand the Amazon deal is coming in somewhere in the mid-high teens.\n\nAs we revealed, Patrick Wachsberger's Legendary label 193 launched international sales on the project around last month's AFM . CAA Media Finance is representing the film&#x2019;s North American rights.\n\nThe film serves as a reunion for Thunder Road and Renner, who starred in The Town and Wind River , as well as Thunder Road and 193&#x2019;s Patrick Wachsberger, who represented sales for past Thunder Road films including Sicario , John Wick and The Surgeon .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/amazon-jeremy-renner-movie-12-bullets-big-deal-london-1237254190",
+      "published_at": "2026-12-18T14:50:06+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2025/11/jeremy-renner-oct-2025-getty.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 373,
+      "extracted_at": "2026-12-18T14:51:12.678268+00:00",
+      "updated_at": "2026-12-18T14:51:12.678268+00:00"
+    },
     {
       "id": "214c8845-f0e6-4b8e-828b-bf9cb0f6bfef",
       "title": "Marvel Pulled an Infinity War Trick with the Most Important Death in Avengers: Doomsday",
@@ -22,6 +37,21 @@
       "word_count": 952,
       "extracted_at": "2026-12-18T14:49:12.309609+00:00",
       "updated_at": "2026-12-18T14:49:12.309609+00:00"
+    },
+    {
+      "id": "e586ea79-34ee-4c71-a654-8a3dab73c41b",
+      "title": "Mike Leigh Knows 'Tender Loving Care' May Be His Last Film But He's \"Gratified\" By The Accolades",
+      "summary": "Mike Leigh is in London. I'm in Los Angeles. In theory, it's another Zoom interview with a major talent, a privilege for those of us who cover film and television. But sometimes you don't realize how important a conversation might be until hours, days or even weeks later. Maybe it was because it wasn't in person. Maybe it was the early morning call time, but Leigh's own comments hit later that afternoon. At 84, the legendary British filmmaker is suffering from myositis. Continue reading Mike Leigh Knows 'Tender Loving Care' May Be His Last Film But He's \"Gratified\" By The Accolades at The Playlist.",
+      "content": "Mike Leigh is in London. I'm in Los Angeles. In theory, it's another Zoom interview with a major talent, a privilege for those of us who cover film and television. But sometimes you don't realize how important a conversation might be until hours, days or even weeks later. Maybe it was because it wasn't in person. Maybe it was the early morning call time, but Leigh's own comments hit later that afternoon. At 84, the legendary British filmmaker is suffering from myositis. Continue reading Mike Leigh Knows 'Tender Loving Care' May Be His Last Film But He's \"Gratified\" By The Accolades at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/mike-leigh-knows-tender-loving-care-last-film-interview-20261218",
+      "published_at": "2026-12-18T14:45:00+00:00",
+      "image_url": "https://www.youtube.com/embed/t-yPlxz2i3Y",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 104,
+      "extracted_at": "2026-12-18T14:51:12.956121+00:00",
+      "updated_at": "2026-12-18T14:51:12.956121+00:00"
     },
     {
       "id": "c97bdfc7-b884-4f33-a1aa-a359ab2a0f66",
@@ -714,21 +744,6 @@
       "updated_at": "2026-12-18T09:56:59.312151+00:00"
     },
     {
-      "id": "f547957e-9880-4f2e-9bdc-9a0f37d279a6",
-      "title": "Johnny Depp’s Very Dark Christmas Movie Suffers a Box Office Blow Ahead of Digital Release",
-      "summary": "Johnny Depp’s Hollywood comeback film, Ebenezer, is losing nearly 2,000 theaters ahead of its digital debut. Read on for more details.",
-      "content": "Johnny Depp’s Hollywood comeback film, Ebenezer, is losing nearly 2,000 theaters ahead of its digital debut. Read on for more details.",
-      "source": "Collider",
-      "source_url": "https://collider.com/johnny-depp-christmas-movie-ebenezer-removed-from-2000-theaters-box-office",
-      "published_at": "2026-12-18T09:04:51+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 21,
-      "extracted_at": "2026-12-18T10:33:00.63767+00:00",
-      "updated_at": "2026-12-18T10:33:00.63767+00:00"
-    },
-    {
       "id": "c01f479c-7a1f-4794-9dad-0c48237ae7eb",
       "title": "Guess The Actress Flashing Her Abs in A Crop Top",
       "summary": "Happy Friday! Can you guess which slasher queen is showing off her abs in the mirror selfie?! This babe is best known for her role as Samantha Carpenter in the \"Scream\" franchise, where she played the daughter of a serial killer turned final girl.…",
@@ -742,21 +757,6 @@
       "word_count": 44,
       "extracted_at": "2026-12-18T09:20:58.607949+00:00",
       "updated_at": "2026-12-18T09:20:58.607949+00:00"
-    },
-    {
-      "id": "06d1a0d7-c606-44d1-b2ea-fe72b8a777e6",
-      "title": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
-      "summary": "Worldwide box office will reach $34.9 billion in 2027, according to an early estimate from Gower Street Analytics. That's a dip of under 2% from the firm's current figure for 2026, but it would still be higher than any year since 2019. Gower Street built the projection from the current release calendar, running it through […]",
-      "content": "Worldwide box office will reach $34.9 billion in 2027, according to an early estimate from Gower Street Analytics . That's a dip of under 2% from the firm's current figure for 2026, but it would still be higher than any year since 2019.\n\nGower Street built the projection from the current release calendar, running it through its Forecast platform and adding analyst judgment. The company cautioned that the number will likely move as release dates shift. Measured against the 2017-2019 average, the 2027 total would still trail pre-pandemic levels by 13% at current exchange rates. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories ‘Aníkúlápó’ Filmmaker Kunle Afolayan on Preserving African Cinema’s Past and Building Its Future 'Perfect Couple' Season 2 Not Moving Forward at Netflix\n\nChina is the one market expected to grow. After a weak 2026, which could end without a Chinese film in the global top 10 for the first time since the pandemic, Gower Street puts China at $6.4 billion for 2027, up 19%. That would leave it 28% short of its pre-pandemic average. The firm called the estimate conservative and said China's thin release calendar makes it the hardest market to forecast at this stage.\n\nThe domestic (North American) market is projected at about $10.4 billion, 3% below 2026 and 9% under the 2017-2019 average.\n\nInternational markets excluding China are expected to total roughly $18.1 billion, down 7% year on year and 9% below pre-pandemic levels. EMEA leads the regions at $9.8 billion, falling 9% from 2026 and sitting 8% below its pre-pandemic average. Asia Pacific outside China is pegged at $5.7 billion, down 4%. At 12% below its 2017-2019 average, it has the widest pre-pandemic gap of the three regions. Latin America is estimated at $2.6 billion, also down 4%, and 5% below pre-pandemic levels. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThomas Beranek, chief analyst at Gower Street and the lead on the 2027 projection, said 2026 produced record results for U.S., international and local titles alike. \"It will be challenging to fully keep up with these top tier performances in 2027,\" Beranek said.\n\nRobert Mitchell, Gower Street's director of theatrical insights, said 2026 had shown the industry needs to watch for surprises. \"Few, if any, would have predicted two horror titles from first time directors would finish in the Global top 20 for 2026 with a combined box office of over $925 million.\" Mitchell said. He added that 2027 already has a very strong family-led slate, and that adult-skewed hits like this year's \"Obsession\" and \"Backrooms\" \"could make the difference.\"\n\nThe firm also pointed to its track record. Gower Street's early 2026 call was $35 billion, and the year is on course to finish within 1.4% of that figure.\n\n\"For 2025, our early forecast landed within 2% (1.8%) of the actual global year-end result, a year ahead of time,\" said CEO Dimitrios Mitsinikos.\n\nThe 2027 figure could still change a good deal. Several untitled studio releases already hold dates, and the projection can't account for unexpected world events.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109",
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Wandering-Earth-3-poster.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 535,
-      "extracted_at": "2026-12-18T09:00:57.996027+00:00",
-      "updated_at": "2026-12-18T09:00:57.996027+00:00"
     }
   ]
 }
