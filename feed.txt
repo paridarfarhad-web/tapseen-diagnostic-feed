@@ -1,9 +1,31 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-18T21:29:48.827Z
+Last Updated: 2026-12-18T21:35:48.176Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Is There a Post-Credits Scene in Avengers: Doomsday? Marvel Tradition Changes in 2026
+[1] They Brought Back the Dire Wolf. Or Did They?
+Source: The Hollywood Reporter | Status: expanded | Words: 1085
+Published: 2026-12-18T21:34:11+00:00
+URL: https://www.hollywoodreporter.com/news/general-news/colossal-biosciences-dire-wolf-new-york-times-1236780337
+------------------------------------------------------------
+SUMMARY:
+Colossal Biosciences claims to have resurrected the long-extinct canine of 'Game of Thrones' fame, with help from big-name Hollywood investors. A New York Times investigation suggests the company misled the public and that the truth is both more banal and more monstrous.
+
+CONTENT / EXTRACTED DETAILS:
+As the world focuses on Silicon Valley titans playing God with AI (and wondering how much existential alarm is warranted), the story of Colossal Biosciences is turning out to be a similar parable of hubris and hype set in the world of bioengineering, at least according to new reporting by The New York Times . Colossal launched in 2021 on the Promethean promise to bring long-extinct animals back from oblivion, including, eventually, woolly mammoths and the dodo. Co-founded by billionaire tech entrepreneur Ben Lamm and esteemed Harvard geneticist George Church, the Dallas-based company began to work in 2022 on resurrecting the dire wolf, a species of large canine that disappeared from the Earth 12,500 years ago and which enjoyed cultural cachet thanks to its appearance in Game of Thrones . In 2025, Colossal announced the birth of three pups to a surrogate dog whose genomes, it said, were based on DNA derived from fossils of a 13,000-year-old dire wolf tooth and a 72,000-year-old skull. The males were named Remus and Romulus, and the female Khaleesi, after the Mother of Dragons from Game of Thrones. Related Stories Business Comcast, Verizon, AT&T Settle Piracy Suits News In Theaters This Weekend: Reviews of 'Smurfs: The Lost Village,' 'Going in Style' and More
+
+The breakthrough made global headlines, including at The Hollywood Reporter , which noted the involvement of celebrity investors like Peter Jackson, Paris Hilton, Tom Brady, the Hemsworth brothers and Game of Thrones author George R. R. Martin. (The company released photos of the fluffy white pups on the Iron Throne.) Earlier this year, William Shatner joined as an adviser and has taken part in the company's promotion. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; });
+
+The Trump administration trumpeted the achievement: &#x201C;The revival of the Dire Wolf heralds the advent of a thrilling new era of scientific wonder, showcasing how the concept of &#x2018;de-extinction&#x2019; can serve as a bedrock for modern species conservation,&#x201D; Interior Secretary Doug Burgum posted on X. Lamm predicted Colossal, which has been valued at more than $20 billion, would become a trillion-dollar company. The company owes much of its clout &#x2014; and its valuation &#x2014; to its active run media relations machine, which has made hay of its near-mythical mission as well as its Hollywood connections. From early on, critics raised doubts about Lamm&#x2019;s much-hyped claim to have resurrected the dire wolf. Colossal acknowledged that the animals&#x2019; genomes were not identical to dire wolves&#x2019; genomes; rather, the company had made edits at about 20 sites in the genetic code of a gray wolf. Given the millions of genetic differences between the gray wolf and the dire wolf, scientists argued that calling the puppies dire wolves was little more than a marketing gimmick, if not a Barnumesque boast. According to Vox , the genetically edited animals were &#x201C;closer to something like designer dogs.&#x201D; An investigation by The New York Times published on Friday suggests that the deception went further, and that Colossal misled the public and potential investors by concealing key information about how the animals&#x2019; genetic sequences were synthesized, as well as disturbing complications following their birth that may have resulted from genetic engineering (although the company denies it). The Times reported that the gray-wolf-derived DNA of the male pups, Remus and Romulus, had undergone just five modifications rather than the 20 edits previously reported and that all of these edits were based on the genetics of dog DNA rather than that of ancient dire wolves. The newspaper also revealed that Khaleesi had been implanted as a male embryo (cloned, like Remus and Romulus, from a common male gray wolf donor), but had undergone a sex reversal in utero, which the Times suggested could have been a result of genetic manipulation. Another pup had experienced a similar sex reversal and was born with defects including missing patches of skin &#x2014; a grisly detail seemingly out of The Island of Dr. Moreau . The pup died within two weeks. Neither her birth nor her death, the Times states, was included in the company&#x2019;s press releases (though they were previously reported in other outlets including Wired ).
+
+Colossal had let the Times in the front door earlier this year for a story it evidently believed would be a puff piece. When reporters Claire Brown, Catrin Einhorn and Carl Zimmer began asking tough questions about the science and the transparency of its communications, Colossal stopped participating in the story. Reached by THR , Colossal pointed to a statement from Church, who said the paper&#x2019;s exchanges with the company during the fact-checking process betrayed &#x201C;an embarrassing level of bias and lack of research/expertise from the NY Times. &#x201D; (The company also went after the scientist they suspected of being the story&#x2019;s main unnamed source, calling him &#x201C;a terminated, disgruntled former employee&#x201D; whom Colossal is suing for allegedly stealing its intellectual property.) blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
+
+Colossal told THR the Times &#x2019; claims about the edits were &#x201C;categorically false.&#x201D; The company declined to provide a detailed breakdown of the sequencing for each animal, calling the combinations proprietary. (It never published its findings or submitted them to peer review.) It also disputed that the edits to Remus and Romulus were &#x201C;based on dog genetics.&#x201D; It describes them as &#x201C;knockouts&#x201D; of the gray wolf&#x2019;s own genes, chosen in some cases because copying the exact dire wolf variants could have caused deafness or blindness in a gray wolf. As for the sex reversals, Colossal said that the phenomenon has been known to occur in wolves and dogs in the wild , as well as with clones. A spokesperson for The New York Times told THR, &#x201C; We stand behind the facts uncovered in our reporting and the standards we have in place to produce and protect our journalism.&#x201D;
+
+Whatever the specifics, it is clear that hype is as central to Colossal&#x2019;s business model as science. Lamm, a serial investor who has successfully exited from numerous tech startups, understands well the Silicon Valley mantra of moving fast and breaking things. But that&#x2019;s an alarming proposition when &#x201C;things&#x201D; are the building blocks of life. Colossal is not Lamm&#x2019;s only bioengineering project. In October, he partnered with MAGA-aligned defense-tech entrepreneur Palmer Luckey to launch Warhound, a startup that aims to create genetically modified superdogs for the U.S. military. What could go wrong?
+
+============================================================
+[2] Is There a Post-Credits Scene in Avengers: Doomsday? Marvel Tradition Changes in 2026
 Source: ComicBook.com | Status: expanded | Words: 569
 Published: 2026-12-18T21:27:00+00:00
 URL: https://comicbook.com/movies/feature/is-there-a-post-credits-scene-in-avengers-doomsday-marvel-tradition-changes-in-2026
@@ -31,7 +53,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[2] Ted: The Animated Series Made A Wild Joke About One Of Mark Wahlberg’s Biggest Controversies
+[3] Ted: The Animated Series Made A Wild Joke About One Of Mark Wahlberg’s Biggest Controversies
 Source: CinemaBlend | Status: expanded | Words: 204
 Published: 2026-12-18T21:16:51+00:00
 URL: https://www.cinemablend.com/streaming-news/ted-the-animated-series-wild-joke-about-mark-wahlbergs-biggest-controversies
@@ -47,7 +69,7 @@ That's a deep-cut joke, and one that would go over many people's heads unless th
 One interesting thing to note is that MacFarlane also has a noted history with September 11th, and was listed amongst a list of booked passengers on the flight log of American Airlines Flight 11. The Family Guy creator missed the flight by ten minutes, having had a hangover from the night before. That flight would later crash into the first World Trade Center tower.
 
 ============================================================
-[3] New BAFTA Game Awards Chair on 'GTA 6' Launch's 'Hugely Pivotal' Impact on British Gaming Industry, Plans for Anniversary Show
+[4] New BAFTA Game Awards Chair on 'GTA 6' Launch's 'Hugely Pivotal' Impact on British Gaming Industry, Plans for Anniversary Show
 Source: Variety | Status: expanded | Words: 743
 Published: 2026-12-18T21:15:00+00:00
 URL: https://variety.com/2026/gaming/news/bafta-game-awards-gta-6-british-gaming-charu-desodt-1236978788
@@ -77,7 +99,7 @@ The nominations will be announced on March 11, 2027 and the winners will be reve
 &#x201C;Next year is a really special year for BAFTA,&#x201D; Desodt says. &#x201C;It's the 80th anniversary of BAFTA, so we are at the moment really thinking about what that means. It's the 23rd year for BAFTA Games, which again is an incredible endorsement of the games industry and just a reflection of the cultural significance of games. I'd love to do something really special, but I can't say what.&#x201D;
 
 ============================================================
-[4] ‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes
+[5] ‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes
 Source: Deadline | Status: expanded | Words: 885
 Published: 2026-12-18T21:15:00+00:00
 URL: https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862
@@ -115,7 +137,7 @@ Beneath the absurdity of a woman going to such extreme lengths for a bit part in
 &#x201C;It&#x2019;s a story of triumph,&#x201D; says Moore. &#x201C;Mona is never going to play the lead but that doesn&#x2019;t matter — she&#x2019;s found the thing that&#x2019;s going to make the rest of her life joyful.&#x201D;
 
 ============================================================
-[5] Göteborg Festival to Open With the Awaited ‘Weird Elliot,’ from Sundance-Selected ‘Koko-di Koko-da’ Director Johannes Nyholm
+[6] Göteborg Festival to Open With the Awaited ‘Weird Elliot,’ from Sundance-Selected ‘Koko-di Koko-da’ Director Johannes Nyholm
 Source: Variety | Status: expanded | Words: 812
 Published: 2026-12-18T21:10:02+00:00
 URL: https://variety.com/2026/film/global/goteborg-festival-opener-weird-elliot-johannes-nyholm-1236979224
@@ -163,7 +185,7 @@ Furter speakers will take in government-funded networks in Sweden (SVT), Denmark
 TV Drama Vision also looks set to feature a strong presence of Canadian TV operators, with Bell M&#xE9;dia, Corus Entertainment and Soci&#xE9;t&#xE9; Radio-Canada announced among a first roster of companies represented at panels at the forum.
 
 ============================================================
-[6] Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone
+[7] Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone
 Source: Variety | Status: expanded | Words: 127
 Published: 2026-12-18T21:03:39+00:00
 URL: https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241
@@ -181,7 +203,7 @@ The project was first announced in 2022 , with Lamar and Free&#x2018;s pgLang te
 Deadline first reported news of Lamar and Free's exit.
 
 ============================================================
-[7] 12 Years Ago, Naruto Finally Made Its Biggest Romance Canon With a Grand Finale
+[8] 12 Years Ago, Naruto Finally Made Its Biggest Romance Canon With a Grand Finale
 Source: ComicBook.com | Status: expanded | Words: 824
 Published: 2026-12-18T21:03:00+00:00
 URL: https://comicbook.com/anime/feature/12-years-ago-naruto-finally-made-its-biggest-romance-canon-with-a-grand-finale
@@ -209,7 +231,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] College Football Playoff Kicks Off After A 10% Regular-Season TV Ratings Slide
+[9] College Football Playoff Kicks Off After A 10% Regular-Season TV Ratings Slide
 Source: Deadline | Status: expanded | Words: 984
 Published: 2026-12-18T20:52:58+00:00
 URL: https://deadline.com/2026/12/college-football-tv-ratings-cfp-schedule-1237254272
@@ -269,7 +291,7 @@ Sugar Bowl: Iowa-Tennessee-Notre Dame winner vs. Texas Tech-Miami-Utah winner, 4
 CFP Championship in Las Vegas: 4:30 p.m. (ESPN)
 
 ============================================================
-[9] 'Emily In Paris' Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report
+[10] 'Emily In Paris' Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report
 Source: Deadline | Status: expanded | Words: 342
 Published: 2026-12-18T20:50:45+00:00
 URL: https://deadline.com/2026/12/emily-in-paris-lily-collins-dropped-out-jd-vance-1237254628
@@ -299,7 +321,7 @@ Vance goes on to explain why Emily should end up with Lucas Bravo's character, G
 Emily in Paris ' sixth and final season premieres on Netflix on December 24.
 
 ============================================================
-[10] Despite Getting Canceled, One Series Is Making A Major Comeback
+[11] Despite Getting Canceled, One Series Is Making A Major Comeback
 Source: CinemaBlend | Status: expanded | Words: 246
 Published: 2026-12-18T20:50:37+00:00
 URL: https://www.cinemablend.com/television/canceled-series-making-comeback-spartacus-house-of-ashur
@@ -317,7 +339,7 @@ Epic and bloody is a good way to put it, as the show has some incredibly violent
 We’ll be sure to keep you posted on when we might see the new episodes drop in the future.
 
 ============================================================
-[11] The Best Streaming Deals on Sling TV for College Football Playoffs and Beyond
+[12] The Best Streaming Deals on Sling TV for College Football Playoffs and Beyond
 Source: The Hollywood Reporter | Status: expanded | Words: 770
 Published: 2026-12-18T20:47:08+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/best-sling-tv-streaming-pricing-1236091936
@@ -355,7 +377,7 @@ Sling also has a Student Deal , offering verified students $10 off for their fir
 Visit Sling.com to further compare base packages and add-ons , and navigate to the deals dropdown for all the latest offers.
 
 ============================================================
-[12] New WoW: Forever Update Released for December 18th - Here Are All of the Changes
+[13] New WoW: Forever Update Released for December 18th - Here Are All of the Changes
 Source: ComicBook.com | Status: expanded | Words: 336
 Published: 2026-12-18T20:32:36+00:00
 URL: https://comicbook.com/gaming/news/wow-forever-update-patch-notes-december-18
@@ -377,7 +399,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] The Best Cinematography Of 2026
+[14] The Best Cinematography Of 2026
 Source: The Playlist | Status: summary_only | Words: 118
 Published: 2026-12-18T20:25:58+00:00
 URL: https://theplaylist.net/the-best-cinematography-of-2026-20261218
@@ -389,7 +411,7 @@ CONTENT / EXTRACTED DETAILS:
 When we think about the best cinematography of 2026, consider the adjectives we use to describe the films that have stayed with us throughout the year: menacing, melancholy, ecstatic, suffocating, overwhelming in their grandeur, or devastating in their intimacy. So much of the language we use as critics and moviegoers to describe these experiences, whether we consciously realize it or not, is rooted in the visual language of cinema. The quality of light, the choice of lens, the space between two people in a frame, or the decision to move a camera instead of cutting—all of it shapes how we feel about the people and worlds we’re watching. Continue reading The Best Cinematography Of 2026 at The Playlist.
 
 ============================================================
-[14] Elijah Wood Returns to 'Lord of the Rings' — for a Fashion Collab With Kith on Milestone Anniversary
+[15] Elijah Wood Returns to 'Lord of the Rings' — for a Fashion Collab With Kith on Milestone Anniversary
 Source: The Hollywood Reporter | Status: expanded | Words: 399
 Published: 2026-12-18T20:22:35+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/style/elijah-wood-lord-of-the-rings-fashion-collab-kith-brand-shop-1236780330
@@ -409,7 +431,7 @@ The campaign also finds Wood wearing a T-shirt that features his character in on
 Kith for The Lord of the Rings drops Dec. 21 as part of Kith&#x2019;s Monday Program, which finds the streetwear brand releasing new capsule collections on a weekly basis. Other high profile Hollywood partners for Kith include Disney, Marvel (for Doctor Doom), The Matrix , Space Jam, Ghostbusters, Seinfeld, The Sopranos, The Muppets and more.
 
 ============================================================
-[15] ‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy
+[16] ‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy
 Source: The Hollywood Reporter | Status: expanded | Words: 798
 Published: 2026-12-18T20:16:58+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/spaceballs-2-avengers-doomsday-post-credits-controversy-1236780174
@@ -443,7 +465,7 @@ Regardless of the online discourse and bruised feelings among some fans, Avenger
 Meanwhile, the Spaceballs marketing team isn&#x2019;t limiting its mockery to Marvel; they&#x2019;ve also done a Dune: Part Three spoof . Spaceballs: The New One premieres in theaters on April 23, 2027.
 
 ============================================================
-[16] Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’
+[17] Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’
 Source: Variety | Status: expanded | Words: 2334
 Published: 2026-12-18T20:16:41+00:00
 URL: https://variety.com/2026/film/awards/kate-oflynn-tender-loving-care-mike-leigh-bond-villain-1236978966
@@ -561,7 +583,7 @@ No, I'm not lying to you. I've given you everything that I know about my career.
 Variety&#x2019;s &#x201C;Awards Circuit&#x201D; podcast, hosted by Clayton Davis, Jazz Tangcay, Emily Longeretta and Michael Schneider, who also produces, is your one-stop source for lively conversations about the best in film and television. Each episode, &#x201C;Awards Circuit&#x201D; features interviews with top film and TV talent and creatives, discussions and debates about awards races and industry headlines and much more. Subscribe via Apple Podcasts, Stitcher, Spotify or anywhere you download podcasts.
 
 ============================================================
-[17] Think Doomsday’s Story Feels Rushed? Black Panther Actress Just Confirmed Why
+[18] Think Doomsday’s Story Feels Rushed? Black Panther Actress Just Confirmed Why
 Source: ComicBook.com | Status: expanded | Words: 529
 Published: 2026-12-18T20:14:01+00:00
 URL: https://comicbook.com/marvel/news/think-doomsdays-story-feels-rushed-black-panther-actress-just-confirmed-why
@@ -589,7 +611,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] Patti LuPone, Brad Garrett &#038; Jo Koy Join The Network’s ‘The Resurrection Club’
+[19] Patti LuPone, Brad Garrett &#038; Jo Koy Join The Network’s ‘The Resurrection Club’
 Source: Deadline | Status: expanded | Words: 292
 Published: 2026-12-18T20:13:56+00:00
 URL: https://deadline.com/2026/12/patti-lupone-brad-garrett-jo-koy-the-resurrection-club-1237254583
@@ -611,7 +633,7 @@ Fox Entertainment Global has also come on board to handle worldwide distribution
 Garrett is represented by UTA, Entertainment 360, and Gendler, Kelly & Cunningham; LuPone is represented by The Artist Partnership and Untitled Entertainment; Koy is repped by CAA, Arsonhouse Entertainment, and HWHM+F; O&#x2019;Hara is repped by CAA and Perennial Entertainment and Dominczyk is repped by Innovative Artist and Amplified.
 
 ============================================================
-[19] Gossip Goblin AI Film 'Gods Don't Give Gifts' Preps For Historic Theatrical Bow With Fan Site, Foreign Pre-Sales, Early Screenings
+[20] Gossip Goblin AI Film 'Gods Don't Give Gifts' Preps For Historic Theatrical Bow With Fan Site, Foreign Pre-Sales, Early Screenings
 Source: Deadline | Status: expanded | Words: 729
 Published: 2026-12-18T20:12:26+00:00
 URL: https://deadline.com/2026/12/gossip-goblin-ai-film-gods-dont-give-gifts-screenings-1237254240
@@ -647,7 +669,7 @@ Those proceeds have "already been strong," Saatchi said, with several deals clos
 "Already we have almost covered our production budget with just international sales," Saatchi said. That doesn&#x2019;t include P&A costs, he conceded, but he called it "an extraordinary accomplishment for small indie."
 
 ============================================================
-[20] 'Matlock' Trailer Reveals New Beginnings For Matty &#038; Olympia In Season 3
+[21] 'Matlock' Trailer Reveals New Beginnings For Matty &#038; Olympia In Season 3
 Source: Deadline | Status: expanded | Words: 565
 Published: 2026-12-18T20:11:22+00:00
 URL: https://deadline.com/2026/12/matlock-trailer-season-3-1237254542
@@ -681,7 +703,7 @@ Written by: Helen Childress & Katie Wech
 Additional photos can be found below.
 
 ============================================================
-[21] How 'The Altruists' Showrunner Divided Blame Between Sam Bankman-Fried and Caroline Ellison
+[22] How 'The Altruists' Showrunner Divided Blame Between Sam Bankman-Fried and Caroline Ellison
 Source: The Hollywood Reporter | Status: expanded | Words: 2584
 Published: 2026-12-18T20:10:30+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/the-altruists-caroline-ellison-v-sbf-who-to-blame-ftx-1236778885
@@ -749,7 +771,7 @@ And instantly she goes into the monologue from the first episode where Caroline 
 That's an amazing story, thanks for sharing it. Good actors are so much more talented than I'll ever be.
 
 ============================================================
-[22] Former ‘Scrubs’ Writer Eric Weinberg Found Guilty of Rape and Sexual Assault
+[23] Former ‘Scrubs’ Writer Eric Weinberg Found Guilty of Rape and Sexual Assault
 Source: The Hollywood Reporter | Status: expanded | Words: 906
 Published: 2026-12-18T20:05:18+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/ex-scrubs-writer-eric-weinberg-guilty-rape-trial-1236773130
@@ -787,7 +809,7 @@ Weinberg appeared as a steady presence in writers rooms from the late 1990s to 2
 In a 2022 investigation , more than two dozen women spoke with The Hollywood Reporter alleging a pattern of predatory behavior and misconduct going back decades. THR uncovered allegations as early as 2000, including claims of inappropriate conduct involving minors. His conduct in the writers room of Scrubs , which included harassing and requesting nude photos from a model hired as a background player in the show, led to his firing in 2006, midway through the show's fifth season, THR reported.
 
 ============================================================
-[23] The Russos Have A Hilarious Solution To Working With Tough Personalities On Avengers Sets
+[24] The Russos Have A Hilarious Solution To Working With Tough Personalities On Avengers Sets
 Source: CinemaBlend | Status: expanded | Words: 222
 Published: 2026-12-18T20:03:20+00:00
 URL: https://www.cinemablend.com/movies/the-russos-hilarious-solution-working-tough-personalities-avengers-sets
@@ -805,7 +827,7 @@ The Russo Brothers ' sets have been known to be quite collaborative, and it's le
 It's no easy feat to bring the casts from the Avengers movies, the Fantastic Four, X-Men, Thunderbolts and the Wakandans together in one place, but the Russos made it happen. They also decided to bring back Robert Downey Jr . to play a completely different character in Doctor Doom after his tenure as Iron Man.
 
 ============================================================
-[24] Guilty!: 'Scrubs' Producer Eric Weinberg Faces Life Behind Bars After Jury Returns With Verdict
+[25] Guilty!: 'Scrubs' Producer Eric Weinberg Faces Life Behind Bars After Jury Returns With Verdict
 Source: Deadline | Status: expanded | Words: 747
 Published: 2026-12-18T20:03:00+00:00
 URL: https://deadline.com/2026/12/scrubs-producer-rape-trial-verdict-1237248641
@@ -839,7 +861,7 @@ That speculation was amped up especially being the panel did ask on December 11 
 After that, it seems clear now it was merely a matter of hours for the jury to render their decision, as it presently stands. A verdict that will surely be appealed, but won't see Weinberg free on the streets any time soon.
 
 ============================================================
-[25] Here's How to Watch 2026-2027 NCAA College Football Playoff Live Online
+[26] Here's How to Watch 2026-2027 NCAA College Football Playoff Live Online
 Source: Variety | Status: expanded | Words: 672
 Published: 2026-12-18T20:00:00+00:00
 URL: https://variety.com/2026/shopping/news/how-to-watch-2026-2027-ncaa-college-football-playoff-live-online-1236976266
@@ -879,7 +901,7 @@ However, the best way to livestream the 2026-2027 NCAA College Football Playoff 
 For a complete 2026-2027 NCAA College Football Playoff schedule, click here .
 
 ============================================================
-[26] Kendrick Lamar &#038; Dave Free's pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount
+[27] Kendrick Lamar &#038; Dave Free's pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount
 Source: Deadline | Status: expanded | Words: 269
 Published: 2026-12-18T20:00:00+00:00
 URL: https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368
@@ -897,7 +919,7 @@ Park County added that, "&#x201C;It&#x2019;s been a blast working with the pgLan
 This news comes after the report from last November that Paramount would be taking the film off the release schedule prior to its March 20, 2026 release date. There is no release date or additional information to share at this time.
 
 ============================================================
-[27] Vampire Survivors Developer's New PC Game Is 100% Free on Steam
+[28] Vampire Survivors Developer's New PC Game Is 100% Free on Steam
 Source: ComicBook.com | Status: expanded | Words: 528
 Published: 2026-12-18T19:51:02+00:00
 URL: https://comicbook.com/gaming/news/steam-new-free-pc-game-vampire-survivors
@@ -923,7 +945,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] Dune: Part Three Screenings Canceled in China After Interview Causes Controversy
+[29] Dune: Part Three Screenings Canceled in China After Interview Causes Controversy
 Source: ComicBook.com | Status: expanded | Words: 578
 Published: 2026-12-18T19:47:32+00:00
 URL: https://comicbook.com/movies/news/dune-part-three-screenings-canceled-in-china-after-interview-causes-controversy
@@ -951,7 +973,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] Batman’s Vilest Villain Just Introduced a Dozen of DC’s Greatest Obscure Villains, Including the One Who Replaced the Dark Knight
+[30] Batman’s Vilest Villain Just Introduced a Dozen of DC’s Greatest Obscure Villains, Including the One Who Replaced the Dark Knight
 Source: ComicBook.com | Status: expanded | Words: 903
 Published: 2026-12-18T19:37:00+00:00
 URL: https://comicbook.com/comics/feature/batmans-vilest-villain-just-introduced-a-dozen-of-dcs-greatest-obscure-villains-including-the-one-who-replaced-the-dark-knight
@@ -985,7 +1007,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] One Piece's Stakes Didn't Feel Real Until This Major Villain's Debut
+[31] One Piece's Stakes Didn't Feel Real Until This Major Villain's Debut
 Source: ComicBook.com | Status: expanded | Words: 639
 Published: 2026-12-18T19:37:00+00:00
 URL: https://comicbook.com/anime/feature/one-pieces-stakes-didnt-feel-real-until-this-major-villains-debut
@@ -1015,7 +1037,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie
+[32] Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie
 Source: Variety | Status: expanded | Words: 621
 Published: 2026-12-18T19:33:31+00:00
 URL: https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007
@@ -1045,7 +1067,7 @@ As for reuniting with Rockwell &#x2014; the two previously appeared in &#x201C;J
 Bird says he was late to that party after observing the duo in the recording studio. He shares, &#x201C;They were flopping down on the floor and talking to each other while they were facing the ceiling. I said, &#x2018;I&#x2019;m upright and out of place here.&#x2019;&#x201D;
 
 ============================================================
-[32] Amazon MGM Studios Picks Up Misha Green's Erotic Thriller 'Paramour'
+[33] Amazon MGM Studios Picks Up Misha Green's Erotic Thriller 'Paramour'
 Source: Deadline | Status: expanded | Words: 437
 Published: 2026-12-18T19:30:00+00:00
 URL: https://deadline.com/2026/12/amazon-mgm-studios-misha-green-paramour-1237254479
@@ -1065,7 +1087,7 @@ CAA, Range Media Partners and Del Shaw repped Green created HBO's Lovecraft Coun
 Kuykendall is an award-winning film executive and producer who previously served as VP of Film at Netflix and Executive Vice President of Film Production at Warner Bros. Pictures. Throughout her career, Kuykendall has overseen and launched numerous acclaimed films, including The Six Triple Eight, The Piano Lesson, Pain Hustlers, Judas And The Black Messiah, The Color Purple, Just Mercy, A Star Is Born, The Sun Is Also A Star, It, Kong: Skull Island, King Arthur: Legend Of The Sword, Magic Mike , and Magic Mike Xxl . She is currently executive producing several upcoming films, including Porto Rico starring Bad Bunny and Guerrero , Gina Rodriguez's directorial debut. Kuykendall is repped by Patti Felker and JR McGinnis at Felker, McGinnis & Ryan. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[33] Joan Collins &#038; Isabella Rossellini Thriller 'My Duchess' Acquired By Roadside Attractions
+[34] Joan Collins &#038; Isabella Rossellini Thriller 'My Duchess' Acquired By Roadside Attractions
 Source: Deadline | Status: expanded | Words: 598
 Published: 2026-12-18T19:24:42+00:00
 URL: https://deadline.com/2026/12/joan-collins-isabella-rossellini-my-duchess-1237254281
@@ -1093,7 +1115,7 @@ Multiple Tony-winning producer Gore ( Moulin Rouge! The Musical! , Dear Evan Han
 WME handled the sale to Roadside Attractions.
 
 ============================================================
-[34] Thousands Of People Have Signed A Petition Asking To Swap Meryl Streep Out As Aslan in New Narnia Movie
+[35] Thousands Of People Have Signed A Petition Asking To Swap Meryl Streep Out As Aslan in New Narnia Movie
 Source: CinemaBlend | Status: expanded | Words: 274
 Published: 2026-12-18T19:23:47+00:00
 URL: https://www.cinemablend.com/movies/thousands-signed-petition-swap-meryl-streep-aslan-narnia-magicians-nephew-greta-gerwig
@@ -1113,7 +1135,7 @@ The petition asks for a male actor to replace Streep's voice "capable of conveyi
 While the book that was published in 1955 is set in late Victorian London, this movie on the 2027 movie schedule moves the story forward 55 years to post-WWII London in 1955, and a ton of classic British rock has shaped the identity of the first Narnia movie in over 15 years.
 
 ============================================================
-[35] 'Scrubs' Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault
+[36] 'Scrubs' Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault
 Source: Variety | Status: expanded | Words: 546
 Published: 2026-12-18T19:23:42+00:00
 URL: https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334
@@ -1153,7 +1175,7 @@ Cohen argued that the women's accounts had evolved since the initial reports, an
 "When you look at that surrounding conduct, the government has not come close to proving beyond a reasonable doubt," Cohen said.
 
 ============================================================
-[36] Randy Newman’s Latest Song Is About Taylor Swift
+[37] Randy Newman’s Latest Song Is About Taylor Swift
 Source: The Hollywood Reporter | Status: expanded | Words: 314
 Published: 2026-12-18T19:19:48+00:00
 URL: https://www.hollywoodreporter.com/music/music-news/randy-newman-releases-taylor-swift-inspired-single-1236780189
@@ -1175,7 +1197,7 @@ Swift, for her part, is in the midst of an Oscar campaign for best original song
 Newman, meanwhile is set to be the subject of a Sony Pictures Classics documentary, I Think It&#x2019;s Going to Rain Today, with SPC announcing Friday that the doc is officially complete. It will screen in the Berlinale Special Section at the Berlin International Film Festival in February.
 
 ============================================================
-[37] ’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’
+[38] ’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’
 Source: Variety | Status: expanded | Words: 3713
 Published: 2026-12-18T19:12:07+00:00
 URL: https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897
@@ -1287,7 +1309,7 @@ The conversation has been edited and condensed for clarity.
 &#x201C;The Invite&#x201D; is streaming on HBO Max. The Golden Globes air Jan. 10 on CBS.
 
 ============================================================
-[38] Ted: The Animated Series Producers on Patrick Stewart's Christmas Cameo &#038; Final Appearance
+[39] Ted: The Animated Series Producers on Patrick Stewart's Christmas Cameo &#038; Final Appearance
 Source: ComicBook.com | Status: expanded | Words: 588
 Published: 2026-12-18T19:12:00+00:00
 URL: https://comicbook.com/tv-shows/news/ted-the-animated-series-producers-on-patrick-stewarts-christmas-cameo-final-appearance
@@ -1313,7 +1335,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[39] Elizabeth Holmes Files to Vacate Fraud Conviction Over Suppressed Theranos Lab Records
+[40] Elizabeth Holmes Files to Vacate Fraud Conviction Over Suppressed Theranos Lab Records
 Source: The Hollywood Reporter | Status: expanded | Words: 570
 Published: 2026-12-18T19:01:56+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/elizabeth-holmes-vacate-fraud-conviction-you-can-see-everything-1236780200
@@ -1343,7 +1365,7 @@ The Ninth Circuit rejected Holmes' earlier appeal, which argued in part that tes
 You Can See Everything , Nathan Fielder and Lance Oppenheim's nearly three-hour A24 documentary, centers on how slippery Holmes' and Evans' accounts are. It has become one of the highest-grossing documentaries ever, with a $135 million worldwide gross as it is set to pass $100 million domestically this weekend. It also won best film from the New York Film Critics Circle this year, the first documentary to take the group's top prize.
 
 ============================================================
-[40] 'Avengers: Doomsday' Takes Over L.A., 'Jumanji: Open World' Debuts One Final Game and This Week's Best Events
+[41] 'Avengers: Doomsday' Takes Over L.A., 'Jumanji: Open World' Debuts One Final Game and This Week's Best Events
 Source: The Hollywood Reporter | Status: expanded | Words: 33
 Published: 2026-12-18T19:00:42+00:00
 URL: https://www.hollywoodreporter.com/gallery/avengers-doomsday-jumanji-open-world-red-carpet-events-1236776005
@@ -1355,7 +1377,7 @@ CONTENT / EXTRACTED DETAILS:
 Anthony Mackie, Anthony Russo, Pedro Pascal, Joe Russo, Robert Downey Jr., Chris Evans, Kevin Feige, Hayley Atwell, Louis D'Esposito, Chris Hemsworth, Jonathan Schwartz and Tom Hiddleston debuted Avengers: Doomsday in L.A. on Monday.
 
 ============================================================
-[41] AFA Founders Kenan Thompson, John Ryan Jr. Launch Talent Management Company, Sign 'All That' Alum Alisa Reyes (EXCLUSIVE)
+[42] AFA Founders Kenan Thompson, John Ryan Jr. Launch Talent Management Company, Sign 'All That' Alum Alisa Reyes (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 341
 Published: 2026-12-18T19:00:00+00:00
 URL: https://variety.com/2026/tv/news/afa-kenan-thompson-john-ryan-talent-management-alisa-reyes-1236978986
@@ -1377,7 +1399,7 @@ In addition to her work on "All That," Reyes is known for voicing LaCienega Boul
 Thompson and Ryan originally launched AFA in 2021. Their slate currently includes Prime Video&#x2019;s "Good Sports with Kevin Hart and Kenan Thompson," Paramount+&#x2019;s "Good Burger 2," and two films currently in development — a remake of the cult classic "Sleepaway Camp" and "Macho Man," a biopic about wrestling legend Randy Savage.
 
 ============================================================
-[42] Geneviève Bujold Dies: 'Anne Of The Thousand Days', David Cronenberg's 'Dead Ringers' Actor Was 84
+[43] Geneviève Bujold Dies: 'Anne Of The Thousand Days', David Cronenberg's 'Dead Ringers' Actor Was 84
 Source: Deadline | Status: expanded | Words: 369
 Published: 2026-12-18T18:53:21+00:00
 URL: https://deadline.com/2026/12/genevieve-bujold-dead-1237254512
@@ -1403,7 +1425,7 @@ Survivors include sons Matthew Almond and Emmanuel Bujold; daughter-in-law Barba
 A full obituary is forthcoming…
 
 ============================================================
-[43] Tom Cruise Is Supporting Dunesday, And Of Course People Are Namedropping Iron Man
+[44] Tom Cruise Is Supporting Dunesday, And Of Course People Are Namedropping Iron Man
 Source: CinemaBlend | Status: expanded | Words: 201
 Published: 2026-12-18T18:51:17+00:00
 URL: https://www.cinemablend.com/movies/tom-cruise-supporting-dunesday-fans-namedropping-iron-man
@@ -1419,7 +1441,7 @@ Cruise decided to experience this holiday season's double feature full of specta
 Did you know Tom Cruise was actually considered for Iron Man at one point? Reportedly, the actor was asking for more money than Marvel Studios was willing to pay its lead at the time, but it all worked out because we got Robert Downey Jr .! Cruise has even said that he "can’t imagine anyone else in that role" but RDJ. However, since we're in the Multiverse Saga, it's fair game for anyone to play our favorite heroes. So, tons of fans still want to see Cruise as Tony Stark .
 
 ============================================================
-[44] GOG Makes Previously Delisted PC Game Free for 48 Hours
+[45] GOG Makes Previously Delisted PC Game Free for 48 Hours
 Source: ComicBook.com | Status: expanded | Words: 354
 Published: 2026-12-18T18:50:35+00:00
 URL: https://comicbook.com/gaming/news/gog-pc-game-free-circle-empires
@@ -1441,7 +1463,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[45] Lily Collins Pulled Out of 'Emily in Paris' Event Over JD Vance's Attendance
+[46] Lily Collins Pulled Out of 'Emily in Paris' Event Over JD Vance's Attendance
 Source: Variety | Status: expanded | Words: 368
 Published: 2026-12-18T18:48:54+00:00
 URL: https://variety.com/2026/tv/news/lily-collins-emily-in-paris-jd-vance-1236979016
@@ -1467,7 +1489,7 @@ Dubbed &#x201C;Emily in Paris: The Last Runway,&#x201D; the Paris event brought 
 Over the course of its run, &#x201C;Emily in Paris&#x201D; has become an unlikely vehicle for French soft power, even sparking a rivalry between French President Emmanuel Macron and Rome&#x2019;s mayor over the show&#x2019;s relocation to Italy. Macron famously told Variety in an interview that he would fight to keep Emily in Paris, while French first lady Brigitte Macron made a cameo in the show&#x2019;s fourth season.
 
 ============================================================
-[46] Samuel L. Jackson Brings the Heat and the Funk to 'Frisco King'
+[47] Samuel L. Jackson Brings the Heat and the Funk to 'Frisco King'
 Source: The Hollywood Reporter | Status: expanded | Words: 2322
 Published: 2026-12-18T18:48:16+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/samuel-l-jackson-frisco-king-interview-1236780197
@@ -1543,7 +1565,7 @@ Well, if I tell you any of that, there will be no reason for people to continue 
 The first two episode of Frisco King are now streaming on Paramount, with new episodes dropping weekly.
 
 ============================================================
-[47] George And Amal Clooney Receive International Peace And Education Honor From The Vatican; Read George's Speech
+[48] George And Amal Clooney Receive International Peace And Education Honor From The Vatican; Read George's Speech
 Source: Deadline | Status: expanded | Words: 1316
 Published: 2026-12-18T18:44:11+00:00
 URL: https://deadline.com/2026/12/george-amal-clooney-the-vatican-1237254478
@@ -1581,7 +1603,7 @@ The concert will air on Christmas Day. The full speech can be read below:
 "Peace isn't weakness. Opening your heart to someone you've been told to fear isn't weakness. It may be one of the bravest things we can do. So this Christmas, maybe we can leave here with one question. A mother. A father. A baby. They're frightened. They're far from home. They're standing at our door. Two thousand years ago, they were Mary, Joseph and Jesus. Today they have different names. But they're still here. They're still knocking. Still depending on the generosity of strangers. And then the question is pretty simple. Who are we going to be? I thank you for inviting me, and I hope you have a wonderful, merry Christmas."
 
 ============================================================
-[48] ‘The Gilded Age’ Helped Open TV Viewers’ Minds to the 1880s. Now the Era Has Never Been More Popular
+[49] ‘The Gilded Age’ Helped Open TV Viewers’ Minds to the 1880s. Now the Era Has Never Been More Popular
 Source: Variety | Status: expanded | Words: 1430
 Published: 2026-12-18T18:35:00+00:00
 URL: https://variety.com/2026/tv/news/the-gilded-age-1880s-tv-shows-east-of-eden-1236972920
@@ -1627,148 +1649,6 @@ Being able to even have that conversation on Sunday nights, fed to audiences thr
 Whether it&#x2019;s the era of plenty for &#x201C;The Gilded Age&#x201D; and the fight for something more in &#x201C;Monster,&#x201D; these series that occupy a shared era of history have reawakened a simple truth in audiences.
 
 &#x201C;People love history, whether they know it or not,&#x201D; Dunbar says.
-
-============================================================
-[49] Ranking the MCU: Every Marvel Studios Movie and Show, From Worst to Best
-Source: Variety | Status: expanded | Words: 7982
-Published: 2026-12-18T18:32:23+00:00
-URL: https://variety.com/lists/marvel-movies-best-worst
-------------------------------------------------------------
-SUMMARY:
-SPOILER ALERT: This list contains spoilers for every MCU movie and TV show, but “Avengers: Doomsday" remains spoiler-free. After 39 films, 19 shows and three TV specials, “Doomsday” has hit the MCU – and its biggest star is back. Robert Downey Jr. founded the epic, sprawling Marvel Cinematic Universe back in 2008 as Iron Man, […]
-
-CONTENT / EXTRACTED DETAILS:
-Created by: Kyle Bradstreet A twisty spy thriller centered around Samuel L. Jackson’s Nick Fury should be a slam dunk, especially one boasting such an embarrassment of talent, including Olivia Colman, Don Cheadle, Ben Mendelsohn, Emilia Clarke and Kingsley Ben-Adir. Instead, “Secret Invasion” was just embarrassing, with a tedious, convoluted plot involving a cabal of shape-shifting Skrulls attempting to take over the planet. Director Ali Selim, who helmed every episode, stranded his actors in grey, listless scenes that went nowhere, with a ludicrous ending in which Clarke’s character inexplicably became the most powerful being in the MCU and Cheadle’s Rhodey had secretly been a Skrull since (as Selim told Variety ) the events of 2016’s “Captain America: Civil War.” At the very least, “Secret Invasion” presaged Disney’s decision to rethink Marvel’s aggressive expansion into streaming television, but this show remains the absolute nadir of the MCU.
-
-Directed by: Alan Taylor Written by: Christopher L. Yost, Christopher Markus, Stephen McFeely “The Dark World” was hamstrung from the start by creative challenges, including a seemingly unfinished script, which led Patty Jenkins to bow out of directing. Marvel then enlisted Taylor, who’d helmed several episodes of “Game of Thrones,” to execute their more grounded vision for the sequel, which sees Thor (Chris Hemsworth) racing to stop the Dark Elves and their leader Malekith (Christopher Eccleston) from unleashing a powerful weapon called the Aether and plunging the Nine Realms (including Earth) into darkness. (Does any of this sound familiar? No?) All the fun of the first film’s god-among-Earthlings plot line gets drained out of the story, much as the Aether drains Jane Foster (Natalie Portman) of life for a good chunk of the film. Also, one of the film’s central plot points — Thor and Loki (Tom Hiddleston) forming an uneasy alliance — doesn’t quite work. Perhaps it’s because the brothers’ tension is the thing that keeps audiences coming back for more (in addition to their luscious locks) or it’s because Loki is a more formidable foe — and compelling character — than the dreary villain they’re facing.
-
-Directed by: Peyton Reed Written by: Jeff Loveness In every dimension, “Quantumania” is a mess. The Quantum Realm is a CGI slop-fest. The story — involving Kang (Jonathan Majors) and something called a “multiversal power core” — is incoherent. Michelle Pfeiffer’s Janet Van Dyne gets far more screentime than the previous film, and yet her character makes even less sense. Worst of all, the movie loses the humor and Paul Rudd-ian joy of the previous two “Ant-Man” movies. Actually, no, the worst thing of all is M.O.D.O.K. (Corey Stoll) and everything about him. Who decided to put that crime against humanity on film? Our condolences to the Ant-Family; you deserved to end on a higher note.
-
-Created by: Jeremy Slater As a man with dissociative identity disorder, Oscar Isaac plays Steven Grant and Marc Spector and Moon Knight and Mr. Knight and Jake Lockley — and, well, they’re all weird, and all too rarely in a fun way. Despite the whiplash from constant body swaps, Isaac is the best part of an otherwise muddled and confusing series that keeps shifting tones and plotlines without much by way of coherence. There’s ambition here, to be sure, but it’s a lot of big swings without much connection.
-
-Directed by: Taika Waititi Written by: Taika Waititi, Jennifer Kaytin Robinson After the success of “Thor: Ragnarok,” Marvel and Waititi seem to have learned all the wrong lessons, larding this sequel with tiresome free-associative silliness, like Thor’s first-act holiday with the Guardians of the Galaxy, or Russell Crowe’s frivolous Zeus lording over an overly-CGI’d Omnipotence City. All of it drowns out what should be one of the franchise’s most heartbreaking storylines: Jane Foster temporarily escaping her terminal cancer diagnosis by transforming into the Mighty Thor. Instead, it feels like an afterthought.
-
-Directed by: Louis Leterrier Written by: Zak Penn The second ever entry in the MCU — it came out in June 2008, five-and-a-half weeks after the release of “Iron Man” — is a turgid, joyless, paint-by-numbers origin story for Bruce Banner (Edward Norton). If you can picture how Mark Ruffalo plays Bruce/the Hulk in the “Avengers” movies — with a wink that’s only slightly concealed by his sad eyes — Norton, so often a wonderful actor, would not have been able to fit into that crowd. Nor did he even get a chance to, since Ruffalo was hired as Norton’s replacement in July 2010 so he could appear alongside the cast of “The Avengers” at San Diego Comic-Con. Norton reportedly fought with Marvel about the script and the final cut, and after casting Ruffalo, Feige released a pointed statement, in which he said the decision to recast was “rooted in the need for an actor who embodies the creativity and collaborative spirit of our other talented cast members. ‘The Avengers’ demands players who thrive working as part of an ensemble.” Norton would later tell the New York Times that he found Feige’s statement to be “cheap” and an example of “brand defensiveness.” All of which is to say, if only the fun messiness of these behind-the-scenes arguments had made their way into “The Incredible Hulk.” Instead, it’s just boring.
-
-Directed by: Jon Favreau Written by: Justin Theroux This film’s box office success proved the MCU had staying power — which we’re not complaining about. There’s just not much about this movie that is worth revisiting. Mickey Rourke’s Whiplash is one of Marvel’s weakest villains, and the plot about Tony Stark’s quest to find a new power core for the arc reactor in his chest is a snooze. But hey, the movie did at least give us Scarlett Johansson as Black Widow and Don Cheadle as War Machine.
-
-Head writer: Marion Dayre “Echo” made history as the first live-action superhero adaptation about a Native American character and a deaf character, Alaqua Cox’s Maya Lopez, introduced as an antagonist in 2021’s “Hawkeye.” Cox is a magnetic presence, but the show that surrounds her tries to cram way too much into only five episodes, from Maya’s complicated relationship with her estranged family in Oklahoma, to her even more complicated relationship with crime boss Wilson Fisk (Vincent D’Onofrio), to the mystical abilities embedded in Maya’s Choctaw heritage. There’s a solid show somewhere in here, but “Echo” tries to be so many things at once — a crime thriller, a family drama, a redemption story — that it winds up shortchanging all of them.
-
-“Eyes of Wakanda” has an interesting premise – anthology stories about Wakandan warriors throughout history – but the episodes fall short of the series’ potential. The animation has some stunning moments, which are reminiscent of “Arcane” or “Blue Eye Samurai,” but it’s not enough to elevate the series to those shows’ heights. Ultimately, “Eyes of Wakanda” is too short of a journey into the Black Panther homeland’s history.
-
-Directed by: Chloé Zhao Written by: Chloé Zhao, Patrick Burleigh, Ryan Firpo, Kaz Firpo Fresh off her Oscar wins for “Nomadland,” Chloé Zhao fashions a highbrow superhero movie that introduces a new roster of A-listers to the MCU and a cosmic mythology to human civilization, but it lacks the fun and sense of levity fans have come to expect from the MCU. There’s just too much exposition, too much philosophy, and too many new characters. It’s an admirable attempt to do something radically different — both for Zhao and for Marvel — with some stunning, elevated production design and the most inclusive cast Marvel has yet assembled. But “Eternals” ultimately feels unable to reconcile Zhao’s enigmatic artistic instincts and the need to deliver a big budget studio entertainment.
-
-Directed by: Julius Onah Written by: Rob Edwards, Malcolm Spellman, Dalan Musson, Julius Onah, Peter Glanz It’s hard to begrudge Marvel for casting Harrison Ford as President Thaddeus Ross, after the actor who originated the role, William Hurt, died in 2022. But Ford is such a Mount Rushmore-level star that he throws the balance all off in what should be a story about Sam Wilson (Anthony Mackie) navigating his early days as the new Captain America. Instead, Mackie’s tremendous charisma is smothered in a lumbering, Frankensteined-together story that calls back to “The Incredible Hulk” from (checks watch) 17 years earlier — a movie that has nothing to do with Wilson. You wind up just waiting for Ford to become Red Hulk in the final act, which is unmistakably cool, but barely worth the experience.
-
-Created by: Malcolm Spellman Before Anthony Mackie could upgrade himself to full Captain America status, he had to complete his Disney+ TV show basic training, where he was joined by fellow Cap sidekick, Sebastian Stan’s Bucky Barnes. Their chemistry was the only thing that could keep this warmed-up Captain America frozen dinner alive. The show’s initial exploration of what it means for a Black man to become Captain America got bogged down by the faceless Flag Smashers, an interlude in Madripoor, a random Wakandan fight scene, and COVID delays, with the one semi-bright spot being Wyatt Russell’s debut as U.S. Agent. It’s a good thing “WandaVision” leapfrogged this show and kicked off the MCU’s streaming enterprise, otherwise the MCU would’ve had a frosty welcome on Disney+.
-
-It’s an intriguing premise — use the multiverse to ponder alternate storylines for dozens of Marvel characters — that supplied three seasons of animated TV that were often diverting, sometimes depressing, and rarely all that interesting. It’s telling that the show’s best episode is also its second ever: Chadwick Boseman’s final performance as Star-Lord T’Challa, whose innate decency is so powerful that, after he joins the Ravagers in place of Peter Quill, he convinces Thanos (Josh Brolin) to give up erasing half of all life in the universe.&nbsp;
-
-There’s a lot going on in “VisionQuest.” Paul Bettany is back as Vision – but not that Vision; he’s the white Vision who lost his memories in “WandaVision” and is now trying to reconnect to his past life. Ruaridh Mollica plays grown-up Tommy Maximoff, Vision’s speedster son – but he’s not actually Tommy; his brother Billy placed his soul in the body of a dead teenager in “Agatha All Along.” And then James Spader is back as Ultron, Vision’s father – but he’s robot Ultron and human James Spader, alongside other human versions of AI characters like E.D.I.T.H., F.R.I.D.A.Y. and J.A.R.V.I.S. Rather than cleanly wrap up the TV trilogy started by “WandaVision,” “VisionQuest” gets bogged down by its connections to other shows and wastes some killer monologues by Bettany and Spader.
-
-Written and directed by: Joss Whedon How do some of the most consequential Avengers plotlines (The Sokovia Incident! Wakandan Vibranium! Thanos and the Infinity Stones!) make for the most frustrating Avengers movie? Let’s start with the creation of Ultron: two brilliant scientists take a shortcut to finish their defense program by utilizing a sketchy A.I. program they discovered in a supernatural scepter; then that program becomes sentient and intent on destroying humankind. And we’re supposed to believe Bruce Banner and Tony Stark (Robert Downey Jr.) didn’t see that coming?! There’s just way too much happening here at once, between the introduction of Elizabeth Olsen and Aaron Taylor-Johnson as the Maximoff twins and Paul Bettany as Vision to the soft launch of a romance between Bruce and Natasha (Scarlett Johansson) that never meets its full potential. There are some redeeming qualities, like James Spader’s bone-chilling performance as Ultron and the chance to meet the family of Clint Barton (Jeremy Renner). But overall, “Age of Ultron” feels like trudging through the required reading to get to the better-told stories ahead.
-
-Directed by: Michael Giacchino Written by: Heather Quinn, Peter Cameron From the hallowed halls of Bloodstone Manor comes the Werewolf by Night: a furry Gael Garcia Bernal who looks like a knock-off Wolf Man performer at Universal Studios Hollywood. There’s also the CGI creature Man-Thing (no, not DC’s cooler Swamp Thing) and a handful of forgettable monster hunters who meet their PG-13 demise in this mostly unremarkable special, other than its admittedly fun black-and-white cinematography.
-
-Directed by: Kenneth Branagh Written by: Ashley E. Miller, Zack Stentz, Don Payne In a recurring theme for Marvel in its earliest days, the company found the perfect actor to play an Asgardian warrior-god who wields a magical hammer named Mjølnir. Chris Hemsworth has the harlequin romance-novel good looks to pull off the sci-fi, rom-com aspects of the story (aided by solid chemistry with Natalie Portman’s brilliant astrophysicist Jane Foster), but he crucially can also access the vulnerability of someone grappling with their inadequacies — critical to Thor’s emotional arc when he’s banished from Asgard to Earth. Plus, Hemsworth’s sense of comedic timing is top notch. Overall, Branagh had the proper sensibilities to make the Shakespearean dynamics between the gods work — especially the fraught fraternal relationship between Thor and Loki, including their respective daddy issues. (Casting Anthony Hopkins as their father, Odin, king of Asgard, is particularly inspired.) It’s a strong start in terms of character development and the world-building of Asgard, but given its artificial-looking visual effects, the film ultimately pales in comparison to the movies to come.
-
-Created by: Jessica Gao Let’s get this criticism out of the way: “She-Hulk: Attorney at Law” looked terrible , and cheap as hell — and that’s what most people are likely to remember about it. When she would Hulk out, Tatiana Maslany’s Jennifer Walters was difficult to look at — like, it was actually mortifying. The show could also have used less of its dated hashtag-Girlboss ethos and simply relied on Maslany’s many charms. Because when it did, MCU’s first official comedy was a blast. Jen’s banter with her cousin Bruce (a totally game Mark Ruffalo), her attempts to navigate her career as a lawyer when she’s also a Hulk, the reintroduction of Matt Murdock as Daredevil, and the finale’s fourth-wall-breaking ending featuring a robot overseeing Marvel named the Knowledge Enhanced Visual Interconnectivity Nexus (i.e, K.E.V.I.N.) — so fun! Marvel is ambitious, but it’s rarely experimental; “She-Hulk” really tried new things (and yes, not all of them worked). But this is one Marvel series we’d have liked to have seen continue, if they could only figure out how to de-cringe its title character’s appearance.
-
-Directed by: Peyton Reed Written by: Chris McKenna, Erik Sommers, Paul Rudd, Andrew Barrer, Gabriel Ferrari What’s better than one superhero who can get teensy? Four of them! (Sort of?) At less than two hours, “Ant-Man and the Wasp” and its tale of quantum entanglements is a relatively short romp in the MCU. It’s refreshing watching the women in this franchise — Hope van Dyne a.k.a. the Wasp (Evangeline Lilly) and the villainous Ava Starr/Ghost (Hannah John-Kamen) — at the center of the plot and kicking ass along the way. But this movie is as inconsequential as its characters are microscopic, which is especially odd given how vital the Quantum Realm becomes in later storylines. The levity is also a little disorienting following the heartbreaking intensity of “Avengers: Infinity War,” and the points this movie gets for casting Michelle Pfeiffer as Hope’s mother Janet van Dyne get taken away for how criminally rare Pfeiffer appears on screen.
-
-Directed by: Matt Shakman Written by: Josh Friedman, Eric Pearson, Jeff Kaplan, Ian Springer, Kat Wood The return of Marvel’s First Family to the MCU is a huge improvement from the three previous “Fantastic Four” movies (especially the 2015 disaster), but the film isn’t the unqualified triumph it so clearly aims to be, either. Shakman treats these characters with an earnestness that Marvel rarely embraces — no one quips about the giant horned helmet on Galactus (Ralph Ineson), for example — and the cast all give performances rooted in making their superhuman characters feel like real people. But the film’s wow factor rests heavily on Kasra Farahani’s impeccable retro-future production design and Michael Giacchino’s soaring score, while much of the plot and action unfold in rushed montages. It’s just painfully evident that several storylines, especially Ben Grimm’s (Ebon Moss-Bachrach), have been cut to the bone, and only Vanessa Kirby’s Sue Storm really comes through as a fully realized presence. As an introduction, “First Steps” lives up to its subtitle; no more, no less.
-
-Directed by: Cate Shortland Written by: Eric Pearson So much about “Black Widow” feels just a little off. It finally furnishes a compelling solo movie — and origin story — for Scarlett Johansson’s title Avenger, but two years after her character died in “Avengers: Endgame.” It was meant to launch the MCU into its post-“Endgame” era, but the pandemic forced Marvel to release the film on Disney+. And although the movie is supposed to be about Natasha Romanoff, the introduction of her adopted Russian father and sister — David Harbour’s Red Guardian and Florence Pugh’s Yelena — winds up stealing the show. (If Marvel had stuck to the film’s original, heartbreaking ending , we would’ve ranked this even higher.)
-
-Directed by: Shane Black Written by: Drew Pearce, Shane Black “Iron Man 3” inspired some of the most spirited debate among our team. Tony Stark is separated from his Iron Man suit for long stretches of the movie, as he grapples with PTSD from the Battle for New York in “The Avengers,” mentors a sassy kid (Ty Simpkins) and fiercely protects Happy (Jon Favreau) and Pepper (Gwyneth Paltrow). But it’s how this movie treats its villains — Guy Pearce’s Aldrich Killian and Ben Kingsley’s the Mandarin, aka out-of-work actor Trevor Slattery — that truly divides audiences. You either think the twist is a fabulous joke that tweaks terrorist fear-mongering, or a really, really lame fake-out that just about ruins the movie. So we split the difference and placed it at the top of the bottom tier — or the bottom of the middle tier, depending on how you look at it. (At least we can all agree the explosive finale features a great kick-ass moment with Pepper, right?)
-
-Directed by: Anna Boden, Ryan Fleck Written by: Anna Boden, Ryan Fleck, Geneva RobertsonDworet While the origin story for Brie Larson’s Carol Danvers made history as the first female-led superhero film to cross $1 billion in box office grosses worldwide, it’s also arguably the weakest of the trio of Marvel(s) titles. For most of the movie, Carol doesn’t know who she actually is, let alone what she’s capable of, which is deeply frustrating for her — and for the audience. Still, the ’90s callbacks are fun, Jude Law turns in an enjoyably sleazy performance as the villain, and it’s interesting to see a younger Nick Fury with both eyes and hair. Also, any movie that casts Annette Bening as a malevolent artificial intelligence is doing something right.
-
-Directed by: Nia DaCosta Written by: Nia DaCosta, Megan McDonnell, Elissa Karasik For her all-female team-up movie — with Captain Marvel joining Monica Rambeau (Teyonah Parris) and Kamala Khan, a.k.a. Ms. Marvel (Iman Vellani) — DaCosta set out to center fun, and she (mostly) delivered. On top of finding a propulsive way illustrate the physical entanglement of the superheroines’ light-based powers, DaCosta’s film doesn’t overdo the sisterhood trope. Instead, she creates space for the characters work through their complicated dynamics — i.e. Kamala learns to manage her Captain Marvel superfandom, while Monica and Carol grapple with complex feelings of resentment and abandonment — which makes it all the more rewarding when they eventually join forces. The film suffers from obvious reshoots, a forgettable villain and the homework-y callbacks to the TV shows “WandaVision” and “Ms. Marvel.” But if you can’t laugh at the “Let the Flerkens eat you” gag — a scene which sees alien cats swallowing the crew of a spaceship in order to evacuate them more easily, set to “Memory” from the Broadway musical “Cats” — what are we even doing here?
-
-Created by: Bisha K. Ali This show would rank as the best of the Marvel(s) trilogy thanks alone to Iman Vellani’s outrageously charismatic performance as Kamala Khan — there’s a reason Kevin Feige recently proclaimed her to be “one of the greatest bits of casting we’ve ever done.” But “Ms. Marvel” also has some big ideas on its mind, about assimilation vs. authenticity and the generational trauma of the partition of India and Pakistan in 1942. And then the show abandons all that to cram in the Department of Damage Control as a clumsy metaphor for Homeland Security. Throughout, Vellani commands your full attention, and we’re more than happy to give it to her.
-
-Created by: Bryan Andrews and Zeb Wells
-
-The MCU has ventured into mature storytelling with “Deadpool & Wolverine” and “Daredevil: Born Again,” but “Marvel Zombies” marked its first M-rated animated series. A spinoff of the standout, undead episode of “What If…?,” “Marvel Zombies” had more blood, guts and beheadings than almost anything Marvel (or Disney) has ever released. While the zombie story wasn’t much, the show offered some fun team-ups between lesser known heroes in a post-apocalyptic world, and it introduced Blade (well, an amalgamation of Blade and Moon Knight) before the mainline MCU did. The M-rated experiment worked so well that three annual Halloween specials are in the works.
-
-Directed by : Anthony and Joe Russo Written by : Stephen McFeely and Michael Waldron
-
-No, “Avengers: Doomsday” is not the worst MCU movie ever made, like some critics have claimed. It’s not even the worst “Avengers” movie! But this team-up is so overstuffed with characters, cameos and kooky plot devices that it teeters on the edge of total disaster. Robert Downey Jr.'s Doctor Doom is an unsettling, formidable villain, and it’s great to see Chris Evans and Chris Hemsworth reunite on screen, but every other character is fighting for the remaining scraps of dialogue and screen time. Just like Thor jokes, we don’t even know who half of these heroes are! "Doomsday" sets up a interesting future in "Avengers: Secret Wars," but the heyday of the MCU and its marquee character is long gone.
-
-Directed by: Peyton Reed Written by: Edgar Wright, Joe Cornish, Adam McKay, Paul Rudd There isn’t a MCU character more endearing than Paul Rudd’s Scott Lang — his only real competition might be his fast-talking, chatty scene-partner, Michael Peña as Lang’s ex-cellmate. This film had one of the more tortured journeys to the big screen (Edgar Wright famously dropped out of directing just months before shooting), and yet it’s easily the best, most satisfying film in the franchise. Some movies can just be for giggles, and this one delivers big laughs about a guy getting small.
-
-Created by: Chinaka Hodge From the moment that teen tech genius Riri Williams (Dominique Thorne) crash lands onto the streets of Chicago after getting kicked out of M.I.T., it was clear that this show would mimic its lead character’s ingenuity, scrappiness and sense of humor. But its most standout element was the deftness with which the show addressed Riri’s deep-set grief over the loss of her best friend and her stepfather, with the story illuminating the idea that her desire to create a suit of armor was about protecting her own heart as much as it was the bodies of those she loves. Produced by “Black Panther” steward Ryan Coogler, this series sat on the shelf longer than planned, but its multilayered story stayed fresh thanks to strong performances from its lead cast and a science versus magic plotline that had plenty of spark. Bonus points awarded for setting a major fight sequence at a White Castle. Harold and Kumar are looking on somewhere, proudly.
-
-Directed by: Scott Derrickson Written by: Jon Spaihts, Scott Derrickson, C. Robert Cargill Benedict Cumberbatch is the rare actor who can exude intelligence and wit in the silliest of circumstances, which is what you need in a movie about a wizard in a flying cape who casts spells by waving his hands around at eccentric angles. Cumberbatch’s utter commitment to Stephen Strange, matched with Derrickson’s mind-bending visuals, make for a solid origin story with a climax that, for once, relies on its hero’s mind over his might.
-
-Created by: Destin Daniel Cretton and Andrew Guest
-
-What if…Marvel didn’t cancel “Wonder Man”? The short-lived show, cancelled after one season despite landing a Season 2 renewal, never got its full due. Emmy-nominated Yahya Abdul-Mateen II showed promise as an aspiring actor secretly hiding super powers, and getting Ben Kingsley back as Trevor Slattery was a surprising joy. The series was shaping up to be Marvel’s tongue-in-cheek spoof of itself, like “Avengers” meets “The Studio,” but unfortunately its run was cut too short.
-
-Directed by: Jake Schreier Written by: Eric Pearson, Joanna Calo This movie shouldn’t work. It heavily references “The Falcon and the Winter Soldier,” “Black Widow” and “Ant-Man and the Wasp,” projects firmly in Marvel’s minor leagues, with a cast of disreputable characters who have heretofore loitered around the periphery of the MCU. And yet, thanks to Schreier’s steady, assured direction, these broken Marvel toys convey a potent story about, of all things, overcoming suicidal depression that still works as a rip-roaring good time. Lewis Pullman’s diffident performance as Bob, aka Sentry, aka Void — a profoundly ordinary, damaged man who stumbles into becoming one of the most powerful people in the MCU — strikes a chord that Marvel hasn’t really ever played before. We’re eager to hear more.
-
-Created by: Jeff Trammell Spidey (Hudson Thames) and his friends get reimagined in what’s basically a “What If…?” episode — what if Norman Osborn was Peter Parker’s mentor instead of Tony Stark? — turned into an appealing, series-long reinterpretation of the web-slinger’s origins. Along with Osborn (voiced by an equally warm and chilling Colman Domingo), the supporting cast eschews MJ Watson and Gwen Stacy in favor of Nico Minoru (Grace Song) and Lonnie Lincoln, aka Tombstone (Eugene Byrd) — there’s plenty of new material here to love. The comic-inspired animation style may not be for everyone, but even longtime Spider-Man fans will find something in the show to appreciate.
-
-Directed by : Reinaldo Marcus Green Written by : Jon Bernthal and Reinaldo Marcus Green
-
-After headlining his own R-rated Netflix series, Jon Bernthal returned with a vengeance (literally) in the “Punisher: One Last Kill” TV special. He had a small role in “Daredevil: Born Again,” but “One Last Kill” was a pure bullet-frenzy and dove into Frank Castle’s fractured psyche. Bernthal gives it his all as an ex-Marine suffering from PTSD and seeing hallucinations of his murdered family. The special is a short but effective character study that’s packed with wall-to-wall violence, but just enough heart.
-
-Directed by: Sam Raimi Written by: Michael Waldron How many Benedict Cumberbatches is too many Benedict Cumberbatches? “Multiverse of Madness” tests the limit, as the ever-expanding multiverse tosses multiple versions of the (sometimes former) Sorcerer Supreme into chaos. Marvel’s self-declared first horror film — helmed by “Evil Dead” auteur and original “Spider-Man” director Raimi — follows a traumatized, Darkhold-pilled Wanda on a take-no-prisoners mission to use the multiverse to get back to her two sons. Raimi deploys plenty of trippy visual effects, a crash course in multiversal law, plus a handful of introductions (Xochitl Gomez as America Chavez), fan casting (John Krasinski as Reed Richards), and reprises from other universes (Patrick Stewart as Professor X). It’s a lot to take in, and a helluva lot of fun to watch.
-
-Created by: Beau DeMayo More than 25 years after “X-Men: The Animated Series” ended, the Saturday morning cartoon staple gets a modern continuation that exceeds all expectations, with surprisingly mature storytelling, richly realized characters, and superlative animation. The highpoint of the first season — the surprise attack on the mutant nation of Genosha — is an emotional tour-de-force, at once riveting and deeply political in ways the MCU seldom is. However, Season 2 dropped off drastically from the high bar set by Season 1. The X-Men being separated through time fractured the team chemistry and relationships, and there wasn’t as much storytelling continuity in the sophomore season.
-
-Written and directed by: James Gunn For this motley crew’s final space adventure, Gunn focuses on the Guardians’ desperate fight to save the life of the irascible Rocket (voiced by Bradley Cooper, performed on set by Sean Gunn), and finally reveals how a baby raccoon became a foul-mouthed, anthropomorphized weapons genius. If you’re not moved by his heartbreaking backstory — featuring a group of fellow furry friends/prisoners who suffer an even more tragic fate — you might be more wooden than Groot (Vin Diesel). As Gunn’s swan song at Marvel, “Vol. 3” makes an epic final track in his intergalactic mixtape. The dog days might be over, but thankfully the OG Guardians had each other to get through them.
-
-Written and directed by: James Gunn Where else can you find Christmas cheer and Drax the Destroyer kidnapping Kevin Bacon other than Gunn’s chaotic corner of the MCU? The “Guardians of the Galaxy Holiday Special” is 42 minutes of so-weird-that-it-works yuletide merriment and superhero fun, and it finally gives Pom Klementieff room to show off her comedic chops as Mantis. Gunn’s special delivers more enjoyment than many feature-length films; it will be a great present to keep unwrapping every holiday season.
-
-Directed by: Jon Watts Written by: Chris McKenna, Erik Sommers The world is finally recovering in the first post-Blip film, sending Peter Parker (Tom Holland) and his classmates to Europe for some much-needed R&R. But vacation gets complicated when elemental monsters start attacking, forcing Peter to choose between his crush on MJ and living up to Tony Stark’s legacy. The film shines through Peter’s dynamic duos — whether it’s a charming bromance (and eventual betrayal) with Jake Gyllenhaal’s disgruntled ex-Stark employee in a fishbowl helmet, or a sweet moment of truth with Zendaya’s MJ. Packed with high school charm and international backdrops, it’s a young, fresh start to the MCU’s next chapter.
-
-Created by: Jonathan Igla “Hawkeye,” which premiered the day before Thanksgiving in 2021, is perfect holiday viewing, as it’s set in New York City during Christmastime, and shows the city in its fullest, cozy-feeling yuletide splendor. (Though it was partly shot in Atlanta — because Marvel — “Hawkeye” is among the MCU’s Disney+ offerings that has an actual sense of place.) As one of the Avengers, Jeremy Renner’s Clint Barton/Hawkeye character has pretty much been an also-ran, so the fact that he’s so charming here was a hugely fun surprise. Beyond the paternal chemistry between Clint and Kate Bishop (Hailee Steinfeld) — who witnessed Hawkeye’s heroics during the Battle of New York as a kid, and was inspired by him to become an expert archer — the six-episode “Hawkeye” has so much going for it. Florence Pugh explodes with personality as Yelena Belova. Vincent D’Onofrio makes his menacing return as Kingpin. Linda Cardellini as Clint’s wife, Laura, actually gets to do cool stuff. There’s a Broadway musical number about Captain America. And of course, there’s Lucky the Pizza Dog, the one-eyed stray that Clint ends up adopting. Do yourselves a favor around Thanksgiving this year: Watch “Hawkeye.” It’s cozy AF! (Note: The person who wrote this entry feels it should be higher in the ranking, since it’s one of the only Marvel shows for Disney+ that doesn’t fall apart in its final few episodes, but she was overruled by an evil, Thanos-like villain.)
-
-Created by: Dario Scardapane, Matt Corman, Chris Ord After being relegated to Netflix’s Marvel-verse and teased in brief cameos in “Spider-Man: No Way Home” and “Echo,” Charlie Cox’s Daredevil gets the red-carpet treatment in his grand MCU homecoming. The brutality and maturity of the Netflix show make the jump to Disney+, as does Jon Bernthal’s trigger-happy Punisher, the rest of Daredevil’s lawyer pals, and Vincent D’Onofrio’s corrupt Kingpin as he becomes the mayor of New York City — about as timely a storyline as Marvel’s ever had. There’s also a one-shot action scene in the series premiere that will get your heart racing loud enough for Daredevil’s heightened senses to hear. Season 2 upped the drama and action even more, and there’s a full-on “Defenders” reunion in store for the third and final season.
-
-Directed by: Ryan Coogler Written by: Ryan Coogler, Joe Robert Cole Originally, Coogler planned to build his follow-up to “Black Panther” around Wakanda’s confrontation with the underwater kingdom of Talokan, a South American civilization that escaped to the ocean during the age of European colonization, as led by the vengeful, god-like Namor (Tenoch Huerta Mejía). But when the original film’s soul-stirring star, Chadwick Boseman, died unexpectedly in 2020, Coogler and Marvel decided they could only move forward if Boseman’s iconic character, T’Challa, died too. To the enormous credit of the cast and filmmakers, they channel their own unfathomable grief into a giant studio production, earning Angela Bassett Marvel’s first acting Oscar nomination in the process. The result is also, at times, ungainly, forcing Letitia Wright’s Shuri to awkwardly pivot from the first film’s effervescent sidekick to the sequel’s mournful center. But when so many wannabe blockbusters feel hollow and cynical, “Wakanda Forever” taps into deep wells of grief and fury, with a gentle ending that still packs a wallop.
-
-Directed by: Joe Johnston Written by: Christopher Markus, Stephen McFeely Whether he’s a skinny twerp or a hunky adonis, Chris Evans’ superpower is his ability to make Steve Rogers’ uncomplicated decency genuinely thrilling to witness — a quality that Johnston extends into just about every frame of this movie. Upon rewatch, it’s easy to understand why Steve is so devoted to Bucky in the years to come, and why he falls so hard for Hayley Atwell’s captivating Peggy Carter. At the time it opened, however, the first “Captain America” movie was seen as kinda square: an aw-shucks WWII picture starring the guy who already played a Marvel hero (i.e. the rakish Johnny Storm) in the aughts. Today, it’s clear that this film is the beating heart of the early MCU.
-
-Directed by: Destin Daniel Cretton Written by: Dave Callaham, Destin Daniel Cretton, Andrew Lanham Not only did “Shang-Chi” give Marvel a sorely missed Asian lead character and some killer frenetic kung-fu fight scenes, it had an emotional father-son story and breakout role for Simu Liu. He plays a relatable, reluctant hero moving on from his dark past in a corner of the MCU that hadn’t been explored before — from fighting on a busy San Francisco bus to riding a mythical Chinese dragon. Perhaps most impressively, it redeemed the Mandarin with Tony Leung’s top-tier performance as one of the MCU’s best villains.
-
-Directed by: Shawn Levy Written by: Ryan Reynolds, Rhett Reese, Paul Wernick, Zeb Wells, Shawn Levy The MCU has never experienced so many f-bombs, sex jokes or X-Men until Ryan Reynolds and Hugh Jackman bulldozed the fourth wall down in this third “Deadpool” film (after the first two were released by the pre-Disneyfied 20th Century Fox). Reynolds fires off 1,000 jokes per minute about his new corporate boss, comic book lore, various euphemisms for cocaine and sex acts, Ryan Reynolds — and much, much more. Meanwhile, Jackman’s resurrected Wolverine scowls and slashes throats in the MCU’s first gloriously gory R-rated movie. Sure, there is some questionable time travel and probably too many pop-culture references, but “Deadpool & Wolverine” (cue Channing Tatum’s Gambit drawl) sure makes a name for itself.
-
-Created by: Jac Schaeffer Kathryn Hahn was such a gas as scheming witch Agatha Harkness on “WandaVision” that Marvel built a spin-off series around her, and Schaeffer, who also created “WandaVision,” makes the absolute most of the opportunity. Deftly drawn equally from comic book lore and the writers’ own fertile imaginations, “Agatha All Along” spins an enchanting (sorry) tale, as Agatha gathers a highly reluctant coven of witches — including Joe Locke’s Billy Maximoff, Patti LuPone’s Lilia Calderu and Sasheer Zamata’s Jennifer Kale — to walk the legendary Witches’ Road and reclaim their power. As the show slowly peels back Agatha’s origin story, it also puckishly explores the ways pop-culture has commodified witchery as a metaphor for so-called “difficult women.” Also, Aubrey Plaza plays Agatha’s ex, Death — which, yes, makes this show the gayest thing Marvel’s done by a country mile, and about damn time, too!
-
-Directed by: Joss Whedon Written by: Joss Whedon, Zak Penn “The Avengers” is the all-star film that was — ambitiously, perhaps even fecklessly! — promised by the first-ever MCU post-credits scenes in its first-ever movie, 2008’s “Iron Man.” In retrospect, the plot of “The Avengers” is a bit of a mess, and after what we’ve learned about Loki since, feels almost too low stakes to be the story of thee first “Avengers” movie: Loki steals the Tesseract, and the Avengers who’d been introduced during Marvel’s Phase One have to, uh, assemble in order to prevent the alien race the Chitauri Loki has conscripted to conquer Earth. But what truly sets “The Avengers” apart is the Battle of New York, the 30-minute, non-stop action sequence the movie builds to, in the shadow of Stark Tower, as the Chitauri attack. Few sequences would become as important to the overall Avengers’ arc as this canonical battle, with its fallout lasting (in a realistic touch) through “Endgame” and beyond (see: “Hawkeye”). And when Whedon’s camera circles the Hulk, Hawkeye, Thor, Black Widow and Captain America — with Iron Man landing in the middle of the group — that chills-inducing moment became immediately iconic.
-
-Directed by: Jon Watts Written by: Jonathan Goldstein, John Francis Daley, Jon Watts, Christopher Ford, Chris McKenna, Erik Sommers After his winsome introduction in “Civil War,” Tom Holland swings into the MCU with a flurry of awkward teen energy and an MVP assist from Robert Downey Jr. The supporting cast, like Marisa Tomei as a doting Aunt May, Zendaya as a sardonic MJ, Michael Keaton as the sinister Vulture and Jacob Batalon as Peter’s best bud Ned, elevate this not-quite-an-origin story into a stellar coming-of-age tale worthy of comparison to the John Hughes classics that inspired Watts. Peter walking into his homecoming date’s house, only to realize her dad is the Vulture, remains one of the MCU’s very best twists.
-
-Directed by: Anthony Russo, Joe Russo Written by: Christopher Markus, Stephen McFeely They say no one wins when the family feuds, but Marvel fans certainly got a treat in the form of this massive team-up movie. The clash of the Avengers — divided by a debate over superheroes’ civil liberties with one faction led by Steve Rogers (Chris Evans) and the other by Tony Stark (Robert Downey Jr.) — is full of high-flying action (the spectacular airport fracas) that is grounded by great character moments, including the introductions of Chadwick Boseman’s T’Challa and Tom Holland’s Peter Parker. A prime example of the tonal swings the Russo brothers manage to make a meal of: Holland’s Spidey entering the fray amid the Falcon (Anthony Mackie) and the Winter Soldier’s (Sebastian Stan) soon-to-be trademarked bickering. For all “Civil War’s” lightness, though, its core story of brotherhood and betrayal is what stands apart — ultimately culminating in a sorrowful final battle between Iron Man, Bucky and Cap that alters their dynamics forever.
-
-Directed by: Anthony Russo, Joe Russo Written by: Christopher Markus, Stephen McFeely Oh snap, the gang’s all here! Thanos, collecting the universe’s deadliest rock collection, brings a decade’s worth of characters together in an epic, intergalactic showdown. Again and again, we watch our heroes fail but never give up in the face of Thanos’ relentless campaign, in a series of expertly staged action sequences that push everyone to their limits — only for half of them to disintegrate in one of the boldest, most gut-wrenching cliffhangers in cinema history. If only Thor had gone for the head…
-
-Written and directed by: James Gunn For his second go ’round with his band of space misfits, Gunn went deeper and weirder, securing his stature as one of the rare auteurs to flourish within the Marvel system. Peter Quill (Chris Pratt) reunites with his biological father, Ego the Living Planet (a perfectly cast Kurt Russell), the screwed up sisterhood between Gamora (Zoe Saldaña) and Nebula (Karen Gillan) reaches a major turning point, and Rocket, Groot and Yondu (Michael Rooker) have some icky fun with a random eyeball. It’s a shaggier movie than the first, leading to what may be the MCU’s most gut-wrenching one-two-three punch, when Quill learns the true fate of his mother and then has to watch his father die — twice. Just thinking about the final tableau, with the Guardians watching a Ravager funeral as Cat Stevens’ “Father and Son” plays on Quill’s new Zune, is enough to bring us to tears.
-
-Created by: Michael Waldron From “Thor” to “Endgame,” Loki became just about everyone’s favorite Marvel bad guy, a delightful rapscallion whose trickster machinations were always doomed to fail. But over its two narratively trippy, visually arresting seasons, “Loki” allowed its title character to reshape himself into something much greater. As Loki navigated the timeline monitoring bureaucracy of the Time Variance Authority, Tom Hiddleston deepened his performance by expertly dissecting his character’s toxic narcissism. In a universe devoted to heroism, this was one of the MCU’s most stirring stories ever.
-
-Directed by: Destin Daniel Cretton Written by: Chris McKenna and Erik Sommers
-
-“Brand New Day” is Tom Holland’s darkest “Spider-Man” story yet. Instead of quippy one-liners or multiverse-hopping cameos, Holland’s fourth movie unpacks the death of Aunt May and the world forgetting Peter Parker. Without MJ or Ned, he’s fully alone and brings a more mature hero that we haven’t seen before. It also helps that “Shang-Chi” director Destin Daniel Cretton brings a fresh, grittier sense of action and style to the sequel, making it feel like a refreshed Spidey. Then, there’s the Jean Grey of it all. Sadie Sink nearly steals the show as the telepathic mutant and future X-Men member. The film is so jam-packed with characters that it almost bursts, but it makes the story feel like a real Marvel comic with guest-star crossovers popping in to help save the day.
-
-Directed by: Taika Waititi Written by: Eric Pearson, Craig Kyle, Christopher L. Yost The “Thor” films were some of the weakest in the MCU — until “Thor: Ragnarok” came around. Chris Hemsworth finally got a haircut, but more importantly, he got to be weird — and made “Thor” fun again, as director Taika Waititi gave the franchise the offbeat, stylish jolt it badly needed. Between a foxy Jeff Goldblum as the conniving Grandmaster, a fierce Tessa Thompson as the disillusioned warrior Valkyrie, and a ferocious Cate Blanchett as Thor and Loki’s forsaken sister Hela, “Ragnarok” is Marvel at its most quotable (“He’s a friend from work!”) and rewatchable.
-
-Directed by: Jon Favreau Written by: Mark Fergus, Hawk Ostby, Art Marcum, Matt Holloway With four words — “I am Iron Man” — a universe was forged. Christopher Nolan has said that casting Robert Downey Jr. as Tony Stark was one of the most consequential decisions in cinema history, and we couldn’t agree more. By making the first Marvel Studios film a study of how a genius-billionaire-playboy-philanthropist turns into a hero, Downey and director Jon Favreau developed the formula for an entire cinematic universe: scrappy good humor, a ton of heart, and an instinct for avoiding anything approaching self-importance.
-
-Directed by: Jon Watts Written by: Chris McKenna, Erik Sommers Tobey. Andrew. Tom. Three generations of web-slingers finally share the screen in what only seemed possible in Spider-Man fans’ wildest dreams. Thanks to Doctor Strange’s wobbly magical mayhem, “No Way Home” fully utilizes the multiverse and pulls many of Sony’s most beloved superheroes — and super-villains — into the MCU for the first time ever. Arriving in theaters while the world was still emerging from the COVID pandemic, “No Way Home” provided the same level of fan gasps, cheers and flung popcorn as “Endgame” — and proved for the first time since lockdown that movies could still conjure that kind of experience.
-
-Directed by: Joe and Anthony Russo Written by: Christopher Markus, Stephen McFeely Only Marvel could make an homage to the paranoid political thrillers of the 1970s and hire Robert Redford to play the villain. “Winter Soldier” is packed with some of the most badass action set-pieces in the history of the MCU — Nick Fury’s roadside ambush, Cap’s elevator brawl — as its story fearlessly rips apart S.H.I.E.L.D. to expose how even our most trusted institutions can be undermined from within. But it’s the saga of Steve Rogers and Bucky Barnes that makes this movie sing. Hot take: When a battered Steve tells Bucky, brainwashed as the Winter Soldier, “I’m with you till the end of the line,” it’s one of the most (platonically?) romantic lines of 21st century cinema.
-
-Created by: Jac Schaeffer Marvel Studios’ first TV series was released amid the pandemic, and the communal (albeit, isolated) experience of watching each week represented the promise of what the MCU’s small screen output could be. At first, “WandaVision” unfolded as a quirky homage to classic sitcoms by way of the domestic life of Elizabeth Olsen’s Wanda Maximoff and Paul Bettany’s Vision. But it soon evolved into a profound exploration of the power of grief — an emotion the audience was all too familiar with at the time — leaving a lasting imprint of how comic book stories can speak to our real lives. Bonus points for the deft direction by TV veteran Matt Shakman (“Game of Thrones,” “It’s Always Sunny in Philadelphia”) who seamlessly modulated the MCU’s magic into an array of TV formats through the decades.
-
-Directed by: James Gunn Written by: James Gunn, Nicole Perlman The first “Guardians” movie was a delightful departure for the MCU, based on characters even Marvel comics fans had barely heard of. Gunn infused irreverent humor and deep emotional stakes into the story of how the power of friendship and the love of 1960s and ’70s bangers can defeat evil. Add in the loyal, full-of-heart, genetically engineered raccoon Rocket; the “ we are Groot” sacrifice by the sentient tree Groot; and Peter’s terrible dancing to “O-o-h Child” to distract big bad Ronan the Accuser (Lee Pace), and you get a thoroughly original film that demonstrates what the MCU could do beyond its core set of superheroes. It’s the first Marvel tearjerker!
-
-Directed by: Ryan Coogler Written by: Ryan Coogler, Joe Robert Cole Anchored by the late Chadwick Boseman’s career-defining performance as T’Challa, the MCU’s first Black-led superhero movie will be remembered as a towering cultural moment — symbolized by the battle cry “Wakanda Forever” and crossed-armed salute, as well as its $1.3 billion box office gross and historic best picture Oscar nomination. What solidifies the film among the greats is Coogler’s incisive take on the material; when stripped of is superpowered elements, the story’s primary theme — a newly-installed leader grapples with how to be a good king and a good man —resonates more deeply every year. Case in point: Even as he defeats the coup orchestrated by his malignantly rageful cousin, Erik Killmonger (an electric Michael B. Jordan), T’Challa knows that his enemy’s conviction that Wakanda could do far more for the African diaspora is the right one.
-
-Directed by: Joe and Anthony Russo Written by: Christopher Markus, Stephen McFeely “Endgame” stands as the culmination of a singular creative achievement: 11 years of interconnected big screen storytelling, writ as large as moviemaking can get. The Russos and their regular screenwriter collaborators Markus and McFeely take full advantage of the history of the MCU with a time heist plotline that has the core six Avengers — along with assists from Rhodey, Rocket, Ant-Man and Nebula — hopscotching through several previous Marvel films to reconstruct the Infinity Gauntlet and reverse Thanos’ victory in “Infinity War.” The epic final battle, assembling (almost) every single MCU character to date, delivers a litany of exhilarating, goosebump-inducing narrative payoffs that had audiences across the planet erupting in deafening cheers. We love this 3,000.
 
 ============================================================
 [50] Guess The Actress Flashing Her Abs in A Crop Top
