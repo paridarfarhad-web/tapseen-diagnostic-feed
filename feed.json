@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T18:21:36.770Z"
+    "updated_at": "2026-12-18T18:26:00.310Z"
   },
   "articles": [
+    {
+      "id": "94bd46bf-00ca-42eb-a8bc-f5fb647cfb0d",
+      "title": "Willie Geist Just Signed Off Morning Joe After 19 Years: See His Goodbye Message",
+      "summary": "\"I stop to say a heartfelt THANK YOU...\"",
+      "content": "Willie Geist has been working on Morning Joe for nearly 20 years, and now he’s said goodbye. It’s wild to think he won’t be back on this political show that started his career. However, it’s lovely to see him reflect on a show that was such a formative part of his life.\n\nIn the post, he said he was “overcome with gratitude for the show that changed [his] life,” and he specifically thanked Joe Scarborough and Mika Brzezinski, the other hosts of Morning Joe , for their partnership. He took a moment to reflect on how the program evolved across his time working on it, too, explaining:\n\nClearly, Geist is very proud of the work they’ve done on Morning Joe , and the way the show evolved while he was on it.\n\nWell, what a way to say goodbye! However, Geist wasn’t quite done yet, because he signed off his post by noting that while he’s moving away from Morning Joe , he will “remain available to hear your political hot takes while standing in line at the Stop & Shop.” So, while things may be changing, clearly, he expects some elements of this program to stay with him.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/willie-geist-signed-off-morning-joe-goodbye-message",
+      "published_at": "2026-12-18T18:21:50+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/UhGmqKZMkhaM79PAEyXKiS-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 199,
+      "extracted_at": "2026-12-18T18:25:19.985766+00:00",
+      "updated_at": "2026-12-18T18:25:19.985766+00:00"
+    },
     {
       "id": "f7da458e-5d23-4677-b4fb-ac3529979783",
       "title": "Spaceballs 2 Roasts Marvel's Infinity Vision as Doomsday Confusion Creates Backlash - WATCH",
@@ -727,21 +742,6 @@
       "word_count": 2908,
       "extracted_at": "2026-12-18T16:31:16.37067+00:00",
       "updated_at": "2026-12-18T16:31:16.37067+00:00"
-    },
-    {
-      "id": "f078fd59-1944-49e9-8b67-9cd7fcbe9e0c",
-      "title": "'Avengers: Doomsday' Summons Record $75M in Previews, Besting 'Spider-Man: Brand New Day'",
-      "summary": "'Dune: Part Three' notched $20 million in Thursday previews as the two films power the box office's supercharged Dunesday weekend.",
-      "content": "The box office 's highly anticipated Dunesday weekend is landing a powerful start, as Marvel Studios' Avengers: Doomsday gets off to a historic debut opposite fellow newcomer Dune: Part Three .\n\nDisney releases Avengers: Doomsday in 4,000 North American theaters, with directors Anthony and Joe Russo's film grossing a staggering $75 million in Thursday previews. This sets a new record for a previews sum, besting the $72 million that Spider-Man: Brand New Day collected when it opened July 31, en route to the biggest domestic opening weekend of all time with $360 million. Brand New Day had topped the record previously held by the Russo brothers' 2019 juggernaut Avengers: Endgame and its $60 million in previews. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Business 'Avengers: Doomsday' Movie Marketing: The Most Expansive Studio Promo Push Ever Assembled Movies 'Digger,' 'Avengers: Doomsday' Score Costume Designers Guild Awards Nominations\n\nThe studio had been projecting Avengers: Doomsday to gross $300 million or more domestically, with NRG's pre-release tracking showing the film as surpassing $310 million domestically. The movie also opens in 60 international markets, including China, with $500 million looking likely for the weekend&#x2019;s international haul.\n\nAvengers: Doomsday holds a lackluster 42 percent critical score on Rotten Tomatoes, with one Wall Street analyst noting that the ho-hum reactions could tarnish the brand, while it has an 84 percent audience rating. In his Doomsday review, THR chief film critic David Rooney deemed it &#x201C;two-and-a-half fun-free hours.&#x201D; The Russos, whose most recent MCU title was Endgame , return to Marvel to helm Doomsday , which sees Robert Downey Jr. portraying Doctor Doom after his previous franchise role of Tony Stark, aka Iron Man. The Russos also direct Avengers: Secret Wars , which hits theaters next December. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nMeanwhile, Warner Bros. releases Dune: Part Three in 3,600 North American theaters, with Denis Villeneuve's feature grossing $20 million in Thursday previews. This is a promising start after initial previews figures were adjusted up.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067",
-      "published_at": "2026-12-18T16:28:02+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 362,
-      "extracted_at": "2026-12-18T16:47:15.98381+00:00",
-      "updated_at": "2026-12-18T16:47:15.98381+00:00"
     },
     {
       "id": "c01f479c-7a1f-4794-9dad-0c48237ae7eb",
