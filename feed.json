@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T13:37:29.815Z"
+    "updated_at": "2026-12-18T13:51:29.791Z"
   },
   "articles": [
+    {
+      "id": "17e40eae-3b00-41fe-9a7f-8df400558310",
+      "title": "Criterion Channel’s January Lineup Includes Hacker Thrillers, Adrian Lyne, Tony Gilroy, Léa Seydoux &#038; More",
+      "summary": "The Criterion Channel has plenty to keep cinephiles occupied in January. The streaming service is kicking off 2027 with hacker thrillers, debut films from some of cinema’s greatest directors, retrospectives dedicated to Adrian Lyne and Mike Leigh , and new conversations with Tony Gilroy and Léa Seydoux . As previously announced, January also brings a massive 45-film Frederick Wiseman retrospective. The collection spans the documentary filmmaker’s entire career, from “ Titicut Follies ” and “ High School ” to “ City Hall ” and “ Menus-Plaisirs – Les Troisgros .” READ MORE: Criterion Channel To Stream All 45 Frederick Wiseman Films In Career-Spanning Retrospective Beginning January 1 Perhaps the most fun of January’s programming is the seven-film “Hacker Thrillers” collection. Continue reading Criterion Channel’s January Lineup Includes Hacker Thrillers, Adrian Lyne, Tony Gilroy, Léa Seydoux & More at The Playlist.",
+      "content": "The Criterion Channel has plenty to keep cinephiles occupied in January. The streaming service is kicking off 2027 with hacker thrillers, debut films from some of cinema’s greatest directors, retrospectives dedicated to Adrian Lyne and Mike Leigh , and new conversations with Tony Gilroy and Léa Seydoux . As previously announced, January also brings a massive 45-film Frederick Wiseman retrospective. The collection spans the documentary filmmaker’s entire career, from “ Titicut Follies ” and “ High School ” to “ City Hall ” and “ Menus-Plaisirs – Les Troisgros .” READ MORE: Criterion Channel To Stream All 45 Frederick Wiseman Films In Career-Spanning Retrospective Beginning January 1 Perhaps the most fun of January’s programming is the seven-film “Hacker Thrillers” collection. Continue reading Criterion Channel’s January Lineup Includes Hacker Thrillers, Adrian Lyne, Tony Gilroy, Léa Seydoux & More at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/criterion-channel-january-lineup-hacker-thrillers-20261218",
+      "published_at": "2026-12-18T13:45:00+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/17204533/criterion-channel-january-lea-seydoux-tony-gilroy-hackers-new-directors-1024x619.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 140,
+      "extracted_at": "2026-12-18T13:51:09.348063+00:00",
+      "updated_at": "2026-12-18T13:51:09.348063+00:00"
+    },
     {
       "id": "d4a3a188-c795-4940-ae18-fcb2ad0f826d",
       "title": "Justin Timberlake Tells Apple TV Series He Was Sexually Abused As A Toddler",
@@ -742,21 +757,6 @@
       "word_count": 20,
       "extracted_at": "2026-12-18T04:32:45.906445+00:00",
       "updated_at": "2026-12-18T04:32:45.906445+00:00"
-    },
-    {
-      "id": "617f2b1e-1a68-4e4d-bb28-be7aa8e29df8",
-      "title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
-      "summary": "Avengers: Doomsday seems to support a major fan theory regarding its chief villain, Doctor Doom, following a huge reveal at the film's end.",
-      "content": "Avengers: Doomsday seems to support a major fan theory regarding its chief villain, Doctor Doom, following a huge reveal at the film's end.",
-      "source": "Collider",
-      "source_url": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel",
-      "published_at": "2026-12-18T04:03:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 23,
-      "extracted_at": "2026-12-18T04:32:45.912473+00:00",
-      "updated_at": "2026-12-18T04:32:45.912473+00:00"
     }
   ]
 }
