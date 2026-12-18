@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T11:27:20.831Z"
+    "updated_at": "2026-12-18T11:53:24.183Z"
   },
   "articles": [
+    {
+      "id": "50f16fce-3852-42e6-8c26-bbaef707040f",
+      "title": "Shiver Vertical Locks Licensing Deal With ‘Sharknado’ Studio The Asylum",
+      "summary": "EXCLUSIVE: Shiver Vertical has locked a multi-picture licensing deal with independent film studio and distributor The Asylum, securing vertical streaming rights to a selection of the company’s titles, including the cult flick Sharknado. The agreement will see Shiver adapt the traditionally formatted films into serialized 9:16 vertical programming for release on its horror and thriller […]",
+      "content": "EXCLUSIVE: Shiver Vertical has locked a multi-picture licensing deal with independent film studio and distributor The Asylum, securing vertical streaming rights to a selection of the company&#x2019;s titles, including the cult flick Sharknado .\n\nThe agreement will see Shiver adapt the traditionally formatted films into serialized 9:16 vertical programming for release on its horror and thriller streaming app.\n\nShiver Vertical founder and CEO Scott Vandiver and acquisitions consultant Marty Poole, CEO of Fairway Film Alliance, brokered the deal alongside The Asylum&#x2019;s Courtney Kinsington and David Rimawi. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive News 'Big Brother' \"Controlling Behavior\" Ep Is UK's Most Complained About TV Of 2026\n\nFounded by Vandiver, Shiver is a mobile streaming platform dedicated exclusively to horror and thriller programming presented in the vertical 9:16 format. A traditional feature can be reformatted into approximately 50 episodes, typically running between one and two minutes each. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n&#x201C;The Asylum has always been willing to explore new ways of bringing our films to audiences, and vertical streaming represents an exciting new opportunity,&#x201D; said David Rimawi, Partner and co-founder of The Asylum. &#x201C;Partnering with Shiver allows us to introduce titles like Sharknado to a new generation of viewers while expanding the ways our library can be experienced. We see tremendous potential in this format and look forward to seeing how audiences respond.&#x201D;\n\nShiver executives have said they are actively expanding their acquisitions slate, seeking completed vertical productions, traditionally filmed horror and thriller features suitable for adaptation, and existing intellectual property with potential for development into original vertical programming. The Studio City-based company is also planning between 12 and 20 Shiver Originals for 2027, with Poole overseeing acquisitions and April Smallwood serving as VP of Development.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180",
+      "published_at": "2026-12-18T11:51:19+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/05/TCDSHAR_EC039.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 363,
+      "extracted_at": "2026-12-18T11:53:04.845159+00:00",
+      "updated_at": "2026-12-18T11:53:04.845159+00:00"
+    },
     {
       "id": "b466d452-445f-45ae-8b4b-202a0aa9cabd",
       "title": "Working Title Films Appoints Ruby Kaye Senior Talent &#038; Development Executive",
@@ -742,21 +757,6 @@
       "word_count": 224,
       "extracted_at": "2026-12-18T02:44:41.974172+00:00",
       "updated_at": "2026-12-18T02:44:41.974172+00:00"
-    },
-    {
-      "id": "e0426b12-f1e1-468f-80f8-7b314c9b66c4",
-      "title": "‘Avengers: Doomsday’ Just Made This MCU Time-Travel Sci-Fi Series Required Viewing",
-      "summary": "Avengers: Doomsday just made Marvel’s time-travel sci-fi series Loki required viewing for the MCU’s newest chapter.",
-      "content": "Avengers: Doomsday just made Marvel’s time-travel sci-fi series Loki required viewing for the MCU’s newest chapter.",
-      "source": "Collider",
-      "source_url": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing",
-      "published_at": "2026-12-18T02:36:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 16,
-      "extracted_at": "2026-12-18T04:32:45.920243+00:00",
-      "updated_at": "2026-12-18T04:32:45.920243+00:00"
     }
   ]
 }
