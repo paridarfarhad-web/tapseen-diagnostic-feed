@@ -5,13 +5,28 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T09:01:17.089Z"
+    "updated_at": "2026-12-18T09:21:15.415Z"
   },
   "articles": [
     {
+      "id": "c01f479c-7a1f-4794-9dad-0c48237ae7eb",
+      "title": "Guess The Actress Flashing Her Abs in A Crop Top",
+      "summary": "Happy Friday! Can you guess which slasher queen is showing off her abs in the mirror selfie?! This babe is best known for her role as Samantha Carpenter in the \"Scream\" franchise, where she played the daughter of a serial killer turned final girl.…",
+      "content": "Happy Friday! Can you guess which slasher queen is showing off her abs in the mirror selfie?! This babe is best known for her role as Samantha Carpenter in the \"Scream\" franchise, where she played the daughter of a serial killer turned final girl.…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/18/melissa-barrera-guess-who",
+      "published_at": "2026-12-18T09:00:39+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 44,
+      "extracted_at": "2026-12-18T09:20:58.607949+00:00",
+      "updated_at": "2026-12-18T09:20:58.607949+00:00"
+    },
+    {
       "id": "afc6cdac-d648-4cc1-8d6d-ad6e9596870c",
       "title": "No 'Dunesday,' No Problem: 2027 Box Office Forecast to Hit $35B",
-      "summary": "Gower Street Analytics predicts the second-biggest year for the global box office since the pandemic with 'Frozen 3' and a 'Lord of the Rings'-'Avengers' holiday showdown leading the charge.",
+      "summary": "Gower Street Analytics predicts the second-biggest year for the global box office since the pandemic, with 'Frozen 3' and a 'Lord of the Rings'-'Avengers' holiday showdown leading the charge.",
       "content": "Even without the bonaza of a second &#x201C; Dunesday ,&#x201D; global box office for next year is set to come close to the impressive heights of 2026, while remaining below pre-pandemic levels.\n\nIn it's year-ahead forecast, released on Friday, Gower Street Analytics estimates global box office in 2027 will reach $34.9 billion, just 2 percent down on current estimates for 2026. That would make it the second-best year since COVID.\n\nThe figure remains a broad guesstimate, but &#x201C;there is already an incredibly strong family-led release slate for 2027,&#x201D; including such titles as Frozen 3 , The Bluey Movie , and Spider-Man: Beyond the Spider-Verse, notes Robert Mitchell, director of theatrical insights at Gower Street. &#x201C;More adult skewed breakouts, such this past year&#x2019;s Obsession and Backrooms , could make the difference.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Movies Inside the Official World Cup Doc: Fans, Mbappé and a Viral Moment Filmed on an iPhone TV 'Harry Potter': A Reporter's Diary From an Epic Set Visit (That Had Journalists Visibly Emotional)\n\nNext year won't see an exact repeat of Dunesday. But the head-to-head clash of The Lord of the Rings: The Hunt for Gollum and Avengers: Secret Wars , both currently slated to hit theaters on December 17, 2027, should produce a similar level of excitement. If nowhere near as cool a name.\n\nAt current exchange rates the 2027 estimate would still be 13 behind the average result of the last three pre-pandemic years (2017-2019). Gower's projections have the North American market finishing at around $10.4 billion next year, or 9 percent lower than the 2017-2019 average.\n\nThe international market (excluding China) is forecast to come in at approximately $18.1 billion, 7 percent below the pre-pandemic average. Gower is predicting a box office take of $9.8 billion for Europe, Middle-East and Africa (EMEA), $5.7 billion for Asia Pacific, excluding China, and $2.6 billion for Latin America. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nChina remains the &#x201C;hardest market to predict&#x201D; Gower maintains, pointing to a disappointing 2026 for Chinese films, where box office is forecast to come in at $5.4 billion, $2 billion below last year. 2026 could mark the first post-pandemic year not to see a Chinese title in the Global top 10. Gower is still forecasting a bounce back for next year, &#x201C;conservatively&#x201D; forecasting the territory's box office at $6.4 billion, or 19 percent higher than its estimate for this year. That figure would still be almost a third lower than the pre-pandemic average.\n\nComparisions with 2026 will depend on the final performance of the Dunesday duo &#x2014; Avengers: Doomsday and Dune: Part Three &#x2014; which hit theaters worldwide this weekend. If the critical response to Dune has been mixed &#x2014; THR 's lead reviewer David Rooney was impressed by performances from Dune leads Timoth&#xE9;e Chalamet and Zendaya but felt director Denis Villeneuve favored &#x201C;majestic spectacle over story&#x201D; &#x2014; the response to Avengers has been outright hostile. The Russo Brothers' sequel to Avengers; Endgame , has a dismal 42 percent critics score on Rotten Tomatoes and will need to rely on audience word of mouth if it is to continue to deliver past its opening weekend.",
       "source": "The Hollywood Reporter",
       "source_url": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967",
@@ -20,8 +35,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 558,
-      "extracted_at": "2026-12-18T09:00:57.267154+00:00",
-      "updated_at": "2026-12-18T09:00:57.267154+00:00"
+      "extracted_at": "2026-12-18T09:06:56.93927+00:00",
+      "updated_at": "2026-12-18T09:06:56.93927+00:00"
     },
     {
       "id": "06d1a0d7-c606-44d1-b2ea-fe72b8a777e6",
@@ -742,21 +757,6 @@
       "word_count": 189,
       "extracted_at": "2026-12-18T01:08:37.72264+00:00",
       "updated_at": "2026-12-18T01:08:37.72264+00:00"
-    },
-    {
-      "id": "44b8b85a-6e0a-4e4d-8d30-23a72d71dc49",
-      "title": "Netflix's 'The Sticks' Faces Petition Demanding Cancellation Amid Humboldt Broncos Backlash",
-      "summary": "Netflix is facing another wave of backlash over its upcoming hockey drama \"The Sticks\" ... with a new Change.org petition demanding the streaming giant pull the series before it ever hits the platform. The petition, titled \"Cancel the release of…",
-      "content": "Netflix is facing another wave of backlash over its upcoming hockey drama \"The Sticks\" ... with a new Change.org petition demanding the streaming giant pull the series before it ever hits the platform. The petition, titled \"Cancel the release of…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/17/the-sticks-show-on-netflix-petition-for-cancellation",
-      "published_at": "2026-12-17T22:15:53+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 40,
-      "extracted_at": "2026-12-17T22:38:32.713706+00:00",
-      "updated_at": "2026-12-17T22:38:32.713706+00:00"
     }
   ]
 }
