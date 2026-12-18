@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-18T09:57:16.411Z"
+    "updated_at": "2026-12-18T10:01:22.738Z"
   },
   "articles": [
+    {
+      "id": "c4d918a0-6953-433d-9183-7af8b9d459b0",
+      "title": "Palestine Film Showcase Set for Copenhagen's CPH:DOX Festival Program",
+      "summary": "A new curated program, which will \"spotlight three different countries/regions,\" has been unveiled for the CPH:INDUSTRY event in 2027.",
+      "content": "Palestinian cinema will be in the spotlight at CPH:DOX , the Copenhagen International Documentary Film Festival , in 2027. Its industry strand CPH:INDUSTRY unveiled on Friday that its conference program next year will present a brand-new Showcase program to put certain countries or regions center stage.\n\n\"The curated program will spotlight three different countries/regions in focus to be featured across the three Conference days running Tuesday-Thursday, March 16-18, 2027, at the festival center Kunsthal Charlottenborg,\" organizers highlighted. \"Each showcase will present a selection of projects in development or production followed by a moderated talk highlighting timely and important conversations stemming from these places and filmmakers in focus.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Movies No 'Dunesday,' No Problem: 2027 Box Office Forecast to Hit $35B Movies Inside the Official World Cup Doc: Fans, Mbappé and a Viral Moment Filmed on an iPhone\n\nThe first unveiled focus is dedicated to a part of the world that has remained in the headlines.\"We&#x2019;re thrilled to announce the first showcase, which will be presented in partnership with the Palestine Film Institute, to spotlight new, exciting and important Palestinian projects and filmmakers,\" the CPH:DOX team shared.\n\nFull details of the Palestine focus and the two other spotlight territories will be revealed at a later stage.\n\nAlso on Friday, CPH:DOX highlighted projects that made the Academy of Motion Picture Arts and Sciences' shortlists for the 99th Academy Awards. \"We&#x2019;re thrilled to see two projects previously presented at CPH:FORUM among the shortlisted films in the documentary feature category,\" the festival team said.\n\nOne is To Hold a Mountain , directed by Biljana Tutorov and Petar Glomazi&#x107;, which was pitched at CPH:FORUM 2022 and CPH:ROUGHCUT 2025. The second project in the running for a documentary Oscar is A Fox Under a Pink Moon , directed by Mehrdad Oskouei, which was pitched at CPH:FORUM in 2022. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\n2027 will mark the 24th edition of the rising Danish doc festival. CPH:DOX held its first edition in 2003 and has run annually since, skipping only 2016 when it shifted its dates from November to March.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/palestine-film-showcase-copenhagen-cphdox-docs-conference-1236779993",
+      "published_at": "2026-12-18T09:59:00+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 382,
+      "extracted_at": "2026-12-18T10:00:59.357044+00:00",
+      "updated_at": "2026-12-18T10:00:59.357044+00:00"
+    },
     {
       "id": "f41f7d9b-15a0-4f78-b63c-c97b9be8f2bd",
       "title": "Doomsday Ties a Guinness World Record, But Secret Wars Can Break It in 1 Year",
@@ -742,21 +757,6 @@
       "word_count": 22,
       "extracted_at": "2026-12-18T04:32:45.932888+00:00",
       "updated_at": "2026-12-18T04:32:45.932888+00:00"
-    },
-    {
-      "id": "3684df5c-b1e5-488a-9b23-583cc54f6db1",
-      "title": "6 Elite Thriller Movies That Defined the 2000s",
-      "summary": "American Psycho, Casino Royale, and The Dark Knight are among the best thrillers of the 2000s.",
-      "content": "American Psycho, Casino Royale, and The Dark Knight are among the best thrillers of the 2000s.",
-      "source": "Collider",
-      "source_url": "https://collider.com/thriller-movies-defined-2000s",
-      "published_at": "2026-12-18T01:11:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 16,
-      "extracted_at": "2026-12-18T04:32:45.935116+00:00",
-      "updated_at": "2026-12-18T04:32:45.935116+00:00"
     }
   ]
 }
