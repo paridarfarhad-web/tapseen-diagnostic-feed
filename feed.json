@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-19T14:30:40.575Z"
+    "updated_at": "2026-12-19T14:36:27.284Z"
   },
   "articles": [
+    {
+      "id": "5b6d0b4c-2c70-43d7-8f4b-b63a7e5df848",
+      "title": "There’s Nothing More Sobering This Holiday Season Than Realizing Dick In A Box Was 20 Years Ago",
+      "summary": "The SNL classic is REALLY a classic now.",
+      "content": "‘Tis the season for Saturday Night Live to produce some memorable sketches, and they created a really amazing one last week with the holiday banger “Home For The Holidays, ” a catchy romp about families not getting along. It was a banger with a cameo from Slayyyter, but it also made me realize one sobering fact: It’s been 20 years since we got another viral pre-recorded skit. Yes, I'm talking about “Dick In A Box.” Or as they had to call it upon release: “D*** in a Box.”\n\nThe end result led the gang to an Emmy, and helped pave the way for Hot Rod and Popstar: Never Stop Never Stopping, as well as future SNL Digital Shorts, which really started popping off in the YouTube era.\n\nThere is one major thing that does date “D*** in a Box,” and that is the story behind how the sketch came together. Apparently, they were writing specifically for Timberlake that week, and Seth Meyers had suggested doing something on the recently-released Nintendo Wii. Let me repeat: The Wii had just been released.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/dick-in-a-box-20-years-ago-holiday-snl",
+      "published_at": "2026-12-19T14:31:02+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/g6gcZNYYm8t4LjySYk37Ja-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 180,
+      "extracted_at": "2026-12-19T14:36:07.875999+00:00",
+      "updated_at": "2026-12-19T14:36:07.875999+00:00"
+    },
     {
       "id": "a68ec609-33eb-431e-9a53-ecb016c83da1",
       "title": "Skydance Sets ‘Halo’ Movie; ‘Fallout’ Producers Jonathan Nolan &#038; Lisa Joy Tackle ‘Warcraft’ TV Series",
@@ -742,21 +757,6 @@
       "word_count": 548,
       "extracted_at": "2026-12-19T04:07:42.896526+00:00",
       "updated_at": "2026-12-19T04:07:42.896526+00:00"
-    },
-    {
-      "id": "dee6e466-b947-4130-aaad-3cc03822700f",
-      "title": "The 10 Most Powerful Characters in ‘Avengers: Doomsday,’ Ranked",
-      "summary": "Avengers: Doomsday is filled to the brim with powerful characters, from Thor and Sue Storm to Doctor Doom himself, but who is the absolute mightiest?",
-      "content": "Avengers: Doomsday is filled to the brim with powerful characters, from Thor and Sue Storm to Doctor Doom himself, but who is the absolute mightiest?",
-      "source": "Collider",
-      "source_url": "https://collider.com/avengers-doomsday-most-powerful-characters-ranked",
-      "published_at": "2026-12-19T02:41:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 25,
-      "extracted_at": "2026-12-19T04:33:44.242715+00:00",
-      "updated_at": "2026-12-19T04:33:44.242715+00:00"
     }
   ]
 }
