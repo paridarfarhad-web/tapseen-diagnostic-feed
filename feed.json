@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-19T09:54:16.301Z"
+    "updated_at": "2026-12-19T10:02:17.031Z"
   },
   "articles": [
+    {
+      "id": "8c511e49-39af-42e9-8b9c-434ed068cff9",
+      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+      "summary": "King Charles III will recall the time he spiced up his life and met the Spice Girls in a new Netflix feature doc. Presented by Idris Elba, The Trust will launch Boxing Day and see the monarch think back to many big moments meeting international superstars. Elba will discuss his late father and growing up […]",
+      "content": "King Charles III will recall the time he spiced up his life and met the Spice Girls in a new Netflix feature doc.\n\nPresented by Idris Elba , The Trust will launch Boxing Day and see the monarch think back to many big moments meeting international superstars.\n\nElba will discuss his late father and growing up in London, recalling that Mandela: Long Walk to Freedom was the last film his dad saw him in. King Charles III then reminisces about meeting Mandela, and recalls how the Spice Girls were present as well. He says he knew the Spice Girls \"very well.\" Watch the clip above. Related Stories Cancellations and Renewals 'Leanne' Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons News Netflix And FIFA Confirm Streaming Exclusive In U.S. For 2030 And 2034 World Cup Tournaments\n\nThe global megastar girlband met then-Prince Charles several times and had a famous encounter with him in 1997 at a Prince's Trust gala performance in Manchester, where they playfully broke royal protocol by kissing his cheeks and leaving lipstick marks. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nNearly 30 years on, the new documentary will show how life has changed for the young people helped by the King's Trust, which was set up in 1976.\n\nGrowing up in East London, Luther star Elba received a Trust grant that helped launch his acting career.\n\n&#x201C;Around the world, millions are still waiting for that one door to open,\" said Elba. \"This documentary is about shining a light on what&#x2019;s possible when it does &#x2014; and why the work of The King&#x2019;s Trust remains so important.\"\n\nThe movie is produced by Elba&#x2019;s indie 22 Summers , which he runs with Diene Petterle and Gina Carter. Clare Bradbury is showrunning while Petterle, Eva Omaghomi & Jonathan Smith are EPing. Ashley Francis-Roy is director.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280",
+      "published_at": "2026-12-19T10:00:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GBR-95.8-Capital-FMs-Party-In-The-Park-For-The-Princes-Trust-Backstage-1000.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 325,
+      "extracted_at": "2026-12-19T10:01:56.981397+00:00",
+      "updated_at": "2026-12-19T10:01:56.981397+00:00"
+    },
     {
       "id": "2b1cee31-779e-4fc0-b545-cb116b3375e3",
       "title": "'Jujutsu Kaisen' Season 4 Trailer Leads Toho's Jump Festa Slate With Madhouse's 'Ultimate Exorcist Kiyoshi,' 'Phantom Busters'",
@@ -727,21 +742,6 @@
       "word_count": 669,
       "extracted_at": "2026-12-19T00:11:34.922515+00:00",
       "updated_at": "2026-12-19T00:11:34.922515+00:00"
-    },
-    {
-      "id": "fec4b2ff-a7f4-45b0-9eda-b3ee52b6b85a",
-      "title": "‘Timberlake’: Fisher Stevens Defends Justin Timberlake Against Narcissism Backlash, Says Audiences Haven’t Seen The Full Picture",
-      "summary": "You may have noticed Justin Timberlake getting absolutel y roasted on social media this week. Since the premiere of Apple TV’s “Timberlake,” a four-part documentary chronicling the singer’s life and career, audiences have accused the former *NSYNC frontman of being narcissistic, tone-deaf, entitled, and woefully lacking in self-awareness. Having seen three of the four episodes, it’s not difficult to see where some of that criticism comes from. Continue reading ‘Timberlake’: Fisher Stevens Defends Justin Timberlake Against Narcissism Backlash, Says Audiences Haven’t Seen The Full Picture at The Playlist.",
-      "content": "You may have noticed Justin Timberlake getting absolutel y roasted on social media this week. Since the premiere of Apple TV’s “Timberlake,” a four-part documentary chronicling the singer’s life and career, audiences have accused the former *NSYNC frontman of being narcissistic, tone-deaf, entitled, and woefully lacking in self-awareness. Having seen three of the four episodes, it’s not difficult to see where some of that criticism comes from. Continue reading ‘Timberlake’: Fisher Stevens Defends Justin Timberlake Against Narcissism Backlash, Says Audiences Haven’t Seen The Full Picture at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/justin-timberlake-documentary-fisher-stevens-narcissism-backlash-20261218",
-      "published_at": "2026-12-19T00:08:46+00:00",
-      "image_url": "https://www.youtube.com/embed/nmrjE7i1rdg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 88,
-      "extracted_at": "2026-12-19T00:09:34.086717+00:00",
-      "updated_at": "2026-12-19T00:09:34.086717+00:00"
     },
     {
       "id": "c01f479c-7a1f-4794-9dad-0c48237ae7eb",
