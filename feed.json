@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-19T12:50:23.878Z"
+    "updated_at": "2026-12-19T12:58:33.910Z"
   },
   "articles": [
     {
@@ -232,6 +232,21 @@
       "word_count": 660,
       "extracted_at": "2026-12-19T08:51:54.32484+00:00",
       "updated_at": "2026-12-19T08:51:54.32484+00:00"
+    },
+    {
+      "id": "e005dcfa-069f-4f37-b8e7-910aba4ee039",
+      "title": "How Many Actors Can You Name In This Cast Photo?",
+      "summary": "How many stars can you name in this cast photo? From left to right ... She was a chess prodigy in a Netflix original limited series.You may have seen her a handful of times in the Marvel Universe.This upcoming actress starred as young Shirley in…",
+      "content": "How many stars can you name in this cast photo? From left to right ... She was a chess prodigy in a Netflix original limited series.You may have seen her a handful of times in the Marvel Universe.This upcoming actress starred as young Shirley in…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/19/how-many-actors-can-you-name-at-the-dune-premiere",
+      "published_at": "2026-12-19T08:45:00+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 45,
+      "extracted_at": "2026-12-19T12:58:04.058137+00:00",
+      "updated_at": "2026-12-19T12:58:04.058137+00:00"
     },
     {
       "id": "252e3af9-e1bf-47f2-960c-d1ca48ea6a2a",
@@ -742,21 +757,6 @@
       "word_count": 204,
       "extracted_at": "2026-12-19T02:03:38.248284+00:00",
       "updated_at": "2026-12-19T02:03:38.248284+00:00"
-    },
-    {
-      "id": "c01f479c-7a1f-4794-9dad-0c48237ae7eb",
-      "title": "Guess The Actress Flashing Her Abs in A Crop Top",
-      "summary": "Happy Friday! Can you guess which slasher queen is showing off her abs in the mirror selfie?! This babe is best known for her role as Samantha Carpenter in the \"Scream\" franchise, where she played the daughter of a serial killer turned final girl.…",
-      "content": "Happy Friday! Can you guess which slasher queen is showing off her abs in the mirror selfie?! This babe is best known for her role as Samantha Carpenter in the \"Scream\" franchise, where she played the daughter of a serial killer turned final girl.…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/18/melissa-barrera-guess-who",
-      "published_at": "2026-12-18T09:00:39+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 44,
-      "extracted_at": "2026-12-18T09:20:58.607949+00:00",
-      "updated_at": "2026-12-18T09:20:58.607949+00:00"
     }
   ]
 }
