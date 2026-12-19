@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-19T18:46:51.732Z"
+    "updated_at": "2026-12-19T18:58:38.871Z"
   },
   "articles": [
     {
@@ -504,6 +504,21 @@
       "updated_at": "2026-12-19T16:04:11.789163+00:00"
     },
     {
+      "id": "08095448-f883-4d2c-9635-9b196383b51f",
+      "title": "Bono's Hollywood Hills Investment Property Hit by Alleged Trespasser",
+      "summary": "A Hollywood Hills home tied to Bono was hit by a trespasser ... TMZ has learned. Law enforcement sources tell TMZ ... the site's security called the LAPD Friday night, saying they were holding a possible burglary suspect at the singer's investment…",
+      "content": "A Hollywood Hills home tied to Bono was hit by a trespasser ... TMZ has learned. Law enforcement sources tell TMZ ... the site's security called the LAPD Friday night, saying they were holding a possible burglary suspect at the singer's investment…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/19/bono-los-angeles-investment-property-alleged-trespasser",
+      "published_at": "2026-12-19T16:01:13+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 42,
+      "extracted_at": "2026-12-19T18:58:18.809493+00:00",
+      "updated_at": "2026-12-19T18:58:18.809493+00:00"
+    },
+    {
       "id": "22754c19-3975-4807-9a66-a2c2ba9ae08b",
       "title": "Of All The Changes Percy Jackson Season 3 Made, I Have A Clear Favorite",
       "summary": "And, I need more.",
@@ -742,21 +757,6 @@
       "word_count": 180,
       "extracted_at": "2026-12-19T14:36:07.875999+00:00",
       "updated_at": "2026-12-19T14:36:07.875999+00:00"
-    },
-    {
-      "id": "e005dcfa-069f-4f37-b8e7-910aba4ee039",
-      "title": "How Many Actors Can You Name In This Cast Photo?",
-      "summary": "How many stars can you name in this cast photo? From left to right ... She was a chess prodigy in a Netflix original limited series.You may have seen her a handful of times in the Marvel Universe.This upcoming actress starred as young Shirley in…",
-      "content": "How many stars can you name in this cast photo? From left to right ... She was a chess prodigy in a Netflix original limited series.You may have seen her a handful of times in the Marvel Universe.This upcoming actress starred as young Shirley in…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/19/how-many-actors-can-you-name-at-the-dune-premiere",
-      "published_at": "2026-12-19T08:45:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 45,
-      "extracted_at": "2026-12-19T12:58:04.058137+00:00",
-      "updated_at": "2026-12-19T12:58:04.058137+00:00"
     }
   ]
 }
