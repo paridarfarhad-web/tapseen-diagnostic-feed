@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-19T00:03:49.925Z"
+    "updated_at": "2026-12-19T00:09:51.508Z"
   },
   "articles": [
+    {
+      "id": "fec4b2ff-a7f4-45b0-9eda-b3ee52b6b85a",
+      "title": "‘Timberlake’: Fisher Stevens Defends Justin Timberlake Against Narcissism Backlash, Says Audiences Haven’t Seen The Full Picture",
+      "summary": "You may have noticed Justin Timberlake getting absolutel y roasted on social media this week. Since the premiere of Apple TV’s “Timberlake,” a four-part documentary chronicling the singer’s life and career, audiences have accused the former *NSYNC frontman of being narcissistic, tone-deaf, entitled, and woefully lacking in self-awareness. Having seen three of the four episodes, it’s not difficult to see where some of that criticism comes from. Continue reading ‘Timberlake’: Fisher Stevens Defends Justin Timberlake Against Narcissism Backlash, Says Audiences Haven’t Seen The Full Picture at The Playlist.",
+      "content": "You may have noticed Justin Timberlake getting absolutel y roasted on social media this week. Since the premiere of Apple TV’s “Timberlake,” a four-part documentary chronicling the singer’s life and career, audiences have accused the former *NSYNC frontman of being narcissistic, tone-deaf, entitled, and woefully lacking in self-awareness. Having seen three of the four episodes, it’s not difficult to see where some of that criticism comes from. Continue reading ‘Timberlake’: Fisher Stevens Defends Justin Timberlake Against Narcissism Backlash, Says Audiences Haven’t Seen The Full Picture at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/justin-timberlake-documentary-fisher-stevens-narcissism-backlash-20261218",
+      "published_at": "2026-12-19T00:08:46+00:00",
+      "image_url": "https://www.youtube.com/embed/nmrjE7i1rdg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 88,
+      "extracted_at": "2026-12-19T00:09:34.086717+00:00",
+      "updated_at": "2026-12-19T00:09:34.086717+00:00"
+    },
     {
       "id": "922d052e-b9c6-4bce-b295-c6ef96202fca",
       "title": "Iconic PS2 Exclusive Game From 2001 Now Available on PS5 for $5",
@@ -727,21 +742,6 @@
       "word_count": 812,
       "extracted_at": "2026-12-18T21:11:30.096341+00:00",
       "updated_at": "2026-12-18T21:11:30.096341+00:00"
-    },
-    {
-      "id": "36455457-8351-4e20-84c8-4ad81edddb7e",
-      "title": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone",
-      "summary": "Kendrick Lamar and Dave Free have exited their roles as producers of a much-anticipated movie from “South Park” creators Trey Parker and Matt Stone. The project was first announced in 2022, with Lamar and Free‘s pgLang teaming with Stone and Parker‘s Park County banner to produce a new feature film for Paramount. Production was set […]",
-      "content": "Kendrick Lamar and Dave Free have exited their roles as producers of a much-anticipated movie from \"South Park\" creators Trey Parker and Matt Stone .\n\nDespite the creative change, the untitled film is moving forward at Paramount Pictures. There is no release date or additional information to share at this time.\n\nThe project was first announced in 2022 , with Lamar and Free&#x2018;s pgLang teaming with Stone and Parker&#x2018;s Park County banner to produce a new feature film for Paramount. Production was set to begin in the spring, but faced several delays in the development process. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\nDeadline first reported news of Lamar and Free's exit.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241",
-      "published_at": "2026-12-18T21:03:39+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/2197338578.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 127,
-      "extracted_at": "2026-12-18T21:17:27.42103+00:00",
-      "updated_at": "2026-12-18T21:17:27.42103+00:00"
     },
     {
       "id": "c01f479c-7a1f-4794-9dad-0c48237ae7eb",
