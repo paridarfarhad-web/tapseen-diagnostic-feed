@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-19T01:26:11.046Z"
+    "updated_at": "2026-12-19T01:53:57.333Z"
   },
   "articles": [
+    {
+      "id": "4a07f84e-3ad5-4bd7-947a-9bb46c0e31d2",
+      "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+      "summary": "Skydance has expanded its partnership with Xbox to develop a \"Halo\" movie and a \"Warcraft\" TV show, the studio revealed late Friday. Skydance has been on a roll in December, announcing deal after deal with high-profile partners. On Dec. 9, the studio revealed a first-look film and TV Deal between Paramount and Leonardo DiCaprio's Appian […]",
+      "content": "Skydance has expanded its partnership with Xbox to develop a \" Halo \" movie and a \"Warcraft\" TV show, the studio revealed late Friday.\n\nSkydance has been on a roll in December, announcing deal after deal with high-profile partners. On Dec. 9, the studio revealed a first-look film and TV Deal between Paramount and Leonardo DiCaprio's Appian Way. The arrangement, which covers film and TV projects, is long-term and will include DiCaprio acting services. Days later, James Cameron inked an overall deal with Skydance to develop, write and produce original stories for film and TV. As part of the pact, Cameron will direct two event-scale theatrical tentpoles. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "published_at": "2026-12-19T01:51:27+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-4-1.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 129,
+      "extracted_at": "2026-12-19T01:53:41.730912+00:00",
+      "updated_at": "2026-12-19T01:53:41.730912+00:00"
+    },
     {
       "id": "5bfbcbf8-e5c7-4c5d-aec1-14f2469a239f",
       "title": "Gerardo Celasco &#038; Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment",
@@ -727,21 +742,6 @@
       "word_count": 1806,
       "extracted_at": "2026-12-18T21:53:33.057506+00:00",
       "updated_at": "2026-12-18T21:53:33.057506+00:00"
-    },
-    {
-      "id": "abf688ed-6ae2-4ead-b8ac-70177e9e6403",
-      "title": "Why Aaron Taylor-Johnson Was Silent For 6 Weeks And Ate 500 Calories A Day While Prepping Werwulf",
-      "summary": "Now that's some serious dedication.",
-      "content": "Robert Eggers is an acclaimed filmmaker who is responsible for arguably some of the best horror movies in recent memory. He's at it again with the upcoming horror flick Werwulf , which is arriving in theaters on Christmas Day. The movie stars Aaron Taylor-Johnson as a character simply called \"Man\", and the 36-year-old actor recently spoke about his process, which included eating just 500 calories a day and going mute for weeks at a time.\n\nOuch. I don't know about you, but I'm hungry just hearing about how few calories the Avengers: Age of Ultron actor consumed while shooting Werwulf . Considering how ripped Aaron Taylor-Johnson got for Kraven the Hunter (which is streaming with a Disney+ subscription ), it sounds like a very extreme change for his body to go through. Talk about dedication.\n\nHow wild is that? Taylor-Johnson put his all into Werwulf , including a drastic physical transformation and going mute for weeks at a time. Plenty of celebs are method actors for the right gig, and he was clearly passionate about working on the new Robert Eggers film.\n\nHonestly, what else could the Bullet Train actor have done for this movie? His dedication is endlessly impressive, so hopefully folks will go see those efforts on the big screen over The Holidays. Folks really responded to Nosferatu, so Eggers has plenty of fans convinced.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/why-aaron-taylor-johnson-silent-6-weeks-ate-500-calories-day-werwulf",
-      "published_at": "2026-12-18T21:45:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/CREvUwvCGFSarVAeVgLtxZ-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 227,
-      "extracted_at": "2026-12-18T21:47:28.135911+00:00",
-      "updated_at": "2026-12-18T21:47:28.135911+00:00"
     },
     {
       "id": "c01f479c-7a1f-4794-9dad-0c48237ae7eb",
