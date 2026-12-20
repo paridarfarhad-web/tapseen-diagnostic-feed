@@ -1,9 +1,35 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-20T17:07:32.482Z
+Last Updated: 2026-12-20T17:21:36.135Z
 Website: https://tapseen.com
 
 ============================================================
-[1] To The Surprise Of No One, Avengers: Doomsday Made Outrageous Money At The Weekend Box Office
+[1] Denis Villeneuve Used "No AI" In Making 'Dune: Part Three' But Says "I Don't Judge Filmmakers" Who Do
+Source: Deadline | Status: expanded | Words: 475
+Published: 2026-12-20T17:20:22+00:00
+URL: https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242
+------------------------------------------------------------
+SUMMARY:
+As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there's "a lot of computer-generated images" in the concluding installment of his cinematic saga, "there's no AI in the film." "I don't judge filmmakers who are […]
+
+CONTENT / EXTRACTED DETAILS:
+As Hollywood continues to embrace AI , Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way.
+
+While discussing Dune: Part Three , the 4x Oscar nominee ensured that although there's "a lot of computer-generated images" in the concluding installment of his cinematic saga, "there's no AI in the film."
+
+"I don't judge filmmakers who are using AI," he noted to the Los Angeles Times . "There's no good or bad or anything. As long as it is a tool, an extension of human creativity, that's OK. But if it replaces human creativity, then there's a problem."
+
+Villeneuve continued, "And I will say that, for me as a filmmaker, the thing I will remember is not watching a movie, it's making a movie. It's the idea of the process. And that's why during that process, I know that I need to improve as a filmmaker and as human. I reach my limits and I need to push those limits. If I'm in front of a computer with a prompt and write something, there's nothing there. There's no learning, there's no knowledge, there's no experience of life. It's just a regurgitation of things that have been done before." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Using Javier Bardem's performance as Stilgar as an example, he explained that "only Javier Bardem can produce that," adding, "AI Javier Bardem will just do whatever he has done before. He will not create what Javier Bardem will do, which is something totally unseen, unpredictable and out there. The human has the capacity to step into the unknown, not AI. And that, I think, is important."
+
+The writer/director's interview came shortly before Dune star Timoth&#xE9;e Chalamet was joined by co-stars Anya Taylor-Joy and Jason Momoa for his Saturday Night Live goodnights this weekend, which the guest host used as a platform to call for " some guardrails " on AI.
+
+Set 17 years after Paul Atreides (Timoth&#xE9;e Chalamet) seized control of the Imperium, Dune: Part Three sees the ruthless emperor confront the true cost of power as a sweeping conspiracy emerges, of which Chani (Zendaya) is at the center. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Now playing in theaters, Denis Villeneuve's final installment in the trilogy adaptation of Frank Herbert's sci-fi novels also stars Jason Momoa, Florence Pugh, Rebecca Ferguson, Anya Taylor-Joy, Robert Pattinson, Javier Bardem and more.
+
+============================================================
+[2] To The Surprise Of No One, Avengers: Doomsday Made Outrageous Money At The Weekend Box Office
 Source: CinemaBlend | Status: expanded | Words: 263
 Published: 2026-12-20T17:04:31+00:00
 URL: https://www.cinemablend.com/movies/avengers-doomsday-box-office-dune-three-dunesday
@@ -19,13 +45,13 @@ Dune: Three didn’t break any records on its end, but its opening take just shy
 From the second it was announced, we all knew Avengers: Doomsday was going to be the biggest or at least one of the biggest movies of the year. Nothing was going to stop that, but I wondered whether mediocre critics reviews would potentially take a little of the intensity out of the opening weekend. That definitely didn’t happen. Everyone who wanted to see this movie clearly went, and notably, the audience scores were a whole lot higher than the critics scores. They weren’t as high as top tier Marvel properties , but they were enough to forecast that many fans will return for a second viewing. I’m not confident it’ll have the legs of the biggest MCU entries ever, but we’ll get a good idea next weekend once we see the holiday grosses.
 
 ============================================================
-[2] 'Avengers: Doomsday' and 'Dune 3' Obliterate Record for Biggest Weekend in Box Office History With $465 Million
+[3] 'Avengers: Doomsday' and 'Dune 3' Obliterate Record for Biggest Weekend in Box Office History With $465 Million
 Source: Variety | Status: expanded | Words: 408
 Published: 2026-12-20T17:00:02+00:00
 URL: https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849
 ------------------------------------------------------------
 SUMMARY:
-Three cheers for "Dunesday." "Avengers: Doomsday" and "Dune: Part Three" just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two blockbusters have obliterated the prior record, set earlier this year as “Spider-Man: Brand New Day” and “The Odyssey” […]
+Three cheers for "Dunesday." "Avengers: Doomsday" and "Dune: Part Three" just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two blockbusters has obliterated the prior record, set earlier this year as “Spider-Man: Brand New Day” and “The Odyssey” […]
 
 CONTENT / EXTRACTED DETAILS:
 " Avengers: Doomsday " and " Dune: Part Three " just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak.
@@ -39,7 +65,7 @@ It's unprecedented, at least in modern times, for two blockbusters on this scale
 Meanwhile "Dune 3," the finale in the acclaimed sci-fi trilogy, wound up with $78 million in North America. The series has been rising in popularity since the original "Dune" opened to $41 million while playing simultaneously on HBO Max in 2021. The sequel's debut was twice as big as the first film with $82 million in North America in 2024. "Dune" concluded its theatrical run with $410 million globally while "Dune: Part Two" climbed to $714 million worldwide.
 
 ============================================================
-[3] Spy x Family Reveals First Look at New Movie &#038; Season 4 With 2027 Release Update
+[4] Spy x Family Reveals First Look at New Movie &#038; Season 4 With 2027 Release Update
 Source: ComicBook.com | Status: expanded | Words: 566
 Published: 2026-12-20T17:00:00+00:00
 URL: https://comicbook.com/anime/news/spy-x-family-reveals-first-look-at-new-movie-season-4-with-2027-release-update
@@ -65,7 +91,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] How To Watch The Other Bennet Sister: Becoming Mrs Hayward Episode 1 Online And Stream Christmas Special For Free
+[5] How To Watch The Other Bennet Sister: Becoming Mrs Hayward Episode 1 Online And Stream Christmas Special For Free
 Source: CinemaBlend | Status: expanded | Words: 272
 Published: 2026-12-20T17:00:00+00:00
 URL: https://www.cinemablend.com/streaming-news/how-to-watch-the-other-bennet-sister-becoming-mrs-hayward-episode-1-online-and-stream-christmas-special-for-free
@@ -93,7 +119,7 @@ When we last saw Mary, she had just accepted Tom’s (Dónal Finn) proposal, sup
 The first episode of The Other Bennet Sister Christmas special will arrive as part of a boxset on Sunday, December 20 in the UK and Australia, and the following day in North America.
 
 ============================================================
-[5] The Absolute Version of DC’s Strongest Hero Is Here, and He’s More Horrifying than Any Batman Villain
+[6] The Absolute Version of DC’s Strongest Hero Is Here, and He’s More Horrifying than Any Batman Villain
 Source: ComicBook.com | Status: expanded | Words: 902
 Published: 2026-12-20T16:59:00+00:00
 URL: https://comicbook.com/comics/feature/the-absolute-version-of-dcs-strongest-hero-is-here-and-hes-more-horrifying-than-any-batman-villain
@@ -125,7 +151,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] Epic Games Store Free Game For December 20 Is For Stardew Valley Fans
+[7] Epic Games Store Free Game For December 20 Is For Stardew Valley Fans
 Source: ComicBook.com | Status: expanded | Words: 499
 Published: 2026-12-20T16:50:36+00:00
 URL: https://comicbook.com/gaming/news/epic-games-store-free-game-december-20-egs-graveyard-keeper
@@ -151,7 +177,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] Dandadan Season 3 First Look Confirms Summer 2027 Release
+[8] Dandadan Season 3 First Look Confirms Summer 2027 Release
 Source: ComicBook.com | Status: expanded | Words: 571
 Published: 2026-12-20T16:48:00+00:00
 URL: https://comicbook.com/anime/news/dandadan-season-3-first-look-confirms-summer-2027-release
@@ -177,7 +203,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[8] Holy Birkin, Batman, It’s A VERY Merry Christmas For Kim Kardashian’s Staff
+[9] Holy Birkin, Batman, It’s A VERY Merry Christmas For Kim Kardashian’s Staff
 Source: CinemaBlend | Status: expanded | Words: 409
 Published: 2026-12-20T16:40:53+00:00
 URL: https://www.cinemablend.com/streaming-news/holy-birkin-merry-christmas-for-kim-kardashian-santa-staff-gifts-2026
@@ -199,7 +225,7 @@ Merry Christmas, indeed. It sounds like she knows her staff works incredibly har
 So, if you want a Birkin, it’s a good idea to start working for Kim Kardashian. These are gifts that can go into the tens of thousands of dollars, and truly speak to the reality star's generosity around the holidays. These are the people who support the Kardashians every single day, and help raise Kim's children, so it’s nice to hear she doesn't take it for granted. Now, I'm just hoping Santa Kim drops by my house on Christmas. Clearly I'm in the wrong profession.
 
 ============================================================
-[9] 'Avengers: Doomsday' Scores Biggest Weekend Ever With $365M, Beating 'Spider-Man: Brand New Day'
+[10] 'Avengers: Doomsday' Scores Biggest Weekend Ever With $365M, Beating 'Spider-Man: Brand New Day'
 Source: The Hollywood Reporter | Status: expanded | Words: 680
 Published: 2026-12-20T16:39:24+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889
@@ -225,7 +251,7 @@ In second place was Warner Bros.' Dune: Part Three , which debuted this weekend 
 The combined forces of Avengers: Doomsday and Dune: Part Three pushed this weekend to set the record for the biggest frame across all collective titles with around $460 million, surpassing the previous high of $437 million that was set during the July 31 weekend that saw the debut of Spider-Man: Brand New Day and the sophomore frame for Universal's The Odyssey . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .addSizeSupplement([[1030,590]]) .setLazyLoadMultiplier(2) .setClsOptimization("disable") ; });
 
 ============================================================
-[10] Box Office: 'Avengers: Doomsday' Shatters Opening Weekend Records With $365 Million, 'Dune 3' Launches to $78 Million
+[11] Box Office: 'Avengers: Doomsday' Shatters Opening Weekend Records With $365 Million, 'Dune 3' Launches to $78 Million
 Source: Variety | Status: expanded | Words: 1405
 Published: 2026-12-20T16:38:43+00:00
 URL: https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530
@@ -271,7 +297,7 @@ The dominance of "Dunesday" meant that all other movies in theaters were having 
 Theater owners have little time to recover from "Dunesday." Christmas brings several new releases, such as Sony&#x2019;s &#x201C;Jumanji: Open World,&#x201D; Paramount&#x2019;s animated &#x201C;The Angry Birds 3&#8243; and the sports tear-jerker "Mr. Irrelevant" and director Robert Eggers&#x2019; stomach-churning thriller "Werwulf." As exhibitors brace for the busiest stretch of the year, the domestic box office is poised to imminently reach $10 million for the first time since 2019, before the pandemic upended the industry. What a year for the big screen!
 
 ============================================================
-[11] 'Avengers: Doomsday’ Officially Grosses Nearly $1 Billion at the Box Office
+[12] 'Avengers: Doomsday’ Officially Grosses Nearly $1 Billion at the Box Office
 Source: Collider | Status: summary_only | Words: 20
 Published: 2026-12-20T16:26:22+00:00
 URL: https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend
@@ -283,7 +309,7 @@ CONTENT / EXTRACTED DETAILS:
 Marvel’s Avengers: Doomsday officially crosses nearly $1 billion at the worldwide box office in its opening weekend despite mixed reviews.
 
 ============================================================
-[12] New Haikyu Movie Confirms 2027 Release Date - Watch First Look Trailer
+[13] New Haikyu Movie Confirms 2027 Release Date - Watch First Look Trailer
 Source: ComicBook.com | Status: expanded | Words: 556
 Published: 2026-12-20T16:24:44+00:00
 URL: https://comicbook.com/anime/news/new-haikyu-movie-confirms-2027-release-date-watch-first-look-trailer
@@ -309,7 +335,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] MCU Fans Disappointed by Avengers: Doomsday Need to Stop Doing One Thing to Love the Franchise Again
+[14] MCU Fans Disappointed by Avengers: Doomsday Need to Stop Doing One Thing to Love the Franchise Again
 Source: ComicBook.com | Status: expanded | Words: 915
 Published: 2026-12-20T16:17:00+00:00
 URL: https://comicbook.com/marvel/feature/mcu-fans-disappointed-by-avengers-doomsday-need-to-stop-doing-one-thing-to-love-the-franchise-again
@@ -337,7 +363,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] Naruto Creator Confirms New Manga Will Reveal a Missing Piece of the Timeline
+[15] Naruto Creator Confirms New Manga Will Reveal a Missing Piece of the Timeline
 Source: ComicBook.com | Status: expanded | Words: 601
 Published: 2026-12-20T16:10:00+00:00
 URL: https://comicbook.com/anime/news/naruto-creator-confirms-new-manga-will-reveal-a-missing-piece-of-the-timeline
@@ -363,7 +389,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] How Justin Timberlake And Jessica Biel Allegedly Feel About Way ‘People Interpret’ His Docuseries
+[16] How Justin Timberlake And Jessica Biel Allegedly Feel About Way ‘People Interpret’ His Docuseries
 Source: CinemaBlend | Status: expanded | Words: 355
 Published: 2026-12-20T16:01:25+00:00
 URL: https://www.cinemablend.com/streaming-news/justin-timberlake-jessica-biel-alleged-feelings-people-interpret-docuseries
@@ -381,7 +407,7 @@ In the doc, Jessica Biel and Justin Timberlake cover quite a bit of ground, with
 Neither Justin Timberlake nor Jessica Biel have responded to the backlash, though recent comments made by Timberlake – who did not have much creative control of the doc – suggest he’s pleased with it. Fisher Stevens has also shared his satisfaction with having been able to make the doc he wanted (even if screening it for Timberlake was tough ). It remains to be seen how more people will respond once they see the show but, for now, Biel and Timerlake are reportedly just “looking forward to celebrating Christmas in the snow.”
 
 ============================================================
-[16] Johnny Depp’s Christmas Movie Sets Digital Release Date After Losing Nearly 2K Theaters
+[17] Johnny Depp’s Christmas Movie Sets Digital Release Date After Losing Nearly 2K Theaters
 Source: Collider | Status: summary_only | Words: 14
 Published: 2026-12-20T16:00:12+00:00
 URL: https://collider.com/johnny-depp-ebenezer-digital-release-date
@@ -393,7 +419,7 @@ CONTENT / EXTRACTED DETAILS:
 Johnny Depp’s Ebenezer officially sets its digital release date after losing nearly 2,000 theaters.
 
 ============================================================
-[17] Bleach to Officially Return to Shonen Jump With New Manga Spinoff - Watch First Look Trailer
+[18] Bleach to Officially Return to Shonen Jump With New Manga Spinoff - Watch First Look Trailer
 Source: ComicBook.com | Status: expanded | Words: 620
 Published: 2026-12-20T15:50:47+00:00
 URL: https://comicbook.com/anime/news/bleach-to-officially-return-to-shonen-jump-with-new-manga-spinoff-watch-first-look-trailer
@@ -419,7 +445,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] More Fans Than You’d Think Missed THAT Fantastic Four Joke Made In Front Of Chris Evans In Doomsday
+[19] More Fans Than You’d Think Missed THAT Fantastic Four Joke Made In Front Of Chris Evans In Doomsday
 Source: CinemaBlend | Status: expanded | Words: 340
 Published: 2026-12-20T15:48:01+00:00
 URL: https://www.cinemablend.com/movies/fans-missed-fantastic-four-joke-chris-evans-steve-rogers-james-avengers-doomsday
@@ -443,7 +469,7 @@ That last comment is particularly interesting. Evans has become so closely assoc
 Again, it's interesting that Marvel has now referenced Evans' Human Torch history in two major productions. In Deadpool & Wolverine , the actor's appearance initially suggested Captain America had returned, only for Evans to reveal he was actually Johnny Storm. The surprise prompted some pretty hilarious audience reactions, particularly among people who didn't recognize his original character.
 
 ============================================================
-[19] Solo Leveling Studio Reveals First Look Trailer for New Shonen Jump Anime - Watch Now
+[20] Solo Leveling Studio Reveals First Look Trailer for New Shonen Jump Anime - Watch Now
 Source: ComicBook.com | Status: expanded | Words: 586
 Published: 2026-12-20T15:37:00+00:00
 URL: https://comicbook.com/anime/news/solo-leveling-studio-reveals-first-look-trailer-for-new-shonen-jump-anime-watch-now
@@ -471,7 +497,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] 5 Actors Who Almost Played Captain Picard Before Patrick Stewart, Including Roddenberry’s Pick That Ended Up in DS9 Instead
+[21] 5 Actors Who Almost Played Captain Picard Before Patrick Stewart, Including Roddenberry’s Pick That Ended Up in DS9 Instead
 Source: ComicBook.com | Status: expanded | Words: 1119
 Published: 2026-12-20T15:35:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-actors-who-almost-played-captain-picard-before-patrick-stewart-including-roddenberrys-pick-that-ended-up-in-ds9-instead
@@ -511,7 +537,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] 10 Essential Sebastian Stan Movies, Ranked
+[22] 10 Essential Sebastian Stan Movies, Ranked
 Source: Collider | Status: summary_only | Words: 17
 Published: 2026-12-20T15:33:12+00:00
 URL: https://collider.com/sebastian-stan-movies-essential-ranked
@@ -523,7 +549,7 @@ CONTENT / EXTRACTED DETAILS:
 The Apprentice, A Different Man, and Captain America: The Winter Soldier are among Sebastian Stan's best movies.
 
 ============================================================
-[22] Pete Davidson Dropped A 9/11 Joke That Was So Good The SNL Audience Applauded
+[23] Pete Davidson Dropped A 9/11 Joke That Was So Good The SNL Audience Applauded
 Source: CinemaBlend | Status: expanded | Words: 315
 Published: 2026-12-20T15:28:56+00:00
 URL: https://www.cinemablend.com/television/pete-davidson-9-11-joke-snl-applause-break
@@ -541,7 +567,7 @@ Ordinarily it’s important for an actor to disappear into the character. Most o
 Davidson is far from the only former cast member to show up this season . SNL has gotten into a great rhythm of including heavy hitters from the past when it makes sense but not making the larger show feel like an excuse for nostalgia. We’ve gotten Bowen Yang, Kate McKinnon , Bobby Moynihan and Davidson among others this season, and each time, it has felt like they’ve just slid into the terrific ensemble without overshadowing everything . I can’t get enough.
 
 ============================================================
-[23] A Legendary Shonen Jump Series Confirms New Anime Return After 20 Years - Watch Trailer
+[24] A Legendary Shonen Jump Series Confirms New Anime Return After 20 Years - Watch Trailer
 Source: ComicBook.com | Status: expanded | Words: 579
 Published: 2026-12-20T15:21:59+00:00
 URL: https://comicbook.com/anime/news/a-legendary-shonen-jump-series-confirms-new-anime-return-after-20-years-watch-trailer
@@ -567,7 +593,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[24] David Corenswet Says His Squat Goals Are ‘Nothing Impressive,’ But C'mon Bro
+[25] David Corenswet Says His Squat Goals Are ‘Nothing Impressive,’ But C'mon Bro
 Source: CinemaBlend | Status: expanded | Words: 1223
 Published: 2026-12-20T15:21:00+00:00
 URL: https://www.cinemablend.com/movies/david-corenswet--squat-goals-mr-irrelevant-superman-1.5x-opinion-workout
@@ -615,7 +641,7 @@ Movies Surprise, James Gunn Actually Had A Hand In Superman David Corenswet's Fo
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[25] PlayStation Game Discounted on Steam to $0.99
+[26] PlayStation Game Discounted on Steam to $0.99
 Source: ComicBook.com | Status: expanded | Words: 532
 Published: 2026-12-20T15:04:45+00:00
 URL: https://comicbook.com/gaming/news/steam-playstation-game-pc-sale
@@ -639,7 +665,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[26] Jim Caviezel’s Military Thriller Sets Digital Release Date After Being Removed From 2,500 Theaters
+[27] Jim Caviezel’s Military Thriller Sets Digital Release Date After Being Removed From 2,500 Theaters
 Source: Collider | Status: summary_only | Words: 16
 Published: 2026-12-20T15:00:12+00:00
 URL: https://collider.com/jim-caviezel-ghost-soldier-digital-release-date
@@ -651,7 +677,7 @@ CONTENT / EXTRACTED DETAILS:
 Jim Caviezel’s military thriller Ghost Soldier officially sets its digital release date after losing 2,500 theaters.
 
 ============================================================
-[27] Chainsaw Man Season 2 Confirms 2027 Release With First Look Trailer After 5-Year Wait
+[28] Chainsaw Man Season 2 Confirms 2027 Release With First Look Trailer After 5-Year Wait
 Source: ComicBook.com | Status: expanded | Words: 584
 Published: 2026-12-20T14:53:18+00:00
 URL: https://comicbook.com/anime/news/chainsaw-man-season-2-confirms-2027-release-with-first-look-trailer-after-5-year-wait
@@ -677,7 +703,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] ‘Club Kid’ Officially Gets a Second Life on Digital This Week
+[29] ‘Club Kid’ Officially Gets a Second Life on Digital This Week
 Source: Collider | Status: summary_only | Words: 20
 Published: 2026-12-20T14:30:12+00:00
 URL: https://collider.com/a24-club-kid-digital-release-date-december-2026
@@ -689,7 +715,7 @@ CONTENT / EXTRACTED DETAILS:
 A24's acclaimed Club Kid, which boasts a 98% Rotten Tomatoes score, arrives on digital after losing more than 500 theaters.
 
 ============================================================
-[29] New One Piece Movie Confirms Release Date With First Look Trailer - Watch Now
+[30] New One Piece Movie Confirms Release Date With First Look Trailer - Watch Now
 Source: ComicBook.com | Status: expanded | Words: 583
 Published: 2026-12-20T14:24:21+00:00
 URL: https://comicbook.com/anime/news/new-one-piece-movie-confirms-release-date-with-first-look-trailer-watch-now
@@ -715,7 +741,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] Timothée Chalamet Brought Back SNL’s Filthiest Recurring Sketch
+[31] Timothée Chalamet Brought Back SNL’s Filthiest Recurring Sketch
 Source: CinemaBlend | Status: expanded | Words: 401
 Published: 2026-12-20T14:16:23+00:00
 URL: https://www.cinemablend.com/television/timothee-chalamet-shop-tv-filthiest-recurring-sketch
@@ -735,7 +761,7 @@ I love how well-developed the world of these sketches are. Many start with James
 The best thing about these sketches is how SNL doesn’t feel the need to do them all the time. I love a recurring character or a recurring bit, but it gets old quickly when it feels like it’s being pushed too hard. SNL sometimes gets into phases where it feels like that, but that’s definitely not the case right now. The entire ensemble has really come together this season , and many cast members are getting a chance to step up. The show has even backed off on how much it’s using President Trump . All that diversity means it’s genuinely exciting when we get an appearance from the President or a fun recurring sketch like this.
 
 ============================================================
-[31] Absolute Aquaman Is Finally Here, But He’s Nowhere Near a Hero
+[32] Absolute Aquaman Is Finally Here, But He’s Nowhere Near a Hero
 Source: ComicBook.com | Status: expanded | Words: 868
 Published: 2026-12-20T14:09:00+00:00
 URL: https://comicbook.com/comics/feature/absolute-aquaman-is-finally-here-but-hes-nowhere-near-a-hero
@@ -767,7 +793,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] 2026 Nintendo Switch Console Exclusive Game Now Free for Some Switch 2 Users
+[33] 2026 Nintendo Switch Console Exclusive Game Now Free for Some Switch 2 Users
 Source: ComicBook.com | Status: expanded | Words: 516
 Published: 2026-12-20T14:02:16+00:00
 URL: https://comicbook.com/gaming/news/nintendo-switch-2-console-exclusive-game-free-2026
@@ -795,7 +821,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] 80 Years After ‘It’s a Wonderful Life,’ Jimmy Stewart’s Biopic Officially Comes Home
+[34] 80 Years After ‘It’s a Wonderful Life,’ Jimmy Stewart’s Biopic Officially Comes Home
 Source: Collider | Status: summary_only | Words: 19
 Published: 2026-12-20T14:00:12+00:00
 URL: https://collider.com/jimmy-movie-digital-release-date-december-2026
@@ -807,7 +833,7 @@ CONTENT / EXTRACTED DETAILS:
 Jimmy officially arrives on digital this week, following a theatrical run that saw the Hollywood biopic lose 1,400 theaters.
 
 ============================================================
-[34] Harry Potter’s New Hermione Actress Explains How She’s Making The Character More Book-Accurate
+[35] Harry Potter’s New Hermione Actress Explains How She’s Making The Character More Book-Accurate
 Source: CinemaBlend | Status: expanded | Words: 173
 Published: 2026-12-20T13:52:31+00:00
 URL: https://www.cinemablend.com/television/harry-potter-new-hermione-how-character-book-accurate-arabella-stanton
@@ -823,7 +849,7 @@ That I would love to see! While Hermione had her moments in the films where she 
 Now, I’m even more confident that Stanton will do a great job bringing a book-accurate version of Hermione to life. From hearing her say the first-year student’s “Leviosa” line to her impressively accurate portrayal of Hermione in the audiobook release , I think she’s got the young witch down to a T.
 
 ============================================================
-[35] Netflix’s New Action Thriller Starring a ‘Dutton Ranch’ Alum Is a Global Streaming Smash
+[36] Netflix’s New Action Thriller Starring a ‘Dutton Ranch’ Alum Is a Global Streaming Smash
 Source: Collider | Status: summary_only | Words: 16
 Published: 2026-12-20T13:45:12+00:00
 URL: https://collider.com/cameron-diaz-bad-day-streaming-hit-netflix-december-2026
@@ -835,7 +861,7 @@ CONTENT / EXTRACTED DETAILS:
 Dutton Ranch alum Jessica Belkin features in Netflix's latest smash-hit movie. Read on for more details.
 
 ============================================================
-[36] 10 Forgotten Western TV Crossovers You Didn't Even Know Existed
+[37] 10 Forgotten Western TV Crossovers You Didn't Even Know Existed
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-20T13:43:12+00:00
 URL: https://collider.com/forgotten-western-tv-crossovers
@@ -847,7 +873,7 @@ CONTENT / EXTRACTED DETAILS:
 The best forgotten Western TV crossovers include broadcast events like The Gambler Returns: The Luck of the Draw and Alias Jesse James.
 
 ============================================================
-[37] Terminator Star Just Recreated His Iconic '80s Sci-Fi Scene in A New Cult Classic, &#038; No One Noticed
+[38] Terminator Star Just Recreated His Iconic '80s Sci-Fi Scene in A New Cult Classic, &#038; No One Noticed
 Source: ComicBook.com | Status: expanded | Words: 837
 Published: 2026-12-20T13:28:00+00:00
 URL: https://comicbook.com/movies/feature/terminator-star-just-recreated-his-iconic-80s-sci-fi-scene-in-a-new-cult-classic-no-one-noticed
@@ -879,7 +905,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] I've Wondered Who Sebastian Stan Plays In The Batman: Part II. His Incognito Comments Have Me Shook
+[39] I've Wondered Who Sebastian Stan Plays In The Batman: Part II. His Incognito Comments Have Me Shook
 Source: CinemaBlend | Status: expanded | Words: 261
 Published: 2026-12-20T13:10:42+00:00
 URL: https://www.cinemablend.com/movies/sebastian-stan-talks-batman-part-ii-role-transformation-incognito-public-camera-test
@@ -895,7 +921,7 @@ That has to be some serious makeup and/or prosthetics if no one can recognize Se
 Sebastian Stan has spoken quite highly of his experience working on the Batman film and even previously likened it to working on The Godfather Part II . I know I’m more than eager to see who he’s playing, whether it be Harvey Dent or Victor Zsasz and have no doubt he’ll crush the role. Here’s hoping Stan does manage to be just as unrecognizable in the role as he’s teasing.
 
 ============================================================
-[39] 5 Best Deals in the Steam Winter Sale 2026
+[40] 5 Best Deals in the Steam Winter Sale 2026
 Source: ComicBook.com | Status: expanded | Words: 953
 Published: 2026-12-20T13:00:00+00:00
 URL: https://comicbook.com/gaming/list/steam-winter-sale-2026-best-deals
@@ -935,7 +961,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[40] The X-Men's Final Appearance in Avengers: Doomsday Doesn't Feel Like a Victory Lap
+[41] The X-Men's Final Appearance in Avengers: Doomsday Doesn't Feel Like a Victory Lap
 Source: ComicBook.com | Status: expanded | Words: 936
 Published: 2026-12-20T12:44:00+00:00
 URL: https://comicbook.com/movies/feature/the-x-mens-final-appearance-in-avengers-doomsday-doesnt-feel-like-a-victory-lap
@@ -971,7 +997,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[41] I Think There's A Clear Plot Hole In Dune 3 I Need To Talk Out
+[42] I Think There's A Clear Plot Hole In Dune 3 I Need To Talk Out
 Source: CinemaBlend | Status: expanded | Words: 291
 Published: 2026-12-20T12:05:00+00:00
 URL: https://www.cinemablend.com/movies/plot-hole-dune-3-leto-ghanima-ancestral-memories
@@ -991,7 +1017,7 @@ The thing is, in the book Dune: Part III is based on, the twins are only just bo
 Perhaps, by completely disregarding this part of Messiah , the filmmakers thought it'd make Part III more final. While I understand and respect the decision to make the Dune trilogy final, even as one of the more casual Dune fans , this plot hole just stuck out to me like a giant sandworm! I wish they had addressed it somehow.
 
 ============================================================
-[42] Where Are the Other X-Men in Doomsday? Major Character Absences Explained
+[43] Where Are the Other X-Men in Doomsday? Major Character Absences Explained
 Source: ComicBook.com | Status: expanded | Words: 560
 Published: 2026-12-20T12:02:00+00:00
 URL: https://comicbook.com/movies/feature/where-are-the-other-x-men-in-doomsday-major-character-absences-explained
@@ -1021,7 +1047,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] 5 Things About Avengers: Doomsday That Make No Sense At All
+[44] 5 Things About Avengers: Doomsday That Make No Sense At All
 Source: ComicBook.com | Status: expanded | Words: 1130
 Published: 2026-12-20T11:18:00+00:00
 URL: https://comicbook.com/movies/news/5-things-about-avengers-doomsday-that-make-no-sense-at-all
@@ -1061,7 +1087,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] I Think the First Two Dune Movies Were Cinema, But Dune: Part Three Is for the Fans
+[45] I Think the First Two Dune Movies Were Cinema, But Dune: Part Three Is for the Fans
 Source: ComicBook.com | Status: expanded | Words: 1287
 Published: 2026-12-20T10:38:00+00:00
 URL: https://comicbook.com/movies/feature/i-think-the-first-two-dune-movies-were-cinema-but-dune-part-three-is-for-the-fans
@@ -1099,7 +1125,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[45] 5 Near-Perfect HBO Shows That Didn't Stick the Landing
+[46] 5 Near-Perfect HBO Shows That Didn't Stick the Landing
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-20T10:26:12+00:00
 URL: https://collider.com/hbo-shows-bad-endings
@@ -1111,7 +1137,7 @@ CONTENT / EXTRACTED DETAILS:
 These acclaimed HBO series delivered some of television's finest moments before stumbling at the finish line, from True Blood to Game of Thrones.
 
 ============================================================
-[46] 36 Years Later, Kevin Costner’s Very Personal Western Is Officially Leaving Free Streaming
+[47] 36 Years Later, Kevin Costner’s Very Personal Western Is Officially Leaving Free Streaming
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-20T10:20:12+00:00
 URL: https://collider.com/kevin-costner-western-dances-with-wolves-leaving-tubi-january-2027
@@ -1123,7 +1149,7 @@ CONTENT / EXTRACTED DETAILS:
 Kevin Costner's Dances with Wolves, which helped revitalize the Western genre in the 1990s, is officially being removed from its free streaming home.
 
 ============================================================
-[47] Before ‘MobLand,’ Tom Hardy and Guy Ritchie Teamed Up in Prime Video’s Newest Streaming Hit
+[48] Before ‘MobLand,’ Tom Hardy and Guy Ritchie Teamed Up in Prime Video’s Newest Streaming Hit
 Source: Collider | Status: summary_only | Words: 16
 Published: 2026-12-20T10:00:12+00:00
 URL: https://collider.com/tom-hardy-guy-ritchie-rocknrolla-streaming-prime-video-december-2026
@@ -1135,7 +1161,7 @@ CONTENT / EXTRACTED DETAILS:
 Tom Hardy's 114-minute Guy Ritchie masterpiece is officially streaming on Prime Video, but there's a catch.
 
 ============================================================
-[48] How Does Doomsday Change Avengers: Endgame's Ending? 3 Ways the 2019 Movie Is Now Different
+[49] How Does Doomsday Change Avengers: Endgame's Ending? 3 Ways the 2019 Movie Is Now Different
 Source: ComicBook.com | Status: expanded | Words: 1066
 Published: 2026-12-20T09:56:00+00:00
 URL: https://comicbook.com/movies/list/how-does-doomsday-change-avengers-endgames-ending-3-ways-the-2019-movie-is-now-different
@@ -1165,18 +1191,6 @@ What do you think is the biggest change to Endgame based on Doomsday ? Do you th
 Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
 
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[49] Jane Austen’s 10/10 Miniseries Is a Prime Video Hit as Netflix’s Version Soars
-Source: Collider | Status: summary_only | Words: 19
-Published: 2026-12-20T09:40:12+00:00
-URL: https://collider.com/pride-and-prejudice-1995-streaming-hit-prime-video-december-2026
-------------------------------------------------------------
-SUMMARY:
-Netflix's Pride and Prejudice series has sent the beloved 1995 miniseries up the streaming charts. Read on for more.
-
-CONTENT / EXTRACTED DETAILS:
-Netflix's Pride and Prejudice series has sent the beloved 1995 miniseries up the streaming charts. Read on for more.
 
 ============================================================
 [50] Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!

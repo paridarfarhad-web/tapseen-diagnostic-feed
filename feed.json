@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-20T17:07:32.481Z"
+    "updated_at": "2026-12-20T17:21:36.134Z"
   },
   "articles": [
+    {
+      "id": "3f016955-8fa3-4ca6-b46f-bbe14101b498",
+      "title": "Denis Villeneuve Used \"No AI\" In Making 'Dune: Part Three' But Says \"I Don't Judge Filmmakers\" Who Do",
+      "summary": "As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there's \"a lot of computer-generated images\" in the concluding installment of his cinematic saga, \"there's no AI in the film.\" \"I don't judge filmmakers who are […]",
+      "content": "As Hollywood continues to embrace AI , Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way.\n\nWhile discussing Dune: Part Three , the 4x Oscar nominee ensured that although there's \"a lot of computer-generated images\" in the concluding installment of his cinematic saga, \"there's no AI in the film.\"\n\n\"I don't judge filmmakers who are using AI,\" he noted to the Los Angeles Times . \"There's no good or bad or anything. As long as it is a tool, an extension of human creativity, that's OK. But if it replaces human creativity, then there's a problem.\"\n\nVilleneuve continued, \"And I will say that, for me as a filmmaker, the thing I will remember is not watching a movie, it's making a movie. It's the idea of the process. And that's why during that process, I know that I need to improve as a filmmaker and as human. I reach my limits and I need to push those limits. If I'm in front of a computer with a prompt and write something, there's nothing there. There's no learning, there's no knowledge, there's no experience of life. It's just a regurgitation of things that have been done before.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nUsing Javier Bardem's performance as Stilgar as an example, he explained that \"only Javier Bardem can produce that,\" adding, \"AI Javier Bardem will just do whatever he has done before. He will not create what Javier Bardem will do, which is something totally unseen, unpredictable and out there. The human has the capacity to step into the unknown, not AI. And that, I think, is important.\"\n\nThe writer/director's interview came shortly before Dune star Timoth&#xE9;e Chalamet was joined by co-stars Anya Taylor-Joy and Jason Momoa for his Saturday Night Live goodnights this weekend, which the guest host used as a platform to call for \" some guardrails \" on AI.\n\nSet 17 years after Paul Atreides (Timoth&#xE9;e Chalamet) seized control of the Imperium, Dune: Part Three sees the ruthless emperor confront the true cost of power as a sweeping conspiracy emerges, of which Chani (Zendaya) is at the center. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nNow playing in theaters, Denis Villeneuve's final installment in the trilogy adaptation of Frank Herbert's sci-fi novels also stars Jason Momoa, Florence Pugh, Rebecca Ferguson, Anya Taylor-Joy, Robert Pattinson, Javier Bardem and more.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242",
+      "published_at": "2026-12-20T17:20:22+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 475,
+      "extracted_at": "2026-12-20T17:21:12.150017+00:00",
+      "updated_at": "2026-12-20T17:21:12.150017+00:00"
+    },
     {
       "id": "e0ea9aec-0348-4bc6-b9ae-ef000ada4fee",
       "title": "To The Surprise Of No One, Avengers: Doomsday Made Outrageous Money At The Weekend Box Office",
@@ -26,7 +41,7 @@
     {
       "id": "df9c452e-faa7-46f7-81ac-6e14cd971f70",
       "title": "'Avengers: Doomsday' and 'Dune 3' Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
-      "summary": "Three cheers for \"Dunesday.\" \"Avengers: Doomsday\" and \"Dune: Part Three\" just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two blockbusters have obliterated the prior record, set earlier this year as “Spider-Man: Brand New Day” and “The Odyssey” […]",
+      "summary": "Three cheers for \"Dunesday.\" \"Avengers: Doomsday\" and \"Dune: Part Three\" just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two blockbusters has obliterated the prior record, set earlier this year as “Spider-Man: Brand New Day” and “The Odyssey” […]",
       "content": "\" Avengers: Doomsday \" and \" Dune: Part Three \" just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak.\n\nThe combined force of these two blockbusters have obliterated the prior record, set earlier this year as &#x201C;Spider-Man: Brand New Day&#x201D; and &#x201C;The Odyssey&#x201D; drove the marketplace to $437 million. (This benchmark is particularly thrilling for Florence Pugh, who stars in \"Avengers: Doomsday\" and &#x201C;Dune 3.\") The next-biggest weekends were led by 2019's &#x201C;Avengers: Endgame&#x201D; with $402 million collectively, 2018's &#x201C;Avengers: Infinity War&#x201D; with $314 million collectively and 2015's &#x201C;Star Wars: The Force Awakens&#x201D; with $313 million collectively. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Carrie Coon on Endorsing AOC for U.S. Senator and Running for Office One Day: ‘When Hollywood Kicks Me Out, I’ll Consider It’ Julianne Moore Won’t Perform Her 'Debut' Song at Oscars if It's Nominated: ‘I Cannot Imagine Singing Live Ever’\n\nIt's unprecedented, at least in modern times, for two blockbusters on this scale to debut on the same weekend. When \"Spider-Man: Brand New Day\" landed on the big screen,\" for example, \"The Odyssey\" was cruising into its third weekend in theaters. \"Barbenheimer,\" the nickname for the same-day release of \"Barbie\" and \"Oppenheimer\" and closest comparison to \"Dunesday,\" pushed the box office to $300 million in 2023, resulting in the fourth-largest weekend at the time.\n\n\"Avengers: Doomsday,\" which unites just about every superhero in the Marvel Cinematic Universe, exploded with $365 million in its domestic debut to rank as the biggest opening weekend of all time. It's one of three films — \"Spider-Man: Brand New Day\" with $360 million and \"Avengers: Endgame\" with $357 million are the others — to surpass $300 million in a single weekend. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nMeanwhile \"Dune 3,\" the finale in the acclaimed sci-fi trilogy, wound up with $78 million in North America. The series has been rising in popularity since the original \"Dune\" opened to $41 million while playing simultaneously on HBO Max in 2021. The sequel's debut was twice as big as the first film with $82 million in North America in 2024. \"Dune\" concluded its theatrical run with $410 million globally while \"Dune: Part Two\" climbed to $714 million worldwide.",
       "source": "Variety",
       "source_url": "https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849",
@@ -35,8 +50,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 408,
-      "extracted_at": "2026-12-20T17:01:16.567424+00:00",
-      "updated_at": "2026-12-20T17:01:16.567424+00:00"
+      "extracted_at": "2026-12-20T17:21:15.379307+00:00",
+      "updated_at": "2026-12-20T17:21:15.379307+00:00"
     },
     {
       "id": "148746f0-5d8d-4dc5-b4c7-34c34849900a",
@@ -727,21 +742,6 @@
       "word_count": 1066,
       "extracted_at": "2026-12-20T09:56:54.487567+00:00",
       "updated_at": "2026-12-20T09:56:54.487567+00:00"
-    },
-    {
-      "id": "1afa607b-5eb6-4576-bc70-d1aadcbe0271",
-      "title": "Jane Austen’s 10/10 Miniseries Is a Prime Video Hit as Netflix’s Version Soars",
-      "summary": "Netflix's Pride and Prejudice series has sent the beloved 1995 miniseries up the streaming charts. Read on for more.",
-      "content": "Netflix's Pride and Prejudice series has sent the beloved 1995 miniseries up the streaming charts. Read on for more.",
-      "source": "Collider",
-      "source_url": "https://collider.com/pride-and-prejudice-1995-streaming-hit-prime-video-december-2026",
-      "published_at": "2026-12-20T09:40:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 19,
-      "extracted_at": "2026-12-20T10:34:55.796511+00:00",
-      "updated_at": "2026-12-20T10:34:55.796511+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
