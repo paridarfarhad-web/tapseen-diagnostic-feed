@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-20T16:25:44.754Z"
+    "updated_at": "2026-12-20T16:37:26.043Z"
   },
   "articles": [
+    {
+      "id": "7e56dea1-355e-4e4e-b7d5-3e8649dcea8f",
+      "title": "'Avengers: Doomsday’ Officially Grosses Nearly $1 Billion at the Box Office",
+      "summary": "Marvel’s Avengers: Doomsday officially crosses nearly $1 billion at the worldwide box office in its opening weekend despite mixed reviews.",
+      "content": "Marvel’s Avengers: Doomsday officially crosses nearly $1 billion at the worldwide box office in its opening weekend despite mixed reviews.",
+      "source": "Collider",
+      "source_url": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend",
+      "published_at": "2026-12-20T16:26:22+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-20T16:37:10.256638+00:00",
+      "updated_at": "2026-12-20T16:37:10.256638+00:00"
+    },
     {
       "id": "75d6608b-1fff-4ad2-9b7a-f034af565032",
       "title": "New Haikyu Movie Confirms 2027 Release Date - Watch First Look Trailer",
@@ -67,6 +82,21 @@
       "word_count": 355,
       "extracted_at": "2026-12-20T16:07:08.993313+00:00",
       "updated_at": "2026-12-20T16:07:08.993313+00:00"
+    },
+    {
+      "id": "09376a0d-7bf5-4c1c-a6e7-1f0f70ebae98",
+      "title": "Johnny Depp’s Christmas Movie Sets Digital Release Date After Losing Nearly 2K Theaters",
+      "summary": "Johnny Depp’s Ebenezer officially sets its digital release date after losing nearly 2,000 theaters.",
+      "content": "Johnny Depp’s Ebenezer officially sets its digital release date after losing nearly 2,000 theaters.",
+      "source": "Collider",
+      "source_url": "https://collider.com/johnny-depp-ebenezer-digital-release-date",
+      "published_at": "2026-12-20T16:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 14,
+      "extracted_at": "2026-12-20T16:37:10.263695+00:00",
+      "updated_at": "2026-12-20T16:37:10.263695+00:00"
     },
     {
       "id": "05607386-15a1-4935-b86a-10d2644335d1",
@@ -129,6 +159,21 @@
       "updated_at": "2026-12-20T15:37:08.323954+00:00"
     },
     {
+      "id": "340009d9-3f34-4284-8135-593bd686cb8d",
+      "title": "10 Essential Sebastian Stan Movies, Ranked",
+      "summary": "The Apprentice, A Different Man, and Captain America: The Winter Soldier are among Sebastian Stan's best movies.",
+      "content": "The Apprentice, A Different Man, and Captain America: The Winter Soldier are among Sebastian Stan's best movies.",
+      "source": "Collider",
+      "source_url": "https://collider.com/sebastian-stan-movies-essential-ranked",
+      "published_at": "2026-12-20T15:33:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 17,
+      "extracted_at": "2026-12-20T16:37:10.267421+00:00",
+      "updated_at": "2026-12-20T16:37:10.267421+00:00"
+    },
+    {
       "id": "93857905-39c5-4ffe-b484-49cf427d3473",
       "title": "Pete Davidson Dropped A 9/11 Joke That Was So Good The SNL Audience Applauded",
       "summary": "Can't get a better reaction than this.",
@@ -189,6 +234,21 @@
       "updated_at": "2026-12-20T15:05:07.704855+00:00"
     },
     {
+      "id": "6dfb3088-2c3e-44a9-a212-410e34628562",
+      "title": "Jim Caviezel’s Military Thriller Sets Digital Release Date After Being Removed From 2,500 Theaters",
+      "summary": "Jim Caviezel’s military thriller Ghost Soldier officially sets its digital release date after losing 2,500 theaters.",
+      "content": "Jim Caviezel’s military thriller Ghost Soldier officially sets its digital release date after losing 2,500 theaters.",
+      "source": "Collider",
+      "source_url": "https://collider.com/jim-caviezel-ghost-soldier-digital-release-date",
+      "published_at": "2026-12-20T15:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 16,
+      "extracted_at": "2026-12-20T16:37:10.270715+00:00",
+      "updated_at": "2026-12-20T16:37:10.270715+00:00"
+    },
+    {
       "id": "22f2e3d4-e802-49b1-9ac1-abff84a97133",
       "title": "Chainsaw Man Season 2 Confirms 2027 Release With First Look Trailer After 5-Year Wait",
       "summary": "Image Courtesy of MAPPA Chainsaw Man is returning to screens with the first full season of the TV anime in five years, and has dropped the first trailer for the Assassins Arc ahead of its launch next year. Tatsuki Fujimoto's Chainsaw Man manga ended its serialization earlier this year, so all eyes have been on the anime to see […]",
@@ -202,6 +262,21 @@
       "word_count": 584,
       "extracted_at": "2026-12-20T14:55:06.78012+00:00",
       "updated_at": "2026-12-20T14:55:06.78012+00:00"
+    },
+    {
+      "id": "64b8578d-266b-472f-87ae-506dd00cdb42",
+      "title": "‘Club Kid’ Officially Gets a Second Life on Digital This Week",
+      "summary": "A24's acclaimed Club Kid, which boasts a 98% Rotten Tomatoes score, arrives on digital after losing more than 500 theaters.",
+      "content": "A24's acclaimed Club Kid, which boasts a 98% Rotten Tomatoes score, arrives on digital after losing more than 500 theaters.",
+      "source": "Collider",
+      "source_url": "https://collider.com/a24-club-kid-digital-release-date-december-2026",
+      "published_at": "2026-12-20T14:30:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-20T16:37:10.276032+00:00",
+      "updated_at": "2026-12-20T16:37:10.276032+00:00"
     },
     {
       "id": "15afe612-1266-4984-ab9d-fb72d1c99c20",
@@ -264,6 +339,21 @@
       "updated_at": "2026-12-20T14:03:04.066002+00:00"
     },
     {
+      "id": "67e4af11-02ab-4be8-805a-5047312c06c5",
+      "title": "80 Years After ‘It’s a Wonderful Life,’ Jimmy Stewart’s Biopic Officially Comes Home",
+      "summary": "Jimmy officially arrives on digital this week, following a theatrical run that saw the Hollywood biopic lose 1,400 theaters.",
+      "content": "Jimmy officially arrives on digital this week, following a theatrical run that saw the Hollywood biopic lose 1,400 theaters.",
+      "source": "Collider",
+      "source_url": "https://collider.com/jimmy-movie-digital-release-date-december-2026",
+      "published_at": "2026-12-20T14:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 19,
+      "extracted_at": "2026-12-20T16:37:10.280102+00:00",
+      "updated_at": "2026-12-20T16:37:10.280102+00:00"
+    },
+    {
       "id": "6ce3c281-f332-4140-969d-887d4e992e0a",
       "title": "Harry Potter’s New Hermione Actress Explains How She’s Making The Character More Book-Accurate",
       "summary": "I’m already pumped for this.",
@@ -277,6 +367,36 @@
       "word_count": 173,
       "extracted_at": "2026-12-20T13:57:03.633294+00:00",
       "updated_at": "2026-12-20T13:57:03.633294+00:00"
+    },
+    {
+      "id": "c6716ec9-88c4-49d3-bcb2-e45953d2004f",
+      "title": "Netflix’s New Action Thriller Starring a ‘Dutton Ranch’ Alum Is a Global Streaming Smash",
+      "summary": "Dutton Ranch alum Jessica Belkin features in Netflix's latest smash-hit movie. Read on for more details.",
+      "content": "Dutton Ranch alum Jessica Belkin features in Netflix's latest smash-hit movie. Read on for more details.",
+      "source": "Collider",
+      "source_url": "https://collider.com/cameron-diaz-bad-day-streaming-hit-netflix-december-2026",
+      "published_at": "2026-12-20T13:45:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 16,
+      "extracted_at": "2026-12-20T16:37:10.283518+00:00",
+      "updated_at": "2026-12-20T16:37:10.283518+00:00"
+    },
+    {
+      "id": "685d83c6-bac7-49f4-835b-54a9e53901f5",
+      "title": "10 Forgotten Western TV Crossovers You Didn't Even Know Existed",
+      "summary": "The best forgotten Western TV crossovers include broadcast events like The Gambler Returns: The Luck of the Draw and Alias Jesse James.",
+      "content": "The best forgotten Western TV crossovers include broadcast events like The Gambler Returns: The Luck of the Draw and Alias Jesse James.",
+      "source": "Collider",
+      "source_url": "https://collider.com/forgotten-western-tv-crossovers",
+      "published_at": "2026-12-20T13:43:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 22,
+      "extracted_at": "2026-12-20T16:37:10.2871+00:00",
+      "updated_at": "2026-12-20T16:37:10.2871+00:00"
     },
     {
       "id": "36274f1a-1974-4dbb-920d-d716f463ff26",
@@ -637,126 +757,6 @@
       "word_count": 529,
       "extracted_at": "2026-12-20T05:48:44.602013+00:00",
       "updated_at": "2026-12-20T05:48:44.602013+00:00"
-    },
-    {
-      "id": "61f1901b-cf46-40f1-b94e-2d243dfa7a9e",
-      "title": "Timothée Chalamet's 'SNL' Monologue Gets Crashed By Tina Fey, Jason Momoa &#038; Michael B. Jordan",
-      "summary": "As Saturday Night Live delivered one last show this year, Studio 8H was graced with a myriad of Lorne Michaels' pals to help ring in 2027. On tonight's episode of the NBC sketch comedy show, Tina Fey, Jason Momoa and Michael B. Jordan made surprise appearances during host Timothée Chalamet's opening monologue. \"You know, I […]",
-      "content": "As Saturday Night Live delivered one last show this year, Studio 8H was graced with a myriad of Lorne Michaels' pals to help ring in 2027.\n\nOn tonight's episode of the NBC sketch comedy show, Tina Fey, Jason Momoa and Michael B. Jordan made surprise appearances during host Timoth&#xE9;e Chalamet's opening monologue.\n\n\"You know, I had kind of a crazy year,\" he acknowledged. \"Some of you may remember, I got my feelings hurt at the Oscars. But the good news is, I'm still a great actor and a beautiful, beautiful boy, and honestly, that's enough.\" Related Stories News Pete Davidson Returns To 'Saturday Night Live' To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal News NBC Developing Comedy Series 'Safety First' From Chelsea Frei, Sierra Ornelas & Denis Leary\n\nChalamet was then interrupted by a FaceTime from Michael B. Jordan, whose Sinners performance beat out his Marty Supreme at the Oscars earlier this year. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"I'm feeling blessed and got everything I ever wanted,\" Chalamet told him.\n\n\"Really? Everything?\" Jordan asked in a taunting tone. \"You still ain't got that Oscar though.\"\n\nChalamet also apologized for manspreading next to Tina Fey at a Knicks game, but she was currently crushed by Jason Momoa.\n\n\"It's alright, tonight is much worse,\" she joked. \"On the bright side, it also reeks of seaweed and Guinness.\"\n\nAfter the Club Chalamet account owner recently jumped ship for Connor Storrie. \"The Heated Rivalry boys took my spot atop Twink Mountian,\" he joked.\n\nMarking Timoth&#xE9;e Chalamet's fourth time as host, this weekend's Saturday Night Live also featured Charli XCX in her fourth gig as musical guest.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148",
-      "published_at": "2026-12-20T04:57:46+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/SNL-Chalamet-Cold-Open_31a206.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 344,
-      "extracted_at": "2026-12-20T04:58:42.070959+00:00",
-      "updated_at": "2026-12-20T04:58:42.070959+00:00"
-    },
-    {
-      "id": "e0d0b41d-c8b4-4c9f-a467-1a86a7ad1583",
-      "title": "Pete Davidson Returns To 'Saturday Night Live' To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
-      "summary": "Saturday Night Live returned to a Senate Banking Committee hearing for its cold open tonight, this time featuring Pete Davidson as Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal. The real Lutnick was in the hot seat Thursday, with senators of both parties expressing skepticism as he pointed […]",
-      "content": "Saturday Night Live returned to a Senate Banking Committee hearing for its cold open, this time featuring Pete Davidson as Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal.\n\nThe real Lutnick was in the hot seat on Thursday, with senators of both parties expressing skepticism as he pointed to Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer as ultimately responsible for the failure to impose more restrictive export controls on AI chips to China.\n\n\"I will not sit here quietly while I am called soft on national security,\" Davidson's Lutnick told the committee. \"When it comes to national security, I'm rock hard, just like I was on Epstein's island.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Congress Overrides Donald Trump's Veto Of Bill To Release More Jeffrey Epstein Files News Fox News Shuffles Weekend Lineup, Will Launch Greg Gutfeld 'Mysteries After Dark' Series\n\nTwo weeks ago, SNL skewered Jensen Huang's testimony before the Senate panel, with Bowen Yang returning to play the Nvidia CEO. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nLutnick's testimony failed to satisfy Democrats and Republicans on the committee, and it got most attention for his efforts to push back against his questioners, including one point when he complained that Sen. Jack Reed (D-RI) was \"not nice\" in suggesting conflicts of interest with Cantor Fitzgerald, his investment foirm not run by his sons.\n\n\"Just know, every question you ask me, I'm either going to say, 'That's not fair,' or bring up that I lost people on 9/11. Because I believe if you lost someone in 9/11, you should get to do whatever you want. I think you should be able to keep your job for six or seven years, even if you show up late or mess up some lines. And maybe you should be able to come back as a guest once in a while.\"",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137",
-      "published_at": "2026-12-20T04:56:43+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-11.55.31-PM.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 380,
-      "extracted_at": "2026-12-20T06:22:45.095124+00:00",
-      "updated_at": "2026-12-20T06:22:45.095124+00:00"
-    },
-    {
-      "id": "c492a7ee-4fcd-4409-b787-cfa0996e5e5c",
-      "title": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy 'SNL' Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos",
-      "summary": "Pete Davidson popped up in the cold open for a surprise appearance; he and Chalamet later reprised their viral SoundCloud rapper characters for a sketch.",
-      "content": "Timoth&#xE9;e Chalamet took his Saturday Night Live monologue to subtly address his opera-ballet comment controversy from last year, while being accompanied by a starry lineup of cameos.\n\nThe Dune: Part Three star kicked off his monologue by noting he was \"honored to be back\" hosting SNL for the fourth time.\n\n\"And man, so much has happened since the last time I was here. But hopefully tonight I have a warm crowd,\" he said, as the show cut to a shot of ballet dancers in the audience. \"Not a great start!\" Related Stories TV Where to Stream Timothée Chalamet's 2026 'SNL' Christmas Episode Live Online Next Big Thing Grace Reiter Already Has the Internet Laughing. Now She's Taking Over 'SNL'\n\nChalamet went on to subtly address the controversy, joking, \"Some people might say SNL is ancient and irrelevant, but anyone who would say that about any art form is just ignorant. And probably a delightful, misunderstood person.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\nThe actor also FaceTimed Michael B. Jordan during his monologue, after the former actor acknowledged that he didn't win the best actor Oscar last year. (Jordan went on to win for Sinners .)\n\n\"Some of you may remember I got my feelings hurt at the Oscars, but the good news is I'm still a great actor and a beautiful, beautiful boy. And honestly, that's enough,\" he said before hopping on the phone with Jordan.\n\n\"I'm feeling blessed and got everything I ever wanted, you know,\" Chalamet said on the phone, to which Jordan jokingly responded, \"Really? Everything? Still ain't got that Oscar though!\"\n\nThe actor also took his monologue to apologize to Tina Fey for manspreading when sitting beside her at a New York Knicks game, only to reveal that Fey was in the audience, sitting with none other than Chalamet's Dune co-star Jason Momoa. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nFormer SNL star Pete Davidson made a surprise cameo in the cold open as Howard Lutnick, to discuss his part in the Nvidia scandal. Kenan Thompson also joined as Senate Banking Committee Chairman Tim Scott; Andrew Dismukes portrayed Senator John Kennedy; and Ashley Padilla as Senator Katie Britt.\n\nSaturday night's Christmas episode marked Chalamet&#x2019;s fourth time hosting SNL . He was joined by Charli xcx as musical guest, marking her fifth time on the show.\n\nLast week, Robert De Niro hosted the sketch comedy series with Slayyyter as the night's musical talent. Other hosts for SNL 's 52nd season (so far) have included Jalen Brunson , Dakota Johnson , Shane Gillis , Inde Navarrette , Druski and John Mulaney .",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797",
-      "published_at": "2026-12-20T04:53:58+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 464,
-      "extracted_at": "2026-12-20T05:52:43.917678+00:00",
-      "updated_at": "2026-12-20T05:52:43.917678+00:00"
-    },
-    {
-      "id": "8d284243-cf7d-4158-a474-12f99614965d",
-      "title": "Pete Davidson Returns to 'SNL' as Howard Lutnick, Mocks Trump: 'Once the Epstein Files Are Released, His Privates Will Be Public'",
-      "summary": "Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the […]",
-      "content": "Pete Davidson has returned to Studio 8H.\n\nDuring the cold open of the Dec. 19 episode of &#x201C; Saturday Night Live ,&#x201D; Davidson played United States Secretary of Commerce Howard Lutnick during Dec. 17&#x2019;s Senate Banking Committee hearing discussing Jensen Huang and Nvidia.\n\n&#x201C;I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the first person to have every length of hair at the same time,&#x201D; Davidson-as-Lutnick said at the sketch&#x2019;s open. &#x201C;I will not sit here quietly while I am called soft on national security. When it comes to national security, I&#x2019;m rock hard, just like I was on Epstein&#x2019;s Island. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories 'Bad Day' Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy 'The Watch: America's Nuclear Mission' Review: A Bracing Documentary Looks Behind the Curtain of America's Nuclear Deterrence\n\n&#x201C;And by the way &#x2014; why am I testifying in front of the committee for urban affairs when Jensen Huang was having an affair with an Asian woman?&#x201D; he continued. &#x201C;Am I right? Every question you ask me, I&#x2019;m either going to say &#x2018;That&#x2019;s not fair&#x2019; or bring up that I lost people on 9/11. Because I believe if you lost someone on 9/11, you should get to do whatever you want. I think you should be able to keep your job for six to seven years, even if you show up late or mess up some lines,&#x201D; Davidson concluded, in a self-deprecating and meta jab of his own time on the show.\n\nHe also took a shot at President Donald Trump&#x2019;s Epstein files veto this week.\n\n&#x201C;President Donald Trump believes there&#x2019;s no difference between public and private. In fact, once the Epstein files are released, his privates will be public,&#x201D; Lutnick said.\n\nThis week's episode is hosted by Timoth&#xE9;e Chalamet with musical guest Charli xcx. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437",
-      "published_at": "2026-12-20T04:53:38+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-Pete-Davidson.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 346,
-      "extracted_at": "2026-12-20T06:02:44.864292+00:00",
-      "updated_at": "2026-12-20T06:02:44.864292+00:00"
-    },
-    {
-      "id": "a3c6eea3-9c82-4fe2-aad0-458f11ac4538",
-      "title": "'Dan Da Dan' Heads to Theaters With 'Zuma Arc' Movie in 2028, Sets July Launch for Season 3",
-      "summary": "Hit occult anime \"Dan Da Dan\" is getting its first standalone feature film, an adaptation of the manga's fan-favorite \"Zuma Arc,\" which will reach theaters in 2028. Season 3 of the TV series will start airing in July 2027. Both projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru, […]",
-      "content": "Hit occult anime \" Dan Da Dan \" is getting its first standalone feature film, an adaptation of the manga's fan-favorite \"Zuma Arc,\" which will reach theaters in 2028. Season 3 of the TV series will start airing in July 2027.\n\nBoth projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru, the Japanese studio behind \"Inu-Oh\" and the 2026 series \"The Ghost in the Shell,\" will keep animating the series and will make the film. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories 'Eternal Return’ Review: Naomi Scott and Kit Harington's Chemistry Elevates an Endearing if Over-Plotted Romantasy 'November 1963' Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It\n\nWakano Tetsuya will direct Season 3. He held several roles on the first two seasons, including episode director. The new season continues from where the Season 2 finale left off.\n\nTwo cast additions were also revealed. Kohara Konomi (\"Kaguya-sama: Love Is War\") will voice Vamola, a young alien girl who ends up on Earth after being forced to flee her own planet. Kobayashi Yu (\"Attack on Titan\") joins as Kashima Reiko, the Slit-Mouthed Woman, who is the most powerful and most frightening of the urban legends stalking Kamigoe City. The character is front and center in the season's new key art.\n\nYamashiro Fuga, who directed the first two seasons, will direct \"Dan Da Dan: The Movie.\" Its key visual shows a startled Momo (voiced by Wakayama Shion), Okarun (Hanae Natsuki) ready for a fight, and Zuma staring straight out at the viewer.\n\n\"Thank you so much for the first-ever 'Dan Da Dan' movie. I wonder what it'll feel like to watch my own work in a movie theater,\" said manga creator Tatsu Yukinobu.\n\nTatsu questioned whether the 'Zuma Arc' was the right pick for the film, since Okarun, Aira and Jiji barely appear in it. \"Well, I trust that Mr. Yamashiro will work his magic, so I'm sure it'll be fine.\" he said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nTatsu's manga runs on Shueisha's Shonen Jump+ app, which posts new chapters every Tuesday. The series has sold more than 14 million copies worldwide and was the first manga to pass 1 billion page views on the app. The anime premiered in fall 2024, and Season 2 followed in July 2025.\n\nThe story centers on Momo, a high school student from a family of spirit mediums who believes in ghosts but not aliens, and her classmate Okarun, an occult fan who believes the reverse. To prove each other wrong, Momo visits a UFO hotspot and Okarun a haunted tunnel. There, Momo discovers hidden spiritual powers, and Okarun picks up abilities through a curse.\n\nWriter Seko Hiroshi, character designer Ishiyama Masamichi and composer Ushio Kensuke are on the Season 3 crew. Ishiyama will also design the characters for the film.\n\nYamashiro credited the strength of the original manga, along with readers and viewers who backed the adaptation, for keeping the series going long enough to reach the big screen.\n\n\"There's still a little while to go before Season 3 airs and the movie hits theaters, but we hope you'll look forward to both. And if you can't wait, go buy the manga. Season 3 starts with Volume 9, and the movie starts with Volume 16.\" he said.\n\nBoth projects sit on Science Saru's announced slate alongside a \"The Ghost in the Shell\" project.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000",
-      "published_at": "2026-12-20T04:40:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Dan-Da-Dan-movie-poster.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 610,
-      "extracted_at": "2026-12-20T04:40:44.179089+00:00",
-      "updated_at": "2026-12-20T04:40:44.179089+00:00"
-    },
-    {
-      "id": "80cd9427-65ca-4b90-814e-d3fa52d1d93a",
-      "title": "New Dandadan Movie Confirmed, But Its Original Creator Is Nervous About It",
-      "summary": "©Yukinobu Tatsu/SHUEISHA ©2028 “DANDADAN: The Movie” Production Committee DAN DA DAN has officially announced it's coming to the big screen with its first feature-film effort now in the works. DAN DA DAN really hit the ground running with its TV anime adaptation, as the series has exploded in popularity ever since its debut. But while all eyes are looking ahead to what's coming […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google DAN DA DAN has officially announced it's coming to the big screen with its first feature-film effort now in the works. DAN DA DAN really hit the ground running with its TV anime adaptation, as the series has exploded in popularity ever since its debut. But while all eyes are looking ahead to what's coming in the third season hitting next year , a much bigger surprise has been revealed as the franchise is making its way to theaters with a new movie coming next.\n\nDAN DA DAN took the stage during the Jump Festa 2027 weekend in Japan to officially reveal that it's going to be making its movie debut on the big screen sometime in 2028 in Japan. Though the new film is quite a bit away, the first story details for the film have been revealed. It will be tackling the upcoming Zuma Arc of Yukinobu Tatsu's manga series. Tatsu himself has revealed his take on the movie, and he can't help but be nervous about whether or not it can succeed.\n\nDAN DA DAN: The Movie is currently scheduled to hit theaters sometime in 2028, but has yet to confirm a concrete release date or international release plans as of this time. It will be directed by Fuga Yamashiro for a returning production studio from the TV anime, Science SARU. It's also been revealed that Masamichi Ishiyama will be providing the character designs, and more staff will be confirmed at a later date. This includes the new potential star joining the film as the anchor of this next arc to come.\n\nDAN DA DAN: The Movie will be covering the \"Zuma Arc\" from Yukinobu Tatsu's original manga that sees Momo coming across Unji Zuma, a new character who unlocks powers of his own. In a statement shared with fans during the event, Tatsu revealed that he's a bit nervous about this arc in particular getting the big screen treatment because it doesn't feature much of the main cast. \"I wonder what it’ll feel like to watch my own work in a movie theater,\" the creator began. \"I’m already getting nervous — I don’t know why!\"\n\n\"And with the Zuma Arc being adapted into a movie, I have to ask: are we sure about that part?!\" Tatsu continued. \"Okarun, Aira, and Jiji barely appear in it, so are we really going to be okay?! Well, I trust that Mr. Yamashiro will work his magic, so I’m sure it’ll be fine! To everyone who reads DAN DA DAN , it sounds like Mr. Yamashiro will figure something out, so let’s look forward to it!\" The creator might be joking here, but it is a real concern considering this also likely reveals where Season 3 will end.\n\nWe've seen a greater shift of bigger anime productions choosing to bring their next entries to the big screen in favor of additional seasons following the success of Demon Slayer: Kimetsu no Yaiba Infinity Castle , and that's a problem that's been made even tougher when factoring in international launches outside of Japan. With this next phase of the story locked into a movie, fans are going to need to catch up by any means possible. How do you feel about DAN DA DAN getting a movie? Let us know in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/anime/news/new-dandadan-movie-confirmed-but-its-original-creator-is-nervous-about-it",
-      "published_at": "2026-12-20T04:40:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 609,
-      "extracted_at": "2026-12-20T06:54:47.250481+00:00",
-      "updated_at": "2026-12-20T06:54:47.250481+00:00"
-    },
-    {
-      "id": "1417ed27-202a-446f-89b1-ff71ce8a6ae0",
-      "title": "8 Most Quotable Movies of the 2010s, Ranked",
-      "summary": "Scott Pilgrim vs. the World, Bridesmaids, The Social Network, 22 Jump Street, and more make up our list of the most quotable movies of the 2010s.",
-      "content": "Scott Pilgrim vs. the World, Bridesmaids, The Social Network, 22 Jump Street, and more make up our list of the most quotable movies of the 2010s.",
-      "source": "Collider",
-      "source_url": "https://collider.com/most-quotable-movies-2010s-ranked",
-      "published_at": "2026-12-20T04:39:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 26,
-      "extracted_at": "2026-12-20T10:34:55.810957+00:00",
-      "updated_at": "2026-12-20T10:34:55.810957+00:00"
-    },
-    {
-      "id": "12f19c77-0a3d-471e-ba3e-dddba0a151fc",
-      "title": "Avengers: Doomsday Theory Explains How Three Marvel Superheroes Secretly Survived the Movie",
-      "summary": "Image Courtesy of Marvel One of the most touching moments in Avengers: Doomsday was when Ant-Man was on the phone talking to his daughter, Cassie, knowing he was about to sacrifice himself. The phone call was a tender goodbye, without Scott Lang actually telling his daughter goodbye. However, she knew what the call was about. Instead of telling Cassie […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google One of the most touching moments in Avengers: Doomsday was when Ant-Man was on the phone talking to his daughter, Cassie, knowing he was about to sacrifice himself. The phone call was a tender goodbye, without Scott Lang actually telling his daughter goodbye. However, she knew what the call was about. Instead of telling Cassie what was about to happen to him, or even saying goodbye, he told her how to make his Aunt Edie's sponge cake, giving her the recipe after promising to bake it himself for her and her friends, the Young Avengers. But there might be more to it than just sharing a recipe.\n\nA Reddit thread shared an interesting theory that Ant-Man was giving his daughter a coded message and disguising it as a cake recipe. According to user azzanrev on the MCUTheories subreddit , \"Scott was talking to Cassie in code. He was telling her that she needed to grab her friends and escape to the Quantum Realm because it exists outside of space and time.\"\n\nAccording to the Avengers: Doomsday theory, Scott was giving specific instructions to his daughter concerning what she needed to do to save her own life and the lives of Kate Bishop and Kamala Khan. One of his instructions was to use four eggs, which seems like an odd detail at first. Well, there were three members of the Young Avengers there who needed saving, and if he told her that she needed four eggs, it would indicate that she needed to bring four of something with her to the Quantum Realm. There is a chance that, right before the explosion could kill him, Scott was able to instantly shrink himself to the Quantum Realm as well. He could be the fourth person.\n\nSome commenters argued that Scott never needed to speak in code, but other commenters pointed out that Doctor Doom had control of all three comms. Scott didn't know if Doom could hear what they were saying over their comms, and he didn't want to take the chance. Ever since the first Ant-Man movie, Scott and Cassie have played games where they act like heroes, and it's easy to see that they could have created some kind of code to speak in.\n\nThe big theory here is that the sponge cake is Scott and Cassie's code for the Quantum Realm. If this is true, it could play a large role in Avengers: Secret Wars .\n\nThere has been a lot of leaked artwork claiming to be from Avengers: Secret Wars , and some of it includes the Young Avengers . In the comics, some people arrived on Battleworld with memories of the past. They arrived on one life raft, with several heroes on board, and then another life raft showed up with villains on board, with Miles Morales stowed away on it. These people with memories of the past threw a huge wrench into Doctor Doom's plans and helped lead to his downfall. These people specifically included Miles, Spider-Man, and Reed Richards.\n\nIn the Avengers: Doomsday movie, Reed Richards has replaced Doctor Strange as the MCU's version of Doom's right-hand man. At the same time, it was Tony Stark who replaced Reed as the person who arrived on Battleworld from the outside, so it appears Stark will be the one to stop Doom in the end. This time, aren't multiple heroes arriving on Battleworld, just Iron Man. That brings up the Quantum Realm.\n\nThe Quantum Realm exists outside of space and time, so if the Young Avengers ended up there and possibly reunited with Ant-Man, they could then return on Battleworld with memories of the past. The Young Avengers could play a similar role to the one that Miles Morales played in the comic books . There is also Steve Rogers as Nomad, who will likely partner with this variant of Tony Stark and possibly a returning Thor, maybe as Rune King Thor.\n\nThe movie version of Avengers: Secret Wars will play out differently than the comics, and Avengers: Doomsday introduced those differences. Instead of cosmic power, Doom used magic, so instead of Molecule Man, he used a child of pure heart in James Rogers. Instead of Doctor Strange, Reed is Doom's right hand, and instead of Reed Richards, Tony Stark is the one there to stop him. Adding in the Young Avengers from the Quantum Realm could be a perfect way to finally bring them fully into the MCU as a team.\n\nWhat are your thoughts about the Ant-Man fan theory from Avengers: Doomsday ? Let us know if you think the Young Avengers will play a role in Avengers: Secret Wars in the comments below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/feature/avengers-doomsday-theory-explains-how-three-marvel-superheroes-secretly-survived-the-movie",
-      "published_at": "2026-12-20T04:13:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 837,
-      "extracted_at": "2026-12-20T04:14:40.628979+00:00",
-      "updated_at": "2026-12-20T04:14:40.628979+00:00"
     }
   ]
 }
