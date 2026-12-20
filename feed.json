@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-20T03:40:55.548Z"
+    "updated_at": "2026-12-20T03:53:00.652Z"
   },
   "articles": [
+    {
+      "id": "fec68c04-4f55-4ae2-9cc8-4f31fc3c20ed",
+      "title": "Caleb Hearon Wants Actors To Stop Getting \"Psychotic Paychecks,\" Urges Studios To \"Get More Generous Immediately\" With Crew \"Or It Will All Die\"",
+      "summary": "As Hollywood faces a reckoning amid studio mergers and AI startups, Josh Telles wants to see the industry take better care of its below the line talent. The Trash Mountain actor recently urged studios to stop paying actors \"these psychotic paychecks\" and \"get more generous immediately\" with crew members by offering them some of the […]",
+      "content": "As Hollywood faces a reckoning amid studio mergers and AI startups, Josh Telles wants to see the industry take better care of its below the line talent.\n\nThe Trash Mountain actor recently urged studios to stop paying actors \"these psychotic paychecks\" and \"get more generous immediately\" with crew members by offering them some of the backend.\n\n\"All these places, everybody who has money, every institution, every business, every person who has money needs to get more generous immediately,\" he said on his So True podcast. \"You have to. Things are not going to survive if you don't start.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nHearon continued, \"Stop paying people $25 million to do a movie. Stop. If the studio offers you $25 million, you need to say, 'Hey, pay me a little less and pay the crew better.' It's your responsibility. Like, it has to get better.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nHis guest El Kempner added, \"And then the art is better as a result.\"\n\n\"And more people get to live off of doing this,\" said Hearon. \"It's like, you should feel proud to do that.\"\n\nLater in the podcast, Hearon reiterated that the situation \"is fucking crazy,\" urging the industry to adopt \"sustainable business practices where we can guarantee on living off of our craft.\"\n\n\"And I'm good. I'm talking about like when I wasn't good and I'm talking about people that aren't good. Like you got to stop doing this,\" he said. \"Offering one or two people these psychotic paychecks, and then everyone else makes scale, and the crew gets no backend&#x2014;why can't one point from every movie go back into a crew pool? Why shouldn't people who made Dune , why shouldn't the fucking key grips be living for life off of that? Why not? They could. And the fucking director would make, what, maybe $5 million less over a lifetime? That's okay. It just makes me feel really insane.\"\n\nHearon added, \"But it's either going to get better or it will all die. And then after it dies, it'll get better. So, I really think I feel hope about it 'cause I'm like, either you guys will make the active choice to be more generous or this shit will all die and then people who are better than you will take over. But something's going to have to give 'cause this isn't working out, obviously. It's really not.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThe podcast episode comes as Hearon makes delivers first starring film performance in director Kris Rey's Trash Mountain , which he co-wrote with Ruby Caster, premiering in 2027 via Magnolia Pictures after its TIFF world premiere this September.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127",
+      "published_at": "2026-12-20T03:50:42+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/P1082OFA-e1797737308236.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 525,
+      "extracted_at": "2026-12-20T03:52:40.597577+00:00",
+      "updated_at": "2026-12-20T03:52:40.597577+00:00"
+    },
     {
       "id": "da92df10-8fba-4185-a6bd-23afa31a3f12",
       "title": "Avengers: Doomsday Reveals Sue Storm's New Form for Secret Wars, With Deep Comic Book Roots",
@@ -727,21 +742,6 @@
       "word_count": 25,
       "extracted_at": "2026-12-19T22:34:27.084987+00:00",
       "updated_at": "2026-12-19T22:34:27.084987+00:00"
-    },
-    {
-      "id": "9b2faa11-e889-4034-9499-8796335a553a",
-      "title": "ABC’s Long-Running ‘The Pitt’ Rival Is Quietly Taking Over Streaming",
-      "summary": "ABC's long-running medical drama Grey's Anatomy is back in the streaming charts. Read on for more.",
-      "content": "ABC's long-running medical drama Grey's Anatomy is back in the streaming charts. Read on for more.",
-      "source": "Collider",
-      "source_url": "https://collider.com/greys-anatomy-streaming-hit-disney-plus-december-2026",
-      "published_at": "2026-12-19T21:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 16,
-      "extracted_at": "2026-12-19T22:34:27.089521+00:00",
-      "updated_at": "2026-12-19T22:34:27.089521+00:00"
     },
     {
       "id": "08095448-f883-4d2c-9635-9b196383b51f",
