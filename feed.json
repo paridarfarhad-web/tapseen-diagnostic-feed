@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-20T20:33:38.148Z"
+    "updated_at": "2026-12-20T20:37:40.520Z"
   },
   "articles": [
+    {
+      "id": "a21746df-00b6-4736-8681-44f57fa8e3d1",
+      "title": "Olivia Rodrigo's 'You Seem Pretty Sad for a Girl So in Love' Becomes Longest-Running No. 1 Album of 2026",
+      "summary": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as \"You Seem Pretty Sad for a Girl So in Love\" spends a sixth week atop the chart. The pop singer's third album, which was released in June, rises from No. 3 to the chart summit with 80,000 equivalent album units. With its sixth week […]",
+      "content": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as \"You Seem Pretty Sad for a Girl So in Love\" spends a sixth week atop the chart.\n\nThe pop singer's third album, which was released in June, rises from No. 3 to the chart summit with 80,000 equivalent album units. With its sixth week at No. 1, \"You Seem Pretty Sad\" becomes her longest-running topper following her 2021 debut \"Sour,\" which spent five weeks at No. 1. Additionally, \"You Seem Pretty Sad\" has now logged the most weeks at No. 1 in 2026, trailed by Taylor Swift's \"The Life of a Showgirl\" with five of its 15 weeks at the top. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Donald Trump Scheduled to Be Deposed in $10 Billion BBC Defamation Lawsuit Over Jan. 6 Documentary Bad Bunny Blasts Donald Trump's White House as a 'F--ing Comedy Show' for Using His Music to Promote ICE Deportations\n\nFollowing its initial release, \"You Seem Pretty Sad\" became the most-streamed album by a female artist in a single day on Spotify this year. In its first week, the project earned 485,000 equivalent album units and became Rodrigo's third consecutive number one album.\n\nElsewhere on the chart, holiday music unsurprisingly has a strong presence in the top 10 as Bing Crosby's \"Ultimate Christmas\" compilation rises from No. 4 to 2. Don Toliver's \"Nitrous\" dips from No. 1 to 3, while Michael Bubl&#xE9;'s \"Christmas\" ticks up from No. 5 to 4 and \"Grand Theft Auto VI: The Album\" drops from No. 2 to 5.\n\nRounding out the top 10 are Nat King Cole's \"The Christmas Song\" at No. 6; \"A Christmas Gift for You From Phil Spector\" at No. 7; Vince Guaraldi Trio's \"A Charlie Brown Christmas\" at No. 8; Ella Langley's \"Dandelion\" at No. 9; and Mariah Carey's \"Merry Christmas\" at No. 10. Next week's top 10 is also expected to include numerous holiday albums as Christmas takes place during the tracking period.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732",
+      "published_at": "2026-12-20T20:36:33+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 345,
+      "extracted_at": "2026-12-20T20:37:21.087659+00:00",
+      "updated_at": "2026-12-20T20:37:21.087659+00:00"
+    },
     {
       "id": "89f0e4a1-4e5e-448f-b5c3-40f855e0c891",
       "title": "Crusader Kings 3 Fans May Not Want to Invest in Future DLC Due to Recent AI Backlash",
@@ -727,21 +742,6 @@
       "word_count": 1405,
       "extracted_at": "2026-12-20T16:39:13.409298+00:00",
       "updated_at": "2026-12-20T16:39:13.409298+00:00"
-    },
-    {
-      "id": "7e56dea1-355e-4e4e-b7d5-3e8649dcea8f",
-      "title": "'Avengers: Doomsday’ Officially Grosses Nearly $1 Billion at the Box Office",
-      "summary": "Marvel’s Avengers: Doomsday officially crosses nearly $1 billion at the worldwide box office in its opening weekend despite mixed reviews.",
-      "content": "Marvel’s Avengers: Doomsday officially crosses nearly $1 billion at the worldwide box office in its opening weekend despite mixed reviews.",
-      "source": "Collider",
-      "source_url": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend",
-      "published_at": "2026-12-20T16:26:22+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-20T16:37:10.256638+00:00",
-      "updated_at": "2026-12-20T16:37:10.256638+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
