@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-20T00:55:07.538Z"
+    "updated_at": "2026-12-20T01:10:52.492Z"
   },
   "articles": [
+    {
+      "id": "31419d0a-4f13-48ab-855d-f71fb515cbaf",
+      "title": "Denis Villeneuve Says 'Dune 3' Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It's ‘An Extension of Human Creativity, That’s OK’",
+      "summary": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise's third film, and why it would be counterproductive to his practice as a filmmaker if he did. “There’s no AI in the film. There’s […]",
+      "content": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times , the &#x201C;Dune: Part Three&#x201D; director discussed not using the technology for the franchise's third film, and why it would be counterproductive to his practice as a filmmaker if he did.\n\n&#x201C;There&#x2019;s no AI in the film. There&#x2019;s a lot of computer-generated images, but no AI,&#x201D; he began. &#x201C;I don&#x2019;t judge filmmakers who are using AI . There&#x2019;s no good or bad or anything. As long as it is a tool, an extension of human creativity, that&#x2019;s OK. But if it replaces human creativity, then there&#x2019;s a problem.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Kate Hudson to Lead Amazon Crime Thriller Series 'Calamities' From David Weil, Glen Powell ‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage\n\nVilleneuve continued: &#x201C;And I will say that, for me as a filmmaker, the thing I will remember is not watching a movie, it&#x2019;s making a movie. It&#x2019;s the idea of the process. And that&#x2019;s why during that process, I know that I need to improve as a filmmaker and as a human. I reach my limits, and I need to push those limits. If I&#x2019;m in front of a computer with a prompt and write something, there&#x2019;s nothing there. There&#x2019;s no learning, there&#x2019;s no knowledge, there&#x2019;s no experience of life. It&#x2019;s just a regurgitation of things that have been done before.&#x201D;\n\nHe pointed to Javier Bardem, who plays Stilgar in the &#x201C;Dune&#x201D; films, to illustrate his point. &#x201C;If you want to see what Javier Bardem will do next as a performer, only Javier Bardem can produce that,&#x201D; Villeneuve said. &#x201C;AI Javier Bardem will just do whatever he has done before. He will not create what Javier Bardem will do, which is something totally unseen, unpredictable and out there. The human has the capacity to step into the unknown, not AI. And that, I think, is important.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe director shared a similar sentiment in 2024 during his press run for &#x201C;Dune: Part Two,&#x201D; where he expressed his appreciation for the collaborative nature of filmmaking.\n\n&#x201C;I work with tremendous artists. The thing about cinema I love the most is this collective act of creativity, where you try to make poetry &#x2026; at the end of the day it is cinema, it is storytelling. It is very moving for me to make it together,&#x201D; Villeneuve said. &#x201C;That is why, if ever one day we came up with &#x2026; you can create a movie just with a computer, maybe it&#x2019;s going to be interesting in some ways, but I will absolutely miss the collective act of creativity, which is so beautifully human.&#x201D;\n\n&#x201C;Dune: Part Three&#x201D; hit theaters on Friday and made $40 million at the box office on opening day.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286",
+      "published_at": "2026-12-20T01:08:40+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 505,
+      "extracted_at": "2026-12-20T01:10:33.639973+00:00",
+      "updated_at": "2026-12-20T01:10:33.639973+00:00"
+    },
     {
       "id": "2c4cad4a-7b2e-4a51-92df-28865a0b886c",
       "title": "Danny Boyle Explains Sony Wants \"A Little Bit Of A Gap\" Before '28 Years Later III' After Releasing 'Bone Temple' \"Too Quickly\"",
@@ -727,21 +742,6 @@
       "word_count": 392,
       "extracted_at": "2026-12-19T19:28:19.665664+00:00",
       "updated_at": "2026-12-19T19:28:19.665664+00:00"
-    },
-    {
-      "id": "895f3a9c-3552-4d12-97b6-a24ee9a7869c",
-      "title": "CD Projekt Red Defends Controversial Change in The Witcher 4 the Original Author Doesn't Like",
-      "summary": "CD Projekt Red has come out and defended a controversial lore change the Witcher games made and are set to expand upon in The Witcher 4, much to the displeasure of Andrzej Sapkowski, the creator of the series. What's the contentious change? Well, it's all about Witcher schools, which are increasingly playing an important role […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google CD Projekt Red has come out and defended a controversial lore change the Witcher games made and are set to expand upon in The Witcher 4 , much to the displeasure of Andrzej Sapkowski, the creator of the series. What's the contentious change? Well, it's all about Witcher schools, which are increasingly playing an important role in CD Projekt Red's video game adaptation of Sapkowski's work.\n\nIn The Last Wish , Sapkowski introduced the concept of a Witcher school with a reference to the School of the Wolf. However, Sapkowski ended up deciding not to develop and expand upon the concept. CD Projekt Red, for whatever reason, saw this bit of lore and did decide to develop it. To this end, there are seven schools introduced in the video game universe: School of the Wolf, School of the Cat, School of the Griffin, School of the Bear, School of the Viper, School of the Manticore, and School of the Crane. Each school has its own specialization.\n\nIt's well-documented that Sapkowski is not a fan of this addition by CD Projekt Red. In 2025, the Polish author had the following to say about it: \"I later deemed it unworthy of development and narratively incorrect, even detrimental to the plot.\"\n\nIf you thought such a quote from Sapkowski would make CD Projekt Red reconsider this, you would be wrong. In a recent interview about the introduction of yet another school, School of the Griffin, director of The Witcher 4 , Sebastian Kalemba, doubled down on CDPR's vision.\n\n\"Introducing a new Witcher from School of Griffin is a big thing for us because we want to make schools a real thing.\"\n\nIn the past, CD Projekt Red has essentially established that it has its own canon. How much it consults Sapkowski on this canon, we don't know, but clearly full agreement is not required.\n\nSo, who's right? Well, when it comes to lore and canon, you have to give authority to Sapkowski, obviously. What's odd about CD Projekt Red's approach here is that it's not like Witcher schools are central to any of the stories they are telling, so it feels odd to create friction with it.\n\nFor what it is worth, we agree with Sapkowski. The concept of schools completely undermines the idea of what a Witcher is. As a profession, a Witcher is defined by individuality. A Witcher should be defined as an individual, shaped by their experiences, not by their training in an organized structure. That said, if you are familiar with the lore CD Projekt Red has added, it's often not done well. And often, by trying to answer questions within the lore, CD Projekt Red creates more questions.\n\nThe Witcher 4 is set to release sometime in 2028 on PC, PS5, and Xbox Series X. When it does, it will bring back a prominent character from the second game not seen in quite some time.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/the-witcher-4-cd-projekt-red-schools",
-      "published_at": "2026-12-19T19:02:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 545,
-      "extracted_at": "2026-12-19T19:04:18.926824+00:00",
-      "updated_at": "2026-12-19T19:04:18.926824+00:00"
     },
     {
       "id": "08095448-f883-4d2c-9635-9b196383b51f",
