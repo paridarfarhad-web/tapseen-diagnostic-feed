@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-20T14:11:22.097Z"
+    "updated_at": "2026-12-20T14:21:23.325Z"
   },
   "articles": [
+    {
+      "id": "3dd196b2-6f60-48ba-bcd6-c992da1333cb",
+      "title": "Timothée Chalamet Brought Back SNL’s Filthiest Recurring Sketch",
+      "summary": "Just in time for Christmas.",
+      "content": "Between big name cameos, closing credit f-bombs and shots in the middle of Weekend Update , we got a wild Saturday Night Live to close 2026. I guess I shouldn't be surprised given it was the Christmas episode , but it was still nice to see everyone throw caution to the wind and jump into the deep end. Host Timothée Chalamet certainly did his part too, as he seemingly said yes to everything including the return of SNL ’s filthiest recurring sketch .\n\nThe hosts always catch on immediately, while the guests continue their pitch, blissfully unaware of what they’re actually selling. Last night, Chalamet was the latest salesman to take his turn, and well, I’ll let you guess what his pear tree chocolates look like…\n\nI thought Chalamet was going to break there for a second, but to his credit, he and everyone else held it together during the segment. I can’t say the same for the audience members though who were clearly loving every second as Padilla, Day and Chalamet kept pushing the bit further and further. That’s a hallmark of each of the sketches though, as they introduce the joke and then find ways to somehow get even more obscene.\n\nI love how well-developed the world of these sketches are. Many start with James Austin Johnson’s crafty Christian Tim Tucker Neeb (or his predecessor Thomas Parker-Nubbs) who shows off some kind of religious item that feels at home in the Home Shopping Network universe and then it goes into the guest who brings their more scandalous item. We always get a lot of direct addressing toward the producer Odell who is asked to stop zooming in or to blur something out.\n\nThe best thing about these sketches is how SNL doesn’t feel the need to do them all the time. I love a recurring character or a recurring bit, but it gets old quickly when it feels like it’s being pushed too hard. SNL sometimes gets into phases where it feels like that, but that’s definitely not the case right now. The entire ensemble has really come together this season , and many cast members are getting a chance to step up. The show has even backed off on how much it’s using President Trump . All that diversity means it’s genuinely exciting when we get an appearance from the President or a fun recurring sketch like this.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/timothee-chalamet-shop-tv-filthiest-recurring-sketch",
+      "published_at": "2026-12-20T14:16:23+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/KnnXjtTSywxphghe7vNLzZ-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 401,
+      "extracted_at": "2026-12-20T14:21:04.697254+00:00",
+      "updated_at": "2026-12-20T14:21:04.697254+00:00"
+    },
     {
       "id": "19b39ca2-04ff-45a2-a2bc-ad19d9182143",
       "title": "Absolute Aquaman Is Finally Here, But He’s Nowhere Near a Hero",
@@ -742,21 +757,6 @@
       "word_count": 27,
       "extracted_at": "2026-12-20T04:34:41.109862+00:00",
       "updated_at": "2026-12-20T04:34:41.109862+00:00"
-    },
-    {
-      "id": "2d8d7601-829b-41a6-9e3d-4375f1163acb",
-      "title": "Simu Liu's 8-Episode Spy Thriller Is a Perfect 'Reacher' Replacement",
-      "summary": "Peacock's The Copenhagen Test delivers eight episodes of a thrilling sci-fi spy story starring Simu Liu and Melissa Barrera.",
-      "content": "Peacock's The Copenhagen Test delivers eight episodes of a thrilling sci-fi spy story starring Simu Liu and Melissa Barrera.",
-      "source": "Collider",
-      "source_url": "https://collider.com/copenhagen-test-peacock-reacher-replacement",
-      "published_at": "2026-12-20T02:01:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 19,
-      "extracted_at": "2026-12-20T04:34:41.112863+00:00",
-      "updated_at": "2026-12-20T04:34:41.112863+00:00"
     }
   ]
 }
