@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T19:16:42.672Z"
+    "updated_at": "2026-12-21T19:34:36.249Z"
   },
   "articles": [
+    {
+      "id": "3ca8f640-4326-4f30-9217-fea3599269f3",
+      "title": "'Dungeon Crawler Carl': Taika Waititi Enlisted To Helm Bonkers Fantasy Movie Alongside Peacock TV Series",
+      "summary": "Filmmaker Taika Waititi is coming off the rough reception of his robot comedy \" Klara & The Sun \" and took cheap shots at critics in the wake, but has landed yet another genre adaptation with the feature film version of \" Dungeon Crawler Carl \" and is licking his wounds by getting involved with the film incarnation of the super-popular LitRPG book series created by author Matt Dinniman . Continue reading 'Dungeon Crawler Carl': Taika Waititi Enlisted To Helm Bonkers Fantasy Movie Alongside Peacock TV Series at The Playlist.",
+      "content": "Filmmaker Taika Waititi is coming off the rough reception of his robot comedy \" Klara & The Sun \" and took cheap shots at critics in the wake, but has landed yet another genre adaptation with the feature film version of \" Dungeon Crawler Carl \" and is licking his wounds by getting involved with the film incarnation of the super-popular LitRPG book series created by author Matt Dinniman . Continue reading 'Dungeon Crawler Carl': Taika Waititi Enlisted To Helm Bonkers Fantasy Movie Alongside Peacock TV Series at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/dungeon-crawler-carl-taika-waititi-directing-film-series-20261221",
+      "published_at": "2026-12-21T19:33:29+00:00",
+      "image_url": "https://www.youtube.com/embed/4qEsz6XAEWU",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 90,
+      "extracted_at": "2026-12-21T19:34:18.591349+00:00",
+      "updated_at": "2026-12-21T19:34:18.591349+00:00"
+    },
     {
       "id": "08b21af6-e70c-419a-af3e-887f1867184a",
       "title": "Quentin Tarantino Recalls How ‘Reservoir Dogs’ Was Originally Part Of ‘Pulp Fiction’ &#038; Recalls His Plans For A $30,000 Version Of His Debut",
@@ -727,21 +742,6 @@
       "word_count": 582,
       "extracted_at": "2026-12-21T17:28:11.284188+00:00",
       "updated_at": "2026-12-21T17:28:11.284188+00:00"
-    },
-    {
-      "id": "f1d18388-c6b4-4623-8997-66ebb172c9db",
-      "title": "Palworld Releases Final Update of 2026 — Here's What It Does",
-      "summary": "Palworld has received one final update before the end of 2026, with Pocketpair releasing a new patch focused on fixing several lingering bugs. Version v1.1.1 is now available, and while it doesn't introduce any major new content, it addresses problems affecting dungeons, base building, and Raid Boss encounters. It's a smaller update than the major […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Palworld has received one final update before the end of 2026, with Pocketpair releasing a new patch focused on fixing several lingering bugs. Version v1.1.1 is now available, and while it doesn't introduce any major new content, it addresses problems affecting dungeons, base building, and Raid Boss encounters.\n\nIt's a smaller update than the major update players received earlier this month. Rather than adding new features, Pocketpair is focused on polishing the experience and fixing issues that could interrupt regular gameplay. Here's everything included in the latest patch.\n\nCertainly a small list of changes, but welcome ones. The crash fix is particuarly noteworthy, considering they are never fun to deal with.\n\nThis latest patch follows Palworld 's major SIDE BY SIDE update , which arrived on December 15. It was a much larger release and brought a fresh batch of content alongside several improvements to the game's existing systems.\n\nOne of its biggest additions was the ability to recruit Tower Bosses as companions after completing their associated missions. The update also introduced Extreme difficulty for select late-game boss encounters, giving experienced players another challenge to tackle.\n\nThere was plenty more for players to explore, too. SIDE BY SIDE introduced 22 new Pal skins and expanded the game's base-building options. Production queues and individual storage filters also made managing a settlement less tedious.\n\nWith that major release now followed by a smaller round of bug fixes, Pocketpair is closing out the year with a bit of polishing alongside some rather substantial additions in December. Version v1.1.1 might not be a huge content drop, but it's a welcome final bit to conclude year 2026.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/palworld-releases-final-update-of-2026-heres-what-it-does",
-      "published_at": "2026-12-21T17:18:50+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 330,
-      "extracted_at": "2026-12-21T17:20:10.764642+00:00",
-      "updated_at": "2026-12-21T17:20:10.764642+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
