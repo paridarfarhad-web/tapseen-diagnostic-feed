@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T14:26:28.444Z"
+    "updated_at": "2026-12-21T14:30:31.453Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 562,
       "extracted_at": "2026-12-21T14:26:09.00506+00:00",
       "updated_at": "2026-12-21T14:26:09.00506+00:00"
+    },
+    {
+      "id": "b706a6cc-e56b-4f8e-9d7e-49aae36004f1",
+      "title": "As Someone Who Watches A Lot Of Hallmark Christmas Movies, I Have One Nitpick",
+      "summary": "It really gets my tinsel in a twist!",
+      "content": "Watching Christmas movies is a serious sport in my house, and Hallmark’s Countdown to Christmas lineup is my Super Bowl. Sometimes, I even rearrange my schedule to make sure I have enough time on the weekend to watch the newest flicks. It’s the only way I’m able to watch every movie on the lineup year after year. While some might think I’m torturing myself, I thoroughly enjoy the movies. However, I do have one serious nitpick with them.\n\nHallmark production designers usually pull out all the stops when it comes to decorating the sets for the Christmas movies, including creating the snowy sidewalks and backdrops. You can’t watch one without being overloaded by reds and greens, garland, and the aforementioned Christmas trees. And yet, for some odd reason, most of the Christmas trees never have anything decorating the top of them.\n\nIt’s a peculiar oversight, especially when one considers that there are a plethora of different options the decorators could use. An angel might be too religious or spiritual for some Hallmark Christmas Movies, but a star almost always works. Heck, I’d even support a random bow or Santa hat! Anything is better than a sad, undecorated tree branch sticking out at the top of the tree.\n\nNot even the Queen of Hallmark, Lacey Chabert ’s movies are safe from the decoration faux pas. Her Easter-egg-filled Disney World flick also featured a naked tree at the top, which is a shame considering there are so many fun Disney decorations that could have been used, like a Mickey Mouse stuffed animal or even the character Star from Disney’s animated film Wish.\n\nDoesn’t that look so much better? I obviously think it does.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/watches-lot-hallmark-christmas-movies-nitpick",
+      "published_at": "2026-12-21T14:24:17+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/uyBLf3MRnKLmHmA6XKPnvJ-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 281,
+      "extracted_at": "2026-12-21T14:30:03.775271+00:00",
+      "updated_at": "2026-12-21T14:30:03.775271+00:00"
     },
     {
       "id": "d16db4db-ac2f-4d74-bd21-f2362a45b5d4",
@@ -727,21 +742,6 @@
       "word_count": 1354,
       "extracted_at": "2026-12-21T04:35:41.801756+00:00",
       "updated_at": "2026-12-21T04:35:41.801756+00:00"
-    },
-    {
-      "id": "222d962d-cb73-49a6-b979-8f5d1c8b0539",
-      "title": "Forget ‘The Dropout,’ Netflix’s 6-Part True-Crime Drama Is a Masterclass in Tension",
-      "summary": "Apple Cider Vinegar stars Kaitlyn Dever as Belle Gibson, the wellness influencer who built a business on a false cancer diagnosis.",
-      "content": "Apple Cider Vinegar stars Kaitlyn Dever as Belle Gibson, the wellness influencer who built a business on a false cancer diagnosis.",
-      "source": "Collider",
-      "source_url": "https://collider.com/the-dropout-replacement-series-apple-cider-vinegar-kaitlyn-dever",
-      "published_at": "2026-12-21T04:32:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 21,
-      "extracted_at": "2026-12-21T10:37:54.365181+00:00",
-      "updated_at": "2026-12-21T10:37:54.365181+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
