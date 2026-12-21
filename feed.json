@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T19:48:41.644Z"
+    "updated_at": "2026-12-21T19:52:44.413Z"
   },
   "articles": [
+    {
+      "id": "6d2cf831-f057-4244-8783-8b0bef24ae14",
+      "title": "How Bobby Moynihan Got In Trouble With Rockstar Games Shortly Before Grand Theft Auto VI’s Release",
+      "summary": "They don't play games at Rockstar.",
+      "content": "Bobby Moynihan was psyched to be included in Grand Theft Auto VI , but that enthusiasm got him in some trouble the night of the game's release. He just wanted to celebrate years of keeping his role under wraps, but as he explained, Rockstar Games thought a picture took things a little too far.\n\nBobby Moynihan profusely apologized and took it down, though he later posted an amended post that night without the mocap, which seemed to be the main issue. Maybe there was some proprietary tech he shared without knowing, or Rockstar is just a stickler for people respecting all parts of their NDAs?\n\nWhatever the case, Moynihan and others in the cast continue to celebrate Grand Theft Auto VI , which is making billions of dollars post-release. It surpassed the sales of Taylor Swift's Eras Tour in just a few days, so I'd be celebrating a lot too if I were them.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/how-bobby-moynihan-trouble-rockstar-games-shortly-before-grand-theft-auto-vis-release",
+      "published_at": "2026-12-21T19:48:19+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/u2owTS2pbTXzovotG4MFoB-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 154,
+      "extracted_at": "2026-12-21T19:52:16.830628+00:00",
+      "updated_at": "2026-12-21T19:52:16.830628+00:00"
+    },
     {
       "id": "2d5b8aa7-29f8-430d-a13a-0bc5ffb5681b",
       "title": "Skydance's Makan Delrahim Sets Legal Leadership Team, Says 'Top Priority' Will Be 'Incorporating AI Into Our Work'",
@@ -727,21 +742,6 @@
       "word_count": 512,
       "extracted_at": "2026-12-21T17:36:13.510711+00:00",
       "updated_at": "2026-12-21T17:36:13.510711+00:00"
-    },
-    {
-      "id": "4e46ad7d-8513-4b3d-aff7-a4f0f4883a0a",
-      "title": "Tiger Woods TMRW Sports Valued At $1.2 Billion In New Funding Round",
-      "summary": "TMRW Sports, the venture launched by Tiger Woods, golfer Rory McIlroy and former NBC Sports executive Mike McCarley in 2022, has raised fresh capital valuing it at $1.2 billion. The new Series B fundraising more than doubles its valuation from a Seried A round in 2024, the company noted Monday. It said it plans to […]",
-      "content": "TMRW Sports , the venture launched by Tiger Woods , golfer Rory McIlroy and former NBC Sports executive Mike McCarley in 2022, has raised fresh capital valuing it at $1.2 billion.\n\nThe new Series B fundraising more than doubles its valuation from a Seried A round in 2024, the company noted Monday. It said it plans to invest the fresh capital in growing the platforms it is building in partnership with global leaders in sports including the National Football League NFL), PGA Tour and LPGA.\n\nBessemer Venture Partners and existing investor Dynasty Equity led the funding round. Related Stories News Tiger Woods Pleads No Contest To Reckless Driving Charge In Florida Rollover Crash Sports Tiger Woods Addresses DUI Arrest After Not Guilty Plea: \"I Am Stepping Away For A Period Of Time To Seek Treatment\"\n\nThe round also includes funds from other previous TMRW Sports investors including David Blitzer&#x2019;s Bolt Ventures; the Viola family, owners of the Florida Panthers; Formula One icon Lewis Hamilton; U.S. soccer legend and Buffalo Bills investor Jozy Altidore; Arison Investments; and Trenches, an investment firm founded by Pro Football Hall of Famer Larry Fitzgerald and NFL star Kelvin Beachum. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nNew strategic investors include Linnea Roberts' Gingerbread Capital; Forma Capital, which was founded by Mary Owen, a former Buffalo Bills executive and board member; and CAZ Investments, a Houston-based alternative investment firm with more than $12 billion in assets under management and an early investor in the professional sports ownership theme.\n\n&#x201C;MRW Sports is building the missing layer between the world&#x2019;s great sports institutions and the next generation of formats,&#x201D; said Bessemer parter Byron Deeter. &#x201C;As content becomes infinite, live sports command a premium, and TMRW Sports has built a repeatable way to create new leagues with athletes as owners and fans engaging with sports in new ways.&#x201D;",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/tiger-woods-tmrw-sports-valuation-doubles-new-funding-round-1237255726",
-      "published_at": "2026-12-21T17:33:41+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2024/01/Tiger-Woods.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 375,
-      "extracted_at": "2026-12-21T17:34:12.034709+00:00",
-      "updated_at": "2026-12-21T17:34:12.034709+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
