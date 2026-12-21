@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T14:24:22.653Z"
+    "updated_at": "2026-12-21T14:26:28.444Z"
   },
   "articles": [
+    {
+      "id": "a290d804-b342-40e5-9b4e-837ce1b4f234",
+      "title": "‘Minions &#038; Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It's Not True, but It's Fun’",
+      "summary": "There are more similarities between minions and 1920s Hollywood than one might realize. Both honor physical comedy, involve silent films and, based on “Minions &#38; Monsters,” they're responsible for shaping Hollywood as we know it. At the Variety Screening Series, presented by Laika’s \"Wildwood,\" “Minions &#38; Monsters\" director Pierre Coffin explained his thought process behind […]",
+      "content": "There are more similarities between minions and 1920s Hollywood than one might realize. Both honor physical comedy, involve silent films and, based on &#x201C;Minions & Monsters,&#x201D; they're responsible for shaping Hollywood as we know it. At the Variety Screening Series , presented by Laika&#x2019;s \"Wildwood,\" &#x201C;Minions & Monsters\" director Pierre Coffin explained his thought process behind drawing these parallels.\n\n&#x201C;Minion movies are great because they could happen anywhere in time and space,&#x201D; Coffin said. &#x201C;I immediately thought about if one minion was very creative and wanted to discover movies, wouldn&#x2019;t it be great if you discovered them at that point in time when cinema was not at its infancy, but becoming what we know?&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories 'Galileo' Broadway Review: Raúl Esparza-Led Rock Musical Falls Short of the Heavens ‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment\n\nThus, the idea for the film was born: A group of silent-film minion starlets cast the frightening creatures for their monster movie while trying to shoot their own comeback picture. After accidentally unleashing a monster invasion, the minions must clean up their mess and save the rest of the planet. While doing so, Coffin sprinkles in a series of classic Hollywood characters and films, from &#x201C;Jaws&#x201D; to &#x201C;Airplane&#x201D; to &#x201C;Citizen Kane.&#x201D;\n\n&#x201C;It was obvious to me that it was going to start with that era of [Charlie] Chaplin and [D.W.] Griffith and all these guys, and end with Ed Wood,&#x201D; Coffin said. &#x201C;I thought the timeline was perfect to create this mythology of the minions being responsible for something in the history of humanity. It&#x2019;s because of them that all this has happened to those guys, and it&#x2019;s because of them that those guys became very famous. It&#x2019;s not true, but it&#x2019;s fun.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nIncorporating references and thinking of the film&#x2019;s direction were the easy parts. The challenges came when navigating how to make an animated &#x201C;period piece&#x201D; that is still vibrant and appealing to audiences today.\n\n&#x201C;That was tricky because you don&#x2019;t want to do sepia tones, you don&#x2019;t want the picture to look old, but you want people to feel that it&#x2019;s not happening during our days, but also it&#x2019;s a cartoon,&#x201D; Coffin said. &#x201C;We&#x2019;re not making a realistic movie, but we want something of an interpretation of the &#x2019;20s that&#x2019;s graphical and that&#x2019;s beautiful to see for any age group today. Very frankly, I don&#x2019;t know if we achieved that look. I know in 10 years when I see the movie back again, I&#x2019;ll say, &#x2018;Oh damn, I messed it up,&#x2019; but I&#x2019;m hoping that we got at least a little sense of the period piece in its graphic quality.&#x201D;\n\nCoffin is not worried about audiences&#x2019; knowledge of Hollywood history or overlooking iconic references. In fact, he thinks &#x201C;that is part of the pleasure of it.&#x201D;\n\n&#x201C;I think everyone should relax, have whatever drink they want to have and whatever food they want to enjoy and then just sit back and see and be surprised,&#x201D; Coffin says. And if they don&#x2019;t enjoy it, &#x201C;it&#x2019;s not my movie anyway, it&#x2019;s the minions' movie.&#x201D;",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/film/news/minions-monsters-director-hollywood-1236978583",
+      "published_at": "2026-12-21T14:24:37+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/07/MCDMIAN_UV034.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 562,
+      "extracted_at": "2026-12-21T14:26:09.00506+00:00",
+      "updated_at": "2026-12-21T14:26:09.00506+00:00"
+    },
     {
       "id": "d16db4db-ac2f-4d74-bd21-f2362a45b5d4",
       "title": "‘Jo Nesbø’s Detective Hole’ Renewed for Season 2 at Netflix (EXCLUSIVE)",
@@ -727,21 +742,6 @@
       "word_count": 21,
       "extracted_at": "2026-12-21T10:37:54.365181+00:00",
       "updated_at": "2026-12-21T10:37:54.365181+00:00"
-    },
-    {
-      "id": "cda77402-c282-407c-a188-f61afe41a499",
-      "title": "8 '90s Sitcoms That Are Almost As Good as 'Frasier,' Ranked",
-      "summary": "The Cheers spin-off, Frasier, is one of the best ’90s sitcoms, but TV shows like Friends, Everybody Loves Raymond, and Martin were just as good.",
-      "content": "The Cheers spin-off, Frasier, is one of the best ’90s sitcoms, but TV shows like Friends, Everybody Loves Raymond, and Martin were just as good.",
-      "source": "Collider",
-      "source_url": "https://collider.com/sitcoms-90s-almost-as-good-as-frasier-ranked",
-      "published_at": "2026-12-21T04:22:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 25,
-      "extracted_at": "2026-12-21T04:37:39.833019+00:00",
-      "updated_at": "2026-12-21T04:37:39.833019+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
