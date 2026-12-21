@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T19:52:44.413Z"
+    "updated_at": "2026-12-21T20:00:40.439Z"
   },
   "articles": [
+    {
+      "id": "c86865bf-1a83-49ce-acdd-c8e6ada07ba1",
+      "title": "Fox Sets New Season Winter Premiere Dates For 'Family Guy', Bob's Burgers', 'American Dad!'",
+      "summary": "Fox has set winter premiere dates for new seasons of Family Guy, Bob's Burgers and Amercan Dad!, all set to debut in February. Family Guy kicks off the new Sunday night Animation Domination lineup on Sunday, February 21 with its Season 25 premiere at 8 pm. Following a new episode of The Simpsons at 8:30 […]",
+      "content": "Fox has set winter premiere dates for new seasons of Family Guy , Bob's Burgers and Amercan Dad! , all set to debut in February.\n\nFamily Guy kicks off the new Sunday night Animation Domination lineup on Sunday, February 21 with its Season 25 premiere at 8 pm. Following a new episode of The Simpsons at 8:30 p.m. Bob's Burgers is back for Season 17 at 9 p.m., followed by American Dad! 's Season 21 premiere at 9:30 p.m.\n\nOn Sunday, February 28, a new episode of Family Guy will air at 8 p.m. leading into the Season 38 finale of The Simpsons at 8:30 p.m. They will be followed by new episodes of Bob&#x2019;s Burgers at 9 p.m. and American Dad! at 9:30 p.m. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nAmerican Dad! will make its time premiere at 8:30 p.m. on Sunday, March 7, following a new episode of Family Guy at 8 p.m. Rounding out the night are new episodes of Bob's Burgers at 9 p.m. and Family Guy at 9:30 p.m. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThey join previously announced winter premieres for Baywatch , The Masked Singer, The Interrogator and Doc , among others. See the complete schedule below.\n\nFOX WINTER 2027 PREMIERE DATES RECAP (All Times ET/PT Except as Noted) Tuesday, Jan. 5 8-9 PM &#x2014; Best Medicine (Winter Premiere) 9-10 PM &#x2014; Doc (Winter Premiere) Wednesday, Jan. 6 8-9 PM &#x2014; The Masked Singer (Season 15 Premiere) 9-10 PM &#x2014; Baywatch (Series Premiere) Thursday, Jan. 7 8-10 PM &#x2014; Extracted (Season Three Premiere, Special Two-Hour Episode) Thursday, Jan. 14 8-9 PM — Hell&#x2019;s Kitchen (All-New Episode) 9-10 PM &#x2014; Extracted (Time Period Premiere) Monday, Feb. 1 8-9 PM &#x2014; Murder in a Small Town (Season Three Premiere) 9-10 PM &#x2014; Memory of a Killer (Season Two Premiere) Tuesday, Feb. 9 8-9 PM &#x2014; The Interrogator (Series Premiere) 9-10 PM &#x2014; Doc (All-New Episode) Thursday, Feb. 18 8-9 PM &#x2014; Next Level Chef (Season Premiere) 9-10 PM &#x2014; Extracted (All-New Episode) Sunday Feb. 21 8-8:30 PM &#x2014; Family Guy (Season Premiere) 8:30-9 PM &#x2014; The Simpsons (All-New Episode) 9-9:30 PM &#x2014; Bob&#x2019;s Burgers (Season Premiere) 9:30-10 PM &#x2014; American Dad! (Season Premiere) Sunday Feb 28 8-8:30 PM &#x2014; Family Guy (All-New Episode) 8:30-9 PM &#x2014; The Simpsons (All-New Episode / Season Finale) 9-9:30 PM &#x2014; Bob&#x2019;s Burgers (All-New Episode) 9:30-10 PM &#x2014; American Dad! (All-New Episode) Sunday, March 7 8-8:30 PM &#x2014; Family Guy (All-New Episode) 8:30-9 PM &#x2014; American Dad! (Time Period Premiere / All-New Episode) 9-9:30 PM &#x2014; Bob&#x2019;s Burgers (All-New Episode) 9:30-10 PM &#x2014; Family Guy (All-New Episode)",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/fox-winter-release-dates-family-guy-bobs-burgers-1237255885",
+      "published_at": "2026-12-21T20:00:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/American-Dad-family-guy-bobs-burgers.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 498,
+      "extracted_at": "2026-12-21T20:00:18.206024+00:00",
+      "updated_at": "2026-12-21T20:00:18.206024+00:00"
+    },
     {
       "id": "6d2cf831-f057-4244-8783-8b0bef24ae14",
       "title": "How Bobby Moynihan Got In Trouble With Rockstar Games Shortly Before Grand Theft Auto VI’s Release",
@@ -727,21 +742,6 @@
       "word_count": 98,
       "extracted_at": "2026-12-21T17:38:13.383574+00:00",
       "updated_at": "2026-12-21T17:38:13.383574+00:00"
-    },
-    {
-      "id": "1f127c72-3d7f-4959-a3d0-3c1e1f667264",
-      "title": "New The Exorcist: Martyrs Trailer Officially Course-Corrects the Franchise - WATCH",
-      "summary": "Universal Pictures The full trailer for The Exorcist: Martyrs is now out, giving us a deeper look at the story that writer/director Mike Flanagan has crafted for this chapter in The Exorcist saga. That involves letting us know more about Scarlett Johansson's character, NYPD homicide detective Julie Miller, and her history with a line of serial killers […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google The full trailer for The Exorcist: Martyrs is now out, giving us a deeper look at the story that writer/director Mike Flanagan has crafted for this chapter in The Exorcist saga. That involves letting us know more about Scarlett Johansson's character, NYPD homicide detective Julie Miller, and her history with a line of serial killers going back to her father's time on the police force. It also sets up the most interesting (read: terrifying) part of this new take on The Exorcist , which is linking demonic possession to the long line of serial killers who have become dark icons of American culture.\n\nMore than anything, though, the full Exorcist: Martyrs trailer confirms that the teaser trailer was no clever parlor trick: this already looks like Mike Flanagan's most darkly lavish and gorgeous project yet, even as it delivers some of the most creepy and gruesome demonic horror we've seen in awhile. Check it out for yourself below!\n\nThe latest synopsis for The Exorcist: Martyrs says that \"Thirteen years ago, New York City detective Julie Miller (Johansson) ended the terror reign of satanic serial killer Father Sunday (John Leguizamo). The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy’s blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him. Aided by former prison chaplain Father William (Chiwetel Ejiofor), who heard Father Sunday’s final confession, and sharp rookie detective Gina Restrepo (Sasha Calle), Detective Miller will discover a filament linking a lineage of serial killers, from H.H. Holmes to the Zodiac, that could corrupt everything, and everyone, she loves with an evil that goes well beyond the mortal.\"\n\nWhen ComicBook spoke to John Leguizamo about his role as serial killer Father Sunday, the veteran actor was ecstactic at how Flanagan is blending the demonic and serial killer mystery sub-genres of horror into one sick blend. \"This is a reinvention of the whole franchise, and that’s what’s so thrilling about it,” Leguizamo explained. “Because only one person on this planet – the best living horror director, writer – Michael Flanagan could do that. And he’s taken Se7en and The Exorcist and put it together.\"\n\nThe film also stars Diane Lane \"as Mary, Detective Miller’s mother, who has moved in with her to help raise her grandson Max (Jacobi Jupe, Hamnet).\" Scoot McNairy ( Argo Bataman v Superman ) plays paroled convict Clay Silver; Gil Bellows ( Carrie ) plays Peter Nicks, a former acolyte of Father Sunday, while Laurence Fishburne appears as revered priest Father Nichol.\n\nThe Exorcist: Martyrs will be released in theaters on March 12, 2027.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/new-the-exorcist-martyrs-trailer-officially-course-corrects-the-franchise-watch",
-      "published_at": "2026-12-21T17:35:51+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 512,
-      "extracted_at": "2026-12-21T17:36:13.510711+00:00",
-      "updated_at": "2026-12-21T17:36:13.510711+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
