@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T17:42:31.109Z"
+    "updated_at": "2026-12-21T17:46:44.847Z"
   },
   "articles": [
+    {
+      "id": "f4da33c2-85f8-418e-aaf5-52921ae1683c",
+      "title": "Variety and CNN’s ‘Actors on Actors’ Season 24 Draws Over 240 Million Views Across Social",
+      "summary": "Variety and CNN’s “Actors on Actors” Season 24, which paired actors in conversation to discuss this year’s buzziest Oscars contenders, drew more than 240 million views across Instagram, TikTok, X and Facebook. Variety’s social media editor Antonio Ferme led the campaign, with support from Digital Managing Editor Zack Sharf. “The latest season of Actors on […]",
+      "content": "Variety and CNN&#x2019;s &#x201C; Actors on Actors &#x201D; Season 24, which paired actors in conversation to discuss this year&#x2019;s buzziest Oscars contenders, drew more than 240 million views across Instagram, TikTok, X and Facebook.\n\nVariety&#x2019;s social media editor Antonio Ferme led the campaign, with support from Digital Managing Editor Zack Sharf.\n\n&#x201C;The latest season of Actors on Actors sparked more conversation than ever &#x2014; once again confirming its standing as the biggest interview series of awards season,&#x201D; said Ramin Setoodeh, Variety&#x2019;s co-editor-in-chief and co-president. &#x201C;Our staff has loved every tweet and meme. But the highest compliment we&#x2019;ve received was Timoth&#xE9;e Chalamet&#x2019;s viral &#x2018;Saturday Night Live&#x2019; sketch spoofing Actors on Actors, opposite Kenan Thompson as Colman Domingo. Thank you to our partners at CNN, and our millions of viewers for continuing to watch, and dissect, every episode.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Variety's Hitmakers Honorees Speak From the Heart About the Road to the Top and the Fight to Stay There: 'Dance Your Ass Off and Have Fun' EJAE on Her ‘Magical’ Year, From Grammy and Oscar Wins to Her New Single ‘Christmas in New York’\n\nThis season&#x2019;s &#x201C;Actors on Actors&#x201D; conversations were moderated by Matt Donnelly, executive editor, film; Kate Aurthur, managing editor; Daniel D&#x2019;Addario, chief correspondent; and Selome Hailu, reporter.\n\nExecutive producers for &#x201C;Actors on Actors&#x201D; include Setoodeh, Donna Pennestri, Amy Entelis and Roxanna Sherwood. Supervising producers include Mark Hayes, Karla Cote and Ryan Robinson. Producers include Georg Kallert and Rob Schroeder.\n\nSee all the pairings from this season below.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/digital/news/actors-on-actors-social-views-1236981413",
+      "published_at": "2026-12-21T17:46:07+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-12.03.42-PM.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 270,
+      "extracted_at": "2026-12-21T17:46:18.419719+00:00",
+      "updated_at": "2026-12-21T17:46:18.419719+00:00"
+    },
     {
       "id": "6cdc2674-1d01-4a7c-b427-d90974806bb1",
       "title": "‘Not Alone’ Trailer: Timothée Chalamet &#038; Selena Gomez Lead Animated Caper",
@@ -727,21 +742,6 @@
       "word_count": 22,
       "extracted_at": "2026-12-21T16:38:09.058927+00:00",
       "updated_at": "2026-12-21T16:38:09.058927+00:00"
-    },
-    {
-      "id": "1889ae0c-af34-48e1-b3b8-0d69afa47874",
-      "title": "Alan Ritchson Moves on From 'Reacher' With Stunning Career Change",
-      "summary": "Reacher star Alan Ritchson has returned to his musical roots with the release of an original Christmas single, “All We Get This Christmas.”",
-      "content": "Reacher star Alan Ritchson has returned to his musical roots with the release of an original Christmas single, “All We Get This Christmas.”",
-      "source": "Collider",
-      "source_url": "https://collider.com/alan-ritchson-reacher-christmas-song-all-we-get-this-christmas-release",
-      "published_at": "2026-12-21T16:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 23,
-      "extracted_at": "2026-12-21T16:38:09.054803+00:00",
-      "updated_at": "2026-12-21T16:38:09.054803+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
