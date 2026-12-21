@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T19:06:35.759Z"
+    "updated_at": "2026-12-21T19:12:46.674Z"
   },
   "articles": [
+    {
+      "id": "3fbd74d2-f193-4920-bb45-8bc500a90c83",
+      "title": "'Dungeon Crawler Carl' To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi &#038; Plans TV Universe Expansion",
+      "summary": "Peacock's anticipated series Dungeon Crawler Carl, executive produced by Seth MacFarlane, will not be the only screen adaptation of Matt Dinniman's books at NBCUniversal. Recognizing the books' huge popularity, the company has set out to build a franchise around Carl and Donut's story across film and TV. Both areas of the company are overseen by […]",
+      "content": "Peacock's anticipated series Dungeon Crawler Carl , executive produced by Seth MacFarlane, will not be the only screen adaptation of Matt Dinniman's books at NBCUniversal . Recognizing the books' huge popularity, the company has set out to build a franchise around Carl and Donut's story across film and TV. Both areas of the company are overseen by Donna Langley, Chairman of NBCUniversal Entertainment.\n\nThe first extension beyond the already greenlighted TV series is a theatrical movie to be directed by Oscar winner Taika Waititi , with more films and shows eyed.\n\nDinniman, Waititi and the team behind the Dungeon Crawler Carl series, writer/executive producer Chris Yost and executive producers MacFarlane and Erica Huggins of Fuzzy Door, will steer the film and TV franchise creatively. The show's other EP, Eric Heisserer, remains attached to the series only. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nWaititi and Yost worked together on Thor: Ragnarok . Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nJeff Hays remains attached as the voice of Princess Donut as casting for the role of Carl in the series is entering its final stage.\n\nWhen Universal Studio Group&#x2019;s Creative Acquisitions team led by Jordan Moblo secured the rights to Dungeon Crawler Carl in 2023, there were only four books in the series. Now there are eight (and counting). The book series has sold 27.5 million copies in the U.S. and is available in 33 languages. All eight books are currently on the New York Times Best Seller list.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842",
+      "published_at": "2026-12-21T19:10:29+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Taika-Waititi.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 307,
+      "extracted_at": "2026-12-21T19:12:15.325142+00:00",
+      "updated_at": "2026-12-21T19:12:15.325142+00:00"
+    },
     {
       "id": "afa64359-650f-4e43-97a7-7eabcde42835",
       "title": "Next Batman: Arkham Game First Details Revealed in New Report",
@@ -52,6 +67,21 @@
       "word_count": 336,
       "extracted_at": "2026-12-21T19:06:17.813786+00:00",
       "updated_at": "2026-12-21T19:06:17.813786+00:00"
+    },
+    {
+      "id": "9f3196a7-a73c-4797-bc2c-a91ddabbb618",
+      "title": "Colman Domingo Had A Big Reaction To Kenan Thompson Playing Him On SNL",
+      "summary": "Domingo didn't hold back his response to the parody.",
+      "content": "As the longest-tenured cast member in Saturday Night Live history, Kenan Thompson is definitely no stranger to doing celebrity impressions. He’s long been praised for his impersonation of Steve Harvey , and his Charles Barkley impression is still perfect . Thompson once again put his imitation skills to use this past weekend when he channeled actor Colman Domingo for a truly hilarious sketch. And, eventually, Domingo himself saw the segment, and he shared a major reaction to Thompson’s portrayal of him.\n\nThis impression is impressive, especially considering that Domingo has such a specific cadence. I love that the Sing Sing star can appreciate being lampooned on the long-running sketch comedy series, and he wasn’t done praising Thompson either. Domingo retweeted the clip in a second post and shared even more complimentary thoughts:\n\nI definitely won’t argue with the notion of Kenan Thompson being the GOAT, as he’s more than proven his comedic chops through his work on Saturday Night Live as well as other shows and movies. The sketch itself is also timely due to Hollywood being in the midst of awards season and Variety having been releasing Actors on Actors videos as of late. And, of course, the sheer ridiculousness of Thompson’s Domingo trying to have a conversation with Chalamet’s SmokeCheddaDaAssGetta is comedic gold. Check it out:\n\nThe impression aside, Colman Domingo himself has actually been on SNL . Earlier this year, near the end of Season 51, Domingo hosted the show and put in a strong performance. Domingo revealed that beforehand, he received advice from Tina Fey (his co-star on The Four Seasons ). Additionally, Domingo ended the show by sharing a sweet message that paid tribute to young boys in inner cities and little girls and Brazil, with the latter nodding to musical guest Anitta’s heritage.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/colman-domingo-reacts-kenan-thompson-impersonation-snl",
+      "published_at": "2026-12-21T19:02:04+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/VT5QqiJyWRsqJvKgwQEuy9-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 299,
+      "extracted_at": "2026-12-21T19:08:15.196085+00:00",
+      "updated_at": "2026-12-21T19:08:15.196085+00:00"
     },
     {
       "id": "641b1d13-caf8-4be9-adc6-73d96e138fc1",
@@ -712,36 +742,6 @@
       "word_count": 1674,
       "extracted_at": "2026-12-21T17:16:10.926342+00:00",
       "updated_at": "2026-12-21T17:16:10.926342+00:00"
-    },
-    {
-      "id": "e37bbb82-22ba-4048-8650-e156c3fe83b7",
-      "title": "Major Shonen Jump Anime Returning for New Reboot After 13 Years - Watch Trailer",
-      "summary": "Image Courtesy of Toei Animation Jump Festa 2027 brought several exciting updates for Shonen Jump fans, with many beloved series taking the spotlight thanks to new projects. The anime reboot of World Trigger was announced at Jump Festa 2026, and fans have been anticipating new updates ever since. Written and illustrated by Daisuke Ashihara, World Trigger is one of the greatest Shonen […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Jump Festa 2027 brought several exciting updates for Shonen Jump fans, with many beloved series taking the spotlight thanks to new projects. The anime reboot of World Trigger was announced at Jump Festa 2026, and fans have been anticipating new updates ever since. Written and illustrated by Daisuke Ashihara, World Trigger is one of the greatest Shonen Jump series of all time. The manga began serialization in the Weekly Shonen Jump magazine in 2013 before transitioning to Jump SQ in 2018, on a monthly schedule, due to the creator's health.\n\nUnfortunately, despite offering everything fans love in a shonen series, World Trigger is not considered a mainstream hit because of the unsatisfactory anime adaptation and several manga hiatuses. Long-term fans have always praised the story for its stellar world-building and captivating storyline. The anime wrapped up Season 3 in 2022, but instead of returning with a sequel, a surprise reboot was announced. The first teaser was revealed last year , and this time fans finally got a new trailer and a release window.\n\nThe World Trigger anime reboot will premiere in October as part of the Fall 2027 lineup. The exact release date will only be announced a few weeks before the debut. Although an official streaming platform hasn't been revealed yet, we can expect the anime to drop on Crunchyroll or Netflix on a weekly schedule.\n\nMorio Hatano will be serving as the reboot director, with Hiroyuki Yoshino as the series composer and Toshihisa Kaiya providing the character design. The anime has also confirmed that the main voice cast from the original version will return for the reboot adaptation. The trailer focuses entirely on Yūichi Jin as he fights against a monster. More characters, especially Yūma Kuga, will get their chance to shine when the anime drops more updates.\n\nOne of the biggest complaints about the anime was the adaptation in the first season, which ran for 73 episodes from 2014 to 2016. The animation studio promises to fix the quality of every canon arc the first season covered, while the second and third seasons won't be getting new adaptations. The reboot will cover the Border Enlistment, the Large-Scale Neighbor Invasion, and the beginning of the B-Rank Wars in a brand-new adaptation. On the other hand, Season 3 has almost covered the entire second part of the intense B-Rank Wars arc, leaving the Away Mission Test to be adapted next.\n\nThe anime will completely remove the Fugitive arc since it's an anime-exclusive part of the story. With the upcoming reboot staying more faithful to the manga , any filler will no longer be included. Over the years, the manga has released enough chapters for the animation studio to work on Season 4, but it will likely be pushed back due to the reboot. The manga has been running on a monthly schedule for eight years with occasional hiatuses. The story is in a crucial stage right now with the second phase of the Away Mission Test arc.\n\nAre you excited for the World Trigger reboot anime? What are your expectations for the new adaptation? Share your thoughts in the comments below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/anime/news/major-shonen-jump-anime-returning-for-new-reboot-after-13-years-watch-trailer",
-      "published_at": "2026-12-21T17:12:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 580,
-      "extracted_at": "2026-12-21T17:14:10.857488+00:00",
-      "updated_at": "2026-12-21T17:14:10.857488+00:00"
-    },
-    {
-      "id": "b40c1619-22a7-4a37-a110-775235da5d43",
-      "title": "Bob Gaudio, Frankie Valli's Last Surviving Four Seasons Bandmate, Pays Tribute To Late Singer",
-      "summary": "Bob Gaudio and Frankie Valli first met in 1958. In 1960, they, along with Tommy Devito and Nick Massi, formed a band called The Four Lovers, later renamed The Four Seasons, and the rest is music history. Gaudio is remembering his friend and collaborator of more than 60 years following Valli's death Sunday at the […]",
-      "content": "Bob Gaudio and Frankie Valli first met in 1958. In 1960, they, along with Tommy Devito and Nick Massi, formed a band called The Four Lovers, later renamed The Four Seasons, and the rest is music history. Gaudio is remembering his friend and collaborator of more than 60 years following Valli's death Sunday at the age of 92.\n\n&#x201C;More than six decades ago, Frankie and I shook hands and made a promise to one another. No elaborate contracts, no lawyers, just two young men who believed in each other and in what we could accomplish together,'\" Gaudio told People in a statement. \"That handshake became the foundation of a musical partnership and some proud music history. But, far more importantly, we have shared a lifelong friendship. If he thought you had a problem, he was the first to respond, always there. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories Obituaries Frankie Valli Dies: The Four Seasons Lead Singer, Solo Star & 'Jersey Boys' Subject Was 92 Obituaries Lance Henriksen Dies: 'Millennium,' 'Aliens' & 'Right Stuff' Actor Was 86\n\n&#x201C;We could never have imagined where that journey would take us,\" he continued. \"Together, we experienced things most people only dream of, weathered the inevitable challenges that come with a lifetime in this business, and created music that would become part of the lives of millions of people around the world. As a songwriter, I was given an extraordinary gift in Frankie. His voice could take something I had imagined and turn it into something greater than I ever envisioned. There was no other voice like his, and there never will be.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBeyond their success in music, Gaudio cherished his friendship with Valli.\n\n&#x201C;No measure of professional success could ever equal what that friendship meant to me,&#x201D; he wrote.&#x201C;Of all the agreements I have made in my lifetime, none has meant more to me than that simple handshake. I have lost my partner, my dear friend and an irreplaceable part of my life. I will forever be grateful that our paths crossed and that we had the privilege of taking this extraordinary journey together. Rest well, my friend, we will shake hands again.&#x201D;\n\nValli&#x2019;s instantly recognizable falsetto fueled The Four Seasons to 15 Top singles including five No. 1s. They became the first rock band to score three No. 1 hits on the Billboard Hot 100 and in 1964 just missed beating The Beatles to being the first with four. The Four Seasons, who were inducted into the Rock & Roll Hall of Fame in 1990, remain one of only seven groups to have five chart-topping singles in the U.S. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThe group received two career Grammy nominations, both in 1963 for Best New Artist and Best Rock & Roll Recording for \"Big Girls Don't Cry\"\n\nValli earned three career Grammy noms for his solo work, two for &#x201C;Can&#x2019;t Take My Eyes Off You&#x201D; and another for the Grease soundtrack.\n\nThe Four Seasons also was the inspiration for the smash 2005 Broadway bio-musical Jersey Boys . The show won four Tony Awards including Best Musical and Best Actor in a Musical for John Lloyd Young, who played Valli.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/bob-gaudio-frankie-vallis-the-four-seasons-tribute-1237255620",
-      "published_at": "2026-12-21T17:10:24+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Bob-Gaudio-and-Frankie-Valli.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 614,
-      "extracted_at": "2026-12-21T17:12:10.74819+00:00",
-      "updated_at": "2026-12-21T17:12:10.74819+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
