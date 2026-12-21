@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T12:58:19.077Z"
+    "updated_at": "2026-12-21T13:02:14.876Z"
   },
   "articles": [
+    {
+      "id": "eb373e05-bc02-4899-8c6a-a36fb5c8048c",
+      "title": "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
+      "summary": "TMRW Sports, a company that reflects the ripe opportunities for startup sports leagues, has closed a Series B round of fundraising that values the firm founded by golf greats Tiger Woods and Rory McIlroy at $1.2 billion. Founded in 2022 with sports executive Mike McClarley, TMRW is devoted to creating modern sports leagues and operating […]",
+      "content": "TMRW Sports , a company that reflects the ripe opportunities for startup sports leagues, has closed a Series B round of fundraising that values the firm founded by golf greats Tiger Woods and Rory McIlroy at $1.2 billion.\n\nFounded in 2022 with sports executive Mike McClarley, TMRW is devoted to creating modern sports leagues and operating key venues. TMRW at present is behind the Premier Flag football league, which has big momentum and the backing of all 32 NFL owners. TMRW has also launched the TGL and WTGL startup golf leagues, which were quickly picked up by ESPN. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Elle Woods Gets a Barbie Makeover for ‘Legally Blonde’ 25th Anniversary\n\nTMRW has doubled its valuation in a little more than two years from the Series A round of fundraising in June 2024. The latest round was led by Bessemer Venture Partners and Dynasty Equity. Bessemer is new to TMRW, while Dynasty Equity led the Series A round.\n\nExisting TMRW Sports investors who put more money in for the Series B round include sports entrepreneur David Blitzer&#x2019;s Bolt Ventures and F1 legend Lewis Hamilton. Also on the list are the Viola family, owners of the NFL's Florida Panthers; U.S. soccer legend Jozy Altidore; Arison Investments; and Trenches, an investment firm founded by NFL Hall of Famer Larry Fitzgerald and current Detroit Lions offensive tackle Kelvin Beachum.\n\n&#x201C;TMRW Sports is building the missing layer between the world&#x2019;s great sports institutions and the next generation of formats,&#x201D; said Byron Deeter, partner at Bessemer Venture Partners. &#x201C;As content becomes infinite, live sports command a premium and TMRW Sports has built a repeatable way to create new leagues with athletes as owners and fans engaging with sports in new ways.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nBessemer's past investments include a number of well-timed bets on transformative companies, including Anthropic, Canva, LinkedIn, Perplexity, Pinterest and Shopify.\n\nDynasty Equity CEO K. Don Cornwell emphasized the firm's athletic credentials and the fact that it struck early partnerships with the NFL's 32 Equity on Premier Flag and the PGA for the TGL and WTGL. TGL launches its third season on Dec. 27. The TGL league showcases seven teams of top PGA players in matches that are designed to be fast-paced and &#x201C;made for primetime.&#x201D; In October, ESPN announced a multiyear extension with TMRW Sports for TGL rights. The women's league, WTGL, saw its debut season launch in November.\n\n&#x201C;We have been proud to support TMRW Sports&#x2019; journey over the past two years and have seen firsthand how the team&#x2019;s proven ability to innovate and execute can drive tremendous growth &#x2014; and we&#x2019;re excited to further that commitment as the company builds on its strong momentum,&#x201D; said Cornwell. &#x201C;TMRW Sports has developed a truly unique business model that has made the company an indispensable partner to some of the world&#x2019;s most recognized leagues &#x2014; across both women&#x2019;s and men&#x2019;s sports &#x2014; reaching new fans and increasing athlete visibility. We look forward to continuing to support Mike McCarley and the entire TMRW Sports team as they write the company&#x2019;s next chapter.&#x201D;\n\nMcCarley spent more than 20 years at NBC Sports before partnering with Woods and McIlroy to launch TMRW Sports with an eye toward development leagues and events that are designed to appeal to &#x201C;modern&#x201D; fans.\n\n&#x201C;TMRW Sports&#x2019; progress is a credit to our talented team, committed partners and strategic investors who have believed in both our vivid vision and our focus on execution to create sports properties for today&#x2019;s fans in this era of modern media consumption,&#x201D; said McCarley. &#x201C;Tiger, Rory and I started this journey together with the goal of creating new ways for modern fans to experience and engage with sports. The momentum we&#x2019;ve built reflects the strength of that vision, our conviction for the opportunity and the team&#x2019;s expertise in delivering on it.&#x201D;",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/tiger-woods-tmrw-sports-rory-mcilroy-mccarley-tgl-flag-1236981051",
+      "published_at": "2026-12-21T13:00:00+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/BlitzerHamilton.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 675,
+      "extracted_at": "2026-12-21T13:02:00.802446+00:00",
+      "updated_at": "2026-12-21T13:02:00.802446+00:00"
+    },
     {
       "id": "f3188a43-60c8-49fb-a778-9210989430df",
       "title": "'The Godfather' Movies Put Corleone on Global Tourism Map, but Town's Mayor Is Not Pleased",
@@ -727,21 +742,6 @@
       "word_count": 1457,
       "extracted_at": "2026-12-21T03:09:37.634068+00:00",
       "updated_at": "2026-12-21T03:09:37.634068+00:00"
-    },
-    {
-      "id": "600883d8-cf77-4957-8b9b-a7eb0c03ce05",
-      "title": "‘The Gilded Age’s Carrie Coon and Morgan Spector Officially Confirm Where Bertha and George Stand After Season 4",
-      "summary": "Carrie Coon and Morgan Spector discuss The Gilded Age Season 4, Bertha's isolation, George's downward spiral, and where things are left in the finale.",
-      "content": "Carrie Coon and Morgan Spector discuss The Gilded Age Season 4, Bertha's isolation, George's downward spiral, and where things are left in the finale.",
-      "source": "Collider",
-      "source_url": "https://collider.com/the-gilded-age-season-4-finale-george-bertha-marriage-carrie-coon-morgan-spector",
-      "published_at": "2026-12-21T03:05:19+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 24,
-      "extracted_at": "2026-12-21T04:37:39.848665+00:00",
-      "updated_at": "2026-12-21T04:37:39.848665+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
