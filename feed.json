@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T11:16:16.734Z"
+    "updated_at": "2026-12-21T11:34:17.749Z"
   },
   "articles": [
+    {
+      "id": "56d02eb4-f28a-44e3-ad34-8424870e1aa9",
+      "title": "'BBC Breakfast' Announces Tina Daheley As Naga Munchetty's Successor",
+      "summary": "BBC Breakfast is welcoming a new presenter to the red sofa. BBC One's flagship morning show has named Tina Daheley as the successor to Naga Munchetty, who exited after 17 years to become the host of Radio 5 Live's breakfast show. Daheley will join BBC Breakfast in January, having previously presented news bulletins on Radio […]",
+      "content": "BBC Breakfast is welcoming a new presenter to the red sofa.\n\nBBC One's flagship morning show has named Tina Daheley as the successor to Naga Munchetty , who exited after 17 years to become the host of Radio 5 Live's breakfast show.\n\nDaheley will join BBC Breakfast in January, having previously presented news bulletins on Radio 2's breakfast show. She earned up to &#xA3;305,000 ($390,000) last year.\n\nDaheley said: \"Having spent much of my broadcasting career waking up the nation, I know how special that relationship with the audience is. I&#x2019;m really looking forward to joining the brilliant Breakfast show team, bringing viewers the stories that matter and being part of their mornings.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nRichard Frediani, editor of BBC Breakfast and BBC News at One , added that Daheley \"brings significant journalistic experience and is very popular with audiences for her authenticity and engaging presenting style.&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nSince joining the BBC in 2007, Daheley has hosted Points of View and been Jeremy Vine&#x2019;s deputy on his Radio 2 phone-in show since 2021. In recent weeks, she has been hosting BBC News at Ten bulletins.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558",
+      "published_at": "2026-12-21T11:33:16+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Tina-Daheley_BBC_Darren_Skene-e1797851807955.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 255,
+      "extracted_at": "2026-12-21T11:33:57.172245+00:00",
+      "updated_at": "2026-12-21T11:33:57.172245+00:00"
+    },
     {
       "id": "30e95981-d0fd-480f-ba6f-0f6de0a0e066",
       "title": "Forget Shauna, Van, or Jackie: This Is Yellowjackets' Biggest Tragedy, and the Show's Final Season Proves It",
@@ -727,21 +742,6 @@
       "word_count": 2448,
       "extracted_at": "2026-12-21T03:01:39.413549+00:00",
       "updated_at": "2026-12-21T03:01:39.413549+00:00"
-    },
-    {
-      "id": "00e39077-96be-45f6-bea3-5156fa513031",
-      "title": "‘Aliens’ Icon Lance Henriksen Dead at 86",
-      "summary": "Lance Henriksen, the legendary actor best known as Bishop from Aliens, has died at 86.",
-      "content": "Lance Henriksen, the legendary actor best known as Bishop from Aliens, has died at 86.",
-      "source": "Collider",
-      "source_url": "https://collider.com/lance-henriksen-dead-at-86",
-      "published_at": "2026-12-21T02:57:30+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 15,
-      "extracted_at": "2026-12-21T04:37:39.856376+00:00",
-      "updated_at": "2026-12-21T04:37:39.856376+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
