@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T21:20:53.041Z"
+    "updated_at": "2026-12-21T21:32:53.162Z"
   },
   "articles": [
+    {
+      "id": "0cb78382-52f7-401b-b422-7ffdfc422439",
+      "title": "Alan Tudyk, 'Yellowjackets' Star Sarah Desjardins Wrap On Horror Thriller 'Taste'",
+      "summary": "EXCLUSIVE: Alan Tudyk (Andor), Sarah Desjardins (Yellowjackets) and Aidan Alexander (Monster) have wrapped production on Taste, a new horror thriller from Three Legends Entertainment. Written by Dave Cohen (No One Lives) and directed by Dan Allen (Bambi: The Reckoning), Taste follows a rising young chef who receives the invitation of a lifetime: a revered culinary […]",
+      "content": "EXCLUSIVE: Alan Tudyk ( Andor ), Sarah Desjardins ( Yellowjackets ) and Aidan Alexander ( Monster ) have wrapped production on Taste , a new horror thriller from Three Legends Entertainment .\n\nWritten by Dave Cohen ( No One Lives ) and directed by Dan Allen ( Bambi: The Reckoning ), Taste follows a rising young chef who receives the invitation of a lifetime: a revered culinary legend asks her to cook for an elite dining circle at his private estate. As the courses unfold, she discovers the true purpose of the evening &#x2014; and that getting out may cost her own life and the life of her unborn child. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Nathan Fillion & Alan Tudyk Talk 'Firefly' Animated Series & If Shep Will Return; Becoming Closer Friends Through Podcast & Why The Underdogs Deserve A Win News Nathan Fillion Says 'Firefly' Animated Series In Development With Co-Stars Set To Reprise Roles; Concept Art Revealed\n\nTudyk plays Chef Hanley, a Michelin-starred icon who presides over the most exclusive table in the country. Desjardins plays Quinn, an ambitious pop-up chef on the verge of her big break, and Alexander plays Charlie Dover, Quinn's partner and the father of their unborn baby. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nProducers included John Griego-Lankford and Brad Epstein ( About a Boy , Ghosts of Girlfriends Past ) for Three Legends Entertainment, as well as Emile Gladstone ( The Curse of La Llorona , upcoming Revenge of La Llorona ) through Latchkey Productions. Filming took place in Louisiana.\n\nProducer Griego-Lankford told Deadline, \"Dave Cohen has written a script that tightens its grip with every course. Dan Allen brought a clear, confident vision to the film, and Alan, Sarah and Aidan give performances that make every twist feel raw and real. We can't wait for audiences to get a taste.\"\n\nA two-time Emmy nominee known for everything from Rogue One: A Star Wars Story , to Dodgeball: A True Underdog Story and Firefly , Tudyk currently lends his voice to Fox's animated sitcom Grimsburg , which recently returned for its third season, as well as Disney's Hexed and Netflix's Ray Gunn from Brad Bird. He is repped by Gersh and Artists First.\n\nDesjardins plays Callie, the daughter of Melanie Lynskey's Shauna, in the acclaimed thriller drama Yellowjackets , which returned to Paramount+ to wrap up its fourth and final season in November. Other major credits for the actress include Tron: Ares , Netflix's The Night Agent Season 1, and The CW's Riverdale . She is repped by Paradigm and Play Management in her native Canada. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nAllen is repped by Exile Entertainment.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474",
+      "published_at": "2026-12-21T21:30:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Alan-Tudyk-and-Sarah-Desjardins.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 526,
+      "extracted_at": "2026-12-21T21:32:32.9545+00:00",
+      "updated_at": "2026-12-21T21:32:32.9545+00:00"
+    },
     {
       "id": "17c86d4d-1c7a-456d-b6bd-f35ffd9ffbc9",
       "title": "Elon Musk Is Hiding Engagement Numbers on X and \"You Really Won't Like\" What He's Doing Next",
@@ -727,21 +742,6 @@
       "word_count": 7116,
       "extracted_at": "2026-12-21T18:22:15.635033+00:00",
       "updated_at": "2026-12-21T18:22:15.635033+00:00"
-    },
-    {
-      "id": "51970cd3-14f3-4b10-b5b9-1491671206ad",
-      "title": "Dungeon Crawler Carl Movie Confirmed With Taiki Waititi, But What About the TV Show?",
-      "summary": "A Dungeon Crawler Carl movie is officially happening, and the best news is that fans have no reason to worry about the previously announced TV show. Peacock's adaptation of Matt Dinniman‘s best-selling novels has caused a firestorm online as fans wait for more updates on the series, with the only confirmed cast member being Jeff […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google A Dungeon Crawler Carl movie is officially happening, and the best news is that fans have no reason to worry about the previously announced TV show. Peacock's adaptation of Matt Dinniman‘s best-selling novels has caused a firestorm online as fans wait for more updates on the series, with the only confirmed cast member being Jeff Hays as Princess Donut. Though today's news may not be what fans expected, it points toward a live-action take on the books that treats the material seriously and puts it in prime position to be a major multimedia franchise.\n\nAccording to Variety , Taika Waititi has been tapped to direct the Dungeon Crawler Carl movie for Universal, which sees the feature film working alongside the TV show to create an interconnected franchise. The trade reports that the mainline story of the books about Carl and Princess Donut will be the basis for the movie, and not the TV show as was initially announced, with the Peacock TV series planning to \"explore the larger Dungeon Crawler world.\"\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/dungeon-crawler-carl-movie-confirmed-with-taiki-waititi-but-what-about-the-tv-show",
-      "published_at": "2026-12-21T18:18:14+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 229,
-      "extracted_at": "2026-12-21T18:20:13.608932+00:00",
-      "updated_at": "2026-12-21T18:20:13.608932+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
