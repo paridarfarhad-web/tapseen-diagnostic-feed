@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T18:46:40.298Z"
+    "updated_at": "2026-12-21T18:52:51.961Z"
   },
   "articles": [
+    {
+      "id": "a48c94a2-f820-4fcb-8dba-a2475cb8dde7",
+      "title": "A Dungeon Crawler Carl Movie Is Happening (In Addition To The TV Show), And I Have Questions",
+      "summary": "Talk about a NEW ACHIEVEMENT!",
+      "content": "While we've been anticipating more updates about the Dungeon Crawler Carl TV show , there's a major new twist to the project in the form of a movie directed by Taika Waititi . As Matt Dinniman put it in his post today, \"Buckle up, friends,\" because this is a big update -- as in, big screen.\n\nDinniman shared a photo of the movie's director, Taika Waititi ( Thor: Ragnarok , Jojo Rabbit ), and included in his caption, explained a bit about the choice to expand this project to the big screen, in addition to the planned TV series.\n\nBefore I could even fully form the question in my mind, Dinniman's caption acknowledged it with his closing comments:\n\nVariety shared some additional context with their report, including confirmation that Jeff Hays, who's already set to voice the role of Princess Donut (the only character currently cast for the TV show so far), will also voice the feline heroine in the film as well.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/dungeon-crawler-carl-movie-happening-tv-show-questions",
+      "published_at": "2026-12-21T18:49:53+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/9gqPTJiENuwdiqqs32PuHe-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 163,
+      "extracted_at": "2026-12-21T18:52:14.226494+00:00",
+      "updated_at": "2026-12-21T18:52:14.226494+00:00"
+    },
+    {
+      "id": "31696b35-f949-466c-bacd-9c28cb119d10",
+      "title": "Robert Pattinson's 'Primetime' Gets HBO Max Streaming Release Date",
+      "summary": "A24's Primetime, starring Robert Pattinson, begins streaming on HBO Max in the U.S. on Friday, January 28. The film will debut on HBO linear the following day, Saturday, January 30 at 8 p.m. ET. The streaming launch comes 125 days following its theatrical release. The movie, from documentary filmmaker Lance Oppenheim, follows Chris Hansen in […]",
+      "content": "A24 's Primetime , starring Robert Pattinson , begins streaming on HBO Max in the U.S. on Friday, January 28. The film will debut on HBO linear the following day, Saturday, January 30 at 8 p.m. ET. The streaming launch comes 125 days following its theatrical release.\n\nThe movie, from documentary filmmaker Lance Oppenheim, follows Chris Hansen in 2006 as he sets to make TV history with To Catch a Predator. Pattinson plays the NBC Dateline correspondent who made a name for himself catching suspected child predators with the help of law enforcement and a team of decoys pretending to be minors online. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nMerritt Wever, Skyler Gisondo, Phoebe Bridgers, Matthew Maher, and Bokeem Woodbine also star. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nPrimetime is written by Ajon Singh. Pattinson produced alongside Brighton McCloskey through their company Icki Eneo Arlo. Brian Kavanaugh-Jones, Fred Berger, Lars Knudsen and Tyler Campellone also produce.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830",
+      "published_at": "2026-12-21T18:46:19+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/primetime-copy.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 217,
+      "extracted_at": "2026-12-21T18:48:14.164369+00:00",
+      "updated_at": "2026-12-21T18:48:14.164369+00:00"
+    },
     {
       "id": "9817800b-c5a6-43df-9e37-da561b204bb0",
       "title": "Ben Affleck Says Lawyers Told Him to ‘Take All the AI Out’ of His ‘Animals’ Movie, but Netflix Changed Course Two Weeks Before Release",
@@ -712,36 +742,6 @@
       "word_count": 544,
       "extracted_at": "2026-12-21T17:00:11.35244+00:00",
       "updated_at": "2026-12-21T17:00:11.35244+00:00"
-    },
-    {
-      "id": "12b6d606-8998-496c-aa11-43d7da61a51e",
-      "title": "'The Pitt' Season 3 Trailer: Robby Is Back &#038; A New Chaotic &#038; Intense ER Shift Begins",
-      "summary": "HBO Max has dropped the official trailer for Season 3 of The Pitt ahead of its January 7 premiere, which sees the return of a much lower-key Robby (Noah Wyle) after a four-month sabbatical. He's first greeted by charge nurse Dana (Katherine LaNasa), who's relieved he's made it back safe and sound. Langdon (Patrick Ball) […]",
-      "content": "HBO Max has dropped the official trailer for Season 3 of The Pitt ahead of its January 7 premiere, which sees the return of Robby ( Noah Wyle ) after a four-month sabbatical.\n\nHe's first greeted by charge nurse Dana (Katherine LaNasa), who's relieved he's made it back safe and sound.\n\nLangdon (Patrick Ball) and Santos (Isa Briones) appear to be getting along a bit better after covering Robby's absence, but everyone is on edge ahead of an emergency department inspection by the Joint Commission as the department faces shutdown pressure. \"The top to bottom inspection of the entire hospital. Everything we get wrong they ding us. Ding, no hospital, ding, no nurses, ding, no hospital, ding. No respect,\" warns Dana (LaNasa). blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories Trailers 'Free Bert': Netflix Comedy Series Unveils Season 2 Trailer & Photos News Doctor Foster Is Chasing Her Happily-Ever-After In Trailer For BBC Thriller's Return\n\nThe trailer reveals another chaotic, intense overnight shift in the ER: patrients screaming, sirens wailing, Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nAs we previously reported, Supriya Ganesh will not return for Season 3 as Dr. Samira Mohan. Newcomers Chris Diamantopoulos , Brent Sexton , and Hannah Ware join the cast.\n\nPer the official logline, The Pitt is a realistic examination of the challenges facing healthcare workers in today&#x2019;s America as seen through the lens of the frontline heroes working in a modern-day hospital in Pittsburgh.\n\nAlong with Wyle, cast includes Patrick Ball (Dr. Langdon), Katherine LaNasa (Dana Evans), Fiona Dourif (Dr. McKay), Taylor Dearden (Dr. King), Isa Briones (Dr. Santos), Gerran Howell (Dr. Whitaker), Shabana Azeez (Javadi), Ayesha Harris (Dr. Ellis), Sepideh Moafi (Dr. Al-Hashimi) and Shawn Hatosy (Dr. Abbot).\n\nThe Pitt is produced by John Wells Productions in association with Warner Bros. Television, where JWP is under an overall deal. R. Scott Gemmill created the series and serves as an executive producer alongside Emmy winner John Wells, Noah Wyle, Michael Hissrich, JWP&#x2019;s Erin Jontow, Joe Sachs, Simran Baidwan and Eli Attie.\n\nCheck out the trailer above and first-look photos below.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/the-pitt-season-3-trailer-robby-noah-wyle-photos-1237255668",
-      "published_at": "2026-12-21T16:58:05+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-pitt-season-3-noah.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 407,
-      "extracted_at": "2026-12-21T17:02:10.599016+00:00",
-      "updated_at": "2026-12-21T17:02:10.599016+00:00"
-    },
-    {
-      "id": "d1e59c86-bea3-462c-adc7-38aef1c8a308",
-      "title": "Bleach Creator Returns After Finale With New Look at Ichigo",
-      "summary": "Image Courtesy of Pierrot Bleach's original creator has returned with some special new Ichigo Kurosaki art after the TV anime's grand finale. After 22 years of waiting for it, Bleach: Thousand-Year Blood War aired its final episodes earlier this fall. Longtime fans of the series finally got to to see the final moments of Tite Kubo's original manga brought […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Bleach 's original creator has returned with some special new Ichigo Kurosaki art after the TV anime's grand finale. After 22 years of waiting for it, Bleach: Thousand-Year Blood War aired its final episodes earlier this fall . Longtime fans of the series finally got to to see the final moments of Tite Kubo's original manga brought to life, but the franchise still has more planned for the coming year with some big events making their way to Japan. And the creator behind it all is ready.\n\nTo help commemorate the end of the TV anime series , Bleach will be hosting a special art exhibition in Japan next year that will be revealing a closer look at Kubo's art for the franchise through the years. Teasing that it's also going to reveal some behind-the-scenes materials that Kubo will be showcasing to the public for the first time, Kubo himself has shared a special new illustration of Ichigo to help get ready for the exhibition. You can check it out below.\n\nThe new exhibition will be taking place later next summer in Japan, but there will likely be no international launch plans for the event. That's unfortunately the case for many of the events just like this one, and that's probably not going to change now. That's also likely going to be the plan for the upcoming Bleach Fes event announced as well. Bleach Fes has been announced as a major event for the TV anime to celebrate its conclusion after two decades of production.\n\nBleach Fes will feature members of the TV anime's voice cast and production staff as they reflect on their time with the series, but it's not going to have any international launch or potential streaming plans. But this is such a big event that fans are hoping that it's going to lead to a potential reveal for the anime's future. There's still plenty of material that can be adapted into the anime, including Kubo's own one-shot sequel , so you can't really blame fans for hoping that there would still be something else coming next.\n\nSpeaking of returning with something else, Bleach is coming back with a new manga spinoff series on Shonen Jump+. Currently slated to make its debut next spring, Don't Bleach My Fist is an official spinoff series that follows Ichigo Kurosaki and the other notable Soul Reapers in an alternate universe. Based on the original novel from Ryohgo Narita of the same name, the manga spinoff will feature art from Kento Matsuura, the artist behind cancelled Shonen Jump hidden gems like Phantom Seer and Harukaze Mound .\n\nThis is an unexpected return to manga for the Bleach franchise (especially for those fans hoping for more of the main timeline), but it goes to show just how hot it's become thanks to the success of the TV anime's return over the last few years. It really feels like it's just getting started for Bleach , so let us know your thoughts about in all in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/anime/news/bleach-creator-returns-after-finale-with-new-look-at-ichigo",
-      "published_at": "2026-12-21T16:52:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 563,
-      "extracted_at": "2026-12-21T16:54:09.659638+00:00",
-      "updated_at": "2026-12-21T16:54:09.659638+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
