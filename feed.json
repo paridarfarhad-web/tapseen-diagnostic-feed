@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T10:34:24.782Z"
+    "updated_at": "2026-12-21T10:38:14.891Z"
   },
   "articles": [
     {
@@ -24,6 +24,21 @@
       "updated_at": "2026-12-21T10:33:54.661255+00:00"
     },
     {
+      "id": "d7dfdf6c-c6af-4c19-99de-5cd616d51e74",
+      "title": "9 'The Far Side' Comics That Are Perfect Without a Single Word",
+      "summary": "These Far Side comics use humor and imagery to convey messages without words, including panels on beavers snacking and goldfish playing baseball.",
+      "content": "These Far Side comics use humor and imagery to convey messages without words, including panels on beavers snacking and goldfish playing baseball.",
+      "source": "Collider",
+      "source_url": "https://collider.com/far-side-comics-perfect-without-words",
+      "published_at": "2026-12-21T10:11:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 22,
+      "extracted_at": "2026-12-21T10:37:54.340727+00:00",
+      "updated_at": "2026-12-21T10:37:54.340727+00:00"
+    },
+    {
       "id": "3d3e36e6-6cfa-4a14-a2fd-8e217d1d200e",
       "title": "'Squid Game' Star Lee Jung-jae's Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture",
       "summary": "\"Squid Game\" star Lee Jung-jae's Artist Company is launching a joint venture with Fan Luyuan, who used to be chair and CEO of Alibaba's entertainment arm. The venture will make and distribute film and video content for global audiences. The two sides signed a memorandum of understanding in Beijing earlier this month. The company's name, […]",
@@ -37,6 +52,21 @@
       "word_count": 632,
       "extracted_at": "2026-12-21T10:03:55.220732+00:00",
       "updated_at": "2026-12-21T10:03:55.220732+00:00"
+    },
+    {
+      "id": "ce2c62ed-20bf-488e-9115-fcae0529944e",
+      "title": "Disney’s 2026 ‘Home Alone’ Reboot Is Officially Available for Free",
+      "summary": "Disney's 2026 reimagining of Home Alone is heading to Freeform as part of the network's annual 25 Days of Christmas celebrations.",
+      "content": "Disney's 2026 reimagining of Home Alone is heading to Freeform as part of the network's annual 25 Days of Christmas celebrations.",
+      "source": "Collider",
+      "source_url": "https://collider.com/mickeys-home-alone-2026-freeform-release-december-2026",
+      "published_at": "2026-12-21T10:00:11+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-21T10:37:54.34691+00:00",
+      "updated_at": "2026-12-21T10:37:54.34691+00:00"
     },
     {
       "id": "8805402c-1799-4f46-aa02-541c53d54b9f",
@@ -67,6 +97,21 @@
       "word_count": 1023,
       "extracted_at": "2026-12-21T09:53:54.594416+00:00",
       "updated_at": "2026-12-21T09:53:54.594416+00:00"
+    },
+    {
+      "id": "44fe229b-0766-436b-88a7-24ac4088cb25",
+      "title": "‘The Gilded Age’ Star Confirms How Ada’s Heartbreaking Sacrifice Will Change Season 5",
+      "summary": "Cynthia Nixon and Audra McDonald discuss The Gilded Age Season 4, Ada's romance with Dr. Harris, and Dorothy's relationship with Peggy.",
+      "content": "Cynthia Nixon and Audra McDonald discuss The Gilded Age Season 4, Ada's romance with Dr. Harris, and Dorothy's relationship with Peggy.",
+      "source": "Collider",
+      "source_url": "https://collider.com/the-gilded-age-season-4-finale-agnes-dorothy-cynthia-nixon-audra-mcdonald",
+      "published_at": "2026-12-21T09:30:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-21T10:37:54.351768+00:00",
+      "updated_at": "2026-12-21T10:37:54.351768+00:00"
     },
     {
       "id": "77793c9d-6ba2-41ef-84cb-1f37bd50fec7",
@@ -144,6 +189,21 @@
       "updated_at": "2026-12-21T08:19:49.571899+00:00"
     },
     {
+      "id": "90e04d3b-f715-4f68-a2bf-8837e611ac4f",
+      "title": "‘Mayfair Witches’ Season 3 Is Officially ’Charmed’s Best Replacement | Review",
+      "summary": "Mayfair Witches finally embraces the best version of itself in Season 3 while setting up a complicated future for its lead.",
+      "content": "Mayfair Witches finally embraces the best version of itself in Season 3 while setting up a complicated future for its lead.",
+      "source": "Collider",
+      "source_url": "https://collider.com/mayfair-witches-season-3-salem-coven-review",
+      "published_at": "2026-12-21T08:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-21T10:37:54.355913+00:00",
+      "updated_at": "2026-12-21T10:37:54.355913+00:00"
+    },
+    {
       "id": "9014233d-6ca0-4cf8-b0ed-b02e12b9ff55",
       "title": "China Box Office: 'Avengers: Doomsday' Storms to $119 Million Debut as 'Dune: Part Three' Faces Release Uncertainty",
       "summary": "Disney’s Marvel tentpole \"Avengers: Doomsday\" stormed to the top of the mainland China box office during the Dec. 18–20 weekend, grossing RMB442.8 million ($66.1 million) over the three-day frame, according to data from Artisan Gateway. Following its Wednesday, Dec. 16 opening, the superhero crossover event has already amassed a cumulative haul of $119.6 million, instantly […]",
@@ -204,6 +264,36 @@
       "updated_at": "2026-12-21T05:23:42.256336+00:00"
     },
     {
+      "id": "05adfa93-1cea-42a8-aed7-a3325dc5d795",
+      "title": "‘Alien: Earth’ Is Officially Breaking the Movies’ Survival Horror Formula in Season 2",
+      "summary": "Wendy’s new powers in Alien: Earth risk breaking the franchise’s core suspense and horror in the series' upcoming Season 2.",
+      "content": "Wendy’s new powers in Alien: Earth risk breaking the franchise’s core suspense and horror in the series' upcoming Season 2.",
+      "source": "Collider",
+      "source_url": "https://collider.com/alien-earth-season-2-wendy-powers-formula-change",
+      "published_at": "2026-12-21T04:59:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-21T10:37:54.359368+00:00",
+      "updated_at": "2026-12-21T10:37:54.359368+00:00"
+    },
+    {
+      "id": "4092efac-17c3-40cd-96d1-e79eb73d0630",
+      "title": "7 Best Series With Exactly 5 Books, Ranked",
+      "summary": "From 'The Hunger Games' to 'The Hitchhiker's Guide to the Galaxy,' these five-book series are fantastic reads.",
+      "content": "From 'The Hunger Games' to 'The Hitchhiker's Guide to the Galaxy,' these five-book series are fantastic reads.",
+      "source": "Collider",
+      "source_url": "https://collider.com/the-8-greatest-series-with-exactly-five-books-ranked",
+      "published_at": "2026-12-21T04:48:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 17,
+      "extracted_at": "2026-12-21T10:37:54.362258+00:00",
+      "updated_at": "2026-12-21T10:37:54.362258+00:00"
+    },
+    {
       "id": "21b763a5-70bf-405a-a6d8-6531105af9f7",
       "title": "What Is Doom's Plan in Doomsday? Every Trick The Marvel Villain Plays in the MCU Crossover",
       "summary": "You would think a movie called Avengers: Doomsday would make one thing crystal clear to audiences: what kind of doom was planned for that day. However, Doomsday turns out to have a pretty convoluted storyline, one that we now know was edited down from the intricate multiverse chess game the Russo Bros envisioned. Now, fans […]",
@@ -247,6 +337,21 @@
       "word_count": 1354,
       "extracted_at": "2026-12-21T04:35:41.801756+00:00",
       "updated_at": "2026-12-21T04:35:41.801756+00:00"
+    },
+    {
+      "id": "222d962d-cb73-49a6-b979-8f5d1c8b0539",
+      "title": "Forget ‘The Dropout,’ Netflix’s 6-Part True-Crime Drama Is a Masterclass in Tension",
+      "summary": "Apple Cider Vinegar stars Kaitlyn Dever as Belle Gibson, the wellness influencer who built a business on a false cancer diagnosis.",
+      "content": "Apple Cider Vinegar stars Kaitlyn Dever as Belle Gibson, the wellness influencer who built a business on a false cancer diagnosis.",
+      "source": "Collider",
+      "source_url": "https://collider.com/the-dropout-replacement-series-apple-cider-vinegar-kaitlyn-dever",
+      "published_at": "2026-12-21T04:32:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-21T10:37:54.365181+00:00",
+      "updated_at": "2026-12-21T10:37:54.365181+00:00"
     },
     {
       "id": "cda77402-c282-407c-a188-f61afe41a499",
@@ -637,111 +742,6 @@
       "word_count": 1448,
       "extracted_at": "2026-12-21T02:41:36.836947+00:00",
       "updated_at": "2026-12-21T02:41:36.836947+00:00"
-    },
-    {
-      "id": "3cb6c082-7420-4fb2-a9eb-32eac59f591c",
-      "title": "What's the World Heart? Avengers: Doomsday's Surprise Plot Device Explained",
-      "summary": "Marvel Studios Avengers: Doomsday didn't get the Infinity Saga setup, but that's not the same as saying there was no setup. Loki plays a huge role in the genesis of the plot – to the extent that if you just watch that, Fantastic Four: First Steps, and Thunderbolts*, you'll understand everything important about the movie (well, as […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday didn't get the Infinity Saga setup, but that's not the same as saying there was no setup. Loki plays a huge role in the genesis of the plot – to the extent that if you just watch that, Fantastic Four: First Steps , and Thunderbolts* , you'll understand everything important about the movie (well, as long as you watched the older MCU stuff). Season Two of Loki ended with the God of Lies becoming the God of Stories, weaving the various strands of the multiverse into something new. This is one of the most important pieces of setup for the film, as it establishes the new order of the multiverse: the World Tree, Yggdrasil. The World Tree is an important part of Norse and Marvel mythology, and it's become even more important than ever to the MCU. There will be spoilers from here on out, so this is your last chance to go and watch the movie. I'll wait.\n\nOkay, you're back. While it first seems like one of those pieces of interesting lore that flesh things out more, we get a glimpse of something that will play a huge role in the rest of the movie right at the start of the film, one of the key parts of Doctor Doom's plans for the multiverse : the World Heart. It becomes to be vitally important to the plot, the one thing that makes Doom's plans possible.\n\nLoki Seasons One and Two took everyone's favorite liar and made them into something new, both mentally and physically. The God of Mischief learned to love themself in more ways than on and that they could be the kind of person that everyone was proud of, including their heroic brother and beloved mother. This growth allowrd them to become the God of Stories, saving the multiverse from the kind of uncontrolled growth that leads to Incursions. They wove the strands of existence into the World Tree and took their place at the center of it.\n\nLoki became a part of the World Tree, holding it together through sheer force of will and power, and as it formed, they became another part of the tree – the World Heart. The whole thing is rather simple – even trees have hearts (heartwood), and this was a magical tree made from universes, with a god in the middle. Loki's heart became the heart of the World Tree, pumping his power and the energies of the multiverse throughout the whole shebang, the life giving sap running through the tree.\n\nThe World Heart served as the fuel for the whole thing, and it is also why the Incursions started – this is where we get into the heavy spoiler category, folks. So, after the death of his wife and child, Doom went mad with grief and blamed Steve and Peggy Rogers — s ent to his Earth by Loki at some point after Endgame —leading him to attack the TVA, killing everyone in his way (with lots of Kirby crackle!) before finding his way to Loki in the center of it all. He reached into the God of Stories' chest and tore the World Heart out, taking away the very lifeblood of existence.\n\nLoki died when the Heart was pulled out of him, and the multiverse died with him. This began the Incursions, with Doom helping it along behind the scenes the whole time. However, that wasn't the only reason he wanted the World Heart. It was also the source of power for the multiverse, keeping everything lush and vital, constantly growing. It gave Doom an immense source of power for the ultimate act of his plan – creating Battleworld, the World Heart powering his final spell.\n\nThe World Heart is one of those little things that the MCU does so well – take something that feels like it's from the comics but is entirely new, making it an important part of the story. In the comics, Doom's method of starting the Incursions was much more complicated (he actually thought he was saving everything and it gets all timey-wimey if I understood it right) and ended with him stealing the power of the Beyonders to create his Battleworld. However, in the MCU, he goes straight to the source and rips out the heart of the multiverse, using its power to fuel his spell.\n\nAfter the creation of Battleworld, the World Heart disappeared, but I think we'll definitely be seeing it again. The World Heart, in a lot of ways, is equivalent to the power of the Molecule Man or of the Beyonders from Secret Wars (2015): the source of the power that runs Battleworld. I think whenever we get to the final battle of the whole shebang, the World Heart — and Loki, for that matter — are going to play a huge role in the story. However, we won't know until next year.\n\nWhat do you think about the World Heart? Do you think Doom used its power all up or do you think it's going to be back in Avengers: Secret Wars ? Sound off in the comment section below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/feature/whats-the-world-heart-avengers-doomsdays-surprise-plot-device-explained",
-      "published_at": "2026-12-21T02:34:23+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 914,
-      "extracted_at": "2026-12-21T02:35:35.079671+00:00",
-      "updated_at": "2026-12-21T02:35:35.079671+00:00"
-    },
-    {
-      "id": "1e6bf713-9165-4365-a447-22dbe582a101",
-      "title": "8 Netflix Thriller Shows That Are Better Than Most Hollywood Thrillers",
-      "summary": "The best Netflix thriller series give Hollywood a run for its money, as seen in shows like Mindhunter, Narcos, and Ozark.",
-      "content": "The best Netflix thriller series give Hollywood a run for its money, as seen in shows like Mindhunter, Narcos, and Ozark.",
-      "source": "Collider",
-      "source_url": "https://collider.com/netflix-thriller-shows-better-than-hollywood-movies",
-      "published_at": "2026-12-21T02:22:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 21,
-      "extracted_at": "2026-12-21T04:37:39.859682+00:00",
-      "updated_at": "2026-12-21T04:37:39.859682+00:00"
-    },
-    {
-      "id": "6a202f35-c230-47fb-94d9-f5e6fef347f2",
-      "title": "Avengers: Doomsday Sends the MCU's Only R-Rated Movie Back into the Global Streaming Top 10",
-      "summary": "Courtesy of The Walt Disney Company If there is one thing guaranteed about the release of an event movie like Avengers: Doomsday, it is that it will lead to several Marvel Cinematic Universe movies jumping up the streaming charts as people remind themselves of the franchise's past projects. This has been true over the weekend as the near-$1 billion global opening […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google If there is one thing guaranteed about the release of an event movie like Avengers: Doomsday , it is that it will lead to several Marvel Cinematic Universe movies jumping up the streaming charts as people remind themselves of the franchise's past projects. This has been true over the weekend as the near-$1 billion global opening weekend of the multiverse-ending Avengers film has pushed Avengers: Endgame to the top of the global Disney+ chart, and TV series Loki to the top of the streamer's TV chart. But there is another MCU blockbuster that has been given a new resurgence thanks to—spoilers—the appearance of two characters in the new movie: Deadpool and Wolverine.\n\nIn 2024, Marvel Studios took a little time to take stock of a disappointing 2023 box office performance with movies like The Marvels and Ant-Man and the Wasp: Quantumania failing to entice post-COVID-19 audiences into theaters. That meant only one movie was released that year, and it was the MCU's only R-rated movie to date, featuring everyone's favorite bickering mutant duo. Hugh Jackman and Ryan Reynolds teamed up to deliver one of Marvel's most successful movies that did not have either the Avengers or Spider-Man in its title, earning $1.338 billion at the box office. Now, Deadpool & Wolverine has been leapfrogging its way over other Marvel movies and the current endless parade of Christmas classics, all thanks to the two characters making a notable appearance in Avengers: Doomsday .\n\nIn Avengers: Doomsday , Deadpool and Wolverine feature in one of the opening scenes of the movie, having been sent to detonate a planet-destroying bomb on the world of Tobey Maguire's Spider-Man . While the characters are assumed to have died in the sequence, it is later revealed that they were saved at the last moment by Doctor Doom and are now about to be part of his new world. In the meantime, their presence in the film has been enough to make fans want to relive their previous adventure in the Marvel Multiverse via Disney+. This has seen Deadpool & Wolverine climb to postion seven on the streamer's top 10 movie charge, joined by the likes of Avengers: Infinity War and Thunderbolts* .\n\nDeadpool & Wolverine is among the highest rated MCU movies according to audiences, and it is mostly down to the movie delivering exactly what it promised - an adventure across the multiverse with the dynamic duo as Deadpool attempts to save his universe from dying in the most unorthodox way imaginable. This sees Reynolds' motor-mouthed character taking off across the multiverse to try and find himself a Wolverine after the one in his universe perished in Logan in 2017. With cameos galore, plenty of comic book self-referencing jokes, and a story that was all built around giving fans what they wanted in a big multiverse adventure, Deadpool & Wolverine succeeded where others have failed by simply being itself: an unapologetically fan-service-filled movie.\n\nThe renewed popularity of this and other Marvel movies on Disney+ proves that no matter what discourse is shared online about the latest MCU releases, fans will always return to the franchise when the big-hitting movies based on characters they know and love are released. As one of the only movies to really bring in characters from the franchise's past via the multiverse, including Chris Evans reprising his role as Johnny Storm and Wesley Snipes making an appearance as Blade, Deadpool & Wolverine was exactly the kind of movie Marvel Studios needed two years ago to prove that it could still strike box office gold with its movies. Now, they are doing that all over again with Avengers: Doomsday as the movie heads toward a $1 billion gross at near-record speed .\n\nHave you returned to watch older MCU movies in preparation for Doomsday ? Let us know in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/marvel/news/avengers-doomsday-sends-the-mcus-only-r-rated-movie-back-into-the-global-streaming-top-10",
-      "published_at": "2026-12-21T02:20:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 697,
-      "extracted_at": "2026-12-21T02:21:34.694984+00:00",
-      "updated_at": "2026-12-21T02:21:34.694984+00:00"
-    },
-    {
-      "id": "7608d934-f4ec-469e-bf36-926f8c5bba2f",
-      "title": "5 Things That Happen In Every Edgar Wright &#038; Simon Pegg Movie Ahead of the Fourth Film",
-      "summary": "Image Courtesy of Working Title Films Director Edgar Wright created his brilliantly funny Three Flavours Cornetto trilogy with actor and co-writer Simon Pegg and co-star Nick Frost. These three movies were very different, with each taking place in a different genre, but they also have strong similarities, and there are repeated themes, traits, and even pieces of set design that are […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Director Edgar Wright created his brilliantly funny Three Flavours Cornetto trilogy with actor and co-writer Simon Pegg and co-star Nick Frost. These three movies were very different, with each taking place in a different genre, but they also have strong similarities, and there are repeated themes, traits, and even pieces of set design that are shared among all three of the movies. This all started with the zombie horror comedy Shaun of the Dead in 2004, which was then followed by the buddy cop movie Hot Fuzz in 2007 and the sci-fi alien invasion movie The World's End in 2013.\n\nAll three of those films are very different, yet at the same time, all three feel like they belong connected to the others. The best news is that Pegg has recently said that he and Wright are working on their next collaboration , and it might end up as the fourth in the Three Flavours Cornetto franchise, and that is very exciting news for fans of this cult favorite franchise. Until then, these five things happen in all three films.\n\nAll three movies in the Three Flavours Cornetto trilogy have Simon Pegg and Nick Frost in two of the lead roles. Pegg is the main lead in Shaun of the Dead , with Frost as the main supporting actor. In Hot Fuzz , Pegg and Frost are the co-leads in the buddy cop movie. Finally, The World's End is more of an ensemble affair, with Pegg as the lead again and Frost as one of his buddies he goes on the pub crawl with. However, they aren't alone.\n\nThere are six other actors who have appeared in all three of the movies. Bill Nighy is Shaun's stepdad in Shaun of the Dead , the Chief Inspector in Hot Fuzz , and the voice of The Network in The World's End . Also appearing in all three movies are Martin Freeman, Rafe Spall, Julia Deakin, Patricia Franklin, and Garth Jennings. Reece Shearsmith, Michael Smiley, Nicola Cunningham, David Bradley, Paddy Considine, and Alice Lowe appeared in two of the three films, with all six showing up in The World's End .\n\nAll three movies in the Three Flavours Cornetto trilogy feature a pub as a key location in the storylines. This is most obvious in The World's End because the main plot was about the old friends going on a pub crawl around the Golden Mile, which featured 12 pubs they needed to hit. These included The First Post, The Old Familiar, The Famous Cock, The Cross Hands, The Good Companions, The Trusty Servant, The Two Headed Dog, The Mermaid, The Beehive, The King's Head, The Hole in the Wall, and The World's End.\n\nThe pubs played a different role in the other two movies. In Shaun of the Dead , the Winchester was the location that Shaun and Ed spent all their time at, and where they believed they would be safe to hide so they could ride out the zombie outbreak. It was where they made their final stand. In Hot Fuzz , The Crown was an important location in Sandford, and it was where part of the final climactic gun battle took place.\n\nOne of the best gags in the Three Flavours Cornetto trilogy involved attempts to jump over fences. This all started in Shaun of the Dead when Shaun and his friends and family are trying to get to the Winchester, while avoiding the zombies. David (Dylan Moran) points out that the Winchester is just over those \"20 garden fences.\" Shaun says, \"What's the matter, David? Never taken a shortcut before?\" But when he tries to jump the fence, it collapses on him.\n\nThis gag is repeated in Hot Fuzz when a thief is escaping. When Nicholas Angel (Pegg) wants to chase him through a garden, Danny (Frost) asks how. Angel then says, \"What's the matter, Danny? You've never taken a shortcut before?\" Angel then jumps over every fence, but when Danny follows, he falls right through the first fence. This leads to The World's End , where Gary (Pegg) tries to leap a fence, and it all falls down on him again.\n\nWhat makes all three movies in the Three Flavours Cornetto trilogy so enjoyable to watch is the chemistry between Simon Pegg and Nick Frost. These two seem to have a knack for bringing out the best in each other, and it is their relationship that carries all three movies to great heights. In Shaun of the Dead , they are roommates who have been friends for years, and this allows them to both make fun of each other and share the same interests, making for a perfect pairing.\n\nIt is even better in Hot Fuzz , where Pegg plays a super cop from London and Frost is a young cop who idolizes the veteran while also wanting to be like the cops he sees in movies. The flabbergasted Nicholas Angel reacting to the wide-eyed Danny Butterman makes for one of the best buddy cop pairings in history. Finally, The World's End uses this dynamic to a lesser extent, where Pegg plays the heavy-drinking lost soul, and Frost is the sober corporate lawyer who is worried about his friend. The duo is perfect together.\n\nThere is a reason this is called the Three Flavours Cornetto trilogy. Each movie has the popular ice cream brand appearing in certain scenes. On top of that, each movie is themed after a different flavor of the ice cream. Starting with the appearances, in Shaun of the Dead , Shaun buys a strawberry Cornetto for Ed, who was hungover. In Hot Fuzz , Nicholas and Danny eat the blue original Cornetto in their police car. The World's End only shows the wrapper at the end of the movie.\n\nThat leads to the themes. The strawberry is the red Cornetto, which signifies the horror aspects and the blood from the zombie story. The blue original Cornetto represents the police element, as the blue color has always represented police. Finally, the green mint chocolate chip Cornetto represents the \"little green men\" of the science-fiction genre. Fittingly, the trilogy's name also ties into a classic trilogy by Krzysztof Kieślowski, the Three Colours films.\n\nWhat is your favorite of the Three Flavours Cornetto trilogy? Let us know your favorite Edgar Wright tropes in the comments below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/list/5-things-that-happen-in-every-edgar-wright-simon-pegg-movie-ahead-of-the-fourth-film",
-      "published_at": "2026-12-21T02:03:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 1119,
-      "extracted_at": "2026-12-21T02:03:35.884071+00:00",
-      "updated_at": "2026-12-21T02:03:35.884071+00:00"
-    },
-    {
-      "id": "08f7ffef-15df-446b-961c-33d9de4e8d1e",
-      "title": "Ryan Phillippe’s 2-Part Action Thriller Officially Claims 2 Spots in Paramount+’s Top 10",
-      "summary": "Ryan Phillippe has landed two spots in Paramount+'s U.S. Top 10 with both chapters of his 2026 action thriller One Mile.",
-      "content": "Ryan Phillippe has landed two spots in Paramount+'s U.S. Top 10 with both chapters of his 2026 action thriller One Mile.",
-      "source": "Collider",
-      "source_url": "https://collider.com/ryan-phillippe-one-mile-streaming-success-paramount-plus-december-2026",
-      "published_at": "2026-12-21T02:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 21,
-      "extracted_at": "2026-12-21T04:37:39.862253+00:00",
-      "updated_at": "2026-12-21T04:37:39.862253+00:00"
-    },
-    {
-      "id": "017acb4a-119b-4cac-9493-e9fbf4ef0ce8",
-      "title": "Kat Dennings Recalls Studio Executive Sat In On Her Fitting \"To Make Sure I Didn't Look Too Fat\"",
-      "summary": "Kat Dennings recently took to social media to air her grievances, specifically one she's says has been bothering her for 15 years. \"When I was younger in my 20s, I miraculously got a lead role in a movie called Smig &#38; Smorah’s Minchfanist Maylist,\" said the actress, who starred in the 2008 film Nick &#38; […]",
-      "content": "Kat Dennings recently took to social media to air her grievances, specifically one she's says has been bothering her for 15 years.\n\n\"When I was younger in my 20s, I miraculously got a lead role in a movie called Smig & Smorah&#x2019;s Minchfanist Maylist ,\" said the actress, who starred in the 2008 film Nick & Norah&#x2019;s Infinite Playlist opposite Michael Cera. She called landing the film \"a real miracle, because I was not someone considered for, like, romantic leads. I was more the 'funny best friend' thing, or so I was told.\"\n\nDennings said she was \"so excited\" when she went a fitting to determine her character's wardrobe. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Kat Dennings Reveals Marvel \"Did Scan Me\" During 'Thor' Films: \"I'm In The System\" News Beth Behrs \"Grateful\" To CBS \"For Chance To Say Goodbye\" To 'The Neighborhood': \"Kat Dennings & I Never Got An End To Our '2 Broke Girls' Story\"\n\n\"As I was trying on clothes,\" she recalled, \"someone came into the room. It was a lady, and she introduced herself as being from the studio.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nDennings continued, \"As I was coming out in these different outfits, she was really critiquing my body. I don&#x2019;t think she wanted to be there doing this, so I&#x2019;m not going to blame her, because it clearly came from a senior level. She was instructed to make sure I didn't look 'too fat' in whatever outfit we chose.\n\n&#x201C;Specifically, they did not want me in any outfits where you can see my arms because apparently they were too enormous and thunderous for the screen,&#x201D; Dennings said. &#x201C;The outfit was chosen because it covered my upper arms and it had a slimming effect with a long duster sweater thing.&#x201D;\n\nThe actress' first screen credit was on an episode of Sex and the City in 2000 when she was 14. Last year, Dennings said that even as a pre-teen actress she received body criticism from casting directors.\n\n\"It was a very different environment than it is now,\" she recalls. \"There was not a lot of inclusivity at all. It was very harsh. There was a lot of extremely negative feedback and people would not hold back.\n\n\"For example, I was 12. I'd go into an audition and I'd do it, and my manager would call me and I'd be like, 'How'd it go?' And they'd be like, 'Well, they thought you weren't pretty enough and you're fat.'\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"It was pretty crazy thinking about it. I'm like, 'How can anyone say that about a little kid? This is insane.\"",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381",
-      "published_at": "2026-12-21T01:56:01+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2024/03/Kat-Dennings.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 521,
-      "extracted_at": "2026-12-21T01:57:33.175339+00:00",
-      "updated_at": "2026-12-21T01:57:33.175339+00:00"
-    },
-    {
-      "id": "411bc14d-9f36-431e-813f-9ba7b9a20c76",
-      "title": "Rosalind Eleazar On The \"Gift Of A Gig\" Of 'Slow Horses' &#038; The \"Insane Challenge\" of 'Misty Green' [Interview]",
-      "summary": "Rosalind Eleazar is slowly getting her flowers. A key member of the \"Slow Horses\" ensemble, she earned rave reviews a few months ago for her role in Chris Rock's Hollywood-set drama \"Misty Green.\" That role resulted in her first Independent Spirit Award nomination for Best Lead Performance. And with two statues being handed out for that honor, she just might surprise. Shoot, she might surprise with a nomination for the three actor prizes on the line next month. Continue reading Rosalind Eleazar On The \"Gift Of A Gig\" Of 'Slow Horses' & The \"Insane Challenge\" of 'Misty Green' [Interview] at The Playlist.",
-      "content": "Rosalind Eleazar is slowly getting her flowers. A key member of the \"Slow Horses\" ensemble, she earned rave reviews a few months ago for her role in Chris Rock's Hollywood-set drama \"Misty Green.\" That role resulted in her first Independent Spirit Award nomination for Best Lead Performance. And with two statues being handed out for that honor, she just might surprise. Shoot, she might surprise with a nomination for the three actor prizes on the line next month. Continue reading Rosalind Eleazar On The \"Gift Of A Gig\" Of 'Slow Horses' & The \"Insane Challenge\" of 'Misty Green' [Interview] at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/rosalind-eleazar-on-the-gift-of-a-gig-of-slow-horses-the-insane-challenge-of-misty-green-interview-20261220",
-      "published_at": "2026-12-21T01:55:37+00:00",
-      "image_url": "https://www.youtube.com/embed/ACaWuqeLpSk",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 102,
-      "extracted_at": "2026-12-21T01:57:34.038258+00:00",
-      "updated_at": "2026-12-21T01:57:34.038258+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
