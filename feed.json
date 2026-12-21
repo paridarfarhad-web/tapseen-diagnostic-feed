@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T21:42:50.697Z"
+    "updated_at": "2026-12-21T21:46:54.284Z"
   },
   "articles": [
+    {
+      "id": "0412e665-6a94-425b-a54c-8c04d7355bf5",
+      "title": "Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract",
+      "summary": "The current Independent Production Agreement was to have expired on Jan. 31, 2027.",
+      "content": "The Writers Guild of Canada and the Canadian Media Producers Association, representing local indie film and television producers, have struck a surprise tentative deal to extend their current labor agreement for another two years.\n\nThe current Independent Production Agreement was to have expired on Jan. 31, 2027, and the country's screenwriters and indie producers chose an extension over negotiating down to the wire on a new and customary three year-deal.\n\nTerms of the drama-free tentative agreement to extend the current IPA unveiled in May 2024 were not available as it awaits a review and vote by WGC members and the CMPA's board of directors. The IPA covers rates and workplace conditions for Canadian writers, story editors and story consultants. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\nNegotiations on the current IPA three years ago faced stumbling blocks that included securing fair compensation for writers, protections against evolving artificial intelligence technologies on live-action and animation projects, and minimum writers&#x2019; room staffing on domestic TV series.\n\nCanadian screenwriters face the same challenges of industry consolidation, cost-cutting and the use of generative AI among them that occupies their American counterparts. In addition, U.S. digital giants continue to tighten their grip on Canada&#x2019;s media landscape as cord-cutting and cord-nevers erode the audience share of private Canadian broadcasters.\n\nThat in turn has led by local networks tightening their expenditures on homegrown indie drama production, on which WGA members depend for work. And the federal government in Ottawa has so far failed to compel Hollywood studios and streamers to put money into local indie production as part of new digital-era legislation and regulatory obligations. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe deal extension with Canadian indie producers also ensures continuing labor peace north of the border, where major studios and streamers maintain longstanding production hubs.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653",
+      "published_at": "2026-12-21T21:46:15+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 329,
+      "extracted_at": "2026-12-21T21:46:34.434573+00:00",
+      "updated_at": "2026-12-21T21:46:34.434573+00:00"
+    },
     {
       "id": "aee20406-3fa8-4e94-b732-a2c2bf0f9b40",
       "title": "Hulk vs. Doomsday: Who Wins &#038; Which Monster Is Truly Unstoppable",
@@ -727,21 +742,6 @@
       "word_count": 175,
       "extracted_at": "2026-12-21T18:42:13.879946+00:00",
       "updated_at": "2026-12-21T18:42:13.879946+00:00"
-    },
-    {
-      "id": "1816e591-8a0d-4b31-abc2-97ec546a0d83",
-      "title": "'Jason' First Look: 'Friday The 13th' Universe Returns To Theaters After 18-Year Hiatus With \"Scariest\" Take",
-      "summary": "2009 was the last time an installment of \" Friday the 13th \" graced the big screen, and next summer Jason Voorhees finally returns; ahead of a teaser trailer, we have some stills from \" Jason \" to tide us over. Entertainment Weekly has shared some first-look images from \"Jason\" teasing the looming threat for a new batch of victims for the iconic killing machine, who truly debuted in all his glory back in 1981. Continue reading 'Jason' First Look: 'Friday The 13th' Universe Returns To Theaters After 18-Year Hiatus With \"Scariest\" Take at The Playlist.",
-      "content": "2009 was the last time an installment of \" Friday the 13th \" graced the big screen, and next summer Jason Voorhees finally returns; ahead of a teaser trailer, we have some stills from \" Jason \" to tide us over. Entertainment Weekly has shared some first-look images from \"Jason\" teasing the looming threat for a new batch of victims for the iconic killing machine, who truly debuted in all his glory back in 1981. Continue reading 'Jason' First Look: 'Friday The 13th' Universe Returns To Theaters After 18-Year Hiatus With \"Scariest\" Take at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/jason-first-look-stills-friday-the-13th-20261221",
-      "published_at": "2026-12-21T18:34:57+00:00",
-      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/21131406/JASON_REBOOT_FIRST-LOOK_FRIDAY-THE-13TH_-1024x623.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 96,
-      "extracted_at": "2026-12-21T18:36:15.852082+00:00",
-      "updated_at": "2026-12-21T18:36:15.852082+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
