@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-21T03:13:52.421Z"
+    "updated_at": "2026-12-21T03:19:55.946Z"
   },
   "articles": [
+    {
+      "id": "38f56793-35e1-4f78-b4f9-c937d881bc3e",
+      "title": "Lance Henriksen Dies: 'Millennium,' 'Aliens' &#038; 'Right Stuff' Actor Was 86",
+      "summary": "Lance Henriksen, the intense actor who often stole scenes from bigger stars in projects such as Aliens, Millennium and The X-Files, has died. The news of his passing on December 17 was announced in a post to the actor's X account. He was 86. In director James Cameron's Aliens, Henriksen played the android Bishop. He […]",
+      "content": "Lance Henriksen , the intense actor who often stole scenes from bigger stars in projects such as Aliens , Millennium and The X-Files , has died. The news of his passing on December 17 was announced in a post to the actor's X account. He was 86.\n\nIn director James Cameron's Aliens , Henriksen played the android Bishop. He went on to roles in later installments of the franchise. In Alien vs. Predator , he played the founder of Weyland Industries, Charles Bishop Weyland, and reprised the role in several games based on the films.\n\nIn Chris Carter's Millennium , Henriksen played former FBI agent Frank Black, who specialized in tracking down killers. Carter described Henriksen as his \"first and last\" choice for Black. Henriksen also appeared as the character on Carter's hit The X-Files . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nOther film credits include The Right Stuff (1983), The Terminator (1984), Pumpkinhead (1988), Hard Target (1993), The Quick and the Dead (1995), Powder (1995), Scream 3 (2000), When a Stranger Calls (2006) and Falling (2020). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414",
+      "published_at": "2026-12-21T03:17:35+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/henriksen.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 244,
+      "extracted_at": "2026-12-21T03:19:37.358903+00:00",
+      "updated_at": "2026-12-21T03:19:37.358903+00:00"
+    },
     {
       "id": "fd95b18d-870f-4c10-bd31-4e4557f9eed1",
       "title": "'The Gilded Age' Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
@@ -727,21 +742,6 @@
       "word_count": 291,
       "extracted_at": "2026-12-20T22:11:23.945785+00:00",
       "updated_at": "2026-12-20T22:11:23.945785+00:00"
-    },
-    {
-      "id": "de70727b-3c75-44ba-b149-245b42accf8e",
-      "title": "A24's Best Movie of 2026 Officially Removed From 800 Theaters",
-      "summary": "Jordan Firstman's critically acclaimed drama, Club Kid, has lost hundreds of theaters ahead of its digital debut. Find out more.",
-      "content": "Jordan Firstman's critically acclaimed drama, Club Kid, has lost hundreds of theaters ahead of its digital debut. Find out more.",
-      "source": "Collider",
-      "source_url": "https://collider.com/a24-club-kid-removed-from-800-theaters-box-office-digital-debut",
-      "published_at": "2026-12-20T22:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-20T22:37:25.079071+00:00",
-      "updated_at": "2026-12-20T22:37:25.079071+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
