@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T01:35:06.198Z"
+    "updated_at": "2026-12-22T01:40:59.361Z"
   },
   "articles": [
+    {
+      "id": "91390469-6148-4498-b8bd-e0430fc6501b",
+      "title": "Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film &#038; TV Producers",
+      "summary": "Almost nowhere says Christmas like Canada, and besides the snow, cold and being home to Santa Claus himself, the Great North today handed out a nicely wrapped present to screenwriters. Just days before the big day, the Writers Guild of Canada scored tentative deal with independent film producers and TV producers that extends the current […]",
+      "content": "Almost nowhere says Christmas like Canada , and besides the snow, cold and being home to Santa Claus himself, the Great North today handed out a nicely wrapped present to screenwriters.\n\nJust days before the big day, the Writers Guild of Canada scored tentative deal with independent film producers and TV producers that extends the current agreement for two more years.\n\nNo details of the deal \"will only be released after WGC members have had the opportunity to review and vote on it,\" the guild said Monday. That vote for the WGC's around 2,600 members across the second largest country in the world hasn't been set yet, but it's sure to occur next month. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nThe board of directors of the Canadian Media Producers Association will also have to sign off on the tentative agreement to put in the extension into effect. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe current deal for Canadian writers, story editors, and story consultants was put in place in May 2024, and had over a month before it expired on January 31, 2027. Today's announcement was a bit of a surprise as the expectation was the parties would hash out another three-year deal. However, similar to the four-year pacts the AMPTP made with the WGA as well as the DGA and SAG-AFTRA down here south of the 49th parallel, the decision was to get a bit unconventional to get the job down and put everyone a little more at ease.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/writers-guild-canada-tentative-agreement-1237256149",
+      "published_at": "2026-12-22T01:40:21+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-3.46.49-PM.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 311,
+      "extracted_at": "2026-12-22T01:40:43.019956+00:00",
+      "updated_at": "2026-12-22T01:40:43.019956+00:00"
+    },
     {
       "id": "1391597b-7ab1-44d0-b78f-8b4898f58957",
       "title": "'Avengers: Doomsday' Post-Credit Scene Added to All Showings After Infinity Vision Exclusively",
@@ -22,6 +37,21 @@
       "word_count": 328,
       "extracted_at": "2026-12-22T01:34:49.916442+00:00",
       "updated_at": "2026-12-22T01:34:49.916442+00:00"
+    },
+    {
+      "id": "96f33f30-d786-4801-937e-1722179077b5",
+      "title": "Netflix Data Can Be Annoying, But Matt Damon Likes To Use It To Rip On Ben Affleck",
+      "summary": "He never seems to miss a chance.",
+      "content": "Matt Damon has openly criticized the annoying notes that streamers give when you make movies, but he did admit recently that he's used one to his advantage. He and Ben Affleck made The Rip together, and Netflix gave him an opportunity to \"rip\" on his co-star.\n\nSo much of the buzz and footage of The Rip played up the duo acting together: they wanted to know who audiences preferred. Unfortunately for Ben Affleck , he learned that people preferred his costar by a few points.\n\nThe Netflix cop thriller received praise from critics and filmmakers like Quentin Tarantino as well. Ben Affleck should be happy about that, and that he was only a few points behind his co-star. I mean, considering Damon's year in film included Christopher Nolan's hit The Odyssey , you'd think those numbers could be more weighted toward him at the end of the year.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/netflix-data-annoying-matt-damon-likes-to-use-it-rip-on-ben-affleck",
+      "published_at": "2026-12-22T01:31:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/YroQKPPJWpyKypMX8NYmsH-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 148,
+      "extracted_at": "2026-12-22T01:36:42.470332+00:00",
+      "updated_at": "2026-12-22T01:36:42.470332+00:00"
     },
     {
       "id": "21c67525-9383-4b60-91d4-ac10edc868ce",
@@ -712,36 +742,6 @@
       "word_count": 2705,
       "extracted_at": "2026-12-21T21:50:36.196533+00:00",
       "updated_at": "2026-12-21T21:50:36.196533+00:00"
-    },
-    {
-      "id": "cb4a7cbe-8e54-459d-9580-c4bad3246b1d",
-      "title": "‘Mr. Irrelevant’ Review: David Corenswet’s Winning Charm Carries An Affecting But Predictable NFL Drama",
-      "summary": "The inspirational sports movie and the illness movie make for strange but fitting bedfellows. One extols the triumphant virtues of the human body in achieving success. The other laments its ultimate fallibility. The balance within a film usually tilts decidedly in favor of the cheerier aspects, so it’s noticeable that Jonathan Levine ’s “Mr. Irrelevant” nets out as a tie game between the two opposing forces. It’s a good thing that the charms of star David Corenswet are powerful enough to linger through the noticeable mid-movie tonal shift. Continue reading ‘Mr. Irrelevant’ Review: David Corenswet’s Winning Charm Carries An Affecting But Predictable NFL Drama at The Playlist.",
-      "content": "The inspirational sports movie and the illness movie make for strange but fitting bedfellows. One extols the triumphant virtues of the human body in achieving success. The other laments its ultimate fallibility. The balance within a film usually tilts decidedly in favor of the cheerier aspects, so it’s noticeable that Jonathan Levine ’s “Mr. Irrelevant” nets out as a tie game between the two opposing forces. It’s a good thing that the charms of star David Corenswet are powerful enough to linger through the noticeable mid-movie tonal shift. Continue reading ‘Mr. Irrelevant’ Review: David Corenswet’s Winning Charm Carries An Affecting But Predictable NFL Drama at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/mr-irrelevant-review-david-corenswet-20261221",
-      "published_at": "2026-12-21T21:49:31+00:00",
-      "image_url": "https://www.youtube.com/embed/JekP9UleNaQ",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 107,
-      "extracted_at": "2026-12-21T21:50:33.808578+00:00",
-      "updated_at": "2026-12-21T21:50:33.808578+00:00"
-    },
-    {
-      "id": "81ae1e1a-de84-4a8c-b3fd-abdd31e54472",
-      "title": "The 10 Most Universally Loved Thrillers of the Last 30 Years, Ranked",
-      "summary": "From the wickedly clever Knives Out to the chilling Get Out, these universally loved thrillers keep audiences glued to the screen.",
-      "content": "From the wickedly clever Knives Out to the chilling Get Out, these universally loved thrillers keep audiences glued to the screen.",
-      "source": "Collider",
-      "source_url": "https://collider.com/most-universally-loved-thriller-movies-last-30-years-ranked",
-      "published_at": "2026-12-21T21:48:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 21,
-      "extracted_at": "2026-12-21T22:38:35.573608+00:00",
-      "updated_at": "2026-12-21T22:38:35.573608+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
