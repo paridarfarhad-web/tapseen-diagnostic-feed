@@ -1,9 +1,35 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-22T10:13:22.726Z
+Last Updated: 2026-12-22T10:37:24.200Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer
+[1] UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce
+Source: Deadline | Status: expanded | Words: 382
+Published: 2026-12-22T10:35:46+00:00
+URL: https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359
+------------------------------------------------------------
+SUMMARY:
+Vue, Europe's biggest cinema operator, is currently courting sale interest after films like Avengers: Doomsday and The Odyssey buoyed box office takings. The UK-based company appointed bankers at Rothschild to explore a sale or floatation earlier this year, and it is understood that a deadline for bids passed last week. Sky News reported that Elliott […]
+
+CONTENT / EXTRACTED DETAILS:
+Vue , Europe's biggest cinema operator, is currently courting sale interest after films like Avengers: Doomsday and The Odyssey buoyed box office takings.
+
+The UK-based company appointed bankers at Rothschild to explore a sale or floatation earlier this year, and it is understood that a deadline for bids passed last week.
+
+Sky News reported that Elliott Advisors, an investment company that owns UK bookshop chain Waterstones, is weighing a &#xA3;1.5 billion ($1.9B) bid for Vue. Vue and Elliott declined to comment. Related Stories Acquisitions NYT's Sprawling David Ellison Profile: 5 Takeaways + Comcast Getting Screwed Over By The Saudis News 'Doomsday' Post-Credits Scene Now Included On Standard Non-Infinity Vision Screens
+
+Deadline is told that Vue CEO Tim Richards is open-minded about the process and will only pursue a sale if the offer is right. He has made no secret of the company's desire to explore its options. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+In an interview with The Times of London last week, Richards said: &#x201C;There is a scenario where we bring in a smaller investor, there is a scenario where we do a listing and there is a scenario where we just go and we see a really incredible few years ahead."
+
+Vue operates 224 cinemas across Europe, 91 of which are in the UK. The company's revenue grew 6% to &#xA3;781.4 million last year, while its operating profit was &#xA3;80.2M. Vue's existing shareholders are U.S. asset manager Barings and hedge fund Farallon Capital.
+
+The theater chain will have been bolstered by a strong year of cinema releases, with The Times reporting that it is closing in on sales of &#xA3;1B this year.
+
+The UK and Ireland box office for 2026 surpassed all other post-Covid years by early November, according to Rentrak. Notable releases included Spider-Man: Brand New Day , Toy Story 5 , and Michael , all of which grossed more than &#xA3;50M.
+
+============================================================
+[2] Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer
 Source: Deadline | Status: expanded | Words: 476
 Published: 2026-12-22T10:12:26+00:00
 URL: https://deadline.com/2026/12/the-crow-mo-fei-alibaba-youku-animated-series-1237256355
@@ -29,7 +55,7 @@ Several Youku animated series, including The Demon Hunter , Eclipse Of Illusion 
 Youku is one of three major long-form streaming platforms in China, along with Tencent Video and iQiyi. The streamer also recently announced that Gong Li will make her drama debut as the star and producer of a mother-and-son series.
 
 ============================================================
-[2] 5 Game of Thrones Characters That Could Show Up in House of the Dragon’s Final Season
+[3] 5 Game of Thrones Characters That Could Show Up in House of the Dragon’s Final Season
 Source: ComicBook.com | Status: expanded | Words: 1115
 Published: 2026-12-22T10:07:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-game-of-thrones-characters-that-could-show-up-in-house-of-the-dragons-final-season
@@ -69,7 +95,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[3] This Loki Theory Completely Changes How You Watch Avengers: Doomsday
+[4] This Loki Theory Completely Changes How You Watch Avengers: Doomsday
 Source: ComicBook.com | Status: expanded | Words: 1026
 Published: 2026-12-22T09:22:00+00:00
 URL: https://comicbook.com/marvel/news/this-loki-theory-completely-changes-how-you-watch-avengers-doomsday
@@ -99,7 +125,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content
+[5] AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content
 Source: The Hollywood Reporter | Status: expanded | Words: 803
 Published: 2026-12-22T09:15:42+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014
@@ -133,7 +159,7 @@ Or in other words: "Established media companies&#x2019; storytelling legacy give
 Read the full Bain brief "You Can Trust Us: Established Media&#x2019;s Edge in the AI Age" right here .
 
 ============================================================
-[5] Sequel to 2026's Most Underrated Movie Gets an Update, But Could Mean a Long Wait
+[6] Sequel to 2026's Most Underrated Movie Gets an Update, But Could Mean a Long Wait
 Source: ComicBook.com | Status: expanded | Words: 610
 Published: 2026-12-22T09:02:00+00:00
 URL: https://comicbook.com/movies/news/sequel-to-2026s-most-underrated-movie-gets-an-update-but-could-mean-a-long-wait
@@ -159,7 +185,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[6] Doomsday Fans Break Down the Real Reason Doom’s Family Died And It Was His Fault
+[7] Doomsday Fans Break Down the Real Reason Doom’s Family Died And It Was His Fault
 Source: ComicBook.com | Status: expanded | Words: 888
 Published: 2026-12-22T08:29:00+00:00
 URL: https://comicbook.com/movies/feature/doomsday-fans-break-down-the-real-reason-dooms-family-died-and-it-was-his-fault
@@ -193,7 +219,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[7] Lee Byung-hun's 'The Americans' Reimagining 'The Koreans,' Park Seo-joon's 'Born Guilty' Get First Looks From Disney+ and Hulu
+[8] Lee Byung-hun's 'The Americans' Reimagining 'The Koreans,' Park Seo-joon's 'Born Guilty' Get First Looks From Disney+ and Hulu
 Source: Variety | Status: expanded | Words: 598
 Published: 2026-12-22T08:18:29+00:00
 URL: https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339
@@ -223,7 +249,7 @@ The 2027 run opens Jan. 6 with vampire drama "Portraits of Delusion," starring S
 Disney+ and Hulu plan to add to the lineup at D23 Asia: The Ultimate Disney Fan Event, which runs June 25-27.
 
 ============================================================
-[8] Lucius Looks Back on Two Decades of Twinned-Out Splendor as 'A History Worth Repeating' Tour Hits Largo in L.A.: Concert Review
+[9] Lucius Looks Back on Two Decades of Twinned-Out Splendor as 'A History Worth Repeating' Tour Hits Largo in L.A.: Concert Review
 Source: Variety | Status: expanded | Words: 1802
 Published: 2026-12-22T06:34:13+00:00
 URL: https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301
@@ -265,7 +291,7 @@ The remaining dates for Lucius' "A History Worth Repeating" tour:
 Jan 30 &#x2014; Tucson, AZ &#x2014; La Rosa Jan 31 &#x2014; Santa Fe, NM &#x2014; Lensic Performing Arts Center Feb 2 &#x2014; Jackson Hole, WY &#x2014; Center Theatre for the Arts Feb 4 &#x2014; Beaver Creek, CO &#x2014; Vilar Center Feb 5 &#x2014; Fort Collins, CO &#x2014; Washington&#x2019;s Feb 9 &#x2014; Kalispell, MT &#x2014; Wachholz College Center Feb 10 &#x2014; Edmonds, WA &#x2014; Center for the Arts (sold out) Feb 12 &#x2014; Salem, OR &#x2014; Elsinore Theatre Feb 13 &#x2014; Medford, OR &#x2014; Holly Theatre
 
 ============================================================
-[9] Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama 'Baawri' (EXCLUSIVE)
+[10] Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama 'Baawri' (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 438
 Published: 2026-12-22T06:24:00+00:00
 URL: https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181
@@ -289,7 +315,7 @@ Anubhav Sinha said the team set out to make something that would grip viewers an
 Crime has long been fertile ground for Prime Video in India, where its best-known originals include "Mirzapur," "Paatal Lok" and "The Family Man."
 
 ============================================================
-[10] David Corenswet Says ‘Man of Tomorrow’ Will 'Develop' Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’
+[11] David Corenswet Says ‘Man of Tomorrow’ Will 'Develop' Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’
 Source: Variety | Status: expanded | Words: 416
 Published: 2026-12-22T05:59:10+00:00
 URL: https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294
@@ -311,7 +337,7 @@ Rachel Brosnahan is back as Lois Lane for the follow-up, with Skyler Gisondo as 
 &#x201C; Superman: Man of Tomorrow &#x201D; will hit theaters on July 9, 2027. Corenswet also stars as John Tuggle in the upcoming biographical sports drama &#x201C; Mr. Irrelevant ,&#x201D; which debuts on Christmas Day.
 
 ============================================================
-[11] Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped
+[12] Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped
 Source: Variety | Status: expanded | Words: 379
 Published: 2026-12-22T05:24:18+00:00
 URL: https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285
@@ -333,7 +359,7 @@ The film was so successful that it even spawned two sequels: &#x201C;Taken 2&#x2
 Another reason a fourth &#x201C;Taken&#x201D; may not be on Neeson&#x2019;s radar is his proclamation to retire from action films ; back in 2024, the actor told People magazine: &#x201C;I&#x2019;m 72 &#x2014; it has to stop at some stage. You can&#x2019;t fool audiences. I don&#x2019;t want Mark to be fighting my fight scenes for me.&#x201D; He'd settled on 2025, though Neeson most recently returned to his action-star roots and starred in &#x201C;The Mongoose,&#x201D; released in October.
 
 ============================================================
-[12] Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’
+[13] Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’
 Source: Variety | Status: expanded | Words: 482
 Published: 2026-12-22T04:33:43+00:00
 URL: https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248
@@ -357,7 +383,7 @@ Previously, Dornan has expressed how appreciative he is of his casting in the ro
 &#x201C; The Lord of the Rings: The Hunt for Gollum ,&#x201D; directed by Andy Serkis, will hit theaters on Dec. 17, 2027.
 
 ============================================================
-[13] Gene Jankowski, Former CBS President, Dies at 92
+[14] Gene Jankowski, Former CBS President, Dies at 92
 Source: The Hollywood Reporter | Status: expanded | Words: 580
 Published: 2026-12-22T04:30:39+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/gene-jankowski-former-cbs-president-dead-at-92-1236781892
@@ -389,7 +415,7 @@ Jankowski is survived by his wife of 17 years, Lisa; his children Carole Suarez,
 The family requested that any donations be made to the American Film Institute.
 
 ============================================================
-[14] Disney Breaks Silence on Removing Doomsday Post-Credits Scene’s Infinity Vision Exclusivity After Fans Raged
+[15] Disney Breaks Silence on Removing Doomsday Post-Credits Scene’s Infinity Vision Exclusivity After Fans Raged
 Source: ComicBook.com | Status: expanded | Words: 548
 Published: 2026-12-22T04:22:08+00:00
 URL: https://comicbook.com/movies/news/disney-breaks-silence-on-removing-doomsday-post-credits-scenes-infinity-vision-exclusivity-after-fans-raged
@@ -415,7 +441,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] All 6 Episodes of HBO’s Heartbreaking Miniseries Are Perfect From Start to Finish
+[16] All 6 Episodes of HBO’s Heartbreaking Miniseries Are Perfect From Start to Finish
 Source: Collider | Status: summary_only | Words: 15
 Published: 2026-12-22T04:16:12+00:00
 URL: https://collider.com/angels-in-america-hbo-miniseries-perfect-start-to-finish
@@ -427,7 +453,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO’s Angels in America portrays the AIDS crisis through powerful performances and a life-affirming story.
 
 ============================================================
-[16] Ridley Scott's All-Star Sci-Fi Thriller Remains the Best of the Genre 11 Years Later
+[17] Ridley Scott's All-Star Sci-Fi Thriller Remains the Best of the Genre 11 Years Later
 Source: Collider | Status: summary_only | Words: 17
 Published: 2026-12-22T04:11:12+00:00
 URL: https://collider.com/the-martian-ridley-scott-movie-sci-fi-thriller-best-in-genre-streaming
@@ -439,7 +465,7 @@ CONTENT / EXTRACTED DETAILS:
 Ridley Scott has several masterpieces, with this star-studded sci-fi thriller being among the best of his filmography.
 
 ============================================================
-[17] Apple Music Teases Jay-Z's Super Bowl LXI Halftime Show
+[18] Apple Music Teases Jay-Z's Super Bowl LXI Halftime Show
 Source: Deadline | Status: expanded | Words: 398
 Published: 2026-12-22T04:03:21+00:00
 URL: https://deadline.com/2026/12/apple-music-jay-z-super-bowl-lxi-halftime-show-teaser-1237256322
@@ -465,7 +491,7 @@ The NFL previously announced that Jay-Z would perform the Apple Music Super Bowl
 American Sign Language (ASL) performances will once again be a part of the Super Bowl pregame entertainment and Apple Music Halftime Show, with more details to come in the forthcoming weeks. All signed performances are collaborations with Alexis Kashar of LOVE SIGN and Howard Rosenblum of Deaf Equality.
 
 ============================================================
-[18] Johnny Depp’s New Christmas Movie Officially Hits Final Box Office Milestone
+[19] Johnny Depp’s New Christmas Movie Officially Hits Final Box Office Milestone
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T04:00:12+00:00
 URL: https://collider.com/johnny-depp-ebenezer-box-office-150-million
@@ -477,7 +503,7 @@ CONTENT / EXTRACTED DETAILS:
 Johnny Depp’s Ebenezer surpasses its final box office milestone against its reported $38 million budget ahead of its December 29 digital release.
 
 ============================================================
-[19] Liam Neeson On Future Of 'Taken' Franchise As He Finds Storyline Is "Exhausted"
+[20] Liam Neeson On Future Of 'Taken' Franchise As He Finds Storyline Is "Exhausted"
 Source: Deadline | Status: expanded | Words: 372
 Published: 2026-12-22T03:51:21+00:00
 URL: https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318
@@ -501,7 +527,7 @@ Maggie Grace played Kim, Neeson's daughter in the film. By the end of the trilog
 Following the first installment of Taken , Neeson reprised his role in 2012's Taken 2 . The last time Neeson played Bryan Mills was in Taken 3 (2014) . In the last film, Mills is falsely accused of murder and pursued by police inspector Frank Dotzler, played by Forest Whitaker. Maggie Grace also reprised her role as Kim along with Famke Janssen, who played Bryan's former wife, Lenore.
 
 ============================================================
-[20] Apple TV’s Overlooked 24-Episode Spy Thriller Is the Perfect Weekend Binge
+[21] Apple TV’s Overlooked 24-Episode Spy Thriller Is the Perfect Weekend Binge
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-22T03:51:12+00:00
 URL: https://collider.com/apple-tv-best-spy-thriller-tehran-weekend-binge
@@ -513,7 +539,7 @@ CONTENT / EXTRACTED DETAILS:
 Apple TV’s Tehran turns its third season into a tense fight for survival, making the overlooked 8-part spy thriller a gripping weekend binge.
 
 ============================================================
-[21] Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter
+[22] Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter
 Source: Variety | Status: expanded | Words: 361
 Published: 2026-12-22T03:38:18+00:00
 URL: https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223
@@ -533,7 +559,7 @@ The announcement that Jay-Z would perform at the Super Bowl came in October. &#x
 Super Bowl LXI will take place on Feb. 14, 2027, at SoFi Stadium in Inglewood, Calif. The halftime show will air on ESPN, ABC and Disney+, and on mobile devices with NFL+. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[22] The 30 Best K-pop Songs of 2026
+[23] The 30 Best K-pop Songs of 2026
 Source: The Hollywood Reporter | Status: expanded | Words: 1799
 Published: 2026-12-22T03:35:17+00:00
 URL: https://www.hollywoodreporter.com/lists/best-k-pop-songs-2026
@@ -603,7 +629,7 @@ Just when K-pop needed them the most, the iconic third generation girl group ret
 Sometimes the best K-pop song of the year is actually a Japanese single from one of the most popular current girl groups. "Kiss N Tell" is hands down the best song a K-pop artist has released this year. SM Entertainment, the four-member group's label, knows what a hit they have on their hands, clearly, as the group recently released a English-language version of the song and even performed it on their tour, something out of the norm outside of Japan-based concerts. Some fans online have argued that the Aespa should've "saved" the song for a Korean release, which often receive much more promotion globally than Japanese releases. But clearly "Kiss N Tell" proves that if a song's a hit, it's going to be a hit, no matter the language.
 
 ============================================================
-[23] Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release
+[24] Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T03:30:12+00:00
 URL: https://collider.com/grand-theft-auto-6-rockstar-sideshow-collectibles-release
@@ -615,7 +641,7 @@ CONTENT / EXTRACTED DETAILS:
 Rockstar Games has announced a new partnership with Sideshow to bring fans an official collection of sixth-scale Grand Theft Auto VI collectibles.
 
 ============================================================
-[24] The Beloved Character Avengers: Doomsday "Did Dirty" Is Finding a Glorious Purpose on Streaming
+[25] The Beloved Character Avengers: Doomsday "Did Dirty" Is Finding a Glorious Purpose on Streaming
 Source: ComicBook.com | Status: expanded | Words: 746
 Published: 2026-12-22T03:27:00+00:00
 URL: https://comicbook.com/tv-shows/news/the-beloved-character-avengers-doomsday-did-dirty-is-finding-a-glorious-purpose-on-streaming
@@ -639,7 +665,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] David Corenswet On Why He Thinks 'Superman' Sequel Is Better &#038; How 'Man Of Tomorrow' Will Explore "Deeper" Relationship With Lex Luthor
+[26] David Corenswet On Why He Thinks 'Superman' Sequel Is Better &#038; How 'Man Of Tomorrow' Will Explore "Deeper" Relationship With Lex Luthor
 Source: Deadline | Status: expanded | Words: 406
 Published: 2026-12-22T03:10:44+00:00
 URL: https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313
@@ -667,7 +693,7 @@ He continued, "We get to take a relationship that has a first act or a first qua
 Man of Tomorrow is scheduled to open in theaters on July 9, 2027.
 
 ============================================================
-[26] 90 Day Florida’s Cast Blew Up Over Yara Rumors, And I’m Not Surprised By Who’s At The Center Of It
+[27] 90 Day Florida’s Cast Blew Up Over Yara Rumors, And I’m Not Surprised By Who’s At The Center Of It
 Source: CinemaBlend | Status: expanded | Words: 158
 Published: 2026-12-22T03:01:00+00:00
 URL: https://www.cinemablend.com/television/90-day-florida-cast-reacts-yara-rumors-loren-sparked-drama
@@ -683,7 +709,7 @@ Two years after it was revealed that many in the cast called her fake , and one 
 Frankly, I think it's the reason Loren and Alexei continue to get invited to 90 Day spinoffs. She's good at stirring the pot and isn't afraid to do so and sit back once the fireworks start to go off. I'm just surprised more of the cast hasn't caught on to it by now and seen how she's been the catalyst for these big throwdowns.
 
 ============================================================
-[27] HBO’s ‘Harry Potter’ Just Ran Into the One Problem Fans Saw Coming
+[28] HBO’s ‘Harry Potter’ Just Ran Into the One Problem Fans Saw Coming
 Source: Collider | Status: summary_only | Words: 25
 Published: 2026-12-22T03:00:22+00:00
 URL: https://collider.com/harry-potter-hbo-episode-1-reshoots-dominic-mclaughlin-growth-spurt
@@ -695,7 +721,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO reportedly had to reshoot an entire scene from the first episode of Harry Potter and the Philosopher’s Stone after Dominic McLaughlin hit a spurt.
 
 ============================================================
-[28] Legendary Shonen Jump Creator Breaks Silence on New Anime Return After 20 Years
+[29] Legendary Shonen Jump Creator Breaks Silence on New Anime Return After 20 Years
 Source: ComicBook.com | Status: expanded | Words: 709
 Published: 2026-12-22T02:59:19+00:00
 URL: https://comicbook.com/anime/news/legendary-shonen-jump-creator-breaks-silence-on-new-anime-return-after-20-years
@@ -727,7 +753,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[29] New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of 'Avengers: Doomsday' Post-Credits Scene
+[30] New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of 'Avengers: Doomsday' Post-Credits Scene
 Source: The Hollywood Reporter | Status: expanded | Words: 559
 Published: 2026-12-22T02:42:20+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870
@@ -761,7 +787,7 @@ Disney's "decision marks a positive step for independent cinemas and their commu
 "In an industry increasingly dominated by major theater chains and premium formats, this small Cortland cinema has demonstrated the power of creativity, community and a willingness to advocate for the moviegoing experience. What began with a few pieces of paper has become a remarkable reminder that even the smallest theaters can make a meaningful impact."
 
 ============================================================
-[30] Marvel Studios Reportedly Working on Iron Man 4 With Robert Downey Jr. Returning
+[31] Marvel Studios Reportedly Working on Iron Man 4 With Robert Downey Jr. Returning
 Source: ComicBook.com | Status: expanded | Words: 626
 Published: 2026-12-22T02:40:39+00:00
 URL: https://comicbook.com/movies/news/marvel-studios-reportedly-working-on-iron-man-4-with-robert-downey-jr-returning
@@ -791,7 +817,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] Netflix Officially Says Goodbye to Anya Taylor-Joy’s Psychological Thriller Masterclass
+[32] Netflix Officially Says Goodbye to Anya Taylor-Joy’s Psychological Thriller Masterclass
 Source: Collider | Status: summary_only | Words: 21
 Published: 2026-12-22T02:38:12+00:00
 URL: https://collider.com/anya-taylor-joy-split-leaving-netflix-january-2027
@@ -803,7 +829,7 @@ CONTENT / EXTRACTED DETAILS:
 Anya Taylor-Joy's 2016 psychological thriller Split, which costarred James McAvoy, is leaving Netflix, with December 31 your final day to watch.
 
 ============================================================
-[32] 5 Important Moments That Led to Beast’s Downfall and the Rise of the Chairman, Including One That Ties Into Avengers: Doomsday
+[33] 5 Important Moments That Led to Beast’s Downfall and the Rise of the Chairman, Including One That Ties Into Avengers: Doomsday
 Source: ComicBook.com | Status: expanded | Words: 1107
 Published: 2026-12-22T02:38:00+00:00
 URL: https://comicbook.com/comics/list/5-important-moments-that-led-to-beasts-downfall-and-the-rise-of-the-chairman-including-one-that-ties-into-avengers-doomsday
@@ -843,7 +869,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] 'Boston Blue’ Creator Reveals Why a ‘Prison Break’ Star Is Replacing a ‘Blue Bloods’ Actor
+[34] 'Boston Blue’ Creator Reveals Why a ‘Prison Break’ Star Is Replacing a ‘Blue Bloods’ Actor
 Source: Collider | Status: summary_only | Words: 24
 Published: 2026-12-22T02:30:12+00:00
 URL: https://collider.com/boston-blue-blue-bloods-recast-arturo-munoz-amaury-nolasco-explained
@@ -855,7 +881,7 @@ CONTENT / EXTRACTED DETAILS:
 Boston Blue co-creator Brandon Sonnier has explained why Prison Break star Amaury Nolasco took over the role of Arturo Muñoz from Juan Francisco Villa
 
 ============================================================
-[34] 5 Nintendo Games That Need a Special Edition Switch 2 Console After The Duskbloods
+[35] 5 Nintendo Games That Need a Special Edition Switch 2 Console After The Duskbloods
 Source: ComicBook.com | Status: expanded | Words: 1038
 Published: 2026-12-22T02:26:20+00:00
 URL: https://comicbook.com/gaming/list/5-nintendo-games-that-need-a-special-edition-switch-2-console-after-the-duskbloods
@@ -895,7 +921,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[35] Netflix’s 8-Episode Crime Thriller Beats ‘Ozark’ at Its Own Game
+[36] Netflix’s 8-Episode Crime Thriller Beats ‘Ozark’ at Its Own Game
 Source: Collider | Status: summary_only | Words: 20
 Published: 2026-12-22T02:13:12+00:00
 URL: https://collider.com/netflix-crime-thriller-beats-ozark-black-rabbit-series
@@ -907,7 +933,7 @@ CONTENT / EXTRACTED DETAILS:
 Jude Law and Jason Bateman star in Black Rabbit, Netflix’s eight-episode crime thriller inspired by New York City’s restaurant scene.
 
 ============================================================
-[36] 3 Elite Prime Video Series to Binge This Week (Dec 21-Dec 25)
+[37] 3 Elite Prime Video Series to Binge This Week (Dec 21-Dec 25)
 Source: Collider | Status: summary_only | Words: 21
 Published: 2026-12-22T02:11:12+00:00
 URL: https://collider.com/prime-video-shows-binge-december-21-2026
@@ -919,7 +945,7 @@ CONTENT / EXTRACTED DETAILS:
 12 Monkeys, Death Note, and Desperate Housewives make up our list of the best Prime Video shows to binge this week.
 
 ============================================================
-[37] Tom Holland Recalls "Horrendous" 'Spider-Man: Brand New Day' Edit After First Audience Test Screening
+[38] Tom Holland Recalls "Horrendous" 'Spider-Man: Brand New Day' Edit After First Audience Test Screening
 Source: Deadline | Status: expanded | Words: 414
 Published: 2026-12-22T02:10:07+00:00
 URL: https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288
@@ -945,7 +971,7 @@ He continued, "It was a real learning curve for me because my instincts were, &#
 Watch Tom Holland on Grill the Guest in the video below.
 
 ============================================================
-[38] 90 Day: Hunt For Love Finally Revealed The Truth About Emma’s Wig And Real Hair
+[39] 90 Day: Hunt For Love Finally Revealed The Truth About Emma’s Wig And Real Hair
 Source: CinemaBlend | Status: expanded | Words: 208
 Published: 2026-12-22T02:01:00+00:00
 URL: https://www.cinemablend.com/television/90-day-hunt-for-love-finally-revealed-the-truth-about-emmas-wig-and-real-hair
@@ -963,7 +989,7 @@ I was one of the first to say that Emma was a quality addition to the Hunt For L
 While I do have my issues with how 90 Day: Hunt For Love has handled other things this season , I'll give them some points back for giving 90 Day Fiancé fans what they want. I swear I cannot read any conversation online about Emma without someone commenting on her wig and wondering why she refuses to take it off.
 
 ============================================================
-[39] Gene Jankowski Dies: Former CBS President Was 92
+[40] Gene Jankowski Dies: Former CBS President Was 92
 Source: Deadline | Status: expanded | Words: 573
 Published: 2026-12-22T02:00:10+00:00
 URL: https://deadline.com/2026/12/gene-jankowski-dead-cbs-president-1237256258
@@ -991,7 +1017,7 @@ Jankowski, a lifelong Buffalo Bills fan, was predeceased in death by his wife of
 Donations in his name may be made to the American Film Institute.
 
 ============================================================
-[40] Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like 'Dallas,' Dies at 92
+[41] Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like 'Dallas,' Dies at 92
 Source: Variety | Status: expanded | Words: 632
 Published: 2026-12-22T02:00:00+00:00
 URL: https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083
@@ -1021,7 +1047,7 @@ Jankowski published his memoirs, &#x201C;Behind the Eye: My Life in Media,&#x201
 Jankowski is survived by his wife of 17 years, Lisa; his children, Carole Suarez, Wolf Entertainment COO Peter Jankowski, Judith Lyons and Jennifer Odlum; nine grandchildren and one great-grandson. Jankowski was predeceased by his wife of 45 years, Sally, who died in 2007.
 
 ============================================================
-[41] The Forgotten Series That Almost Derailed a Ghostbusters Spin-Off Is Finding Streaming Success After 40 Years
+[42] The Forgotten Series That Almost Derailed a Ghostbusters Spin-Off Is Finding Streaming Success After 40 Years
 Source: ComicBook.com | Status: expanded | Words: 682
 Published: 2026-12-22T01:50:00+00:00
 URL: https://comicbook.com/tv-shows/news/the-forgotten-series-that-almost-derailed-a-ghostbusters-spin-off-is-finding-streaming-success-after-40-years
@@ -1045,7 +1071,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Marvel's Wolverine Update Adds Surprise Movie Skin Variants
+[43] Marvel's Wolverine Update Adds Surprise Movie Skin Variants
 Source: ComicBook.com | Status: expanded | Words: 500
 Published: 2026-12-22T01:46:10+00:00
 URL: https://comicbook.com/gaming/news/marvels-wolverine-update-adds-surprise-movie-skin-variants
@@ -1073,7 +1099,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film &#038; TV Producers
+[44] Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film &#038; TV Producers
 Source: Deadline | Status: expanded | Words: 311
 Published: 2026-12-22T01:40:21+00:00
 URL: https://deadline.com/2026/12/writers-guild-canada-tentative-agreement-1237256149
@@ -1093,7 +1119,7 @@ The board of directors of the Canadian Media Producers Association will also hav
 The current deal for Canadian writers, story editors, and story consultants was put in place in May 2024, and had over a month before it expired on January 31, 2027. Today's announcement was a bit of a surprise as the expectation was the parties would hash out another three-year deal. However, similar to the four-year pacts the AMPTP made with the WGA as well as the DGA and SAG-AFTRA down here south of the 49th parallel, the decision was to get a bit unconventional to get the job down and put everyone a little more at ease.
 
 ============================================================
-[44] 'Avengers: Doomsday' Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity
+[45] 'Avengers: Doomsday' Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity
 Source: Variety | Status: expanded | Words: 328
 Published: 2026-12-22T01:33:26+00:00
 URL: https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046
@@ -1113,7 +1139,7 @@ Despite some drama surrounding the exclusivity, Marvel has had no trouble gettin
 Marvel's "Doomsday" sequel, "Avengers: Secret Wars," is slated for release on Dec. 17, 2027. Despite the tight turnaround, co-director Joe Russo said they haven't shot a frame of the film and that production is set to begin in the new year in London.
 
 ============================================================
-[45] Netflix Data Can Be Annoying, But Matt Damon Likes To Use It To Rip On Ben Affleck
+[46] Netflix Data Can Be Annoying, But Matt Damon Likes To Use It To Rip On Ben Affleck
 Source: CinemaBlend | Status: expanded | Words: 148
 Published: 2026-12-22T01:31:00+00:00
 URL: https://www.cinemablend.com/streaming-news/netflix-data-annoying-matt-damon-likes-to-use-it-rip-on-ben-affleck
@@ -1129,7 +1155,7 @@ So much of the buzz and footage of The Rip played up the duo acting together: th
 The Netflix cop thriller received praise from critics and filmmakers like Quentin Tarantino as well. Ben Affleck should be happy about that, and that he was only a few points behind his co-star. I mean, considering Damon's year in film included Christopher Nolan's hit The Odyssey , you'd think those numbers could be more weighted toward him at the end of the year.
 
 ============================================================
-[46] 5 '90s DC Villains That Can Get Even Bigger in the '20s Including DC's Mephisto
+[47] 5 '90s DC Villains That Can Get Even Bigger in the '20s Including DC's Mephisto
 Source: ComicBook.com | Status: expanded | Words: 1360
 Published: 2026-12-22T01:12:00+00:00
 URL: https://comicbook.com/comics/list/5-90s-dc-villains-that-can-get-even-bigger-in-the-20s-including-dcs-mephisto
@@ -1169,7 +1195,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[47] Richard Portnow Dies: 'The Sopranos' Actor Was 79
+[48] Richard Portnow Dies: 'The Sopranos' Actor Was 79
 Source: Deadline | Status: expanded | Words: 334
 Published: 2026-12-22T01:05:04+00:00
 URL: https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196
@@ -1195,7 +1221,7 @@ In 2005, he played Mayor Ed Koch in the TV movie Trump Unauthorized .
 Films in which Portnow is credited include Twins (1988), Havana (1990), Kindergarten Cop (1990), Father of the Bride (1991), Beethoven (1992), Sister Act (1992), Man of the House (1995), Seven (1995), Private Parts (1997), Mad City (1997), My Giant (1998), among many others.
 
 ============================================================
-[48] I Can’t Believe Arrow-Related Reason Stephen Amell Had His Burrito Order Denied
+[49] I Can’t Believe Arrow-Related Reason Stephen Amell Had His Burrito Order Denied
 Source: CinemaBlend | Status: expanded | Words: 189
 Published: 2026-12-22T01:01:00+00:00
 URL: https://www.cinemablend.com/television/arrow-related-reason-stephen-amell-burrito-order-denied
@@ -1209,240 +1235,6 @@ Stephen Amell may have left Starling City for the beach, but that doesn’t mean
 This was when Amell gave his order: a breakfast burrito with bacon and no cheese. So naturally, he was feeling a little hopeful at that point. Now, this is the part of the story where you’re thinking, 'This man is finally about to get his burrito.' Well, you’d be wrong. Just when the Arrow vet could likely taste the bacon, things took a turn when he gave his name:
 
 The actor isn’t mad at the response. However, it’s unclear if the man's reaction was because he didn’t believe it was actually Stephen Amell, or if he simply wasn’t a DC fan. Amell humorously (and fittingly) captioned the video, “No burrito for Green Arrow,” so it can be assumed he didn’t get his food in that instance.
-
-============================================================
-[49] TV Show Book Adaptations Arriving In 2027 So Far
-Source: Deadline | Status: expanded | Words: 4089
-Published: 2026-12-22T00:59:54+00:00
-URL: https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246
-------------------------------------------------------------
-SUMMARY:
-Several best-selling books will make way for returning TV shows and new ones in 2027. The final few weeks of the year have Season 3 of Prime Video's Maxton Hall wrapping up in addition to the premiere of Harry Potter &#38; The Sorcerer's Stone on HBO Christmas Day. Read on for more TV shows based […]
-
-CONTENT / EXTRACTED DETAILS:
-Several best-selling books will make way for returning TV shows and new ones in 2027.
-
-The final few weeks of the year have Season 3 of Prime Video's Maxton Hall wrapping up in addition to the premiere of Harry Potter & The Sorcerer's Stone on HBO Christmas Day.
-
-Read on for more TV shows based on books coming out at the end of 2026 and in 2027.
-
-Save Us by Mona Kasten Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
-
-The third season of Prime Video&#x2019;s Maxton Hall , now rolling out in December, is based on Mona Kasten&#x2019;s Save Us . This will be the final season of the television adaptation, starring Harriet Herbig Matten as Ruby Bell and Damian Hardung as James Beaufort. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; });
-
-Harry Potter and The Sorcerer&#x2019;s Stone by J.K. Rowling
-
-The first book in J.K. Rowling&#x2019;s 7-book series will come to the small screen in television form starting December 25, 2026. Season 2, based on The Chamber of Secrets , is already in the works as well.
-
-The Age of Innocence by Edith Wharton
-
-One of several Edith Wharton adaptations arriving in 2027, Netflix&#x2019;s The Age of Innocence will be the first on February 18 when it arrives on the streamer. The classic, Pulitzer Prize-winning novel&#x2019;s limited series adaptation comes from Emma Frost, who penned the scripts and will serve as showrunner and executive producer. Camila Morrone, Kristine Froseth and Ben Radcliffe lead the show as the star trio.
-
-Kennedy &#x2013; JFK: Coming of Age in the American Century, 1917-1956 by Frederik Logevall
-
-Netflix&#x2019;s Kennedy is based on Frederik Logevall&#x2019;s book, and the series adaptation hails from Chernin Entertainment, which is also behind The Age of Innocence . Michael Fassbender will star as patriarch Joe Kennedy Sr. Laura Donnelly, Nick Robinson, Joshua Melnick and more will also star as Rose Kennedy, Joe Kennedy Jr. and Jack Kennedy, respectively. The series will start streaming on Netflix March 25, 2027. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
-
-The third book in Elle Kennedy&#x2019;s Off Campus series, The Score , will serve as the foundation of Season 2 of Prime Video&#x2019;s hit hockey show. Dean (Stephen Kalyn) and Allie (Mika Abdalla) will step into the spotlight in Season 2, coming April 28, 2027.
-
-As Good As Dead by Holly Jackson
-
-The third book in Holly Jackson&#x2019;s A Good Girl&#x2019;s Guide To Murder trilogy will provide back bone to the third season of the Netflix show, which was shot consecutively in secret after Season 2 was completed . Emma Myers will return as Pip Fitz-Amobi in the deeper and darker installment.
-
-When He Was Wicked by Julia Quinn
-
-Julia Quinn&#x2019;s sixth book in her Bridgerton series will serve as the basis for Season 5 of the Shondaland and Netflix TV adaptation. The big twist on the plot is a gender-swapped version of Francesca&#x2019;s new love interest , Michaela Stirling, who is Michael Stirling in the books.
-
-Francesca&#x2019;s (Hannah Dodd) first husband John Stirling (Victor Ali) unfortunately passed away from a sudden illness and bad headache in Season 4, which told the class divided love story of Benedict (Luke Thompson) and Sophie (Yerin Ha).
-
-The first book in Elsie Silver&#x2019;s Rose Hill quartet will serve as the foundation for Prime Video&#x2019;s television adaptation of the series. Rose Hill follows best friends and neighbors West Belmont, a rancher with commitment issues, and brooding record label owner Ford Grant, aka Forbes&#x2019; &#x201C;World&#x2019;s Hottest Billionaire,&#x201D; who&#x2019;s long carried a torch for West&#x2019;s sister, Rosie. And when country-pop star Skylar Stone breezes into their rugged mountain town, the heat gets turned way up in this romantic family drama.
-
-The cast includes Jake Weary, Sean O&#x2019;Pry, Hannah Galway, Sadie Dickerson, Siobhan McGroarty, Sophia Reid-Gantzert, West Mulholland, Gigi Zumbado, and Curtis Hamilton.
-
-Returning and New Book-to-TV Adaptations in the Works:
-
-Below find a list of book adaptations in progress from early stages such as casting to production:
-
-TV Adaptations Released in 2026:
-
-His & Hers - Netflix, Based on Alice Feeney's Novel Of Same Name blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid2' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; });
-
-Set in Atlanta, Tessa Thompson stars as Anna, a news anchor pulling away from her job, friends and family until a murder in her hometown of Dahlonega gets her attention. Detective Jack Harper (Jon Bernthal) starts to suspect her when she flocks to the scene and searches for answers. It's his side vs. hers, and someone is lying.
-
-Tell Me Lies Season 3 - Hulu, Based on Carola Lovering's Book Of Same Name
-
-Season 3 of Belletrist's series adaptation of Carola Lovering's Tell Me Lies will arrive on Hulu Jan. 13. Showrunner Meagan Oppenheimer hinted at a time jump at the end of Season 2, but rest assured the same fraught dynamics will be on full display.
-
-The Seven Dials Mystery by Agatha Christie - Netflix
-
-Netflix will release the three-part series adaptation of Agatha Christie&#x2019;s The Seven Dials Mystery Jan. 15. Starring Mia McKenna-Bruce as determined detective Lady Eileen &#x2018;Bundle&#x2019; Brent, the series centers on a practical joke gone wrong at a lavish country house party. The series also stars Helena Bonham Carter, Corey Mylchreest, Ed Bluemel, Martin Freeman, Nabhaan Rizwan and more.
-
-A Knight of the Seven Kingdoms - HBO Max, Based on George R. R. Martin's The Hedge Knight
-
-A Knight of the Seven Kingdoms , which spans six episodes, is based on George R. R. Martin's prequel novella that is set in the world of A Song of Ice and Fire &#x2014; which lent itself to House of the Dragon . The series premieres January 18.
-
-Finding Her Edge by Jennifer Iacopelli
-
-For fans missing Heated Rivalry , Jennifer Iacopelli's Finding Her Edge provides the basis for Netflix's next figure-skating show. Not the same as hockey, but that ice sports world is likely to surge after the success of the Crave and HBO Max series starring Connor Storrie and Hudson Williams. Finding Her Edge launched Jan. 22 on Netflix, and the show was swiftly renewed for a second season following the show's arrival on the streamer.
-
-The Lincoln Lawyer , Season 4, Based on The Law of Innocence
-
-Season 4 of The Lincoln Lawyer , which arrived Feb. 5, is largely based on the sixth book in Michael Connelly's series. The show stars Manuel Garcia-Rulfo as Mickey Haller. The series is streaming on Netflix. It has been renewed for a Season 5 .
-
-Bridgerton Season 4 - Netflix, Based on Julia Quinn's An Offer From A Gentleman
-
-Benedict (Luke Thompson) and Sophie's (Yerin Ha) love story will take center stage after Penelope Featherington (Nicola Coughlan) and Colin Bridgerton (Luke Newton) went from friends to lovers in Season 3. Season 4 will get the split treatment just as Season 3 did, with Part 1 debuting Jan. 29 on Netflix followed by Part 2 Feb. 26.
-
-The Night Agent Season 3, Netflix
-
-Netflix's The Night Agent , which returns with a third season Feb. 19, is originally based on Matthew Quirk's bestselling political novel. The ongoing seasons have expanded beyond the novel, and the show will end with its fourth and final season .
-
-The Last Thing He Told Me Season 2 - Apple TV, Based on The First Time I Saw Him by Laura Dave blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid3' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
-
-The Last Thing He Told Me Season 2 arrives on Apple TV Feb. 20 . The show's second season will take its lead from Laura Dave's new sequel novel, The First Time I Saw Him , which publishes Jan. 6, giving readers and watchers plenty of time to catch up ahead of premiere. Judy Greer has joined Season 2 , as have Rita Wilson and more.
-
-Vladimir , Based on Julia May Jonas' Novel of the Same Name, Created by Jonas
-
-Leo Woodall and Rachel Weisz will lead Vladimir , created, written and executive produced by Jonas . Bad Sisters showrunner Sharon Horgan also executive produces the limited series adaptation. Additional cast include John Slattery, Ellen Robertson, Jessica Henwick as Cynthia.Matt Walsh, Kayli Carter, Miriam Silverman, Mallori Johnson, Tattiawna Jones and Louise Lambert.
-
-Outlander , Season 8 - Starz , Based on Diana Gabaldon's Series
-
-The final season of Starz's Outlander arrives in March. The show is based on Diana Gabaldon's hugely popular historical fantasy series that spans nine novels and two novellas.
-
-Scarpetta - Prime Video, Based on Patricia Cornwell's Book Series
-
-Prime Video's Nicole Kidman-starring Scarpetta landed a two-season order at the streamer. Kidman will star as the titular Kay Scarpetta, a medical examiner whose attention to detail and steady hand allow her to speak up for victims and unmask a serial killer. Scarpetta arrives in March.
-
-Virgin River , Season 7, Based on Robyn Carr's Book Series
-
-The seventh season of Virgin River , based on Robyn Carr's 20-book series, arrives March 12 on Netflix .
-
-Imperfect Women by Araminta Hall
-
-Psychological thriller series Imperfect Women , based on Araminta Hall's book, will premiere March 18 on Apple TV+ with two episodes. The series has eight episodes total, and cast includes Kerry Washington, Elisabeth Moss and Kate Mara as well as Joel Kinnaman, Corey Stoll, Leslie Odom Jr., Audrey Zahn, Jill Wagner, Rome Flynn, Sheryl Lee Ralph, Violette Linnz, Indiana Elle, Jackson Kelly, Keith Carradine, Ana Ortiz and Wilson Bethel.&#xA0;Annie Weisman created the series for television.
-
-Margo's Got Money Troubles - Apple TV, Based on Rufi Thorpe's Novel of the Same Name
-
-Elle Fanning stars as Margo, a single mom who dropped out of college to raise her child and found a new source of income in the process &#x2014; OnlyFans. In the Apple TV show based on Rufi Thorpe's best-selling novel, Michelle Pfeiffer stars as Margo's mother Shyanne, and Nick Offerman will portray her father, former professional wrestler, Jinx. The star-studded cast doesn't stop there. Margo's Got Money Troubles debuts April 15.
-
-Prime Video's The House of Spirits , Based on Isabel Allende's Novel
-
-Fernanda Urrejola, Eva Longoria, FilmNation and studio Fabula are behind the TV series adaptation of Isabel Allende's most popular novel. It will premiere on the streamer April 29.
-
-Prime Video's Off Campus, Season 1, Based on The Deal by Elle Kennedy
-
-Prime Video's much anticipated television series adaptation of Off Campus will debut its first season May 13, with all episodes dropping at once . Created by Louisa Levy,&#xA0; Off Campus &#xA0;follows an elite ice hockey team and the women in their lives, as they navigate coming of age. Season One follows the sexy and fun &#x201C;opposites attract&#x201D; romance between quiet songwriter, Hannah, and Briar University&#x2019;s all-star hockey athlete, Garrett. The show received an early renewal for Season 2 ahead of its premiere.
-
-Good Girl, Bad Blood by Holly Jackson
-
-The second book in Holly Jackson's A Good Girl's Guide to Murder trilogy has inspired Season 2 of the BBC and Netflix tv series , which launches May 27 on the streamer. Emma Myers returns as Pippa Fitz-Amobi with her best friend Cara (Asha Banks) and boyfriend Ravi Singh (Zain Iqbal) by her side as a new murder mystery case presents itself.
-
-Every Summer After by Carley Fortune
-
-Carley Fortune's Every Summer After has been adapted into the Prime Video series, Every Year After , which premiered with all eight episodes on June 10 . Sadie Soverall and Matt Cornett will play central couple Percy and Sam.
-
-The show was renewed for a second season, based on Carley Fortune's One Golden Summer , at Prime Video's Obsessed Fest.
-
-Little House on the Prairie by Laura Ingalls Wilder
-
-Netflix's series adaptation of Laura Ingalls Wilder's Little House on the Prairie books debuted on Netflix with its first season July 9. The series has already been renewed for a second season ahead of its launch. Showrun by Rebecca Sonnenshine, the series stars Alice Halsey ( Lessons in Chemistry ) as Laura Ingalls, Skywalker Hughes as her older sister Mary, Luke Bracey as Pa, and Crosby Fitzgerald as Ma.
-
-Season 2, based on On the Banks of Plum Creek , is in production now.
-
-The Five Star Weekend by Elin Hilderbrand
-
-The Five-Star Weekend by Elin Hilderbrand's television adaptation will arrive July 9 on Peacock with all eight episodes. This is another adaptation starring Jennifer Garner as main character Hollis Shaw, a famous chef who invites different friends from throughout her life to the titular weekend after she suffers a horrible loss.
-
-The Five Star Weekend was officially renewed for a Season 2 in August .
-
-Season 2 of Netflix's Ransom Canyon , stars Minka Kelly, Josh Duhamel, Jack Shumacher, Marianly Tejada, Casey W. Johnson, Garrett Wareing, Lizzy Greene and more. Steve Howey, Patricia Clarkson, Heidi Engerman and more have boarded Season 2, which will extend the story taken from the novel of the same name in Thomas' series. Season 2 arrived July 23.
-
-My Life With the Walter Boys Season 3, Netflix
-
-My Life With the Walter Boys is based on Ali Novak's original novel of the first name, and while Novak published a sequel book, My Return to the Walter Boys in 2025, that follow-up takes a different path from the show. Season 3 arrived on the streamer August 6, and Novak announced a third novel in the universe shortly before premiere. A fourth season is now in production.
-
-The Shards by Brett Eason Ellis - FX, Hulu & Disney+
-
-Bret Easton Ellis' horror novel has been adapted by Ryan Murphy into a TV show starring Homer Gere, Kaia Gerber, Graham Campbell, Igby Rigney, Evan Rachel Wood, Hayes Warner, Wes Bentley and more. The adaptation debuted August 5.
-
-Hugh Howey's Silo Trilogy - Wool, Shift and Dust , Apple TV
-
-Season 3 of Apple TV's Silo , based on Hugh Howey's trilogy, will debut July 3 on the streamer with the finale coming Sept. 4. The series will end with its fourth season .
-
-Hello Sunshine's and Apple TV's series adaptation of Lucky by Marissa Stapley will premiere July 15 with the finale arriving August 19. The show stars Anya Taylor-Joy as the titular protagonist, a young woman raised by a con artist (Timothy Olyphant). She has complex relationships with Annette Bening's mob boss Priscilla and her husband (portrayed by Drew Starkey). Aunjanue Ellis-Taylor will star as Agent Billie Rand.
-
-Blake Crouch's science fiction best-seller, Dark Matter , transformed into a TV series with season one arriving on Apple TV in May 2024. The second season will arrive on the streamer two years after it was renewed , with the first episode debuting Aug. 28 .
-
-A Tale of Two Cities by Charles Dickens
-
-Kit Harrington leads MGM+'s series adaptation of Charles Dickens' 1859 novel, A Tale of Two Cities , starring as attorney Sydney Carton, who agrees to defend Charles Darnay (Fran&#xE7;ois Civil) at the ask of Lucie Manette (Mirren Mack). The first episode premiered Sunday, Sept. 6 with new ones dropping weekly.
-
-E ast of Eden by John Steinbeck
-
-Zoe Kazan's modern take on John Steinbeck's classic East of Eden , published in 1952, will come to Netflix Oct. 1, four years after its development was initially confirmed. Florence Pugh will star as Cathy Ames, antiheroine of the story, with Tracy Letts playing Cyrus Trask, Martha Plimpton playing Faye, Ciar&#xE1;n Hinds playing Samuel Hamilton, Joseph Zada ( We Were Liars , The Hunger Games ) playing Cal Trask and Joe Anders playing Aron Trask. Christopher Abbott will play Adam Trask, Mike Faist will portray Charles Trask and Hoon Lee will play Lee. Kazan's grandfather Elia Kazan directed the 1955 East of Eden movie. She wrote the screen adaptation of the novel and serves as co-showrunner alongside Jeb Stuart.
-
-Stephen King's 1974 horror novel is getting a TV series adaptation on Prime Video from Mike Flanagan. Summer H. Howell will take on the role of the titular teen telekinetic in the show, which comes out on Prime Video Oct. 7.
-
-Rivals by Jilly Cooper blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid6' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
-
-Season 2 of Hulu and Disney+'s Rivals will premiere with the first three episodes Wednesday, November 11. Though Rivals is the title of the second book in the Dame Jilly Cooper's series, it is often read first or alongside the rest of the series, The Rutshire Chronicles .
-
-The Good Daughter by Karin Slaughter
-
-The Good Daughter by Karin Slaughter is getting a television adaptation on Peacock from Slaughter herself, who showruns and executive produces in addition to writing. Centered around the unbreakable bond between two resilient, funny, difficult sisters portrayed by Rose Byrne and Meghann Fahy, the show also stars Jake McDorman, Brendan Gleeson, Harper Steele, Olivia Williams, Paula Malcolmson and Michael Dorman. The Good Daughter premieres with all episodes on Peacock November 12.
-
-The Titan's Curse by Rick Riordan
-
-Season 3 of Disney's Percy Jackson and the Olympians will be based on the never-before-adapted third book in Rick Riordan's original quintet of books about the son of Poseidon. The first two books were made into films in the 2010s, but the tv show is about to embark upon uncharted territory come November 20 when the new season arrives on Disney+.
-
-Kate Myers' best-selling novel Excavations has been adapted into Dig , a comedy arriving on Peacock November 23. The series stars Amy Poehler, Hugh Laurie, Geraldine Viswanathan, Antonia Thomas and Fina Strazza. Guest cast include Kayvan Novak, Jon Pointing and Bonita Friedericy.
-
-Pride and Prejudice Series at Netflix, Based on Jane Austen's Book
-
-Netflix's Pride and Prejudice series, created by bestselling author Dolly Alderton and Euros Lyn ( Heartstopper ) will hit the small screen Dec. 3. The six-part series will star Emma Corrin as Elizabeth Bennett, Jack Lowden as Mr. Darcy, Olivia Colman as Mrs. Bennett, Rufus Sewell as Mr. Bennett, Jamie Demetriou as Mr. Collins, Daryl McCormack as Mr. Bingley, Louis Partridge as Mr. Wickham, Fiona Shaw as Lady Catherine de Bourgh, Freya Mavor as Jane Bennett, Rhea Norwood as Lydia Bennett, Siena Kelly as Caroline Bingley, and Hopey Parish and Hollie Avery as Mary and Kitty Bennet in their screen debuts.
-
-Find some of the big book-to-series adaptations of 2025 below.
-
-Long Bright River - Peacock - March
-
-Based on the best-selling book by Liz Moore, Long Bright River &#x2019;s television adaptation arrived on Peacock in March. The show stars Amanda Seyfried in the role of Michaela &#x201C;Mickey&#x201D; Fitzpatrick.
-
-Ransom Canyon - Netflix - April
-
-Ransom Canyon by Jodi Thomas was adapted into a ten-episode season of television that is now streaming on Netflix. Starring Josh Duhamel and Minka Kelley, the show also follows two other romances in the small Texas town, with the addition of a murder mystery "spine" as showrunner and creator April Blair called the element of investigating the death of Duhamel's rancher Staten Kirkland's son.
-
-Forever by Judy Blume - Netflix - May 8 blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid7' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
-
-Judy Blume's Forever , published 50 years ago, has been reimagined by producer, creator and showrunner Mara Brock Akil. The show stars Lovie Simone as Keisha Clark and Michael Cooper Jr. as Justin Edwards, a respective up and coming track and field star with good grades and a basketball player who&#x2019;s really a nerd in an athlete&#x2019;s body. The pair&#x2019;s flame that kindles throughout the show reflects the strong feelings of first love that many teenagers experience.
-
-We Were Liars by E. Lockhart - Season 1 on Prime Video - June 18
-
-Apple TV+'s adaptation of Hugh Howey's novels will return with a Season 2 in November. The show stars Rebecca Ferguson, Common, Harriet Walter, Chinza Uche, Avi Nash, Alexandria Riley, Shane McRae, Remmie Milner, Clare Perkins, Billy Postlethwaite, Rick Gomez, Caitlin Zoz, Tanya Moodie and Iain Glen. with Steve Zahn joining the cast for Season 2.
-
-The Buccaneers by Edith Wharton - Apple TV+ - June 18, 2025
-
-Season 2 of Apple TV+'s The Buccaneers will arrive this summer , and Leighton Meester has joined the cast. Based on the book by Edith Wharton, which was published with multiple versions that end differently, the show's first season followed a group of five girls led by Nan (Kristine Fr&#xF8;seth) who venture to England from their American homes during the Gilded Age, exemplifying the culture clash between the two countries.
-
-The Summer I Turned Pretty Season 3 ( We'll Always Have Summer by Jenny Han ) - Prime Video - July 16
-
-The third and final season of Prime Video's The Summer I Turned Pretty is slated to come out July 16 with a bonus amount of episodes to bring the adaptation of Jenny Han's beloved book trilogy to a conclusion. The third installment of the YA coming-of-age series, based in We'll Always Have Summer , will unfold in a whopping 11 episodes, one of which will be directed by Han. Season 1 had seven episodes, which all dropped on the streamer at once, and Season 2 had eight, which released week to week after the first three rolled out on premiere day.
-
-Washington Black by Esi Edugyan - Hulu - July 23
-
-Washington Black will follow the 19 th -century journey of George Washington &#x201C;Wash&#x201D; Black, an 11-year-old boy born on a sugar plantation in Barbados. Wash&#x2019;s scientific skill and genius set him up for an interesting and unexpected destiny. Forced to flee his home, he sets out on an expedition across the globe, encountering all kinds of people and characters. The series will star Ernest Kingsley Jr. as Washington Black, Ruper Graves as Mr. Goff, Iola Evans as Tanna Goff, Edward Bluemel as William McGee, Sharon Duncan Brewster as Miss Angie, Eddie Karanga as Young Washington Black, Tom Ellis as Tith and Sterling K. Brown as Medwin.
-
-My Life With the Walter Boys by Ali Novak - Season 2, Netflix, August
-
-After a popular first season on Netflix adapted from Ali Novak's novel that gained traction on Wattpad, My Life With the Walter Boys is in the midst of production on a second season, though the first season did tackle all the book material. Novak is writing another Walter Boys novel called My Return to the Walter Boys , but the show's second season won't be connected with that book.
-
-All Her Fault - Peacock - Nov. 6 , Based on Andrea Mara's Novel blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid8' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
-
-Peacock's strong hit series All Her Fault , starring Sarah Snook, Dakota Fanning and Jake Lacy among others, arrived on the streamer at the beginning of November. The story follows Marissa (Snook), whose son goes missing after a playdate. When Snook's character shows up to pick up her son Milo (Duke McCloud), she doesn't recognize the lady at the front door, and the woman doesn't have Milo.
-
-Percy Jackson and the Olympians Season 2 (The Sea of Monsters ) - December 10
-
-Rick Riordan's Percy Jackson and the Olympians series Season 2 will be based on the events found in the second book of the original quintet: The Sea of Monsters . Season 2 of the Greek mythology-grounded fictional series will arrive on Disney+ in 2025 . New casting additions that have been made ahead of the continuation of Percy, Grover and Annabeth's story include Daniel Diemer&#xA0;as Percy&#x2019;s half-brother Tyson , a Cyclops, Tamara Smart&#xA0; as Thalia Grace , daughter of Zeus, Andra Day as Annabeth&#x2019;s mother&#xA0; the goddess Athena and Courtney B. Vance &#xA0;as the god of skies and thunder, Zeus. Vance&#xA0; will take over &#xA0;from the late Lance Reddick&#xA0; who died shortly after the release of the first season.
-
-Thank the gods, Disney renewed the Greek mythology-based YA series for a third season , which will likely follow the events of Riordan's The Titan's Curse , ahead of the Season 2 premiere on Disney+.
 
 ============================================================
 [50] Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!
