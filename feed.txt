@@ -1,9 +1,29 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-22T16:07:40.825Z
+Last Updated: 2026-12-22T16:13:38.392Z
 Website: https://tapseen.com
 
 ============================================================
-[1] With 'Avengers: Doomsday,' Disney Launches Tie-Ins Across 10 Video Games — the 'Largest Theatrical Gaming Initiative' in Marvel History
+[1] 'Ted' &#038; 'Parenthood' Star Max Burkholder Leads Pilot Dramedy 'Before The Drugs Kick In'
+Source: Deadline | Status: expanded | Words: 290
+Published: 2026-12-22T16:12:00+00:00
+URL: https://deadline.com/2026/12/ted-parenthood-max-burkholder-pilot-before-drugs-kick-in-1237256071
+------------------------------------------------------------
+SUMMARY:
+EXCLUSIVE: Max Burkholder (Ted series) is set to star in Before The Drugs Kick In, a half-hour comedy-drama pilot written and executive-produced by Mike Lemme, based on his one-woman show that premiered at the 2023 Edinburgh Fringe Festival. Directed and executive-produced by Jen Stafford, the independent pilot, produced by Next Door Pictures, has completed post-production […]
+
+CONTENT / EXTRACTED DETAILS:
+EXCLUSIVE : Max Burkholder ( Ted series) is set to star in Before The Drugs Kick In , a half-hour comedy-drama pilot written and executive-produced by Mike Lemme, based on his one-woman show that premiered at the 2023 Edinburgh Fringe Festival.
+
+Directed and executive-produced by Jen Stafford, the independent pilot, produced by Next Door Pictures, has completed post-production following a May shoot in New York and New Jersey, with plans to take the project to market in early 2027.
+
+Burkholder stars as Bobby, "a struggling stand-up comedian whose life takes an unexpected turn when Amy (Jasmine Di Angelo, New Girl ), a newly single 37-year-old stranger, hands him the keys to her upscale West Village apartment." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; }); Related Stories News 'Doomsday' Ties With 'Brand New Day' As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday - Box Office Documentary OWN To Premiere 'The Lorraine' On MLK Jr. Day Weekend, Documentary About Historic Motel Where Civil Rights Leader Was Slain
+
+According to producers, "the series offers a fresh take on the classic New York coming-of-age story, exploring the power of comedy, theatre, imagination, and friendship as lifelines in a world increasingly defined by societal expectations. Blending dark humor with an unflinching look at mental health, Before The Drugs Kick In explores how art can emerge from life's most difficult moments. " blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Burkolder is represented by Paradigm Talent Agency and Trademark Talent. Stafford is represented by Gravity Squared Entertainment for TV/film and Greenpoint Pictures commercially.
+
+============================================================
+[2] With 'Avengers: Doomsday,' Disney Launches Tie-Ins Across 10 Video Games — the 'Largest Theatrical Gaming Initiative' in Marvel History
 Source: Variety | Status: expanded | Words: 657
 Published: 2026-12-22T16:06:21+00:00
 URL: https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866
@@ -37,13 +57,13 @@ MARVEL Contest of Champions: The Empire of Doom Saga marks the largest event in 
 MARVEL Puzzle Quest: The introduction of its six-star Doctor Doom key art has generated one of the game&#x2019;s most engaged and enthusiastic community responses of 2026.
 
 ============================================================
-[2] 'Doomsday' Ties With 'Brand New Day' As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday - Box Office
+[3] 'Doomsday' Ties With 'Brand New Day' As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday - Box Office
 Source: Deadline | Status: expanded | Words: 229
 Published: 2026-12-22T16:03:10+00:00
 URL: https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529
 ------------------------------------------------------------
 SUMMARY:
-In a contest of Marvel tying with Marvel, Avengers: Doomsday crossed $1 billion worldwide on Monday, making it the second-fastest movie to pull that off alongside Spider-Man: Brand New Day. Both movies crossed the $1B mark in six days (versus 2019's Avengers: Endgame which opened to $1.22B in five days; essentially its global weekend). Doomsday […]
+In a contest of Marvel tying with Marvel, Avengers: Doomsday crossed $1 billion worldwide on Monday, making it the second-fastest movie to pull that off alongside Sony/Marvel's Spider-Man: Brand New Day. Both movies crossed the $1B mark in six days (versus 2019's Avengers: Endgame which opened to $1.22B in five days; essentially its global opening […]
 
 CONTENT / EXTRACTED DETAILS:
 In a contest of Marvel tying with Marvel, Avengers: Doomsday crossed $1 billion worldwide on Monday, making it the second-fastest movie to pull that off alongside Spider-Man: Brand New Day. Both movies crossed the $1B mark in six days (versus 2019's Avengers: Endgame which opened to $1.22B in five days; essentially its global weekend).
@@ -53,7 +73,7 @@ Doomsday accomplishes this feat after a record Monday of $47.1M in North America
 We'll have the updated global cume on Doomsday in a bit when Disney makes it public, as it's substantially higher than $1B. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[3] Star Wars: Knights of the Old Republic Remake Has The Chance To Improve The Weakest Parts of the Series
+[4] Star Wars: Knights of the Old Republic Remake Has The Chance To Improve The Weakest Parts of the Series
 Source: ComicBook.com | Status: expanded | Words: 889
 Published: 2026-12-22T16:00:00+00:00
 URL: https://comicbook.com/gaming/feature/star-wars-knights-of-the-old-republic-remake-has-the-chance-to-improve-the-weakest-parts-of-the-series
@@ -87,7 +107,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] OWN To Premiere ‘The Lorraine’ On MLK Jr. Day Weekend, Documentary About Historic Motel Where Civil Rights Leader Was Slain
+[5] OWN To Premiere ‘The Lorraine’ On MLK Jr. Day Weekend, Documentary About Historic Motel Where Civil Rights Leader Was Slain
 Source: Deadline | Status: expanded | Words: 742
 Published: 2026-12-22T16:00:00+00:00
 URL: https://deadline.com/2026/12/the-lorraine-own-premiere-1237254102
@@ -121,7 +141,7 @@ The documentary is produced for OWN by Submarine Deluxe. Producers are Dan Braun
 Watch the trailer for The Lorraine here:
 
 ============================================================
-[5] ‘American Gladiators’ Renewed For Season 2 At Amazon
+[6] ‘American Gladiators’ Renewed For Season 2 At Amazon
 Source: Deadline | Status: expanded | Words: 468
 Published: 2026-12-22T16:00:00+00:00
 URL: https://deadline.com/2026/12/american-gladiators-renewed-season-2-amazon-1237256172
@@ -153,7 +173,7 @@ The second season will premiere all ten episodes on January 27, having previousl
 &#x201C;For season two of American Gladiators, we&#x2019;re doing something traditional sports can&#x2019;t. We&#x2019;re dropping all ten episodes at once, so fans can go from premiere episode to championship finale in a single weekend,&#x201D; said Barry Poznick. &#x201C;No waiting. Come for the spectacle. Stay for the sport.&#x201D;
 
 ============================================================
-[6] Seth Green, Ashley Greene Rom-Com 'Grace Period' From Director Peter Facinelli Lands Release (Exclusive)
+[7] Seth Green, Ashley Greene Rom-Com 'Grace Period' From Director Peter Facinelli Lands Release (Exclusive)
 Source: The Hollywood Reporter | Status: expanded | Words: 481
 Published: 2026-12-22T16:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/grace-period-seth-green-ashley-greene-facinelli-release-1236782012
@@ -177,7 +197,7 @@ Adds director and producer Facinelli, " Grace Period is a refreshingly honest co
 Jessica Lacy of Gersh negotiated the deal on behalf of the filmmakers, while Alex Peters of Brainstorm Media negotiated for the distributor.
 
 ============================================================
-[7] Box Office Studio Report Card: A24 Shines and Warner Bros. Flops Amid a Year of Major Studio Successes
+[8] Box Office Studio Report Card: A24 Shines and Warner Bros. Flops Amid a Year of Major Studio Successes
 Source: Variety | Status: expanded | Words: 1491
 Published: 2026-12-22T16:00:00+00:00
 URL: https://variety.com/2026/film/box-office/box-office-office-winners-losers-a24-warner-bros-flops-1236971797
@@ -209,7 +229,7 @@ Highs: &#x201C;Backrooms,&#x201D; &#x201C;You Can See Everything,&#x201D; &#x201
 Highs: &#x201C;Michael,&#x201D; &#x201C;The Hunger Games: Sunrise on the Reaping,&#x201D; &#x201C;Fall 2: Deadpoint&#x201D; Lows: &#x201C;Greenland 2: Migration,&#x201D; &#x201C;Mutiny&#x201D; Takeaway: After an unprecedented losing streak in 2024 and a too quiet run in 2025, Lionsgate finally rebounded and delivered two of the biggest movies in studio history. &#x201C;Michael&#x201D; beat the odds &#x2014; almost every other studio passed on the film given the controversy surrounding Michael Jackson &#x2014; to become the highest-grossing biopic ever and the first to clear $1 billion globally. &#x201C;The Hunger Games: Sunrise on the Reaping&#x201D; powered the Thanksgiving corridor and revived the studio&#x2019;s most important franchise. Nobody remembers Gerard Butler&#x2019;s &#x201C;Greenland 2: Migration&#x201D; and Jason Statham&#x2019;s &#x201C;Mutiny,&#x201D; but who cares, when there&#x2019;s much more money to be made in Panem? Grade: A
 
 ============================================================
-[8] Katherine LaNasa and Fran Drescher to Be Honored at Inaugural SHE Media Illuminate Awards (EXCLUSIVE)
+[9] Katherine LaNasa and Fran Drescher to Be Honored at Inaugural SHE Media Illuminate Awards (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 454
 Published: 2026-12-22T16:00:00+00:00
 URL: https://variety.com/2026/awards/columns/katherine-lanasa-fran-drescher-honored-she-media-illuminate-awards-1236982218
@@ -235,7 +255,7 @@ Drescher will receive the Icon Award from &#x201C;Abbott Elementary&#x201D; star
 Variety and SHE Media are both owned by the Penske Media Corporation.
 
 ============================================================
-[9] New One Piece Movie Will Reveal More God Valley Incident Secrets
+[10] New One Piece Movie Will Reveal More God Valley Incident Secrets
 Source: ComicBook.com | Status: expanded | Words: 611
 Published: 2026-12-22T15:56:39+00:00
 URL: https://comicbook.com/anime/news/new-one-piece-movie-will-reveal-more-god-valley-incident-secrets
@@ -261,7 +281,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] Robert Eggers Says ‘Werwulf’ Explores “The Horror Of Humanity” &#038; Is “Mercilessly Bleak,” Reveals His Charles Dickens Adaptation Fell Apart
+[11] Robert Eggers Says ‘Werwulf’ Explores “The Horror Of Humanity” &#038; Is “Mercilessly Bleak,” Reveals His Charles Dickens Adaptation Fell Apart
 Source: The Playlist | Status: summary_only | Words: 100
 Published: 2026-12-22T15:54:01+00:00
 URL: https://theplaylist.net/robert-eggers-werwulf-horror-of-humanity-charles-dickens-adaptation-20261222
@@ -273,7 +293,7 @@ CONTENT / EXTRACTED DETAILS:
 This Christmas, audiences will be able to experience the latest grim horror film, " Werwulf ," from auteur filmmaker Robert Eggers as he looks to give us a very unique take on the werewolf lore by mixing satanism and witchcraft elements. He also did extensive research on the origins of the mainstay horror creature and was able to apply some very interesting narrative takes alongside the brutal stuff you'd expect from one of his movies. Continue reading Robert Eggers Says ‘Werwulf’ Explores “The Horror Of Humanity” & Is “Mercilessly Bleak,” Reveals His Charles Dickens Adaptation Fell Apart at The Playlist.
 
 ============================================================
-[11] 'Count My Lies' Starring Lindsay Lohan, Shailene Woodley &#038; Kit Harrington Gets Hulu Release Date
+[12] 'Count My Lies' Starring Lindsay Lohan, Shailene Woodley &#038; Kit Harrington Gets Hulu Release Date
 Source: Deadline | Status: expanded | Words: 283
 Published: 2026-12-22T15:44:06+00:00
 URL: https://deadline.com/2026/12/count-my-lies-release-date-lindsay-lohan-hulu-1237256497
@@ -291,7 +311,7 @@ Katherine LaNasa, Lou Diamond Phillips and Sophia Bush recur in the series. Watc
 Count My Lies is created by former This Is Us executive producers/co-showrunners Isaac Aptaker and Elizabeth Berger. Aptaker and Berger write, executive produce via The Walk-Up Company and serve as showrunners. Also executive producing are Lohan, Woodley and Scott Morgan of The Walk-Up Company, along with Antonio Campos. Stava is a producer. The series is produced by 20th Television, part of Disney TV Studios, where Aptaker, Berger and their The Walk-Up Company are under an overall deal.
 
 ============================================================
-[12] One of the X-Men's Most Famous Romances Doesn't Hold Up, and the MCU Should Take Note
+[13] One of the X-Men's Most Famous Romances Doesn't Hold Up, and the MCU Should Take Note
 Source: ComicBook.com | Status: expanded | Words: 1383
 Published: 2026-12-22T15:37:00+00:00
 URL: https://comicbook.com/comics/feature/one-of-the-x-mens-most-famous-romances-doesnt-hold-up-and-the-mcu-should-take-note
@@ -329,7 +349,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] Brad Pitt And Angelina’s Divorce Is Finalized Now, But He (Allegedly) Has One Regret
+[14] Brad Pitt And Angelina’s Divorce Is Finalized Now, But He (Allegedly) Has One Regret
 Source: CinemaBlend | Status: expanded | Words: 182
 Published: 2026-12-22T15:31:21+00:00
 URL: https://www.cinemablend.com/movies/brad-pitt-angelina-divorce-is-finalized-he-allegedly-has-one-regret
@@ -345,7 +365,7 @@ It sounds like Pitt regrets how the A-list fame shared between him and Jolie aff
 The situation certainly seems complicated, especially with each of Jolie and Pitt's children having their own feelings on their famous parents' split. They have six children in total, each of whom might have different feelings about reconciling with their father. He's seemingly got regrets about what went down, but only time will tell if they find a way back to each other.
 
 ============================================================
-[14] David Corenswet Talks ‘Mr. Irrelevant’ &#038; Why He’s Betting ‘Man Of Tomorrow’ Will Be Better Than ‘Superman’ [Interview]
+[15] David Corenswet Talks ‘Mr. Irrelevant’ &#038; Why He’s Betting ‘Man Of Tomorrow’ Will Be Better Than ‘Superman’ [Interview]
 Source: The Playlist | Status: summary_only | Words: 94
 Published: 2026-12-22T15:30:51+00:00
 URL: https://theplaylist.net/david-corenswet-mr-irrelevant-man-of-tomorrow-interview-20261222
@@ -357,7 +377,7 @@ CONTENT / EXTRACTED DETAILS:
 In the span of two movies, David Corenswet has had to convince audiences that he could fly and that he was genuinely excited to play football for the New York Giants. And for a die-hard Philadelphia Eagles fan, you’d think that second one would require a hell of a lot more acting. “Got to be honest, flying was harder to believe,” Corenswet told The Playlist during a recent interview. In “Mr. Continue reading David Corenswet Talks ‘Mr. Irrelevant’ & Why He’s Betting ‘Man Of Tomorrow’ Will Be Better Than ‘Superman’ [Interview] at The Playlist.
 
 ============================================================
-[15] Livelier 2026 Moviegoing Fueled By Theater Reinvestment, Strong Slate, Says Cinema United
+[16] Livelier 2026 Moviegoing Fueled By Theater Reinvestment, Strong Slate, Says Cinema United
 Source: Deadline | Status: expanded | Words: 664
 Published: 2026-12-22T15:30:00+00:00
 URL: https://deadline.com/2026/12/cinema-united-chief-2026-moviegoing-trends-1237256102
@@ -393,7 +413,7 @@ Theaters of all sizes are turning premieres, lobby activations and other events 
 &#x201C;As we look to 2027 and beyond, our goal as an industry is to convert the millions of moviegoers who came to the cinema this year into lifelong fans of movies on the big screen,&#x201D; said O&#x2019;Leary. &#x201C;This is a great opportunity for exhibition and for the Main Street communities they serve all across this country and around the world.&#x201D;
 
 ============================================================
-[16] Movie Theaters Are Getting What They Asked For: More Studio Films
+[17] Movie Theaters Are Getting What They Asked For: More Studio Films
 Source: The Hollywood Reporter | Status: expanded | Words: 789
 Published: 2026-12-22T15:30:00+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/movie-theaters-more-studio-films-annually-1236782128
@@ -425,7 +445,7 @@ The trade org also notes that titles that didn't crack the top 20 overall domest
 "What we need is, we need need more comedies from Hollywood," CEO Greg Marcus said on a call with analysts in late October, adding: "What I'm most looking forward to is whatever is the big surprise, and there will be a big surprise. I mean just think about the surprise of the last month with the Elizabeth Holmes movie. How &#x2014; all of a sudden, everyone is going to see a three-hour documentary. Great. I'm looking forward to seeing it."
 
 ============================================================
-[17] Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report
+[18] Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report
 Source: Variety | Status: expanded | Words: 276
 Published: 2026-12-22T15:30:00+00:00
 URL: https://variety.com/2026/film/news/cinema-united-exhibition-gen-z-tiktok-1236981890
@@ -447,7 +467,7 @@ Cinema United released its latest Cinema Investment Report this fall, which outl
 Check out the entire Exhibition Impact Report here . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[18] ‘The Legend Of Zelda’ Trailer: Nintendo Confirms Additional Cast Including Sam Neill &#038; Simon Helberg
+[19] ‘The Legend Of Zelda’ Trailer: Nintendo Confirms Additional Cast Including Sam Neill &#038; Simon Helberg
 Source: Deadline | Status: expanded | Words: 454
 Published: 2026-12-22T15:25:02+00:00
 URL: https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509
@@ -483,7 +503,7 @@ Territories to be released on May 6, 2027:
 Territories to be released on May 7, 2027:
 
 ============================================================
-[19] Pokemon Reveals First Look Trailer for 2027 Return After the Anime's Historic Hiatus
+[20] Pokemon Reveals First Look Trailer for 2027 Return After the Anime's Historic Hiatus
 Source: ComicBook.com | Status: expanded | Words: 577
 Published: 2026-12-22T15:24:45+00:00
 URL: https://comicbook.com/anime/news/pokemon-reveals-first-look-trailer-for-2027-return-after-the-animes-historic-hiatus
@@ -511,7 +531,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] I Wasn’t Surprised About Jumanji Reviews, Down To The One Thing Everyone Is Praising
+[21] I Wasn’t Surprised About Jumanji Reviews, Down To The One Thing Everyone Is Praising
 Source: CinemaBlend | Status: expanded | Words: 355
 Published: 2026-12-22T15:22:30+00:00
 URL: https://www.cinemablend.com/movies/i-wasnt-surprised-about-jumanji-reviews-down-to-the-one-thing-everyone-is-praising
@@ -535,7 +555,7 @@ Colin Biggs at That Shelf , while praising the acting and the chemistry of the c
 Most reviewers agree that Jumanji: Open World is fine. It’s entertaining enough, mostly due to the cast (especially Hart and Johnson ). If you’re looking for a light-hearted alternative to Dune : Part Three and Avengers: Doomsday for the holidays and you’re a fan of the previous movies in the franchise, this one comes close enough to the first two to remain entertaining. It’s not going to be on anyone’s “best of” list for 2026.
 
 ============================================================
-[21] Tom Holland Secretly Stocked Spider-Man: Brand New Day With His Own Beer To Get Free Product Placement
+[22] Tom Holland Secretly Stocked Spider-Man: Brand New Day With His Own Beer To Get Free Product Placement
 Source: ComicBook.com | Status: expanded | Words: 521
 Published: 2026-12-22T15:12:22+00:00
 URL: https://comicbook.com/movies/news/tom-holland-secretly-stocked-spider-man-brand-new-day-with-his-own-beer-to-get-free-product-placement
@@ -567,7 +587,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Deadpool Is Crashing One of the X-Men's Most Iconic Stories in a New Marvel One-Shot
+[23] Deadpool Is Crashing One of the X-Men's Most Iconic Stories in a New Marvel One-Shot
 Source: ComicBook.com | Status: expanded | Words: 714
 Published: 2026-12-22T15:04:00+00:00
 URL: https://comicbook.com/comics/news/deadpool-is-crashing-one-of-the-x-mens-most-iconic-stories-in-a-new-marvel-one-shot
@@ -597,7 +617,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] Jeff Probst Explained What Survivor Is Doing With The Longer Runtimes, And I Didn’t Love His Answer
+[24] Jeff Probst Explained What Survivor Is Doing With The Longer Runtimes, And I Didn’t Love His Answer
 Source: CinemaBlend | Status: expanded | Words: 265
 Published: 2026-12-22T15:00:59+00:00
 URL: https://www.cinemablend.com/television/jeff-probst-longer-runtimes-i-didnt-love-answer
@@ -613,7 +633,7 @@ Uh oh. I’m not against immunity idols, tribe swaps and once or twice a season 
 Look: I’m going to choose to remain optimistic. I love Survivor , and in theory, I want more Survivor content, but I’m not going to be a happy camper if we use the extra twenty minutes each week on a reward challenge and one character going on a boat ride to play a game that will result in a few crying confessionals and the possibility of a lost vote. I want to actually get to know the players and the intricacies of their relationships with each other so that when they do choose one side or the other, it feels more impactful. Fingers crossed that happens.
 
 ============================================================
-[24] Australian YouTube Star Bridey Drake Sets Her Sights on U.S., Signs With ARC Collective for Representation
+[25] Australian YouTube Star Bridey Drake Sets Her Sights on U.S., Signs With ARC Collective for Representation
 Source: Variety | Status: expanded | Words: 445
 Published: 2026-12-22T15:00:00+00:00
 URL: https://variety.com/2026/biz/news/bridey-drake-pure-averge-night-sweet-thing-arc-collective-1236982135
@@ -637,7 +657,7 @@ ARC is noted for handling leading chefs, designers and other specialists in dist
 &#x201C;I&#x2019;ve never really followed a traditional path,&#x201D; says Drake. &#x201C;I&#x2019;ve always been driven by the idea of creating something of my own, taking chances and seeing just how far I can push an idea. From building &#x2018;Night Sweet Thing&#x2019; to bringing my story to life through my social platforms and &#x2018;Pure Average,&#x2019; every chapter has opened doors I never could have imagined when I first started.&#x201D;
 
 ============================================================
-[25] One Of Sega's Oldest Series Turns 37 Years Old Today, &#038; It's Still A Hidden Gem
+[26] One Of Sega's Oldest Series Turns 37 Years Old Today, &#038; It's Still A Hidden Gem
 Source: ComicBook.com | Status: expanded | Words: 951
 Published: 2026-12-22T15:00:00+00:00
 URL: https://comicbook.com/gaming/feature/one-of-segas-oldest-series-turns-37-years-old-today-its-still-a-hidden-gem
@@ -675,7 +695,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[26] ‘One Plus One’ Exclusive Trailer: Luca Guadagnino Curates 11 Double Features &#038; Premieres His 7-Hour Bertolucci Documentary At Film At Lincoln Center
+[27] ‘One Plus One’ Exclusive Trailer: Luca Guadagnino Curates 11 Double Features &#038; Premieres His 7-Hour Bertolucci Documentary At Film At Lincoln Center
 Source: The Playlist | Status: summary_only | Words: 86
 Published: 2026-12-22T15:00:00+00:00
 URL: https://theplaylist.net/one-plus-one-trailer-luca-guadagnino-bertolucci-documentary-lincoln-center-20261222
@@ -687,7 +707,7 @@ CONTENT / EXTRACTED DETAILS:
 What do Alfred Hitchcock ’s “ Marnie ” and George A. Romero ’s “ Martin ” have in common? And what kind of madman would pair the groundbreaking 1953 American independent film “ Little Fugitive ” with John Carpenter ’s “ Big Trouble In Little China ”? Well, apparently, Luca Guadagnino , and frankly, we’re here for it, frankly. Continue reading ‘One Plus One’ Exclusive Trailer: Luca Guadagnino Curates 11 Double Features & Premieres His 7-Hour Bertolucci Documentary At Film At Lincoln Center at The Playlist.
 
 ============================================================
-[27] Frank Castle Goes Militant Tarzan in the Cover Reveal for Punisher #15 (Exclusive)
+[28] Frank Castle Goes Militant Tarzan in the Cover Reveal for Punisher #15 (Exclusive)
 Source: ComicBook.com | Status: expanded | Words: 565
 Published: 2026-12-22T14:59:00+00:00
 URL: https://comicbook.com/comics/news/frank-castle-goes-militant-tarzan-in-the-cover-reveal-for-punisher-15-exclusive
@@ -713,7 +733,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] Sydney Sweeney's Christmas Decorations Are Giving The Kardashians A Run For Their Money
+[29] Sydney Sweeney's Christmas Decorations Are Giving The Kardashians A Run For Their Money
 Source: CinemaBlend | Status: expanded | Words: 280
 Published: 2026-12-22T14:58:44+00:00
 URL: https://www.cinemablend.com/movies/sydney-sweeney-christmas-decorations-giving-kardashians-energy-sully-scooter-braun
@@ -733,7 +753,7 @@ Speaking of Sully , the pupper looks pretty comfortable this holiday season.
 It’s very clear Sydney Sweeney is taking the season seriously this year, but I would be remiss if I didn’t note that in 2018 Kim Kardashian spent a whopping $1.3 million on the holidays , and that’s even before she was declared a billionaire. This year she’s allegedly giving out Birkins to the nannies , so the Kardashians are still the queens of Christmas, even if The Housemaid star is giving them a run for their money.
 
 ============================================================
-[29] Doomsday Just Set Up a Captain America Story That's Totally Original, And What Fans Have Been Expecting
+[30] Doomsday Just Set Up a Captain America Story That's Totally Original, And What Fans Have Been Expecting
 Source: ComicBook.com | Status: expanded | Words: 909
 Published: 2026-12-22T14:55:00+00:00
 URL: https://comicbook.com/movies/feature/doomsday-just-set-up-a-captain-america-story-thats-totally-original-and-what-fans-have-been-expecting
@@ -767,7 +787,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[30] Disney Using Legal Loophole To Keep 'Avengers: Doomsday' Budget Undisclosed [Report]
+[31] Disney Using Legal Loophole To Keep 'Avengers: Doomsday' Budget Undisclosed [Report]
 Source: The Playlist | Status: summary_only | Words: 97
 Published: 2026-12-22T14:54:33+00:00
 URL: https://theplaylist.net/disney-reportedly-avengers-doomsday-budget-undisclosed-20261222
@@ -779,7 +799,7 @@ CONTENT / EXTRACTED DETAILS:
 " Avengers: Doomsday " wasn't able to cross a billion globally at its opening weekend, but $977.5 million ($5.3 million more than " Spider-Man: Brand New Day " domestically, which nabbed the all-time record) is hardly an unimpressive number. However, there are some questions arising about how much the production ultimately cost Disney , as folks are trying to calculate how much of a success the Multiverse event film will be once the dust settles on the total box office cume. Continue reading Disney Using Legal Loophole To Keep 'Avengers: Doomsday' Budget Undisclosed [Report] at The Playlist.
 
 ============================================================
-[31] Are Fortnite &#038; GTA 6 Down Right Now? Why the Xbox Outage Is Leaving Over 100 Games Unplayable
+[32] Are Fortnite &#038; GTA 6 Down Right Now? Why the Xbox Outage Is Leaving Over 100 Games Unplayable
 Source: ComicBook.com | Status: expanded | Words: 347
 Published: 2026-12-22T14:45:05+00:00
 URL: https://comicbook.com/gaming/news/are-fortnite-gta-6-down-right-now-why-the-xbox-outage-is-leaving-over-100-games-unplayable
@@ -803,7 +823,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] 7 Work Simulation Games You'd Be Surprised Are Actually a Ton of Fun
+[33] 7 Work Simulation Games You'd Be Surprised Are Actually a Ton of Fun
 Source: ComicBook.com | Status: expanded | Words: 1444
 Published: 2026-12-22T14:45:00+00:00
 URL: https://comicbook.com/gaming/news/7-work-simulation-games-youd-be-surprised-are-actually-a-ton-of-fun
@@ -861,7 +881,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] 'The Legend of Zelda' Movie Trailer: Link, Zelda and That Mermaid Seek the Triforce
+[34] 'The Legend of Zelda' Movie Trailer: Link, Zelda and That Mermaid Seek the Triforce
 Source: The Hollywood Reporter | Status: expanded | Words: 266
 Published: 2026-12-22T14:44:01+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/the-legend-of-zelda-movie-trailer-link-zelda-1236782183
@@ -883,7 +903,7 @@ The Legend of Zelda has released more than 20 installments on Nintendo consoles,
 The Legend of Zelda movie hits theaters on April 30, 2027. (It was moved up by a week.)
 
 ============================================================
-[34] I Couldn’t Get Enough Of The Legend Of Zelda Trailer, But It Didn’t Answer My Biggest Question
+[35] I Couldn’t Get Enough Of The Legend Of Zelda Trailer, But It Didn’t Answer My Biggest Question
 Source: CinemaBlend | Status: expanded | Words: 947
 Published: 2026-12-22T14:35:49+00:00
 URL: https://www.cinemablend.com/movies/the-legend-of-zelda-trailer-didnt-answer-my-biggest-question-link
@@ -923,7 +943,7 @@ Nintendo We STILL Haven't Gotten A Trailer For The Legend Of Zelda Movie, And No
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[35] The Legend of Zelda Officially Confirms New Cast, Including 1 of Sam Neill's Final Roles
+[36] The Legend of Zelda Officially Confirms New Cast, Including 1 of Sam Neill's Final Roles
 Source: ComicBook.com | Status: expanded | Words: 243
 Published: 2026-12-22T14:34:11+00:00
 URL: https://comicbook.com/movies/news/the-legend-of-zelda-officially-confirms-new-cast-including-1-of-sam-neills-final-roles
@@ -941,7 +961,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] The Best International Films of 2026
+[37] The Best International Films of 2026
 Source: Variety | Status: expanded | Words: 3064
 Published: 2026-12-22T14:30:00+00:00
 URL: https://variety.com/lists/best-international-films-2026
@@ -991,7 +1011,7 @@ Young Italian director Paolo Strippoli’s “The Spiral” marks a breakthrough
 Moshe Rosenthal’s record-breaking sophomore film, which premiered at Sundance, is a poignant story about masculinity, family and coming out at the height of the early 1990s AIDS crisis. Set in Holon, a city south of Tel Aviv, the picture stars Yair Mazor as 12-year-old Boaz, who discovers a heartbreaking secret about his father that leads to the breakdown of their family. One of Israel’s best-known comedians, Assi Cohen, switches gears to take on the somber but ultimately uplifting role of Meir, Boaz’s father. As well as exploring themes of homophobia and identity, “Tell Me Everything” encapsulates the feeling of trying to make sense of the world while on the threshold of adulthood. The film received a record 16 nominations at the 2026 Ophir Awards, voted for by Israel’s film academy, and won 10 awards, including best film and best director for Rosenthal. KJ Yossman
 
 ============================================================
-[37] 3 More Iconic Comic Book Storylines Let Down By Movie Adaptations
+[38] 3 More Iconic Comic Book Storylines Let Down By Movie Adaptations
 Source: ComicBook.com | Status: expanded | Words: 824
 Published: 2026-12-22T14:14:00+00:00
 URL: https://comicbook.com/movies/list/3-more-iconic-comic-book-storylines-let-down-by-movie-adaptations
@@ -1021,7 +1041,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] Comcast Boss Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik's Access Industries
+[39] Comcast Boss Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik's Access Industries
 Source: Variety | Status: expanded | Words: 411
 Published: 2026-12-22T14:12:31+00:00
 URL: https://variety.com/2026/tv/news/brian-roberts-sells-versant-stake-len-blavatnik-access-industries-1236982613
@@ -1047,7 +1067,7 @@ In January 2026, Comcast completed the separation of Versant , a business that i
 Founded in 1986 by Blavatnik, privately held Access Industries' media and entertainment holdings include Warner Music Group and DAZN, a global sports streaming platform.
 
 ============================================================
-[39] ‘The Legend Of Zelda’ Trailer: Wes Ball Brings Nintendo’s Beloved Fantasy Adventure To The Big Screen In April
+[40] ‘The Legend Of Zelda’ Trailer: Wes Ball Brings Nintendo’s Beloved Fantasy Adventure To The Big Screen In April
 Source: The Playlist | Status: summary_only | Words: 125
 Published: 2026-12-22T14:11:22+00:00
 URL: https://theplaylist.net/the-legend-of-zelda-trailer-wes-ball-nintendo-20261222
@@ -1059,7 +1079,7 @@ CONTENT / EXTRACTED DETAILS:
 Following the billion-dollar success of “ The Super Mario Bros. Movie ,” Nintendo is bringing arguably its most revered video game franchise to the big screen. But unlike Mario’s animated adventures, “ The Legend of Zelda ” is getting the live-action treatment, courtesy of filmmaker Wes Ball , the director behind the “ Maze Runner ” trilogy and “ Kingdom of the Planet of the Apes .” READ MORE: The 150 Most Anticipated Films Of 2027 Benjamin Evan Ainsworth (“ The Haunting of Bly Manor ”) stars as Link, with Bo Bragason (“ Renegade Nell ,” “ Rivals ”) playing Princess Zelda. Continue reading ‘The Legend Of Zelda’ Trailer: Wes Ball Brings Nintendo’s Beloved Fantasy Adventure To The Big Screen In April at The Playlist.
 
 ============================================================
-[40] 'Legend of Zelda' Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie
+[41] 'Legend of Zelda' Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie
 Source: Variety | Status: expanded | Words: 310
 Published: 2026-12-22T14:07:13+00:00
 URL: https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690
@@ -1077,7 +1097,7 @@ Uli Latukefu&#xA0;plays&#xA0;the evil villain Ganondorf, who Link and Zelda face
 Sony's "Legend of Zelda" adaptation is the first time the beloved Nintendo video game has been taken to the big screen and brought to life in live-action. The game series, which began in 1986 on the Nintendo Entertainment System, mixes action, adventure and puzzle-solving in the mythical world of Hyrule. In nearly every game, Link journeys across the world to collect various powers and weapons to save Zelda and defeat the evil villain Ganon. Two of the most recent games, 2017's "Legend of Zelda: Breath of the Wild" and its 2023 sequel "Tears of the Kingdom," were among the most popular games in the long-running series and sold tens of millions of copies. "Breath of the Wild" was the highest-selling game in the franchise.
 
 ============================================================
-[41] FCC Appeals Judge’s Ruling That Found License Renewal Order Against ABC Likely Violated First Amendment
+[42] FCC Appeals Judge’s Ruling That Found License Renewal Order Against ABC Likely Violated First Amendment
 Source: Deadline | Status: expanded | Words: 285
 Published: 2026-12-22T14:07:02+00:00
 URL: https://deadline.com/2026/12/fcc-abc-appeal-license-renewal-1237256453
@@ -1097,7 +1117,7 @@ The judge concluded that the early renewal order was likely retaliation in viola
 Carr has said that the agency would appeal the decision. The FCC had argued that ABC's claim should have been brought to the D.C. Circuit Court of Appeals, not district court. The judge rejected that jurisdictional argument, though and was dubious about the FCC's rationale for ordering the early renewal: a dispute that arose as the agency investigated ABC's diversity, equity and inclusion practices.
 
 ============================================================
-[42] Len Blavatnik Buys Out Brian Roberts' Stake in Versant
+[43] Len Blavatnik Buys Out Brian Roberts' Stake in Versant
 Source: The Hollywood Reporter | Status: expanded | Words: 116
 Published: 2026-12-22T14:04:53+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155
@@ -1113,7 +1133,7 @@ The agreement, subject to regulatory and closing conditions, will hand Blavatnik
 "Versant has a respected brand portfolio, trusted independent journalism, and an extraordinary position in the market," Blavatnik, founder of Access Industries, said in a statement. "It has an accomplished management team, led by Mark Lazarus, and I support their vision for the company." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; });
 
 ============================================================
-[43] Is Xbox Live Down Right Now? Microsoft Responds to Major December 22 Outage
+[44] Is Xbox Live Down Right Now? Microsoft Responds to Major December 22 Outage
 Source: ComicBook.com | Status: expanded | Words: 213
 Published: 2026-12-22T14:03:03+00:00
 URL: https://comicbook.com/gaming/news/is-xbox-live-down-right-now-microsoft-responds-to-major-december-22-outage
@@ -1135,7 +1155,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] Comcast's Brian Roberts Selling Versant Stake To Len Blavatnik
+[45] Comcast's Brian Roberts Selling Versant Stake To Len Blavatnik
 Source: Deadline | Status: expanded | Words: 244
 Published: 2026-12-22T14:02:55+00:00
 URL: https://deadline.com/2026/12/brian-roberts-selling-versant-shares-to-len-blavatnik-1237256452
@@ -1153,7 +1173,7 @@ Following the transaction, AI Media Investments will own all of Versant's issued
 Brian Roberts said, "I have great confidence in Versant, its Board, and its management team. With NBCUniversal's upcoming spin-off from Comcast, it's the right moment for me to focus on those two companies. Sir Leonard clearly values Versant&#x2019;s team and properties. I look forward to watching Versant grow, succeed, and deliver for its employees and shareholders." Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[45] The Legend of Zelda Trailer Brings 40 Years of Nintendo Lore to Life - WATCH
+[46] The Legend of Zelda Trailer Brings 40 Years of Nintendo Lore to Life - WATCH
 Source: ComicBook.com | Status: expanded | Words: 523
 Published: 2026-12-22T14:01:27+00:00
 URL: https://comicbook.com/movies/news/the-legend-of-zelda-trailer-brings-40-years-of-nintendo-lore-to-life-watch
@@ -1181,7 +1201,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] Why Marvel Fans Think They Know Who Will Appear In Secret Wars (Including Some Surprises)
+[47] Why Marvel Fans Think They Know Who Will Appear In Secret Wars (Including Some Surprises)
 Source: CinemaBlend | Status: expanded | Words: 278
 Published: 2026-12-22T14:00:37+00:00
 URL: https://www.cinemablend.com/movies/why-marvel-fans-think-they-know-who-will-appear-secret-wars-surprises
@@ -1199,7 +1219,7 @@ That's not the only hint at what's happening when The Russo Brothers ' Doomsday 
 I'm not crying, you're crying. These were some of Scott Lang's last words to his daughter, before sacrificing himself to destroy Doom's canon in the Fantastic Four universe. Paul Rudd 's tenure in the MCU has also seemingly come to an end, alongside Chris Hemsworth . We haven't gotten any actual information about Secret Wars , but it would be understandable if both of these long-standing characters wanted to put the shared universe behind them.
 
 ============================================================
-[47] 'Jumanji: Open World' Review: The Fifth 'Jumanji' Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect
+[48] 'Jumanji: Open World' Review: The Fifth 'Jumanji' Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect
 Source: Variety | Status: expanded | Words: 852
 Published: 2026-12-22T14:00:34+00:00
 URL: https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726
@@ -1223,7 +1243,7 @@ Is a movie that knows it&#x2019;s pure nonsense less tiresome than a movie that 
 Whenever there&#x2019;s a lull in the action, a rhinoceros will charge through a door, or someone will get eaten whole by a hippo. It&#x2019;s enough to remind you that the first "Jumanji," which came out in 1995, was a glorified post-"Jurassic Park" product reel that had scores of critters tearing through scenes for no good reason beyond showing off the wonders of the then-novel CGI. No one at the time used the phrase "digital slop," but we should have, since it was as profligate as the worst AI slop. The "Jumanji" movies have been feeding off it for 30 years, except that now all that stuff happens in tandem with the body-swapping &#x2014; though without the comic twist of the "Freaky Friday" films, in which a character has to pretend to be the person they look like, there&#x2019;s nothing funny about it, and it&#x2019;s the opposite of uncanny. In "Jumanji: Open World," body swapping is just a perfectly unspecial effect.
 
 ============================================================
-[48] Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)
+[49] Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 848
 Published: 2026-12-22T14:00:01+00:00
 URL: https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334
@@ -1261,34 +1281,6 @@ Of course, coming from the very online-savvy KondZilla team, which has more than
 In the good-humored video below, three of &#x201C;Grifters'&#x201D; main characters call Sarandos in his LA offices to &#x201C;trick&#x201D; him into signing a few random documents that go from pet insurance to a holiday card to Adam Sandler. The call wraps with Biel telling the powerful exec one of the show&#x2019;s recurring lines: &#x201C;You went to bed not sleepy,&#x201D; a literal translation of Brazilian slang for getting played that is massively popular on TikTok that, once again, speaks to the series&#x2019; innate connection to younger audiences and social media culture. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[320,480],[300,250],[300,251],[620,366]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; });
 
 John Hopewell contributed to this article.
-
-============================================================
-[49] 'Jumanji: Open Road' Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That's More Like a Dead End
-Source: The Hollywood Reporter | Status: expanded | Words: 795
-Published: 2026-12-22T14:00:00+00:00
-URL: https://www.hollywoodreporter.com/movies/movie-reviews/jumanji-open-road-review-dwayne-johnson-jack-black-1236781325
-------------------------------------------------------------
-SUMMARY:
-Karen Gillan also returns for this third installment of the hit comedy-fantasy franchise rebooted from the 1995 movie starring Robin Williams.
-
-CONTENT / EXTRACTED DETAILS:
-Video games often don&#x2019;t age well, and such is also the case with their cinematic equivalents. The third and supposedly final installment in the hit Jumanji franchise, itself a reboot of the beloved 1995 film starring Robin Williams, shows that the fun of watching even a stellar cast like Dwayne Johnson , Jack Black , Karen Gillan and Kevin Hart playing silly avatars has worn extremely thin. Overplotted but underpowered, Jumanji: Open Road feels like more of a dead end.
-
-Taking place immediately after the events of 2019&#x2019;s Jumanji: The Next Level , the story begins with veteran gamers Spencer (Alex Wolff), Martha (Morgan Turner), &#x201C;Fridge&#x201D; (Ser&#x2019;Darius Blaine), and Bethany (Madison Iseman) relaxing at a diner, thinking that the Jumanji game is safely contained and turned off in Spencer&#x2019;s basement. But then they spot the character Dr. Smolder Bravestone (Johnson) quietly eating a giant stack of pancakes in a nearby booth. Except that now he seems very different, speaking with a Spanish accent and boasting of his charisma, pronouncing it "che-risma." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; }); Related Stories TV Sweet Niblets: How 2026 Became the Year of Disney Channel Nostalgia Movies 'Jumanji: Open World' Is a Christmas Movie, According to Dwayne Johnson Jumanji: Open Road The Bottom Line Game over. Release date : Friday, December 25 Cast : Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan, Alex Wolff, Morgan Turner, Ser’Darius Blain, Madison Iseman, Nick Jonas, Danny DeVito Director : Jake Kasdan Screenwriters : Jake Kasdan, Jeff Pinkner, Scott Rosenberg Rated PG-13, 2 hour 6 minutes
-
-It turns out that an errant boiler repairman has turned on the machine and inadvertently unleashed Jumanji into the real world &#x2014; first evidenced by a herd of rampaging ostriches on the street and then the appearances of familiar characters Bravestone, Professor Shelley Oberon (Black), Franklin &#x201C;Mouse&#x201D; Finbar (Hart) and Ruby Roundhouse (Gillan), the last still clad in her trademark shorts and crop top but now speaking with a heavy Scottish accent and demonstrating ruthless fighting abilities.
-
-To contain the contagion, Spencer and his gang must re-enter the characters and go back to the video game world. Except that things don&#x2019;t go as planned, with Spencer&#x2019;s mother Janice (Marin Hinkle) inhabiting Bravestone, Spencer inhabiting Ruby, an 11-year-old boy (Jack Jewkes) inhabiting Finbar, and the diner&#x2019;s Serbian cook Donatas (Dan Hildebrand, Game of Thrones ) inhabiting Oberon. In the game, the unlikely team finds themselves fighting to rescue the beautiful Princess Jewell (Brittany O&#x2019;Grady) from the clutches of the evil Ambrose Syke (instantly recognizable genre film stalwart Burn Gorman of The Dark Knight Rises and Beetlejuice Beetlejuice ). blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
-
-Don&#x2019;t worry much about the storyline, since it&#x2019;s basically an excuse for the lead actors to have fun playing around with different accents and personas. For a while, that&#x2019;s enough, with Johnson demonstrating his comic chops acting feminine, Hart being appropriately childlike as a young boy obsessed with candy, and so on.
-
-But the humor falls off pretty quickly during the ensuing series of special effects-laden adventures, chases, and battles featuring a plethora of unconvincingly rendered CGI animals including wildebeests, Komodo dragons, giraffes, and warthogs, among many others. Most of the digital effects on display seem pretty slipshod, indicating either budgetary restraints or too-tight deadlines.
-
-As with so many franchise sequels (here&#x2019;s looking at you, Avengers: Doomsday ), the film attempts to earn audience members&#x2019; good will by bringing back as many familiar figures as possible. In this case, those include Bebe Neuwirth as Nora, now the owner of the diner; Rhys Darby as Nigel Billingsley, the non-player character who briefs the others on the game; Nick Jonas as Jefferson &#x201C;Seaplane&#x201D; McDonough, the daring pilot; and Danny DeVito as Spencer&#x2019;s grandfather Eddie. But none of them have very much to do, mostly relegated to the sidelines and making little comic impression.
-
-Director Jake Kasdan , who helmed the previous two films, returns for this one but seems to be going through the motions, while returning screenwriters Jeff Pinkner, Scott Rosenberg, and Kasdan don&#x2019;t come up with anything fresh enough to justify a third go-around for anything other than monetary reasons. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .addSizeSupplement([[1030,590]]) .setLazyLoadMultiplier(2) .setClsOptimization("disable") ; });
-
-To their credit, the four lead performers don&#x2019;t go through the motions, giving it their all like the professionals they are and delivering some fun moments throughout the overlong running time. But they&#x2019;re unable to overcome the diminishing returns of a franchise that in video-game terms might as well be Pong.
 
 ============================================================
 [50] Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!
