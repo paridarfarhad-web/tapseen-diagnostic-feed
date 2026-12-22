@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T02:06:59.683Z"
+    "updated_at": "2026-12-22T02:11:03.382Z"
   },
   "articles": [
+    {
+      "id": "4ece4b10-0c46-4c60-992a-3174fd745b66",
+      "title": "Tom Holland Recalls \"Horrendous\" 'Spider-Man: Brand New Day' Edit After First Audience Test Screening",
+      "summary": "Tom Holland reprised his superhero role in Spider-Man: Brand New Day, a box-office success, but to get there, the studio made some \"horrendous\" cuts. The actor recently recalled the process director Destin Daniel Cretton and the studio went through to get the Sony and Marvel movie to the cut audiences saw in theaters over the […]",
+      "content": "Tom Holland reprised his superhero role in Spider-Man: Brand New Day , a box-office success, but to get there, the studio made some \"horrendous\" cuts.\n\nThe actor recently recalled the process director Destin Daniel Cretton and the studio went through to get the Sony and Marvel movie to the cut audiences saw in theaters over the summer.\n\n\"When we watched Destin's first cut of the film, it got a standing ovation from all of the studio heads at Sony and Marvel. They were so impressed by it,\" Holland said on the Grill Your Guest podcast, which his brother Sam hosts. Related Stories News Samuel L. Jackson Questions Nick Fury's Absence From 'Avengers': \"How The F*** Did I Miss That?\" News Letitia Wright Says Marvel Cut \"Hella Fight Scenes\" From 'Avengers: Doomsday'\n\nHolland said that he \"took a big sigh of relief\" when he saw the reaction to the first cut of the film, adding, \"You&#x2019;ll wake up in the middle of the night and think of a decision you made on set.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe actor then said that the film was screened \"to 100 people that don&#x2019;t know what they&#x2019;re watching, and after the film they ask them questions,\" as the studio gathers \"data about what they like and didn't like,\" which prompts them to \"re-edit the movie in accordance to those notes.\"\n\n\"They re-edited the movie, and it was horrendous,\" Holland said.\n\nHe continued, \"It was a real learning curve for me because my instincts were, &#x2018;Well, those people don&#x2019;t know what they&#x2019;re talking about. Let&#x2019;s just go back to what we had before.&#x2019; But then Destin said, &#x2018;No, no, no. They have good ideas. We just haven&#x2019;t explored them properly.&#x2019; So then you go through 10 or 12 different edits incorporating those people&#x2019;s ideas, their queries, things that they weren&#x2019;t understanding. Because sometimes you&#x2019;re so close to a film that you understand it in a way that no one else will because you were there when they wrote it.\"\n\nWatch Tom Holland on Grill the Guest in the video below.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288",
+      "published_at": "2026-12-22T02:10:07+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/tom-holland-spider-man-brand-new-day-marvel.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 414,
+      "extracted_at": "2026-12-22T02:10:45.125843+00:00",
+      "updated_at": "2026-12-22T02:10:45.125843+00:00"
+    },
     {
       "id": "09eefb81-4b46-4289-ae5e-acba38f5a483",
       "title": "90 Day: Hunt For Love Finally Revealed The Truth About Emma’s Wig And Real Hair",
@@ -727,21 +742,6 @@
       "word_count": 183,
       "extracted_at": "2026-12-21T22:04:33.908726+00:00",
       "updated_at": "2026-12-21T22:04:33.908726+00:00"
-    },
-    {
-      "id": "2f847fac-b8f0-4b5c-ac97-695f7592232a",
-      "title": "Anya Taylor-Joy’s Very Fun Sci-Fi Movie Scores 860 Million Minutes Watched in Netflix Debut",
-      "summary": "Anya Taylor-Joy's very fun new sci-fi movie scores over 850 million minutes viewed in a single week during its debut on Netflix.",
-      "content": "Anya Taylor-Joy's very fun new sci-fi movie scores over 850 million minutes viewed in a single week during its debut on Netflix.",
-      "source": "Collider",
-      "source_url": "https://collider.com/anya-taylor-joy-super-mario-galaxy-movie-nielsen-ratings-860-million-minutes-viewed-netflix",
-      "published_at": "2026-12-21T22:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2026-12-21T22:38:35.569991+00:00",
-      "updated_at": "2026-12-21T22:38:35.569991+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
