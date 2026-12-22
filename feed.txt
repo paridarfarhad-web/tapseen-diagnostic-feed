@@ -1,9 +1,45 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-22T14:03:34.702Z
+Last Updated: 2026-12-22T14:07:38.094Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Is Xbox Live Down Right Now? Microsoft Responds to Major December 22 Outage
+[1] FCC Appeals Judge’s Ruling That Found License Renewal Order Against ABC Likely Violated First Amendment
+Source: Deadline | Status: expanded | Words: 285
+Published: 2026-12-22T14:07:02+00:00
+URL: https://deadline.com/2026/12/fcc-abc-appeal-license-renewal-1237256453
+------------------------------------------------------------
+SUMMARY:
+The FCC filed a notice of appeal of a federal judge's ruling that the agency likely engaged in retaliation against ABC as it called in its eight station broadcast licenses for early renewal. U.S. Attorney Jeanine Pirro and Assistant U.S. Attorney Dimitar P. Georgiev filed a notice of appeal to the D.C. Circuit on Monday. […]
+
+CONTENT / EXTRACTED DETAILS:
+The FCC filed a notice of appeal of a federal judge's ruling that the agency likely engaged in retaliation against ABC as it called in its eight station broadcast licenses for early renewal.
+
+U.S. Attorney Jeanine Pirro and Assistant U.S. Attorney Dimitar P. Georgiev filed a notice of appeal to the D.C. Circuit on Monday.
+
+In November, U.S. District Judge Loren AliKhan issued a preliminary injunction that prohibits the FCC from taking any action after it ordered ABC to submit its broadcast station licenses for early renewal, a highly unusual regulatory move that threatened revocation. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; });
+
+The judge concluded that the early renewal order was likely retaliation in violation of the First Amendment. Among other things, she compared the threat of losing a broadcast license to "a "a cudgel to stamp out unfavorable content about President Trump." The judge cited comments by Trump and FCC Chairman Brendan Carr . Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Carr has said that the agency would appeal the decision. The FCC had argued that ABC's claim should have been brought to the D.C. Circuit Court of Appeals, not district court. The judge rejected that jurisdictional argument, though and was dubious about the FCC's rationale for ordering the early renewal: a dispute that arose as the agency investigated ABC's diversity, equity and inclusion practices.
+
+============================================================
+[2] Len Blavatnik Buys Out Brian Roberts' Stake in Versant
+Source: The Hollywood Reporter | Status: expanded | Words: 116
+Published: 2026-12-22T14:04:53+00:00
+URL: https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155
+------------------------------------------------------------
+SUMMARY:
+The deal takes Blavatnik’s stake in the media company to a 33.1 percent voting stake.
+
+CONTENT / EXTRACTED DETAILS:
+Brian L. Roberts has unveiled a deal to sell the shares in Versant Media held by his BRCC entity to Len Blavatnik &#x2019;s AI Media Investments.
+
+The agreement, subject to regulatory and closing conditions, will hand Blavatnik a 33 1/3 percent voting stake in Versant, as well as specified consent rights.
+
+"Versant has a respected brand portfolio, trusted independent journalism, and an extraordinary position in the market," Blavatnik, founder of Access Industries, said in a statement. "It has an accomplished management team, led by Mark Lazarus, and I support their vision for the company." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; });
+
+============================================================
+[3] Is Xbox Live Down Right Now? Microsoft Responds to Major December 22 Outage
 Source: ComicBook.com | Status: expanded | Words: 213
 Published: 2026-12-22T14:03:03+00:00
 URL: https://comicbook.com/gaming/news/is-xbox-live-down-right-now-microsoft-responds-to-major-december-22-outage
@@ -25,13 +61,13 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[2] Comcast's Brian Roberts Selling Versant Stake To Len Blavatnik
+[4] Comcast's Brian Roberts Selling Versant Stake To Len Blavatnik
 Source: Deadline | Status: expanded | Words: 244
 Published: 2026-12-22T14:02:55+00:00
 URL: https://deadline.com/2026/12/brian-roberts-selling-versant-shares-to-len-blavatnik-1237256452
 ------------------------------------------------------------
 SUMMARY:
-Comcast chairman and CEO Brian Roberts is selling his super-voting Class B shares in Versant to AI Media, an affiliate of Len Blavatnik’s Acess Industries. Following the transaction, AI Media Investments will own all of Versant's issued and outstanding Class B shares, entitling it to 33 1/3% of the voting power in Versant as well […]
+Comcast chairman and CEO Brian Roberts is selling his super-voting Class B shares in Versant to AI Media, an affiliate of Len Blavatnik’s Acess Industries, a holding company whose assets include Warner Music Group and DAZN. Following the transaction, AI Media Investments will own all of Versant's issued and outstanding Class B shares, entitling it […]
 
 CONTENT / EXTRACTED DETAILS:
 Comcast chairman and CEO Brian Roberts is selling his super-voting Class B shares in Versant to AI Media, an affiliate of Len Blavatnik &#x2019;s Acess Industries.
@@ -43,7 +79,7 @@ Following the transaction, AI Media Investments will own all of Versant's issued
 Brian Roberts said, "I have great confidence in Versant, its Board, and its management team. With NBCUniversal's upcoming spin-off from Comcast, it's the right moment for me to focus on those two companies. Sir Leonard clearly values Versant&#x2019;s team and properties. I look forward to watching Versant grow, succeed, and deliver for its employees and shareholders." Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
 
 ============================================================
-[3] The Legend of Zelda Trailer Brings 40 Years of Nintendo Lore to Life - WATCH
+[5] The Legend of Zelda Trailer Brings 40 Years of Nintendo Lore to Life - WATCH
 Source: ComicBook.com | Status: expanded | Words: 523
 Published: 2026-12-22T14:01:27+00:00
 URL: https://comicbook.com/movies/news/the-legend-of-zelda-trailer-brings-40-years-of-nintendo-lore-to-life-watch
@@ -71,7 +107,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] Why Marvel Fans Think They Know Who Will Appear In Secret Wars (Including Some Surprises)
+[6] Why Marvel Fans Think They Know Who Will Appear In Secret Wars (Including Some Surprises)
 Source: CinemaBlend | Status: expanded | Words: 278
 Published: 2026-12-22T14:00:37+00:00
 URL: https://www.cinemablend.com/movies/why-marvel-fans-think-they-know-who-will-appear-secret-wars-surprises
@@ -89,7 +125,7 @@ That's not the only hint at what's happening when The Russo Brothers ' Doomsday 
 I'm not crying, you're crying. These were some of Scott Lang's last words to his daughter, before sacrificing himself to destroy Doom's canon in the Fantastic Four universe. Paul Rudd 's tenure in the MCU has also seemingly come to an end, alongside Chris Hemsworth . We haven't gotten any actual information about Secret Wars , but it would be understandable if both of these long-standing characters wanted to put the shared universe behind them.
 
 ============================================================
-[5] 'Jumanji: Open World' Review: The Fifth 'Jumanji' Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect
+[7] 'Jumanji: Open World' Review: The Fifth 'Jumanji' Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect
 Source: Variety | Status: expanded | Words: 852
 Published: 2026-12-22T14:00:34+00:00
 URL: https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726
@@ -113,7 +149,7 @@ Is a movie that knows it&#x2019;s pure nonsense less tiresome than a movie that 
 Whenever there&#x2019;s a lull in the action, a rhinoceros will charge through a door, or someone will get eaten whole by a hippo. It&#x2019;s enough to remind you that the first "Jumanji," which came out in 1995, was a glorified post-"Jurassic Park" product reel that had scores of critters tearing through scenes for no good reason beyond showing off the wonders of the then-novel CGI. No one at the time used the phrase "digital slop," but we should have, since it was as profligate as the worst AI slop. The "Jumanji" movies have been feeding off it for 30 years, except that now all that stuff happens in tandem with the body-swapping &#x2014; though without the comic twist of the "Freaky Friday" films, in which a character has to pretend to be the person they look like, there&#x2019;s nothing funny about it, and it&#x2019;s the opposite of uncanny. In "Jumanji: Open World," body swapping is just a perfectly unspecial effect.
 
 ============================================================
-[6] Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)
+[8] Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 848
 Published: 2026-12-22T14:00:01+00:00
 URL: https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334
@@ -153,7 +189,7 @@ In the good-humored video below, three of &#x201C;Grifters'&#x201D; main charact
 John Hopewell contributed to this article.
 
 ============================================================
-[7] 'Jumanji: Open Road' Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That's More Like a Dead End
+[9] 'Jumanji: Open Road' Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That's More Like a Dead End
 Source: The Hollywood Reporter | Status: expanded | Words: 795
 Published: 2026-12-22T14:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-reviews/jumanji-open-road-review-dwayne-johnson-jack-black-1236781325
@@ -181,7 +217,7 @@ Director Jake Kasdan , who helmed the previous two films, returns for this one b
 To their credit, the four lead performers don&#x2019;t go through the motions, giving it their all like the professionals they are and delivering some fun moments throughout the overlong running time. But they&#x2019;re unable to overcome the diminishing returns of a franchise that in video-game terms might as well be Pong.
 
 ============================================================
-[8] 10 Great Games From 2026 That Flew Way Too Under the Radar
+[10] 10 Great Games From 2026 That Flew Way Too Under the Radar
 Source: ComicBook.com | Status: expanded | Words: 2055
 Published: 2026-12-22T14:00:00+00:00
 URL: https://comicbook.com/gaming/list/10-great-games-from-2026-that-flew-way-too-under-the-radar
@@ -241,7 +277,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] 15 International TV Dramas To Watch In 2027: From 'Heated Rivalry's Return To 'Kin' Season 3, Tropic Noir &#038; The Next Nicole Wallace Project
+[11] 15 International TV Dramas To Watch In 2027: From 'Heated Rivalry's Return To 'Kin' Season 3, Tropic Noir &#038; The Next Nicole Wallace Project
 Source: Deadline | Status: expanded | Words: 2209
 Published: 2026-12-22T14:00:00+00:00
 URL: https://deadline.com/2026/12/15-international-tv-dramas-2027-1237244142
@@ -311,7 +347,7 @@ It's been well over three years since Prime Video launched Indian original serie
 International executives are well aware of Prime Video's latest royal drama, Queen Silvia , after it had a world premiere at MIPCOM in Cannes two months back. The series will debut next year, with Germany's Sat.1 a co-producer. The show, from Pyjama Pictures in association with Unlimited Stories, stars Alicia von Rittberg as commoner Silvia, who meets Carl Gustaf (Edvin Endre), the Crown Prince of Sweden at the 1972 Olympic Games in Germany. A driven and highly-educated German-Brazilian, Silvia falls for the royal, who is under the weight of duty, expectation and public scrutiny. Silvia is forced to decide if a life under the crown or following her own ambitions is more important. Beta Film has been pushing this one hard and it should be a standout title from Europe in 2027.
 
 ============================================================
-[10] 'The Memory of Hair,' 'The Human Purge' Among Six Films Awarded Rotterdam's Hubert Bals Fund Grants
+[12] 'The Memory of Hair,' 'The Human Purge' Among Six Films Awarded Rotterdam's Hubert Bals Fund Grants
 Source: The Hollywood Reporter | Status: expanded | Words: 486
 Published: 2026-12-22T14:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/rotterdam-iffr-hubert-bals-fund-film-grants-co-production-1236782078
@@ -329,7 +365,7 @@ Meanwhile, the NFF+HBF Co-Production Support scheme is funding a surrealist sati
 NFF+HBF Co-Production Support scheme Golden Balls ( Colh&#xF5;es de Ouro ) Director: Lillah Halla Production: Rafaella Costa (Manjeric&#xE3;o Filmes, Brazil), Marleen Slot (Viking Film, Netherlands), Cimarr&#xF3;n Cine (Uruguay) The Memory of Hair Directors: Du&#x161;an Zoric and Matija Glu&#x161;cevic Production: &#x10C;arna Vu&#x10D;ini&#x107; (Naked, Serbia), Koji Nelissen (Keplerfilm, Netherlands), Tripode Productions (France), Eclectica (Croatia)
 
 ============================================================
-[11] Beau Willimon to Receive WGA East's Richard B. Jablow Award for Devoted Service (EXCLUSIVE)
+[13] Beau Willimon to Receive WGA East's Richard B. Jablow Award for Devoted Service (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 490
 Published: 2026-12-22T14:00:00+00:00
 URL: https://variety.com/2026/tv/news/beau-willimon-honored-79th-annual-writers-guild-awards-1236981628
@@ -353,7 +389,19 @@ Willimon has been a WGAE member since 2007. His first Guild credit was for the f
 He served as WGAE president from 2017 to 2021, following two terms as a council member. He was a member of the WGA Minimum Basic Agreement negotiating committee in 2017 and 2020. He has also served as a mentor and speaker for member educational programs like the WGAE Showrunner Academy, the Made in NY Writers Room fellowship, the New York Screenwriting Fellowship and the Staff Writer Bootcamp.
 
 ============================================================
-[12] 'Harry Potter' Movies Graphics Duo MinaLima Launching Their Own Original IP 'An Owl Called Maxwell' (EXCLUSIVE)
+[14] ‘Vive L’Amour’ &#038; ‘The River’: Two Tsai Ming-Liang Masterworks Return To Theaters In January [Exclusive]
+Source: The Playlist | Status: summary_only | Words: 97
+Published: 2026-12-22T14:00:00+00:00
+URL: https://theplaylist.net/tsai-ming-liang-vive-lamour-the-river-restorations-20261222
+------------------------------------------------------------
+SUMMARY:
+Few filmmakers have captured the loneliness of modern urban life with as much empathy, formal rigor, and wonderfully strange humor as Tsai Ming-liang . A towering figure of Taiwan’s Second New Wave, the Malaysian-born filmmaker has spent more than three decades exploring the gulf between physical intimacy and emotional connection. Now, two of his most celebrated early works, “Vive L’Amour” (1994) and “The River” (1997), are returning to theaters in January courtesy of Film Movement Classics . Continue reading ‘Vive L’Amour’ &#038; ‘The River’: Two Tsai Ming-Liang Masterworks Return To Theaters In January [Exclusive] at The Playlist.
+
+CONTENT / EXTRACTED DETAILS:
+Few filmmakers have captured the loneliness of modern urban life with as much empathy, formal rigor, and wonderfully strange humor as Tsai Ming-liang . A towering figure of Taiwan’s Second New Wave, the Malaysian-born filmmaker has spent more than three decades exploring the gulf between physical intimacy and emotional connection. Now, two of his most celebrated early works, “Vive L’Amour” (1994) and “The River” (1997), are returning to theaters in January courtesy of Film Movement Classics . Continue reading ‘Vive L’Amour’ &#038; ‘The River’: Two Tsai Ming-Liang Masterworks Return To Theaters In January [Exclusive] at The Playlist.
+
+============================================================
+[15] 'Harry Potter' Movies Graphics Duo MinaLima Launching Their Own Original IP 'An Owl Called Maxwell' (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 633
 Published: 2026-12-22T13:52:17+00:00
 URL: https://variety.com/2026/film/global/harry-potter-graphics-minalima-original-owl-called-maxwell-1236982397
@@ -383,7 +431,7 @@ In terms of story arc, they are plotting out the tale with a franchise in mind. 
 London-based MinaLima have created some of the most iconic visual elements in the "Harry Potter" film series, including the emerald-ink Hogwarts acceptance letter, and envelope, and the Marauder's Map with its 17th-century hidden text cues. Since 2015, they have been reimagining classic tales including "Peter Pan," "The Wonderful Wizard of Oz," "Frankenstein," and "The Little Prince" in their signature interactive illustrated books that are published in over 35 countries and have sold over 4 million copies.
 
 ============================================================
-[13] Grasshopper Film @ 10: Ryan Krivoshey On The Indie Distributor’s First Decade &#038; Future Plans, Including A Leap Into Production
+[16] Grasshopper Film @ 10: Ryan Krivoshey On The Indie Distributor’s First Decade &#038; Future Plans, Including A Leap Into Production
 Source: Deadline | Status: expanded | Words: 2034
 Published: 2026-12-22T13:50:12+00:00
 URL: https://deadline.com/2026/12/grasshopper-film-ryan-krivoshey-10th-anniversary-production-1237256360
@@ -459,7 +507,7 @@ DEADLINE: I guess they say the nail in the coffin of every distribution company 
 KRIVOSHEY: Funny you mention it. We are actually moving into production. We recently launched a new production company called Correspondent. It&#x2019;s separate from Grasshopper, but shares the same DNA and philosophy. We already have four films in production that will be ready for festivals next year. It&#x2019;s been operating a bit under the radar for the last year and a half. All four filmmakers are people whose films we&#x2019;ve released at Grasshopper. These are their next projects. We&#x2019;re invested in getting these films out there and getting them made. Whatever it takes to make that happen, we&#x2019;re all in, regardless of the prevailing winds.
 
 ============================================================
-[14] Xbox Live Reports 'Major Outage' Preventing Users From Signing In
+[17] Xbox Live Reports 'Major Outage' Preventing Users From Signing In
 Source: Variety | Status: expanded | Words: 176
 Published: 2026-12-22T13:30:23+00:00
 URL: https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521
@@ -477,7 +525,7 @@ According to Xbox, the outage affecting account and profile settings was reporte
 "You may not be able to sign-in to your XBOX profile, may be disconnected while signed in, or have other related problems," the Xbox Status page said in a message Tuesday. "Features that require sign-in like most games, apps and social activity won't be available."
 
 ============================================================
-[15] 5 Marvel Characters Completely Absent From Avengers: Doomsday That Could Have Helped
+[18] 5 Marvel Characters Completely Absent From Avengers: Doomsday That Could Have Helped
 Source: ComicBook.com | Status: expanded | Words: 1365
 Published: 2026-12-22T13:30:00+00:00
 URL: https://comicbook.com/movies/list/5-marvel-characters-completely-absent-from-avengers-doomsday-that-could-have-helped
@@ -517,7 +565,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[16] Carmen Electra Gets Real About Wanting To Join New Baywatch, And I Hope Producers Are Listening
+[19] Carmen Electra Gets Real About Wanting To Join New Baywatch, And I Hope Producers Are Listening
 Source: CinemaBlend | Status: expanded | Words: 266
 Published: 2026-12-22T13:27:06+00:00
 URL: https://www.cinemablend.com/television/carmen-electra-gets-real-about-wanting-join-new-baywatch-hope-producers-listening
@@ -533,7 +581,7 @@ Electra may be a few years older than she was when she first hit the beach in 19
 So far, we know that David Chokachi will be reprising his role as Cody, but beyond that, nothing has been official about cast members from the original. Like, will David Hasselhoff appear? He was the driving force behind the original, of course. Stephen Amell is playing Hobie Buchanan, Hasselhoff’s character’s son from the original (played in that version by Brandon Call in Season 1 and Jeremy Jackson for the rest of the series). There is definitely a way to work the ultimate OG, Mitch Buchanan, in.
 
 ============================================================
-[17] Inside The Fall Of Flawless: How AI Darling Raised $100M, Became Hollywood's Secret Fixer &#038; Then Shuttered Over A Lunch Break
+[20] Inside The Fall Of Flawless: How AI Darling Raised $100M, Became Hollywood's Secret Fixer &#038; Then Shuttered Over A Lunch Break
 Source: Deadline | Status: expanded | Words: 1959
 Published: 2026-12-22T13:00:00+00:00
 URL: https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057
@@ -599,7 +647,7 @@ One ex-staffer recalls helping Swedish filmmakers secure a U.S. theater release 
 As Mann and Lynes rebuild, they will want Hollywood to remember their commitment to ethical AI tools, and not the fallout from Flawless, the next time a blockbuster like Michael needs retuning.
 
 ============================================================
-[18] Majority of Gen Z Remains Anti-AI When It Comes to Content, Survey Finds
+[21] Majority of Gen Z Remains Anti-AI When It Comes to Content, Survey Finds
 Source: Variety | Status: expanded | Words: 511
 Published: 2026-12-22T12:59:47+00:00
 URL: https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471
@@ -623,7 +671,7 @@ The anti-AI backlash comes as Hollywood studios &#x2014; and some of the industr
 Backlash has also made creatives disclosing they used AI &#x2014;&#xA0;or dabbling with the technology at all &#x2014;&#xA0;far and few between. &#x201C;The Book of Life&#x201D;&#xA0;director Jorge Gutierrez left an AI-animated project he was developing with Amazon MGM in May after he faced death threats, while Eli Roth only admitted he used AI in his August release &#x201C;Ice Cream Man&#x201D;&#xA0;after fans nline criticized its apparent presence in the film.
 
 ============================================================
-[19] I Loved Hallmark’s Save The Date For Christmas, But One Character Almost Ruined It For Me
+[22] I Loved Hallmark’s Save The Date For Christmas, But One Character Almost Ruined It For Me
 Source: CinemaBlend | Status: expanded | Words: 334
 Published: 2026-12-22T12:58:02+00:00
 URL: https://www.cinemablend.com/television/hallmark-save-the-date-for-christmas-nearly-ruined-kate
@@ -641,7 +689,7 @@ Who decides to move up their wedding by months without having anything lined up?
 Kate’s lack of involvement in her own wedding is pretty bad, but her worst offense comes at the halfway point when her wedding dress order comes in wrong. When Susie, a successful costume designer, offers to fix the dress for Kate, she explodes and tells Susie that she doesn’t trust her to make her dress because she “makes clothes for actors playing characters” and her wedding is “real life.” She goes even further, saying she “doesn’t want something that just looks good from the balcony.” And the winner for worst sister in the world goes to: Kate!
 
 ============================================================
-[20] Tim Burton's Most Underrated Movie Turns 30, And It's Aged Like a Fine Wine
+[23] Tim Burton's Most Underrated Movie Turns 30, And It's Aged Like a Fine Wine
 Source: ComicBook.com | Status: expanded | Words: 819
 Published: 2026-12-22T12:50:00+00:00
 URL: https://comicbook.com/movies/feature/tim-burtons-most-underrated-movie-turns-30-and-its-aged-like-a-fine-wine
@@ -669,7 +717,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] Jordanian Underworld Crime Thriller ‘Boomah’ Lights Up B.O. As Female Gangster Protagonist Delights &#038; Divides Nation
+[24] Jordanian Underworld Crime Thriller ‘Boomah’ Lights Up B.O. As Female Gangster Protagonist Delights &#038; Divides Nation
 Source: Deadline | Status: expanded | Words: 1211
 Published: 2026-12-22T12:45:00+00:00
 URL: https://deadline.com/2026/12/jordan-crime-thriller-boomah-box-office-phenomenon-1237256381
@@ -733,7 +781,7 @@ He notes that the film&#x2019;s reception in Egypt, where it opens on January 6,
 For a taster of the film checkout the Arabic-language trailer below:
 
 ============================================================
-[22] Film Movement Acquires North American Rights For Beatrice Gibson’s BBC-Film Backed ‘At Night’
+[25] Film Movement Acquires North American Rights For Beatrice Gibson’s BBC-Film Backed ‘At Night’
 Source: Deadline | Status: expanded | Words: 620
 Published: 2026-12-22T12:30:00+00:00
 URL: https://deadline.com/2026/12/film-movement-north-american-beatrice-gibson-at-night-1237256342
@@ -769,7 +817,7 @@ At Night gathers a large interdisciplinary circle of collaborators, among them c
 The film was developed and co-funded by BBC Film and produced by Somesuch in association with Norte Productions.
 
 ============================================================
-[23] Gillian Anderson to Be Honored by London Critics’ Circle
+[26] Gillian Anderson to Be Honored by London Critics’ Circle
 Source: Variety | Status: expanded | Words: 711
 Published: 2026-12-22T12:26:20+00:00
 URL: https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466
@@ -801,7 +849,7 @@ The nominations for the 47th annual London Critics&#x2019; Circle Film Awards we
 The winners will be announced at a star-studded ceremony at London&#x2019;s Ham Yard Hotel on Feb. 7, hosted by &#x201C;Saturday Night Live UK&#x201D; star George Fouracres. Also in attendance will be filmmaker Ava DuVernay, who was recently announced as the inaugural recipient of the Laura Mulvey Female Trailblazer Award.
 
 ============================================================
-[24] 5 Underrated Movies That Could've Launched Massive Franchises But Never Got the Chance
+[27] 5 Underrated Movies That Could've Launched Massive Franchises But Never Got the Chance
 Source: ComicBook.com | Status: expanded | Words: 1356
 Published: 2026-12-22T12:09:00+00:00
 URL: https://comicbook.com/movies/list/5-underrated-movies-that-couldve-launched-massive-franchises-but-never-got-the-chance
@@ -841,7 +889,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[25] Jack Barton, Graham McTavish &#038; Alex Essoe Set For Dystopian Sci-fi Thriller 'Analog'
+[28] Jack Barton, Graham McTavish &#038; Alex Essoe Set For Dystopian Sci-fi Thriller 'Analog'
 Source: Deadline | Status: expanded | Words: 537
 Published: 2026-12-22T12:02:17+00:00
 URL: https://deadline.com/2026/12/jack-barton-graham-mctavish-alex-essoe-analog-sci-fi-film-1237256045
@@ -869,7 +917,7 @@ Victoria Masellis serves as casting director and executive producer alongside ex
 Barton is repped by 42 Management and Production, McTavish by CAA, and Essoe by Red Management.
 
 ============================================================
-[26] Paradise City Sales Acquires Debra Granik Sundance Library Titles
+[29] Paradise City Sales Acquires Debra Granik Sundance Library Titles
 Source: Deadline | Status: expanded | Words: 699
 Published: 2026-12-22T12:00:00+00:00
 URL: https://deadline.com/2026/12/paradise-city-sales-debra-granik-sundance-library-titles-1237256333
@@ -911,7 +959,7 @@ Paradise City Sales&#x2019; library also includes the complete the Growing Up tr
 New films on Paradise City Sales&#x2019;s wide slate include the recent acquisition is Small Talk by Norwegian filmmaker Even Hafnor, and Margaux Elouagari&#x2019;s Sundance-bound feature Something Precious .
 
 ============================================================
-[27] Gillian Anderson Set For Career Honor At London Critics’ Circle Awards
+[30] Gillian Anderson Set For Career Honor At London Critics’ Circle Awards
 Source: Deadline | Status: expanded | Words: 482
 Published: 2026-12-22T12:00:00+00:00
 URL: https://deadline.com/2026/12/gillian-anderson-london-critics-circle-awards-dilys-powell-1237256385
@@ -933,7 +981,7 @@ The nominations for the 47th annual London Critics&#x2019; Circle Film Awards we
 Ava DuVernay will also be in attendance to receive the London Critics&#x2019; Circle&#x2019;s inaugural Laura Mulvey Female Trailblazer Award. DuVernay is coming off the release of 14th , an expansive documentary on the history and current challenges to the 14th Amendment of the U.S. Constitution. The film is currently streaming on Netflix and was shortlisted for the Best Documentary Oscar.
 
 ============================================================
-[28] Gillian Anderson to Receive Dilys Powell Career Excellence Honor From London Critics' Circle
+[31] Gillian Anderson to Receive Dilys Powell Career Excellence Honor From London Critics' Circle
 Source: The Hollywood Reporter | Status: expanded | Words: 777
 Published: 2026-12-22T12:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/gillian-anderson-london-critics-circle-awards-dilys-powell-1236782094
@@ -965,7 +1013,7 @@ Anderson&#x2019;s recent film credits include The Salt Path, Tron: Ares, Ben Aff
 Her upcoming projects include The Julia Set , which she also produced under her G Nus Media banner, Peter Morgan&#x2019;s Netflix adaptation of The Boys from Brazil and Sara Colangelo&#x2019;s The Portrait .
 
 ============================================================
-[29] 'The Bend in the River' Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance
+[32] 'The Bend in the River' Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance
 Source: Variety | Status: expanded | Words: 936
 Published: 2026-12-22T11:45:28+00:00
 URL: https://variety.com/2026/film/news/the-bend-in-the-river-review-1236982359
@@ -991,7 +1039,7 @@ Beautifully edited by Jeff Malmberg ("Won't You Be My Neighbor?"), "The Bend in 
 It's hard not to be struck by the beauty of the lithe, bronzed, frequently nude bodies at play in "Riverdogs," some more recognizably preserved today than others. One of the most affecting shots here is of Danny watching footage of her former self, her face caught between rapt self-identification and stricken realization of how much has changed. Moss' film has a wise, complex appreciation of time's strange sliding scale: how long a life can seem to the observer, and how fleeting to the person living it; and how film, photographs and artefacts can immediately conjure the past, all while making it look so much farther away than it feels.
 
 ============================================================
-[30] Did Deadpool Survive Doomsday? Ryan Reynolds' MCU Future Is Blink-And-You-Miss-It
+[33] Did Deadpool Survive Doomsday? Ryan Reynolds' MCU Future Is Blink-And-You-Miss-It
 Source: ComicBook.com | Status: expanded | Words: 558
 Published: 2026-12-22T11:28:00+00:00
 URL: https://comicbook.com/movies/feature/did-deadpool-survive-doomsday-ryan-reynolds-mcu-future-is-blink-and-you-miss-it
@@ -1017,7 +1065,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[31] European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges
+[34] European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges
 Source: Variety | Status: expanded | Words: 48
 Published: 2026-12-22T11:11:36+00:00
 URL: https://variety.com/2026/film/global/vue-bid-box-office-surges-1236982402
@@ -1031,7 +1079,7 @@ Vue , one of the world's leading movie theater operators, is up for sale with U.
 Vue has 1,949 screens across 218 sites in eight countries across Europe.
 
 ============================================================
-[32] Marvel's X-Men Reboot Has One Huge Advantage Over The Avengers in the MCU
+[35] Marvel's X-Men Reboot Has One Huge Advantage Over The Avengers in the MCU
 Source: ComicBook.com | Status: expanded | Words: 766
 Published: 2026-12-22T10:48:00+00:00
 URL: https://comicbook.com/movies/feature/marvels-x-men-reboot-has-one-huge-advantage-over-the-avengers-in-the-mcu
@@ -1059,7 +1107,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce
+[36] UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce
 Source: Deadline | Status: expanded | Words: 382
 Published: 2026-12-22T10:35:46+00:00
 URL: https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359
@@ -1085,7 +1133,7 @@ The theater chain will have been bolstered by a strong year of cinema releases, 
 The UK and Ireland box office for 2026 surpassed all other post-Covid years by early November, according to Rentrak. Notable releases included Spider-Man: Brand New Day , Toy Story 5 , and Michael , all of which grossed more than &#xA3;50M.
 
 ============================================================
-[34] HBO’s ‘Harry Potter’ Series Officially Premieres in 3 Days, but the Next Episode Won’t Arrive Until 2027
+[37] HBO’s ‘Harry Potter’ Series Officially Premieres in 3 Days, but the Next Episode Won’t Arrive Until 2027
 Source: Collider | Status: summary_only | Words: 25
 Published: 2026-12-22T10:30:12+00:00
 URL: https://collider.com/harry-potter-hbo-series-episode-3-release-date-january-2027
@@ -1097,7 +1145,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO's Harry Potter and the Philosopher's Stone premieres with two episodes on Christmas Day, but fans will have to wait until January for Episode 3.
 
 ============================================================
-[35] Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer
+[38] Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer
 Source: Deadline | Status: expanded | Words: 476
 Published: 2026-12-22T10:12:26+00:00
 URL: https://deadline.com/2026/12/the-crow-mo-fei-alibaba-youku-animated-series-1237256355
@@ -1123,7 +1171,7 @@ Several Youku animated series, including The Demon Hunter , Eclipse Of Illusion 
 Youku is one of three major long-form streaming platforms in China, along with Tencent Video and iQiyi. The streamer also recently announced that Gong Li will make her drama debut as the star and producer of a mother-and-son series.
 
 ============================================================
-[36] 5 Game of Thrones Characters That Could Show Up in House of the Dragon’s Final Season
+[39] 5 Game of Thrones Characters That Could Show Up in House of the Dragon’s Final Season
 Source: ComicBook.com | Status: expanded | Words: 1115
 Published: 2026-12-22T10:07:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-game-of-thrones-characters-that-could-show-up-in-house-of-the-dragons-final-season
@@ -1163,7 +1211,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[37] Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours
+[40] Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours
 Source: Collider | Status: summary_only | Words: 18
 Published: 2026-12-22T10:00:12+00:00
 URL: https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026
@@ -1175,7 +1223,7 @@ CONTENT / EXTRACTED DETAILS:
 Brad Pitt's new Quentin Tarantino sequel to Once Upon a Time... in Hollywood begins streaming on Netflix tomorrow.
 
 ============================================================
-[38] 5 Best Sci-Fi Shows Adapted From Classic Books, Ranked
+[41] 5 Best Sci-Fi Shows Adapted From Classic Books, Ranked
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T09:58:12+00:00
 URL: https://collider.com/best-sci-fi-shows-based-on-classic-books-ranked
@@ -1187,7 +1235,7 @@ CONTENT / EXTRACTED DETAILS:
 Classic sci-fi novels find new life on television through compelling adaptations, from The Man in the High Castle to The Handmaid's Tale.
 
 ============================================================
-[39] This Loki Theory Completely Changes How You Watch Avengers: Doomsday
+[42] This Loki Theory Completely Changes How You Watch Avengers: Doomsday
 Source: ComicBook.com | Status: expanded | Words: 1026
 Published: 2026-12-22T09:22:00+00:00
 URL: https://comicbook.com/marvel/news/this-loki-theory-completely-changes-how-you-watch-avengers-doomsday
@@ -1217,7 +1265,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[40] AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content
+[43] AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content
 Source: The Hollywood Reporter | Status: expanded | Words: 803
 Published: 2026-12-22T09:15:42+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014
@@ -1251,7 +1299,7 @@ Or in other words: "Established media companies&#x2019; storytelling legacy give
 Read the full Bain brief "You Can Trust Us: Established Media&#x2019;s Edge in the AI Age" right here .
 
 ============================================================
-[41] Sequel to 2026's Most Underrated Movie Gets an Update, But Could Mean a Long Wait
+[44] Sequel to 2026's Most Underrated Movie Gets an Update, But Could Mean a Long Wait
 Source: ComicBook.com | Status: expanded | Words: 610
 Published: 2026-12-22T09:02:00+00:00
 URL: https://comicbook.com/movies/news/sequel-to-2026s-most-underrated-movie-gets-an-update-but-could-mean-a-long-wait
@@ -1277,7 +1325,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[42] Doomsday Fans Break Down the Real Reason Doom’s Family Died And It Was His Fault
+[45] Doomsday Fans Break Down the Real Reason Doom’s Family Died And It Was His Fault
 Source: ComicBook.com | Status: expanded | Words: 888
 Published: 2026-12-22T08:29:00+00:00
 URL: https://comicbook.com/movies/feature/doomsday-fans-break-down-the-real-reason-dooms-family-died-and-it-was-his-fault
@@ -1311,7 +1359,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] Lee Byung-hun's 'The Americans' Reimagining 'The Koreans,' Park Seo-joon's 'Born Guilty' Get First Looks From Disney+ and Hulu
+[46] Lee Byung-hun's 'The Americans' Reimagining 'The Koreans,' Park Seo-joon's 'Born Guilty' Get First Looks From Disney+ and Hulu
 Source: Variety | Status: expanded | Words: 598
 Published: 2026-12-22T08:18:29+00:00
 URL: https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339
@@ -1341,7 +1389,7 @@ The 2027 run opens Jan. 6 with vampire drama "Portraits of Delusion," starring S
 Disney+ and Hulu plan to add to the lineup at D23 Asia: The Ultimate Disney Fan Event, which runs June 25-27.
 
 ============================================================
-[44] Lucius Looks Back on Two Decades of Twinned-Out Splendor as 'A History Worth Repeating' Tour Hits L.A.'s Largo: Concert Review
+[47] Lucius Looks Back on Two Decades of Twinned-Out Splendor as 'A History Worth Repeating' Tour Hits L.A.'s Largo: Concert Review
 Source: Variety | Status: expanded | Words: 1802
 Published: 2026-12-22T06:34:13+00:00
 URL: https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301
@@ -1383,7 +1431,7 @@ The remaining dates for Lucius' "A History Worth Repeating" tour:
 Jan 30 &#x2014; Tucson, AZ &#x2014; La Rosa Jan 31 &#x2014; Santa Fe, NM &#x2014; Lensic Performing Arts Center Feb 2 &#x2014; Jackson Hole, WY &#x2014; Center Theatre for the Arts Feb 4 &#x2014; Beaver Creek, CO &#x2014; Vilar Center Feb 5 &#x2014; Fort Collins, CO &#x2014; Washington&#x2019;s Feb 9 &#x2014; Kalispell, MT &#x2014; Wachholz College Center Feb 10 &#x2014; Edmonds, WA &#x2014; Center for the Arts (sold out) Feb 12 &#x2014; Salem, OR &#x2014; Elsinore Theatre Feb 13 &#x2014; Medford, OR &#x2014; Holly Theatre
 
 ============================================================
-[45] Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama 'Baawri' (EXCLUSIVE)
+[48] Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama 'Baawri' (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 438
 Published: 2026-12-22T06:24:00+00:00
 URL: https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181
@@ -1407,7 +1455,7 @@ Anubhav Sinha said the team set out to make something that would grip viewers an
 Crime has long been fertile ground for Prime Video in India, where its best-known originals include "Mirzapur," "Paatal Lok" and "The Family Man."
 
 ============================================================
-[46] David Corenswet Says ‘Man of Tomorrow’ Will 'Develop' Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’
+[49] David Corenswet Says ‘Man of Tomorrow’ Will 'Develop' Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’
 Source: Variety | Status: expanded | Words: 416
 Published: 2026-12-22T05:59:10+00:00
 URL: https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294
@@ -1427,52 +1475,6 @@ While it's been known that the follow-up film will focus on the superhero as he&
 Rachel Brosnahan is back as Lois Lane for the follow-up, with Skyler Gisondo as Jimmy Olsen, Sara Sampaio as Eve Teschmacher, Isabela Merced as Hawkgirl, Nathan Fillion as Guy Gardner and Edi Gathegi as Mister Terrific all returning. Milly Alcock , who had a cameo as Superman&#x2019;s cousin Kara Zor-El, returns for &#x201C;Man of Tomorrow&#x201D; after headlining &#x201C;Supergirl.&#x201D; The sequel will also introduce Aaron Pierre as John Stewart, who debuted in the HBO Max series &#x201C; Lanterns .&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 &#x201C; Superman: Man of Tomorrow &#x201D; will hit theaters on July 9, 2027. Corenswet also stars as John Tuggle in the upcoming biographical sports drama &#x201C; Mr. Irrelevant ,&#x201D; which debuts on Christmas Day.
-
-============================================================
-[47] Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped
-Source: Variety | Status: expanded | Words: 379
-Published: 2026-12-22T05:24:18+00:00
-URL: https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285
-------------------------------------------------------------
-SUMMARY:
-Liam Neeson says another “Taken” film will likely never happen because the central plot has run its course, at least in his opinion. "No, there hasn't been a conversation,” Neeson told The Direct in a recent interview when asked about the potential revival of the franchise, which concluded 12 years ago with “Taken 3.” “I […]
-
-CONTENT / EXTRACTED DETAILS:
-Liam Neeson says another &#x201C; Taken &#x201D; film will likely never happen because the central plot has run its course, at least in his opinion.
-
-"No, there hasn't been a conversation,&#x201D; Neeson told The Direct in a recent interview when asked about the potential revival of the franchise, which concluded 12 years ago with &#x201C;Taken 3.&#x201D; &#x201C;I think we've, maybe, exhausted the storyline of it." Related Stories Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’ Oscars Predictions: Best Director — International Auteurs, Filmmaking Duos and Olivia Wilde Crowd a Competitive Race
-
-He continued: "Do you know what I mean? Maggie Grace, wonderful actress, who played my daughter, now has two children. So, unless it's something to do with my grandchild being taken, I don't think so. I think we've exhausted it." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; });
-
-&#x201C;Taken,&#x201D; first released back in 2008, follows Neeson as retired CIA agent Bryan Mills, who must rely on his old skills to save his daughter, who is kidnapped while on a trip with friends in Paris. The Pierre Morel-directed film was a major box-office hit, grossing more than $226 million worldwide on a $25 million budget.
-
-The film was so successful that it even spawned two sequels: &#x201C;Taken 2&#x201D; sees Mills back in action when he and his wife are taken hostage by the father of a man he killed previously in pursuit of his daughter, while &#x201C;Taken 3&#x201D; follows him as he attempts to take revenge on the killers of his wife, whose murder he is framed for. The sequel grossed $376 million worldwide on a $45 million budget, and the third made more than $326 million on a $48 million budget.
-
-Another reason a fourth &#x201C;Taken&#x201D; may not be on Neeson&#x2019;s radar is his proclamation to retire from action films ; back in 2024, the actor told People magazine: &#x201C;I&#x2019;m 72 &#x2014; it has to stop at some stage. You can&#x2019;t fool audiences. I don&#x2019;t want Mark to be fighting my fight scenes for me.&#x201D; He'd settled on 2025, though Neeson most recently returned to his action-star roots and starred in &#x201C;The Mongoose,&#x201D; released in October.
-
-============================================================
-[48] 5 British Detective Shows To Watch if You Love Sherlock Holmes
-Source: Collider | Status: summary_only | Words: 22
-Published: 2026-12-22T05:19:12+00:00
-URL: https://collider.com/british-detective-shows-like-sherlock-holmes
-------------------------------------------------------------
-SUMMARY:
-If you’re an avid fan of Sherlock Holmes, British detective shows like Agatha Christie’s Poirot and Ludwig are definitely worth checking out.
-
-CONTENT / EXTRACTED DETAILS:
-If you’re an avid fan of Sherlock Holmes, British detective shows like Agatha Christie’s Poirot and Ludwig are definitely worth checking out.
-
-============================================================
-[49] ’Die Hard 2’s Most Forgotten Moment Officially Changed the Action Movie Formula
-Source: Collider | Status: summary_only | Words: 22
-Published: 2026-12-22T05:05:12+00:00
-URL: https://collider.com/die-hard-2-digital-effects-technique-creation
-------------------------------------------------------------
-SUMMARY:
-Die Hard 2 is more than a beloved action sequel, it was also the first film to use a pioneering digital technology.
-
-CONTENT / EXTRACTED DETAILS:
-Die Hard 2 is more than a beloved action sequel, it was also the first film to use a pioneering digital technology.
 
 ============================================================
 [50] Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!

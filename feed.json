@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T14:03:34.702Z"
+    "updated_at": "2026-12-22T14:07:38.093Z"
   },
   "articles": [
+    {
+      "id": "01fd6afc-f474-4c4f-9b1b-18558f630ad8",
+      "title": "FCC Appeals Judge’s Ruling That Found License Renewal Order Against ABC Likely Violated First Amendment",
+      "summary": "The FCC filed a notice of appeal of a federal judge's ruling that the agency likely engaged in retaliation against ABC as it called in its eight station broadcast licenses for early renewal. U.S. Attorney Jeanine Pirro and Assistant U.S. Attorney Dimitar P. Georgiev filed a notice of appeal to the D.C. Circuit on Monday. […]",
+      "content": "The FCC filed a notice of appeal of a federal judge's ruling that the agency likely engaged in retaliation against ABC as it called in its eight station broadcast licenses for early renewal.\n\nU.S. Attorney Jeanine Pirro and Assistant U.S. Attorney Dimitar P. Georgiev filed a notice of appeal to the D.C. Circuit on Monday.\n\nIn November, U.S. District Judge Loren AliKhan issued a preliminary injunction that prohibits the FCC from taking any action after it ordered ABC to submit its broadcast station licenses for early renewal, a highly unusual regulatory move that threatened revocation. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nThe judge concluded that the early renewal order was likely retaliation in violation of the First Amendment. Among other things, she compared the threat of losing a broadcast license to \"a \"a cudgel to stamp out unfavorable content about President Trump.\" The judge cited comments by Trump and FCC Chairman Brendan Carr . Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nCarr has said that the agency would appeal the decision. The FCC had argued that ABC's claim should have been brought to the D.C. Circuit Court of Appeals, not district court. The judge rejected that jurisdictional argument, though and was dubious about the FCC's rationale for ordering the early renewal: a dispute that arose as the agency investigated ABC's diversity, equity and inclusion practices.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/fcc-abc-appeal-license-renewal-1237256453",
+      "published_at": "2026-12-22T14:07:02+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/07/ABC-logo-Brendan-Carr-FCC.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 285,
+      "extracted_at": "2026-12-22T14:07:14.378489+00:00",
+      "updated_at": "2026-12-22T14:07:14.378489+00:00"
+    },
+    {
+      "id": "3d087a16-5959-40ca-a801-3903bd24f674",
+      "title": "Len Blavatnik Buys Out Brian Roberts' Stake in Versant",
+      "summary": "The deal takes Blavatnik’s stake in the media company to a 33.1 percent voting stake.",
+      "content": "Brian L. Roberts has unveiled a deal to sell the shares in Versant Media held by his BRCC entity to Len Blavatnik &#x2019;s AI Media Investments.\n\nThe agreement, subject to regulatory and closing conditions, will hand Blavatnik a 33 1/3 percent voting stake in Versant, as well as specified consent rights.\n\n\"Versant has a respected brand portfolio, trusted independent journalism, and an extraordinary position in the market,\" Blavatnik, founder of Access Industries, said in a statement. \"It has an accomplished management team, led by Mark Lazarus, and I support their vision for the company.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155",
+      "published_at": "2026-12-22T14:04:53+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 116,
+      "extracted_at": "2026-12-22T14:05:14.91326+00:00",
+      "updated_at": "2026-12-22T14:05:14.91326+00:00"
+    },
     {
       "id": "ce953925-807f-4198-9cb9-ff1d229b78b4",
       "title": "Is Xbox Live Down Right Now? Microsoft Responds to Major December 22 Outage",
@@ -26,7 +56,7 @@
     {
       "id": "c8b2602f-fc08-42b0-95b6-f5f9f9bd3d11",
       "title": "Comcast's Brian Roberts Selling Versant Stake To Len Blavatnik",
-      "summary": "Comcast chairman and CEO Brian Roberts is selling his super-voting Class B shares in Versant to AI Media, an affiliate of Len Blavatnik’s Acess Industries. Following the transaction, AI Media Investments will own all of Versant's issued and outstanding Class B shares, entitling it to 33 1/3% of the voting power in Versant as well […]",
+      "summary": "Comcast chairman and CEO Brian Roberts is selling his super-voting Class B shares in Versant to AI Media, an affiliate of Len Blavatnik’s Acess Industries, a holding company whose assets include Warner Music Group and DAZN. Following the transaction, AI Media Investments will own all of Versant's issued and outstanding Class B shares, entitling it […]",
       "content": "Comcast chairman and CEO Brian Roberts is selling his super-voting Class B shares in Versant to AI Media, an affiliate of Len Blavatnik &#x2019;s Acess Industries.\n\nFollowing the transaction, AI Media Investments will own all of Versant's issued and outstanding Class B shares, entitling it to 33 1/3% of the voting power in Versant as well as specified consent rights. As defined by the Class B shares, Access has no role in operations.\n\n\"Versant has a respected brand portfolio, trusted independent journalism, and an extraordinary position in the market,\" said Sir Leonard Blavatnik, Founder of Access Industries. \"It has an accomplished management team, led by Mark Lazarus, and I support their vision for the company.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nBrian Roberts said, \"I have great confidence in Versant, its Board, and its management team. With NBCUniversal's upcoming spin-off from Comcast, it's the right moment for me to focus on those two companies. Sir Leonard clearly values Versant&#x2019;s team and properties. I look forward to watching Versant grow, succeed, and deliver for its employees and shareholders.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/brian-roberts-selling-versant-shares-to-len-blavatnik-1237256452",
@@ -35,8 +65,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 244,
-      "extracted_at": "2026-12-22T14:03:18.435724+00:00",
-      "updated_at": "2026-12-22T14:03:18.435724+00:00"
+      "extracted_at": "2026-12-22T14:07:14.385271+00:00",
+      "updated_at": "2026-12-22T14:07:14.385271+00:00"
     },
     {
       "id": "5b2f00a2-a3e0-45e1-929a-113f9dd80e36",
@@ -172,6 +202,21 @@
       "word_count": 490,
       "extracted_at": "2026-12-22T14:01:14.32544+00:00",
       "updated_at": "2026-12-22T14:01:14.32544+00:00"
+    },
+    {
+      "id": "f72ad6bd-780d-4b62-b569-bef5989173ec",
+      "title": "‘Vive L’Amour’ &#038; ‘The River’: Two Tsai Ming-Liang Masterworks Return To Theaters In January [Exclusive]",
+      "summary": "Few filmmakers have captured the loneliness of modern urban life with as much empathy, formal rigor, and wonderfully strange humor as Tsai Ming-liang . A towering figure of Taiwan’s Second New Wave, the Malaysian-born filmmaker has spent more than three decades exploring the gulf between physical intimacy and emotional connection. Now, two of his most celebrated early works, “Vive L’Amour” (1994) and “The River” (1997), are returning to theaters in January courtesy of Film Movement Classics . Continue reading ‘Vive L’Amour’ &#038; ‘The River’: Two Tsai Ming-Liang Masterworks Return To Theaters In January [Exclusive] at The Playlist.",
+      "content": "Few filmmakers have captured the loneliness of modern urban life with as much empathy, formal rigor, and wonderfully strange humor as Tsai Ming-liang . A towering figure of Taiwan’s Second New Wave, the Malaysian-born filmmaker has spent more than three decades exploring the gulf between physical intimacy and emotional connection. Now, two of his most celebrated early works, “Vive L’Amour” (1994) and “The River” (1997), are returning to theaters in January courtesy of Film Movement Classics . Continue reading ‘Vive L’Amour’ &#038; ‘The River’: Two Tsai Ming-Liang Masterworks Return To Theaters In January [Exclusive] at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/tsai-ming-liang-vive-lamour-the-river-restorations-20261222",
+      "published_at": "2026-12-22T14:00:00+00:00",
+      "image_url": "https://www.youtube.com/embed/X5fyllSOOJI",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 97,
+      "extracted_at": "2026-12-22T14:05:15.136751+00:00",
+      "updated_at": "2026-12-22T14:05:15.136751+00:00"
     },
     {
       "id": "ebe2106d-1de6-48e3-a659-b4c2a67e178c",
@@ -697,51 +742,6 @@
       "word_count": 416,
       "extracted_at": "2026-12-22T06:00:54.089399+00:00",
       "updated_at": "2026-12-22T06:00:54.089399+00:00"
-    },
-    {
-      "id": "92ac6b3b-f89d-439f-aae2-f96d25a66451",
-      "title": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
-      "summary": "Liam Neeson says another “Taken” film will likely never happen because the central plot has run its course, at least in his opinion. \"No, there hasn't been a conversation,” Neeson told The Direct in a recent interview when asked about the potential revival of the franchise, which concluded 12 years ago with “Taken 3.” “I […]",
-      "content": "Liam Neeson says another &#x201C; Taken &#x201D; film will likely never happen because the central plot has run its course, at least in his opinion.\n\n\"No, there hasn't been a conversation,&#x201D; Neeson told The Direct in a recent interview when asked about the potential revival of the franchise, which concluded 12 years ago with &#x201C;Taken 3.&#x201D; &#x201C;I think we've, maybe, exhausted the storyline of it.\" Related Stories Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’ Oscars Predictions: Best Director — International Auteurs, Filmmaking Duos and Olivia Wilde Crowd a Competitive Race\n\nHe continued: \"Do you know what I mean? Maggie Grace, wonderful actress, who played my daughter, now has two children. So, unless it's something to do with my grandchild being taken, I don't think so. I think we've exhausted it.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\n&#x201C;Taken,&#x201D; first released back in 2008, follows Neeson as retired CIA agent Bryan Mills, who must rely on his old skills to save his daughter, who is kidnapped while on a trip with friends in Paris. The Pierre Morel-directed film was a major box-office hit, grossing more than $226 million worldwide on a $25 million budget.\n\nThe film was so successful that it even spawned two sequels: &#x201C;Taken 2&#x201D; sees Mills back in action when he and his wife are taken hostage by the father of a man he killed previously in pursuit of his daughter, while &#x201C;Taken 3&#x201D; follows him as he attempts to take revenge on the killers of his wife, whose murder he is framed for. The sequel grossed $376 million worldwide on a $45 million budget, and the third made more than $326 million on a $48 million budget.\n\nAnother reason a fourth &#x201C;Taken&#x201D; may not be on Neeson&#x2019;s radar is his proclamation to retire from action films ; back in 2024, the actor told People magazine: &#x201C;I&#x2019;m 72 &#x2014; it has to stop at some stage. You can&#x2019;t fool audiences. I don&#x2019;t want Mark to be fighting my fight scenes for me.&#x201D; He'd settled on 2025, though Neeson most recently returned to his action-star roots and starred in &#x201C;The Mongoose,&#x201D; released in October.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285",
-      "published_at": "2026-12-22T05:24:18+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDTAKE_FE010.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 379,
-      "extracted_at": "2026-12-22T05:24:52.885927+00:00",
-      "updated_at": "2026-12-22T05:24:52.885927+00:00"
-    },
-    {
-      "id": "fa8a4713-e46f-4f88-8c1f-67db4fe19a1f",
-      "title": "5 British Detective Shows To Watch if You Love Sherlock Holmes",
-      "summary": "If you’re an avid fan of Sherlock Holmes, British detective shows like Agatha Christie’s Poirot and Ludwig are definitely worth checking out.",
-      "content": "If you’re an avid fan of Sherlock Holmes, British detective shows like Agatha Christie’s Poirot and Ludwig are definitely worth checking out.",
-      "source": "Collider",
-      "source_url": "https://collider.com/british-detective-shows-like-sherlock-holmes",
-      "published_at": "2026-12-22T05:19:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2026-12-22T10:41:04.756336+00:00",
-      "updated_at": "2026-12-22T10:41:04.756336+00:00"
-    },
-    {
-      "id": "198baf6e-8e9d-4e28-9bef-8b018c845d2a",
-      "title": "’Die Hard 2’s Most Forgotten Moment Officially Changed the Action Movie Formula",
-      "summary": "Die Hard 2 is more than a beloved action sequel, it was also the first film to use a pioneering digital technology.",
-      "content": "Die Hard 2 is more than a beloved action sequel, it was also the first film to use a pioneering digital technology.",
-      "source": "Collider",
-      "source_url": "https://collider.com/die-hard-2-digital-effects-technique-creation",
-      "published_at": "2026-12-22T05:05:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2026-12-22T10:41:04.778553+00:00",
-      "updated_at": "2026-12-22T10:41:04.778553+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
