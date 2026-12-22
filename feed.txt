@@ -1,9 +1,99 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-22T12:47:29.884Z
+Last Updated: 2026-12-22T13:01:31.347Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Jordanian Underworld Crime Thriller ‘Boomah’ Lights Up B.O. As Female Gangster Protagonist Delights &#038; Divides Nation
+[1] Inside The Fall Of Flawless: How AI Darling Raised $100M, Became Hollywood's Secret Fixer &#038; Then Shuttered Over A Lunch Break
+Source: Deadline | Status: expanded | Words: 1959
+Published: 2026-12-22T13:00:00+00:00
+URL: https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057
+------------------------------------------------------------
+SUMMARY:
+In early 2025, Lionsgate’s blockbuster Michael Jackson biopic was in peril. As post-production was getting underway, producers discovered that the movie breached a Jackson estate settlement with one of the singer’s child abuse accusers. The entire third act had to be junked and refilmed. What wasn’t known until now is that Antoine Fuqua also turned […]
+
+CONTENT / EXTRACTED DETAILS:
+In early 2025, Lionsgate &#x2019;s blockbuster Michael Jackson biopic was in peril. As post-production was getting underway, producers discovered that the movie breached a Jackson estate settlement with one of the singer&#x2019;s child abuse accusers. The entire third act had to be junked and refilmed. What wasn&#x2019;t known until now is that Antoine Fuqua also turned to artificial intelligence to help rescue Michael .
+
+As Fuqua and his team created a new narrative arc, they needed to change dialogue in the first two acts to ensure the storyline made sense. With the full consent of actors, Lionsgate tweaked around two dozen shots using AI visual dubbing, which involves lip-syncing performances with different words. The alterations were so effective that cinemagoers didn&#x2019;t notice &#x2014; Michael was a $1 billion sensation, becoming Lionsgate&#x2019;s highest-grossing movie ever. Lionsgate declined to comment. Fuqua's reps did not respond. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; }); Related Stories News Denis Villeneuve Used "No AI" In Making 'Dune: Part Three' But Says "I Don't Judge Filmmakers" Who Do Late Night TV Timothée Chalamet Uses 'SNL' Curtain Call To Urge Govt To "Put Some Guardrails" On AI "Because We Don't All Wanna F*cking Die"
+
+Fuqua&#x2019;s AI fixer was Flawless . Founded in 2019, the startup established itself as an acceptable face of artificial intelligence in the Hollywood community, raising $100 million. With its artist-first approach to AI visual dubbing, Flawless won endorsement from SAG-AFTRA and quietly clinched contracts on hundreds of studio productions. Much of its work was below the radar, but enough was known about Flawless&#x2019; reputation for it to be feted as one of Time Magazine &#x2019;s most influential companies of 2025 . Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Flawless appeared to be flying &#x2014; until it wasn&#x2019;t. In a bewildering reversal of fortunes, Flawless&#x2019; UK holding company closed in October after a bitter boardroom bust-up, putting nearly 80 people out of work after failing to pay them for two months. Flawless&#x2019; technology was sold to Dutch tech billionaire Steven Schuurman in a deal that shocked even founders Scott Mann and Nick Lynes. U.S. arm Flawless AI Inc. remains alive but is not operating in any meaningful capacity.
+
+Lynes has a tech background, while Mann is best known as the director of Fall , the 2022 vertigo thriller, which served as an early case study for Flawless&#x2019; ambitions, using AI to dial down swearing and secure a PG-13 rating. Amazon&#x2019;s Kevin James comedy Playdate applied the same principle last year. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+Flawless folded after a fallout between the founders and the company&#x2019;s largest investor, Anthony Clake, the British hedge fund tycoon best known for funding deep-sea treasure hunts. The breakdown in relations came to a head over the summer, but tensions had been bubbling for years between Flawless' bosses and Oliver Plunkett, Clake's representative on the board.
+
+Through his company ACG Limited, Clake contributed as much as 80% of Flawless&#x2019; $100M investment and estimates that he owned around 60% of the company, though this is disputed by the founders. ACG stopped supporting Flawless after tiring of the company losing cash, according to people briefed on Clake's version of events. Mann and Lynes, meanwhile, believe they were the victims of a hostile sale, given ACG now owns a quarter of the company that acquired Flawless&#x2019; assets.
+
+In late 2025, ACG injected a $20M convertible loan into Flawless on the premise that Google was close to taking a stake. The Google deal, which has not been previously reported, failed to materialize despite months of due diligence. Google did not respond to a request for comment. ACG declined to sign further checks, citing reservations about Flawless &#x201C;burning through cash&#x201D; and &#x201C;not delivering on its plans,&#x201D; according to a spokesperson.
+
+Though it is not unusual for tech startups to lose money, Flawless&#x2019; 2025 accounts showed the scale of its losses: It was &#xA3;20.2M ($26M) in the red, despite record revenues of &#xA3;3.2M. &#x201C;He&#x2019;s not an ATM,&#x201D; Clake's spokesperson adds. &#x201C;If things are not working and risk is not being shared around, you must find another solution.&#x201D;
+
+People close to Flawless&#x2019; founders paint a different picture. &#x201C;Flawless was on a strong growth trajectory, but conflicting views over the future of the company ultimately led to the hostile sale of its software without the consent of its founders or team,&#x201D; says a spokesperson for Mann and Lynes.
+
+Two sources say the schism with ACG originated from &#x201C;creative differences.&#x201D; Mann and Lynes wished to grow Flawless with a responsible approach to AI, slowly winning the trust of industry partners and discreetly delivering on their promises. The view among management was that ACG had ambitions to make Flawless a &#x201C;big consumer play," meaning the firm releasing the handbrake on its ethical tools. &#x201C;That conflict never went away,&#x201D; says a former Flawless employee.
+
+Clake&#x2019;s spokesperson says: &#x201C;Anthony did not interfere in the creative process &#x2014; that was left to the management &#x2014; his main concern is that the company should succeed. He has a wide portfolio of business interests and was not spending his time interfering in Flawless.&#x201D;
+
+Flawless believed its softly-softly approach to selling its AI tools was beginning to reap rewards. &#x201C;It felt like finally, we were knocking on an open door in Hollywood,&#x201D; recalls a former senior staffer. Flawless was working with every major studio, but was bound by NDAs, meaning much of its work went uncredited. After Flawless shuttered, junior ex-employees were more loose-lipped with Deadline about its contracts, including Disney titles such as Tron: Ares and hit Amazon Prime Video series Maxton Hall . Amazon announced that it used AI dubbing on Maxton Hall , but did not disclose Flawless' involvement. Amazon declined to comment. Disney did not respond. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid2' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; });
+
+&#x201C;It was all taking off,&#x201D; says the senior Flawless staffer. &#x201C;Our monthly costs were high, but we were at an inflection point.&#x201D;
+
+Even with work booked for 2027, Flawless remained perilously unprofitable. In the first half of 2026, it lost $12.2M on sales of $1.9M. By August, Flawless' founders told staff that they needed an urgent cash injection to make payroll. Others were also demanding money. HMRC, the UK tax authority, threatened a court order to liquidate Flawless unless it paid a &#xA3;1.3M bill. Tech suppliers warned that they would disconnect the company without debts being settled.
+
+In internal staff briefings, Mann and Lynes said Clake's ACG wished to prioritize other investments, but was blocking Flawless from raising new cash, including $10M from an existing investor. ACG's spokesperson says the $10M offer "wasn&#x2019;t real" because the unnamed investor was only prepared to put in cash if Clake "immediately" loaned Flawless $3M. Sources say that multiple other investment offers also floundered amid the boardroom breakdown.
+
+Clake and SPRK Capital, a UK-based tech lender and Flawless&#x2019; only secured creditor, told the founders that they could no longer support the company&#x2019;s continued trading. Demanding repayment of their outstanding debts, they pursued a pre-pack administration process, in which the sale of Flawless would be agreed before the appointment of an insolvency specialist. The sale was conducted privately by the eventual administrator, Begbies Traynor Group (BTG).
+
+ACG joined a consortium led by Blackwell, a Dutch company owned by tech billionaire Steven Schuurman. They offered &#xA3;1 for Flawless&#x2019; intellectual property and agreed to repay SPRK Capital&#x2019;s &#xA3;1.6M outstanding debt. Flawless&#x2019; management team counterbid, but their offer only included staged repayments to SPRK Capital flowing from new investment. SPRK Capital concluded that Blackwell's bid would &#x201C;provide the best return to creditors,&#x201D; according to a BTG filing.
+
+When BTG was formally appointed as Flawless&#x2019; administrator on October 13, the pre-pack sale closed. TBellScout, the UK operating company co-owned by ACG and Schuurman, gained control of Flawless&#x2019; assets .
+
+On the day of the transaction, Flawless&#x2019; senior management were planning for a future in which their bid to keep control of the company was successful. After breaking for lunch, they returned to find BTG had emailed the company informing employees of the sale and Flawless&#x2019; demise. "We were all stunned," says an ex-employee. Another adds: &#x201C;The email from BTG said: &#x2018;You&#x2019;ve gone into administration. You're redundant, and the company's been sold.&#x2019; It seemed to take place within less than an hour."
+
+Flawless&#x2019; employees were owed at least &#xA3;406,000 in unpaid wages &#x2014; money they are unlikely to ever recover. The BTG administrator&#x2019;s report revealed that Clake&#x2019;s company ACG did offer to protect the employment of staff as part of an early &#xA3;2.25M offer for Flawless&#x2019; assets. The BTG filing says this was rejected by &#x201C;certain members of senior management&#x201D; amid concerns about the ownership structure of the acquisition vehicle.
+
+In such circumstances, people are usually mutinous about losing their jobs and money, but Flawless&#x2019; founders still retain goodwill, despite the odd concern about their leadership. &#x201C;Hand on heart, Scott and Nick did everything they could to keep the company going,&#x201D; an ex-staffer says. In public, Flawless employees have posted on LinkedIn about their &#x201C;heartbreak&#x201D; and their pride in what was achieved. &#x201C;I got to work with Al that is changing an entire industry,&#x201D; one person wrote. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid3' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+In a statement, Mann and Lynes' spokesperson tells Deadline: &#x201C;This outcome has had a profound impact on the filmmakers, artists, and scientists who built the company and whose jobs were lost. We remain committed to ensuring that this technology is guided by the artists it was created to serve, and are grateful for the tremendous support we&#x2019;ve received from across the industry in recent weeks.&#x201D;
+
+In a blistering letter to fellow shareholders on the day of the sale, ACG's board representative Plunkett wrote: "As I look back to answer the question: How did this happen? All I can say is that Flawless was, in my opinion, a business run as if there was a cash fountain, with zero accountability or respect for transparency, and a clear contempt for governance."
+
+So what will become of Flawless&#x2019; mission? A small number of employees transferred over to TBellScout to maintain existing contracts. Schuurman, the Dutch billionaire, declined to comment on his plans for the company. Those close to Flawless think the AI acquired by TBellScout is effectively worthless without those who created the technology.
+
+Mann and Lynes have founded a new company with the principal Flawless team and data scientists. They plan to announce the venture in the New Year. Sources say they have inspired loyalty because of their responsible approach to AI tools at a time when the technology still provokes industry antipathy.
+
+One ex-staffer recalls helping Swedish filmmakers secure a U.S. theater release for Watch the Skies after it was translated into English using AI dubbing. &#x201C;The look on their faces as they sat in a bar in Santa Monica, overlooking the Pacific. You couldn't help but think: This is what this tech can do. It can open the whole world to these films,&#x201D; the source says.
+
+As Mann and Lynes rebuild, they will want Hollywood to remember their commitment to ethical AI tools, and not the fallout from Flawless, the next time a blockbuster like Michael needs retuning.
+
+============================================================
+[2] Majority of Gen Z Remains Anti-AI When It Comes to Content, Survey Finds
+Source: Variety | Status: expanded | Words: 511
+Published: 2026-12-22T12:59:47+00:00
+URL: https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471
+------------------------------------------------------------
+SUMMARY:
+As entertainment companies barrel toward producing AI content, a new report shows Gen Z plans to place its attention elsewhere. A new year-end survey from Bain &#38; Company, “You Can Trust Us: Established Media’s Edge in the AI Age,” found U.S. respondents between the ages of 18 and 24 who refused to engage with AI-generated […]
+
+CONTENT / EXTRACTED DETAILS:
+As entertainment companies barrel toward producing AI content, a new report shows Gen Z plans to place its attention elsewhere.
+
+A new year-end survey from Bain & Company, &#x201C;You Can Trust Us: Established Media&#x2019;s Edge in the AI Age,&#x201D; found U.S. respondents between the ages of 18 and 24 who refused to engage with AI-generated content grew to 53% in 2026, up from 43% in 2025. The largest opposition came to sectors often associated with text-based content, such as books and ebooks (52% refusal, up from 44% last year); music (46%, up from 31%); and news, magazines and blogs (45%, up from 32%). Longer videos and social media posts also saw higher levels of opposition (36% and 35%, respectively, up from 22% and 21%), while opposition to AI in short-form videos and console games also reached 30%. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; }); Related Stories Tilly Norwood Creator Claims People Are ‘Starting to Accept’ AI Actress More: ‘I Think 2027 Is Going to Change Everything’
+
+&#x201C;That may come as a surprise to some, but this is the same chunk of the population seeing their entry-level jobs threatened by AI and feeling wary of its environmental effects,&#x201D; the survey's authors, Bain partners Nicole Magoon, Laurent Colombani and Daniel Hong, wrote.
+
+Among respondents in the U.S. across all age groups, anti-AI sentiment also skewed toward the use of the technology in creative fields. A majority of respondents were against the use of AI to generate new characters or creators (51%) or fully produce content (52%), while a near-majority was against its use to create AI adaptations of those who've died or to write content (49% for each category). Respondents were more forgiving for AI's use in research, according to the survey.
+
+The survey mirrors sentiments found in other surveys this year, including the National Research Group&#x2019;s finding that Gen Z was uncomfortable with AI's presence in screenwriting and a Pew Research Center that showed fears over AI's impact on humanity on the rise. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
+
+The anti-AI backlash comes as Hollywood studios &#x2014; and some of the industry's most distinguished directors &#x2014; scour for ways to implement the technology across elements of their production pipelines. Some have used it for help with dubbing projects in new languages or replacing lines of dialogue, such as some of David Fincher's admitted use in &#x201C;The Further Mis-Adventures of Cliff Booth,&#x201D;&#xA0;while Amazon MGM and Lionsgate are developing projects that incorporate some level of AI-generated content.
+
+Backlash has also made creatives disclosing they used AI &#x2014;&#xA0;or dabbling with the technology at all &#x2014;&#xA0;far and few between. &#x201C;The Book of Life&#x201D;&#xA0;director Jorge Gutierrez left an AI-animated project he was developing with Amazon MGM in May after he faced death threats, while Eli Roth only admitted he used AI in his August release &#x201C;Ice Cream Man&#x201D;&#xA0;after fans nline criticized its apparent presence in the film.
+
+============================================================
+[3] Jordanian Underworld Crime Thriller ‘Boomah’ Lights Up B.O. As Female Gangster Protagonist Delights &#038; Divides Nation
 Source: Deadline | Status: expanded | Words: 1211
 Published: 2026-12-22T12:45:00+00:00
 URL: https://deadline.com/2026/12/jordan-crime-thriller-boomah-box-office-phenomenon-1237256381
@@ -67,7 +157,7 @@ He notes that the film&#x2019;s reception in Egypt, where it opens on January 6,
 For a taster of the film checkout the Arabic-language trailer below:
 
 ============================================================
-[2] Film Movement Acquires North American Rights For Beatrice Gibson’s BBC-Film Backed ‘At Night’
+[4] Film Movement Acquires North American Rights For Beatrice Gibson’s BBC-Film Backed ‘At Night’
 Source: Deadline | Status: expanded | Words: 620
 Published: 2026-12-22T12:30:00+00:00
 URL: https://deadline.com/2026/12/film-movement-north-american-beatrice-gibson-at-night-1237256342
@@ -103,7 +193,7 @@ At Night gathers a large interdisciplinary circle of collaborators, among them c
 The film was developed and co-funded by BBC Film and produced by Somesuch in association with Norte Productions.
 
 ============================================================
-[3] Gillian Anderson to Be Honored by London Critics’ Circle
+[5] Gillian Anderson to Be Honored by London Critics’ Circle
 Source: Variety | Status: expanded | Words: 711
 Published: 2026-12-22T12:26:20+00:00
 URL: https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466
@@ -135,7 +225,7 @@ The nominations for the 47th annual London Critics&#x2019; Circle Film Awards we
 The winners will be announced at a star-studded ceremony at London&#x2019;s Ham Yard Hotel on Feb. 7, hosted by &#x201C;Saturday Night Live UK&#x201D; star George Fouracres. Also in attendance will be filmmaker Ava DuVernay, who was recently announced as the inaugural recipient of the Laura Mulvey Female Trailblazer Award.
 
 ============================================================
-[4] 5 Underrated Movies That Could've Launched Massive Franchises But Never Got the Chance
+[6] 5 Underrated Movies That Could've Launched Massive Franchises But Never Got the Chance
 Source: ComicBook.com | Status: expanded | Words: 1356
 Published: 2026-12-22T12:09:00+00:00
 URL: https://comicbook.com/movies/list/5-underrated-movies-that-couldve-launched-massive-franchises-but-never-got-the-chance
@@ -175,7 +265,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[5] Jack Barton, Graham McTavish &#038; Alex Essoe Set For Dystopian Sci-fi Thriller 'Analog'
+[7] Jack Barton, Graham McTavish &#038; Alex Essoe Set For Dystopian Sci-fi Thriller 'Analog'
 Source: Deadline | Status: expanded | Words: 537
 Published: 2026-12-22T12:02:17+00:00
 URL: https://deadline.com/2026/12/jack-barton-graham-mctavish-alex-essoe-analog-sci-fi-film-1237256045
@@ -203,7 +293,7 @@ Victoria Masellis serves as casting director and executive producer alongside ex
 Barton is repped by 42 Management and Production, McTavish by CAA, and Essoe by Red Management.
 
 ============================================================
-[6] Paradise City Sales Acquires Debra Granik Sundance Library Titles
+[8] Paradise City Sales Acquires Debra Granik Sundance Library Titles
 Source: Deadline | Status: expanded | Words: 699
 Published: 2026-12-22T12:00:00+00:00
 URL: https://deadline.com/2026/12/paradise-city-sales-debra-granik-sundance-library-titles-1237256333
@@ -245,7 +335,7 @@ Paradise City Sales&#x2019; library also includes the complete the Growing Up tr
 New films on Paradise City Sales&#x2019;s wide slate include the recent acquisition is Small Talk by Norwegian filmmaker Even Hafnor, and Margaux Elouagari&#x2019;s Sundance-bound feature Something Precious .
 
 ============================================================
-[7] Gillian Anderson Set For Career Honor At London Critics’ Circle Awards
+[9] Gillian Anderson Set For Career Honor At London Critics’ Circle Awards
 Source: Deadline | Status: expanded | Words: 482
 Published: 2026-12-22T12:00:00+00:00
 URL: https://deadline.com/2026/12/gillian-anderson-london-critics-circle-awards-dilys-powell-1237256385
@@ -267,7 +357,7 @@ The nominations for the 47th annual London Critics&#x2019; Circle Film Awards we
 Ava DuVernay will also be in attendance to receive the London Critics&#x2019; Circle&#x2019;s inaugural Laura Mulvey Female Trailblazer Award. DuVernay is coming off the release of 14th , an expansive documentary on the history and current challenges to the 14th Amendment of the U.S. Constitution. The film is currently streaming on Netflix and was shortlisted for the Best Documentary Oscar.
 
 ============================================================
-[8] Gillian Anderson to Receive Dilys Powell Career Excellence Honor From London Critics' Circle
+[10] Gillian Anderson to Receive Dilys Powell Career Excellence Honor From London Critics' Circle
 Source: The Hollywood Reporter | Status: expanded | Words: 777
 Published: 2026-12-22T12:00:00+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/gillian-anderson-london-critics-circle-awards-dilys-powell-1236782094
@@ -299,7 +389,7 @@ Anderson&#x2019;s recent film credits include The Salt Path, Tron: Ares, Ben Aff
 Her upcoming projects include The Julia Set , which she also produced under her G Nus Media banner, Peter Morgan&#x2019;s Netflix adaptation of The Boys from Brazil and Sara Colangelo&#x2019;s The Portrait .
 
 ============================================================
-[9] 'The Bend in the River' Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance
+[11] 'The Bend in the River' Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance
 Source: Variety | Status: expanded | Words: 936
 Published: 2026-12-22T11:45:28+00:00
 URL: https://variety.com/2026/film/news/the-bend-in-the-river-review-1236982359
@@ -325,7 +415,7 @@ Beautifully edited by Jeff Malmberg ("Won't You Be My Neighbor?"), "The Bend in 
 It's hard not to be struck by the beauty of the lithe, bronzed, frequently nude bodies at play in "Riverdogs," some more recognizably preserved today than others. One of the most affecting shots here is of Danny watching footage of her former self, her face caught between rapt self-identification and stricken realization of how much has changed. Moss' film has a wise, complex appreciation of time's strange sliding scale: how long a life can seem to the observer, and how fleeting to the person living it; and how film, photographs and artefacts can immediately conjure the past, all while making it look so much farther away than it feels.
 
 ============================================================
-[10] Did Deadpool Survive Doomsday? Ryan Reynolds' MCU Future Is Blink-And-You-Miss-It
+[12] Did Deadpool Survive Doomsday? Ryan Reynolds' MCU Future Is Blink-And-You-Miss-It
 Source: ComicBook.com | Status: expanded | Words: 558
 Published: 2026-12-22T11:28:00+00:00
 URL: https://comicbook.com/movies/feature/did-deadpool-survive-doomsday-ryan-reynolds-mcu-future-is-blink-and-you-miss-it
@@ -351,7 +441,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[11] European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges
+[13] European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges
 Source: Variety | Status: expanded | Words: 48
 Published: 2026-12-22T11:11:36+00:00
 URL: https://variety.com/2026/film/global/vue-bid-box-office-surges-1236982402
@@ -365,7 +455,7 @@ Vue , one of the world's leading movie theater operators, is up for sale with U.
 Vue has 1,949 screens across 218 sites in eight countries across Europe.
 
 ============================================================
-[12] Marvel's X-Men Reboot Has One Huge Advantage Over The Avengers in the MCU
+[14] Marvel's X-Men Reboot Has One Huge Advantage Over The Avengers in the MCU
 Source: ComicBook.com | Status: expanded | Words: 766
 Published: 2026-12-22T10:48:00+00:00
 URL: https://comicbook.com/movies/feature/marvels-x-men-reboot-has-one-huge-advantage-over-the-avengers-in-the-mcu
@@ -393,7 +483,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce
+[15] UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce
 Source: Deadline | Status: expanded | Words: 382
 Published: 2026-12-22T10:35:46+00:00
 URL: https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359
@@ -419,7 +509,7 @@ The theater chain will have been bolstered by a strong year of cinema releases, 
 The UK and Ireland box office for 2026 surpassed all other post-Covid years by early November, according to Rentrak. Notable releases included Spider-Man: Brand New Day , Toy Story 5 , and Michael , all of which grossed more than &#xA3;50M.
 
 ============================================================
-[14] HBO’s ‘Harry Potter’ Series Officially Premieres in 3 Days, but the Next Episode Won’t Arrive Until 2027
+[16] HBO’s ‘Harry Potter’ Series Officially Premieres in 3 Days, but the Next Episode Won’t Arrive Until 2027
 Source: Collider | Status: summary_only | Words: 25
 Published: 2026-12-22T10:30:12+00:00
 URL: https://collider.com/harry-potter-hbo-series-episode-3-release-date-january-2027
@@ -431,7 +521,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO's Harry Potter and the Philosopher's Stone premieres with two episodes on Christmas Day, but fans will have to wait until January for Episode 3.
 
 ============================================================
-[15] Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer
+[17] Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer
 Source: Deadline | Status: expanded | Words: 476
 Published: 2026-12-22T10:12:26+00:00
 URL: https://deadline.com/2026/12/the-crow-mo-fei-alibaba-youku-animated-series-1237256355
@@ -457,7 +547,7 @@ Several Youku animated series, including The Demon Hunter , Eclipse Of Illusion 
 Youku is one of three major long-form streaming platforms in China, along with Tencent Video and iQiyi. The streamer also recently announced that Gong Li will make her drama debut as the star and producer of a mother-and-son series.
 
 ============================================================
-[16] 5 Game of Thrones Characters That Could Show Up in House of the Dragon’s Final Season
+[18] 5 Game of Thrones Characters That Could Show Up in House of the Dragon’s Final Season
 Source: ComicBook.com | Status: expanded | Words: 1115
 Published: 2026-12-22T10:07:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-game-of-thrones-characters-that-could-show-up-in-house-of-the-dragons-final-season
@@ -497,7 +587,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[17] Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours
+[19] Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours
 Source: Collider | Status: summary_only | Words: 18
 Published: 2026-12-22T10:00:12+00:00
 URL: https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026
@@ -509,7 +599,7 @@ CONTENT / EXTRACTED DETAILS:
 Brad Pitt's new Quentin Tarantino sequel to Once Upon a Time... in Hollywood begins streaming on Netflix tomorrow.
 
 ============================================================
-[18] 5 Best Sci-Fi Shows Adapted From Classic Books, Ranked
+[20] 5 Best Sci-Fi Shows Adapted From Classic Books, Ranked
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T09:58:12+00:00
 URL: https://collider.com/best-sci-fi-shows-based-on-classic-books-ranked
@@ -521,7 +611,7 @@ CONTENT / EXTRACTED DETAILS:
 Classic sci-fi novels find new life on television through compelling adaptations, from The Man in the High Castle to The Handmaid's Tale.
 
 ============================================================
-[19] This Loki Theory Completely Changes How You Watch Avengers: Doomsday
+[21] This Loki Theory Completely Changes How You Watch Avengers: Doomsday
 Source: ComicBook.com | Status: expanded | Words: 1026
 Published: 2026-12-22T09:22:00+00:00
 URL: https://comicbook.com/marvel/news/this-loki-theory-completely-changes-how-you-watch-avengers-doomsday
@@ -551,7 +641,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content
+[22] AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content
 Source: The Hollywood Reporter | Status: expanded | Words: 803
 Published: 2026-12-22T09:15:42+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014
@@ -585,7 +675,7 @@ Or in other words: "Established media companies&#x2019; storytelling legacy give
 Read the full Bain brief "You Can Trust Us: Established Media&#x2019;s Edge in the AI Age" right here .
 
 ============================================================
-[21] Sequel to 2026's Most Underrated Movie Gets an Update, But Could Mean a Long Wait
+[23] Sequel to 2026's Most Underrated Movie Gets an Update, But Could Mean a Long Wait
 Source: ComicBook.com | Status: expanded | Words: 610
 Published: 2026-12-22T09:02:00+00:00
 URL: https://comicbook.com/movies/news/sequel-to-2026s-most-underrated-movie-gets-an-update-but-could-mean-a-long-wait
@@ -611,7 +701,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] Doomsday Fans Break Down the Real Reason Doom’s Family Died And It Was His Fault
+[24] Doomsday Fans Break Down the Real Reason Doom’s Family Died And It Was His Fault
 Source: ComicBook.com | Status: expanded | Words: 888
 Published: 2026-12-22T08:29:00+00:00
 URL: https://comicbook.com/movies/feature/doomsday-fans-break-down-the-real-reason-dooms-family-died-and-it-was-his-fault
@@ -645,7 +735,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] Lee Byung-hun's 'The Americans' Reimagining 'The Koreans,' Park Seo-joon's 'Born Guilty' Get First Looks From Disney+ and Hulu
+[25] Lee Byung-hun's 'The Americans' Reimagining 'The Koreans,' Park Seo-joon's 'Born Guilty' Get First Looks From Disney+ and Hulu
 Source: Variety | Status: expanded | Words: 598
 Published: 2026-12-22T08:18:29+00:00
 URL: https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339
@@ -675,7 +765,7 @@ The 2027 run opens Jan. 6 with vampire drama "Portraits of Delusion," starring S
 Disney+ and Hulu plan to add to the lineup at D23 Asia: The Ultimate Disney Fan Event, which runs June 25-27.
 
 ============================================================
-[24] Lucius Looks Back on Two Decades of Twinned-Out Splendor as 'A History Worth Repeating' Tour Hits Largo in L.A.: Concert Review
+[26] Lucius Looks Back on Two Decades of Twinned-Out Splendor as 'A History Worth Repeating' Tour Hits L.A.'s Largo: Concert Review
 Source: Variety | Status: expanded | Words: 1802
 Published: 2026-12-22T06:34:13+00:00
 URL: https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301
@@ -717,7 +807,7 @@ The remaining dates for Lucius' "A History Worth Repeating" tour:
 Jan 30 &#x2014; Tucson, AZ &#x2014; La Rosa Jan 31 &#x2014; Santa Fe, NM &#x2014; Lensic Performing Arts Center Feb 2 &#x2014; Jackson Hole, WY &#x2014; Center Theatre for the Arts Feb 4 &#x2014; Beaver Creek, CO &#x2014; Vilar Center Feb 5 &#x2014; Fort Collins, CO &#x2014; Washington&#x2019;s Feb 9 &#x2014; Kalispell, MT &#x2014; Wachholz College Center Feb 10 &#x2014; Edmonds, WA &#x2014; Center for the Arts (sold out) Feb 12 &#x2014; Salem, OR &#x2014; Elsinore Theatre Feb 13 &#x2014; Medford, OR &#x2014; Holly Theatre
 
 ============================================================
-[25] Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama 'Baawri' (EXCLUSIVE)
+[27] Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama 'Baawri' (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 438
 Published: 2026-12-22T06:24:00+00:00
 URL: https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181
@@ -741,7 +831,7 @@ Anubhav Sinha said the team set out to make something that would grip viewers an
 Crime has long been fertile ground for Prime Video in India, where its best-known originals include "Mirzapur," "Paatal Lok" and "The Family Man."
 
 ============================================================
-[26] David Corenswet Says ‘Man of Tomorrow’ Will 'Develop' Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’
+[28] David Corenswet Says ‘Man of Tomorrow’ Will 'Develop' Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’
 Source: Variety | Status: expanded | Words: 416
 Published: 2026-12-22T05:59:10+00:00
 URL: https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294
@@ -763,7 +853,7 @@ Rachel Brosnahan is back as Lois Lane for the follow-up, with Skyler Gisondo as 
 &#x201C; Superman: Man of Tomorrow &#x201D; will hit theaters on July 9, 2027. Corenswet also stars as John Tuggle in the upcoming biographical sports drama &#x201C; Mr. Irrelevant ,&#x201D; which debuts on Christmas Day.
 
 ============================================================
-[27] Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped
+[29] Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped
 Source: Variety | Status: expanded | Words: 379
 Published: 2026-12-22T05:24:18+00:00
 URL: https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285
@@ -785,7 +875,7 @@ The film was so successful that it even spawned two sequels: &#x201C;Taken 2&#x2
 Another reason a fourth &#x201C;Taken&#x201D; may not be on Neeson&#x2019;s radar is his proclamation to retire from action films ; back in 2024, the actor told People magazine: &#x201C;I&#x2019;m 72 &#x2014; it has to stop at some stage. You can&#x2019;t fool audiences. I don&#x2019;t want Mark to be fighting my fight scenes for me.&#x201D; He'd settled on 2025, though Neeson most recently returned to his action-star roots and starred in &#x201C;The Mongoose,&#x201D; released in October.
 
 ============================================================
-[28] 5 British Detective Shows To Watch if You Love Sherlock Holmes
+[30] 5 British Detective Shows To Watch if You Love Sherlock Holmes
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T05:19:12+00:00
 URL: https://collider.com/british-detective-shows-like-sherlock-holmes
@@ -797,7 +887,7 @@ CONTENT / EXTRACTED DETAILS:
 If you’re an avid fan of Sherlock Holmes, British detective shows like Agatha Christie’s Poirot and Ludwig are definitely worth checking out.
 
 ============================================================
-[29] ’Die Hard 2’s Most Forgotten Moment Officially Changed the Action Movie Formula
+[31] ’Die Hard 2’s Most Forgotten Moment Officially Changed the Action Movie Formula
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T05:05:12+00:00
 URL: https://collider.com/die-hard-2-digital-effects-technique-creation
@@ -809,7 +899,7 @@ CONTENT / EXTRACTED DETAILS:
 Die Hard 2 is more than a beloved action sequel, it was also the first film to use a pioneering digital technology.
 
 ============================================================
-[30] 10 Greatest Christmas Episodes of '90s Sitcoms, Ranked
+[32] 10 Greatest Christmas Episodes of '90s Sitcoms, Ranked
 Source: Collider | Status: summary_only | Words: 25
 Published: 2026-12-22T04:55:12+00:00
 URL: https://collider.com/best-christmas-episodes-90s-sitcoms-ranked
@@ -821,7 +911,7 @@ CONTENT / EXTRACTED DETAILS:
 From Friends to Everybody Loves Raymond, Christmas episodes from '90s sitcoms have come to define the holiday in pop culture, but which is the best?
 
 ============================================================
-[31] Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’
+[33] Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’
 Source: Variety | Status: expanded | Words: 482
 Published: 2026-12-22T04:33:43+00:00
 URL: https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248
@@ -845,7 +935,7 @@ Previously, Dornan has expressed how appreciative he is of his casting in the ro
 &#x201C; The Lord of the Rings: The Hunt for Gollum ,&#x201D; directed by Andy Serkis, will hit theaters on Dec. 17, 2027.
 
 ============================================================
-[32] Gene Jankowski, Former CBS President, Dies at 92
+[34] Gene Jankowski, Former CBS President, Dies at 92
 Source: The Hollywood Reporter | Status: expanded | Words: 580
 Published: 2026-12-22T04:30:39+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/gene-jankowski-former-cbs-president-dead-at-92-1236781892
@@ -877,7 +967,7 @@ Jankowski is survived by his wife of 17 years, Lisa; his children Carole Suarez,
 The family requested that any donations be made to the American Film Institute.
 
 ============================================================
-[33] Disney Breaks Silence on Removing Doomsday Post-Credits Scene’s Infinity Vision Exclusivity After Fans Raged
+[35] Disney Breaks Silence on Removing Doomsday Post-Credits Scene’s Infinity Vision Exclusivity After Fans Raged
 Source: ComicBook.com | Status: expanded | Words: 548
 Published: 2026-12-22T04:22:08+00:00
 URL: https://comicbook.com/movies/news/disney-breaks-silence-on-removing-doomsday-post-credits-scenes-infinity-vision-exclusivity-after-fans-raged
@@ -903,7 +993,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[34] All 6 Episodes of HBO’s Heartbreaking Miniseries Are Perfect From Start to Finish
+[36] All 6 Episodes of HBO’s Heartbreaking Miniseries Are Perfect From Start to Finish
 Source: Collider | Status: summary_only | Words: 15
 Published: 2026-12-22T04:16:12+00:00
 URL: https://collider.com/angels-in-america-hbo-miniseries-perfect-start-to-finish
@@ -915,7 +1005,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO’s Angels in America portrays the AIDS crisis through powerful performances and a life-affirming story.
 
 ============================================================
-[35] Ridley Scott's All-Star Sci-Fi Thriller Remains the Best of the Genre 11 Years Later
+[37] Ridley Scott's All-Star Sci-Fi Thriller Remains the Best of the Genre 11 Years Later
 Source: Collider | Status: summary_only | Words: 17
 Published: 2026-12-22T04:11:12+00:00
 URL: https://collider.com/the-martian-ridley-scott-movie-sci-fi-thriller-best-in-genre-streaming
@@ -927,7 +1017,7 @@ CONTENT / EXTRACTED DETAILS:
 Ridley Scott has several masterpieces, with this star-studded sci-fi thriller being among the best of his filmography.
 
 ============================================================
-[36] Apple Music Teases Jay-Z's Super Bowl LXI Halftime Show
+[38] Apple Music Teases Jay-Z's Super Bowl LXI Halftime Show
 Source: Deadline | Status: expanded | Words: 398
 Published: 2026-12-22T04:03:21+00:00
 URL: https://deadline.com/2026/12/apple-music-jay-z-super-bowl-lxi-halftime-show-teaser-1237256322
@@ -953,7 +1043,7 @@ The NFL previously announced that Jay-Z would perform the Apple Music Super Bowl
 American Sign Language (ASL) performances will once again be a part of the Super Bowl pregame entertainment and Apple Music Halftime Show, with more details to come in the forthcoming weeks. All signed performances are collaborations with Alexis Kashar of LOVE SIGN and Howard Rosenblum of Deaf Equality.
 
 ============================================================
-[37] Johnny Depp’s New Christmas Movie Officially Hits Final Box Office Milestone
+[39] Johnny Depp’s New Christmas Movie Officially Hits Final Box Office Milestone
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T04:00:12+00:00
 URL: https://collider.com/johnny-depp-ebenezer-box-office-150-million
@@ -965,7 +1055,7 @@ CONTENT / EXTRACTED DETAILS:
 Johnny Depp’s Ebenezer surpasses its final box office milestone against its reported $38 million budget ahead of its December 29 digital release.
 
 ============================================================
-[38] Liam Neeson On Future Of 'Taken' Franchise As He Finds Storyline Is "Exhausted"
+[40] Liam Neeson On Future Of 'Taken' Franchise As He Finds Storyline Is "Exhausted"
 Source: Deadline | Status: expanded | Words: 372
 Published: 2026-12-22T03:51:21+00:00
 URL: https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318
@@ -989,7 +1079,7 @@ Maggie Grace played Kim, Neeson's daughter in the film. By the end of the trilog
 Following the first installment of Taken , Neeson reprised his role in 2012's Taken 2 . The last time Neeson played Bryan Mills was in Taken 3 (2014) . In the last film, Mills is falsely accused of murder and pursued by police inspector Frank Dotzler, played by Forest Whitaker. Maggie Grace also reprised her role as Kim along with Famke Janssen, who played Bryan's former wife, Lenore.
 
 ============================================================
-[39] Apple TV’s Overlooked 24-Episode Spy Thriller Is the Perfect Weekend Binge
+[41] Apple TV’s Overlooked 24-Episode Spy Thriller Is the Perfect Weekend Binge
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-22T03:51:12+00:00
 URL: https://collider.com/apple-tv-best-spy-thriller-tehran-weekend-binge
@@ -1001,7 +1091,7 @@ CONTENT / EXTRACTED DETAILS:
 Apple TV’s Tehran turns its third season into a tense fight for survival, making the overlooked 8-part spy thriller a gripping weekend binge.
 
 ============================================================
-[40] Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter
+[42] Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter
 Source: Variety | Status: expanded | Words: 361
 Published: 2026-12-22T03:38:18+00:00
 URL: https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223
@@ -1021,7 +1111,7 @@ The announcement that Jay-Z would perform at the Super Bowl came in October. &#x
 Super Bowl LXI will take place on Feb. 14, 2027, at SoFi Stadium in Inglewood, Calif. The halftime show will air on ESPN, ABC and Disney+, and on mobile devices with NFL+. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization("minsize") ; });
 
 ============================================================
-[41] The 30 Best K-pop Songs of 2026
+[43] The 30 Best K-pop Songs of 2026
 Source: The Hollywood Reporter | Status: expanded | Words: 1799
 Published: 2026-12-22T03:35:17+00:00
 URL: https://www.hollywoodreporter.com/lists/best-k-pop-songs-2026
@@ -1091,7 +1181,7 @@ Just when K-pop needed them the most, the iconic third generation girl group ret
 Sometimes the best K-pop song of the year is actually a Japanese single from one of the most popular current girl groups. "Kiss N Tell" is hands down the best song a K-pop artist has released this year. SM Entertainment, the four-member group's label, knows what a hit they have on their hands, clearly, as the group recently released a English-language version of the song and even performed it on their tour, something out of the norm outside of Japan-based concerts. Some fans online have argued that the Aespa should've "saved" the song for a Korean release, which often receive much more promotion globally than Japanese releases. But clearly "Kiss N Tell" proves that if a song's a hit, it's going to be a hit, no matter the language.
 
 ============================================================
-[42] Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release
+[44] Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-22T03:30:12+00:00
 URL: https://collider.com/grand-theft-auto-6-rockstar-sideshow-collectibles-release
@@ -1103,7 +1193,7 @@ CONTENT / EXTRACTED DETAILS:
 Rockstar Games has announced a new partnership with Sideshow to bring fans an official collection of sixth-scale Grand Theft Auto VI collectibles.
 
 ============================================================
-[43] The Beloved Character Avengers: Doomsday "Did Dirty" Is Finding a Glorious Purpose on Streaming
+[45] The Beloved Character Avengers: Doomsday "Did Dirty" Is Finding a Glorious Purpose on Streaming
 Source: ComicBook.com | Status: expanded | Words: 746
 Published: 2026-12-22T03:27:00+00:00
 URL: https://comicbook.com/tv-shows/news/the-beloved-character-avengers-doomsday-did-dirty-is-finding-a-glorious-purpose-on-streaming
@@ -1127,7 +1217,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[44] David Corenswet On Why He Thinks 'Superman' Sequel Is Better &#038; How 'Man Of Tomorrow' Will Explore "Deeper" Relationship With Lex Luthor
+[46] David Corenswet On Why He Thinks 'Superman' Sequel Is Better &#038; How 'Man Of Tomorrow' Will Explore "Deeper" Relationship With Lex Luthor
 Source: Deadline | Status: expanded | Words: 406
 Published: 2026-12-22T03:10:44+00:00
 URL: https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313
@@ -1155,7 +1245,7 @@ He continued, "We get to take a relationship that has a first act or a first qua
 Man of Tomorrow is scheduled to open in theaters on July 9, 2027.
 
 ============================================================
-[45] 90 Day Florida’s Cast Blew Up Over Yara Rumors, And I’m Not Surprised By Who’s At The Center Of It
+[47] 90 Day Florida’s Cast Blew Up Over Yara Rumors, And I’m Not Surprised By Who’s At The Center Of It
 Source: CinemaBlend | Status: expanded | Words: 158
 Published: 2026-12-22T03:01:00+00:00
 URL: https://www.cinemablend.com/television/90-day-florida-cast-reacts-yara-rumors-loren-sparked-drama
@@ -1171,7 +1261,7 @@ Two years after it was revealed that many in the cast called her fake , and one 
 Frankly, I think it's the reason Loren and Alexei continue to get invited to 90 Day spinoffs. She's good at stirring the pot and isn't afraid to do so and sit back once the fireworks start to go off. I'm just surprised more of the cast hasn't caught on to it by now and seen how she's been the catalyst for these big throwdowns.
 
 ============================================================
-[46] HBO’s ‘Harry Potter’ Just Ran Into the One Problem Fans Saw Coming
+[48] HBO’s ‘Harry Potter’ Just Ran Into the One Problem Fans Saw Coming
 Source: Collider | Status: summary_only | Words: 25
 Published: 2026-12-22T03:00:22+00:00
 URL: https://collider.com/harry-potter-hbo-episode-1-reshoots-dominic-mclaughlin-growth-spurt
@@ -1183,7 +1273,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO reportedly had to reshoot an entire scene from the first episode of Harry Potter and the Philosopher’s Stone after Dominic McLaughlin hit a spurt.
 
 ============================================================
-[47] Legendary Shonen Jump Creator Breaks Silence on New Anime Return After 20 Years
+[49] Legendary Shonen Jump Creator Breaks Silence on New Anime Return After 20 Years
 Source: ComicBook.com | Status: expanded | Words: 709
 Published: 2026-12-22T02:59:19+00:00
 URL: https://comicbook.com/anime/news/legendary-shonen-jump-creator-breaks-silence-on-new-anime-return-after-20-years
@@ -1209,70 +1299,6 @@ After airing more than 200 episodes, Katekyo Hitman Reborn! faced several proble
 At this point, a reboot that will adapt the manga with better animation , pacing, and a seasonal schedule is needed more than the continuation of the original anime. Not only has it been way too long since the anime was released, but the older animation style also doesn't appeal to new fans.
 
 Head down to the comments to tell us if you are excited for the anime's return. Do you also think the anime should get a reboot instead of a sequel?
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[48] New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of 'Avengers: Doomsday' Post-Credits Scene
-Source: The Hollywood Reporter | Status: expanded | Words: 559
-Published: 2026-12-22T02:42:20+00:00
-URL: https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870
-------------------------------------------------------------
-SUMMARY:
-"What began with a few pieces of paper has become a remarkable reminder that even the smallest theaters can make a meaningful impact," reads a press release distributed on behalf of Crown City Cinemas.
-
-CONTENT / EXTRACTED DETAILS:
-Joshua Mekeel, an employee of New York state's Crown City Cinemas, has revealed himself to be the genius behind the hilarious homemade re-creation of the Avengers: Doomsday post-credits scene.
-
-"The secret's out. It was me," Mekeel posted on social media along with the video he made. "Tons of articles releasing this week on exact details and how it turned into Disney releasing the post credit scene to every theater nationwide. Look out for more behind the scenes videos from me. Please enjoy the original." (Watch the video here .) Related Stories Movies New York Cinema Hilariously Re-Creates 'Avengers: Doomsday' Post-Credits Scene After Disney Draws Backlash From Moviegoers Movies 'Avengers: Doomsday' Scores Biggest Weekend Ever With $365M, Beating 'Spider-Man: Brand New Day'
-
-Mekeel created the video amid backlash against Disney, who surprised moviegoers last week by revealing that the post-credits scene would be available only to those who'd purchased tickets to Infinity Vision screenings. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; });
-
-Moviegoers at those screenings saw a clip that featured a group of Red Hulks riding dinosaurs across a dystopian landscape. Some are speculating that the dinos are actually the Devil Dinosaur character from the comics.
-
-But those at other screenings saw only a tribute to Patrick Stewart, who played Professor X in the X-Men movies. Stewart died in October at age 86.
-
-Amid the outcry, Disney on Monday reversed course, saying that all showings of the hit Marvel Studios movie would include the post-credits scene, possibly starting as early as today.
-
-Mekeel is an employee of Crown City Cinemas, a small, independently owned movie theater in Cortland, New York.
-
-"After learning that Disney had restricted access to a highly anticipated Avengers post-credits scene to theaters with its designated Infinity Vision format, Crown City Cinemas employee, Joshua Mekeel, took matters into his own hands," a press release from the theater reads. "Armed with a color printer, handmade paper cutouts and a healthy sense of humor, he created a hilariously low-budget re-creation of the scene for local moviegoers." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
-
-The video, which he shared on Instagram, has since accumulated more than 9.8 million views, 1.2 million likes and hundreds of thousands of shares.
-
-According to the press release, the theater received tons of positive feedback. Not all theaters are equipped with Infinity Vision screens.
-
-Disney's "decision marks a positive step for independent cinemas and their communities, ensuring that the magic of the big-screen experience can be shared with moviegoers regardless of the size of their hometown theater," Crown City said in the release. "For Crown City Cinemas, the outcome represents something much bigger than a viral video. It highlights the importance of independent movie theaters, the challenges they face and the value of ensuring that moviegoers in small communities have access to the same cinematic experiences as audiences in larger markets.
-
-"In an industry increasingly dominated by major theater chains and premium formats, this small Cortland cinema has demonstrated the power of creativity, community and a willingness to advocate for the moviegoing experience. What began with a few pieces of paper has become a remarkable reminder that even the smallest theaters can make a meaningful impact."
-
-============================================================
-[49] Marvel Studios Reportedly Working on Iron Man 4 With Robert Downey Jr. Returning
-Source: ComicBook.com | Status: expanded | Words: 626
-Published: 2026-12-22T02:40:39+00:00
-URL: https://comicbook.com/movies/news/marvel-studios-reportedly-working-on-iron-man-4-with-robert-downey-jr-returning
-------------------------------------------------------------
-SUMMARY:
-Image Courtesy of Marvel Robert Downey Jr. is reportedly in talks with Marvel about returning for Iron Man 4 in the Marvel Cinematic Universe. This makes almost no sense because Iron Man had the perfect ending for his character in Avengers: Endgame. However, the overwhelmingly positive response to the twist ending in Avengers: Doomsday that brought Downey back as […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Robert Downey Jr. is reportedly in talks with Marvel about returning for Iron Man 4 in the Marvel Cinematic Universe. This makes almost no sense because Iron Man had the perfect ending for his character in Avengers: Endgame . However, the overwhelmingly positive response to the twist ending in Avengers: Doomsday that brought Downey back as a Tony Stark variant to help in the fight against Doctor Doom in Avengers: Secret Wars makes it more likely that Marvel will bring Iron Man back again. This could ruin his sacrifice, but it seems to be what a lot of fans might want.
-
-In the latest episode of Kristian Harloff's podcast, John Rocha revealed that Jeff Sneider said Marvel has been "quietly working on an Iron Man 4 behind the scenes, so we're not done with Robert Downey Jr." Rocha also claimed that this "screams of desperation" for Marvel.
-
-Today @TheRochaSays mentioned on @KristianHarloff live stream Marvel Studios is quietly working on #IronMan4 with RDJ pic.twitter.com/PhtFXeWwy9
-
-This isn't really new, as Downey has been working on getting a fourth Iron Man movie made for a while, and the audience reaction to his return at the end of Avengers: Doomsday might have convinced Marvel that it is a good idea . There are some problems with this, the biggest being that Downey is in his 60s now. This works if he continues as Doctor Doom in the MCU after Avengers: Secret Wars , but it could make things difficult if he wants to return as Iron Man rather than pass the torch to a younger actor after the possible Marvel soft reboot.
-
-While Marvel isn't supposed to be doing a full-on reboot after Secret Wars , there will be some big changes, including aging up T'Challa's son to make him the new Black Panther, even though he should still be a child based on the timeline. Marvel is also bringing in a youthful X-Men team rather than relying on the older actors who played the heroes in the Fox movies. With a young X-Men team and the likely return of heroes like Shang-Chi, Tom Holland's Spider-Man, and more, having an Iron Man in his 60s would make it almost impossible to pass the torch, unless Marvel brings back Riri Williams as Ironheart and adds her to the film.
-
-Bringing Downey back would also hurt the sacrifice that Iron Man made to save the world from Thanos, cheapening that moment, although that will probably happen anyway with the variant Tony Stark in Avengers: Secret Wars , as well as the return of Steve Rogers as a younger hero than he was at the end of Avengers: Endgame . Regardless, Marvel is in a no-win situation because fans say they want new heroes and then refuse to show up to support them, even in great movies like Shang-Chi and the Legend of the Ten Rings .
-
-Fans also claim they are tired of nostalgia, then help break records when Marvel brings back old heroes. While Marvel fans might claim they don't want Robert Downey Jr. back as Iron Man, if they pay big money to see him back in the role, it will prove that the money will outweigh the online complaints for Marvel every time.
-
-Do you want to see Robert Downey Jr. return for a fourth Iron Man movie? Let us know what you want to see in the comments below.
 
 Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
 
