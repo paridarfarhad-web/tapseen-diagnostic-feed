@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T20:21:48.954Z"
+    "updated_at": "2026-12-22T20:27:59.814Z"
   },
   "articles": [
+    {
+      "id": "92d26518-205f-430a-84a4-2b5c9ac639f2",
+      "title": "Kevin Feige Reconfirms The MCU Will Return To A “Singular Universe” After ‘Secret Wars’ Where “All Choices Have Consequences”",
+      "summary": "For years, Marvel has been talking about the tyranny of “homework,” the overwhelming interconnectedness of everything, too much content, and how “Avengers: Secret Wars” could reset the sacred timeline, rein in the multiverse, and create a more streamlined, easier-to-follow narrative that essentially starts over. But never has Marvel Studios chief Kevin Feige been as explicit about that being the goal: “Avengers: Secret Wars” will reset the Marvel Cinematic Universe. Continue reading Kevin Feige Reconfirms The MCU Will Return To A “Singular Universe” After ‘Secret Wars’ Where “All Choices Have Consequences” at The Playlist.",
+      "content": "For years, Marvel has been talking about the tyranny of “homework,” the overwhelming interconnectedness of everything, too much content, and how “Avengers: Secret Wars” could reset the sacred timeline, rein in the multiverse, and create a more streamlined, easier-to-follow narrative that essentially starts over. But never has Marvel Studios chief Kevin Feige been as explicit about that being the goal: “Avengers: Secret Wars” will reset the Marvel Cinematic Universe. Continue reading Kevin Feige Reconfirms The MCU Will Return To A “Singular Universe” After ‘Secret Wars’ Where “All Choices Have Consequences” at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-singular-universe-mcu-reset-20261222",
+      "published_at": "2026-12-22T20:26:26+00:00",
+      "image_url": "https://www.youtube.com/embed/AYJb2HVLPHY",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 93,
+      "extracted_at": "2026-12-22T20:27:29.909074+00:00",
+      "updated_at": "2026-12-22T20:27:29.909074+00:00"
+    },
     {
       "id": "6ac36c2b-9568-4c97-ac3e-843f6d6c85c6",
       "title": "Why I’m Excited For Digger’s VOD Release (And Not Just The Obvious Reason)",
@@ -727,21 +742,6 @@
       "word_count": 704,
       "extracted_at": "2026-12-22T17:31:22.786951+00:00",
       "updated_at": "2026-12-22T17:31:22.786951+00:00"
-    },
-    {
-      "id": "ba02947f-840f-44e5-933e-412e76fc5009",
-      "title": "Jay-Z's Daughter Rumi Carter Narrates Super Bowl Halftime Show Trailer",
-      "summary": "\"How far is it from Marcy Projects to the world's biggest stage? Depends on who you ask,\" Rumi says in the trailer that dropped Monday night.",
-      "content": "The first trailer for Jay-Z 's upcoming Super Bowl Halftime Show performance is here, and the rap legend enlisted his daughter Rumi Carter help.\n\nRumi Carter narrated the trailer, shot in New York and released on Monday night, telling the story of how her dad became one of the biggest rappers in music history.\n\n\"How far is it from Marcy Projects to the world's biggest stage? Depends on who you ask,\" Carter says in the video. &#x201C;A map will tell you it&#x2019;s about 2,800 miles, but the real distance isn&#x2019;t measured in miles. It&#x2019;s measured in nights, studio hours, bars, rhymes and how many doors get slammed in your face, and how many labels tell you no, until you stop asking for a seat at the table, park your car at the curb and sell your tape straight from the trunk. That&#x2019;s the part they always skip. The empire was never built in a boardroom, it was built right here, under the train tracks that gave him his name. And he made every. Stop. Count.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Music Mariah Carey, John Legend, Lainey Wilson to Perform During 2027 Super Bowl LXI Pregame Ceremony TV Disney Brings Out the New 'Bachelor' Sam Hartman in Super Bowl Push\n\nJay-Z was first announced as the Halftime Show headliner back in October. He selected himself for the role, with his company Roc Nation handling the Super Bowl show booking for the past seven years. The rapper's had a particularly busy year celebrating the 30th anniversary of his landmark debut album Reasonable Doubt, playing a handful of major concerts including a historic three-show run at Yankee Stadium over the summer.\n\nBefore taking the slot for himself, Jay's Super Bowl selections have included Bad Bunny, Kendrick Lamar, Rihanna and Usher among others. This year's Super Bowl will take place on Feb. 14 at SoFi Stadium in Los Angeles. It will air on ABC.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/music/music-news/jay-z-super-bowl-show-trailer-daughter-rumi-carter-1236782263",
-      "published_at": "2026-12-22T17:29:22+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 339,
-      "extracted_at": "2026-12-22T17:31:23.211327+00:00",
-      "updated_at": "2026-12-22T17:31:23.211327+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
