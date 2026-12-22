@@ -1,9 +1,51 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-22T01:01:02.197Z
+Last Updated: 2026-12-22T01:06:59.412Z
 Website: https://tapseen.com
 
 ============================================================
-[1] TV Show Book Adaptations Arriving In 2027 So Far
+[1] Richard Portnow Dies: 'The Sopranos' Actor Was 79
+Source: Deadline | Status: expanded | Words: 334
+Published: 2026-12-22T01:05:04+00:00
+URL: https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196
+------------------------------------------------------------
+SUMMARY:
+Richard Portnow, an actor on The Sopranos, has died. He was 79. The actor played Harold Melvoin, Uncle Junior's attorney, in the HBO drama series. Portnow began his career in entertainment at Cafe La Mama in New York City, where he appeared in plays by Tom Eyen, Leonard Melfi, Jeff Weiss, Megan Terry, Tom O'Horgan […]
+
+CONTENT / EXTRACTED DETAILS:
+Richard Portnow , an actor on The Sopranos , has died. He was 79.
+
+The actor played Harold Melvoin, Uncle Junior's attorney, in the HBO drama series.
+
+Portnow began his career in entertainment at Cafe La Mama in New York City, where he appeared in plays by Tom Eyen, Leonard Melfi, Jeff Weiss, Megan Terry, Tom O'Horgan and Lanford Wilson.
+
+Over the years, he has worked with many filmmakers who have influenced him, like Barry Levinson, Joel Coen, Ethan Coen, David Fincher, Woody Allen, Sydney Pollack, James Foley, Jim Jarmusch, Heywood Gould, Cameron Crowe and Sidney Lumet.
+
+Portnow is best known for his role on The Sopranos , where he appeared in 13 episodes between 1999 and 2004 as Attorney Melvoin. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Portnow appeared as a guest star on many television shows like Matlock (2025), Shameless (2021), Grey's Anatomy (2020), The Detour (2019), Real Rob (2017), Elementary (2016), The Good Wife (2015), Grimm (2015), Suits (2014), Parks and Recreation (2014), Castle (2014), The Castle (2013), Franklin & Bash (2012), Hawaii Five-0 (2012), CSI: NY (2012), The Mentalist (2011), Outlaw (2010), How to Make It in America (2010), Nip/Tuck (2004-2009), Dirt (2007), Hannah Montana (2006), Boston Legal (2004-2006), Las Vegas (2005), NYPD Blue (1995 and 2005).
+
+In 2005, he played Mayor Ed Koch in the TV movie Trump Unauthorized .
+
+Films in which Portnow is credited include Twins (1988), Havana (1990), Kindergarten Cop (1990), Father of the Bride (1991), Beethoven (1992), Sister Act (1992), Man of the House (1995), Seven (1995), Private Parts (1997), Mad City (1997), My Giant (1998), among many others.
+
+============================================================
+[2] I Can’t Believe Arrow-Related Reason Stephen Amell Had His Burrito Order Denied
+Source: CinemaBlend | Status: expanded | Words: 189
+Published: 2026-12-22T01:01:00+00:00
+URL: https://www.cinemablend.com/television/arrow-related-reason-stephen-amell-burrito-order-denied
+------------------------------------------------------------
+SUMMARY:
+Maybe he was a Marvel fan?
+
+CONTENT / EXTRACTED DETAILS:
+Stephen Amell may have left Starling City for the beach, but that doesn’t mean his past as the emerald archer has been forgotten. Still, this may be the first time his iconic role has prevented him from getting breakfast. Honestly, I'm in disbelief that Amell had his burrito order denied, thanks to Arrow … and yes, I’m still laughing while just typing that.
+
+This was when Amell gave his order: a breakfast burrito with bacon and no cheese. So naturally, he was feeling a little hopeful at that point. Now, this is the part of the story where you’re thinking, 'This man is finally about to get his burrito.' Well, you’d be wrong. Just when the Arrow vet could likely taste the bacon, things took a turn when he gave his name:
+
+The actor isn’t mad at the response. However, it’s unclear if the man's reaction was because he didn’t believe it was actually Stephen Amell, or if he simply wasn’t a DC fan. Amell humorously (and fittingly) captioned the video, “No burrito for Green Arrow,” so it can be assumed he didn’t get his food in that instance.
+
+============================================================
+[3] TV Show Book Adaptations Arriving In 2027 So Far
 Source: Deadline | Status: expanded | Words: 4089
 Published: 2026-12-22T00:59:54+00:00
 URL: https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246
@@ -237,7 +279,7 @@ Rick Riordan's Percy Jackson and the Olympians series Season 2 will be based on 
 Thank the gods, Disney renewed the Greek mythology-based YA series for a third season , which will likely follow the events of Riordan's The Titan's Curse , ahead of the Season 2 premiere on Disney+.
 
 ============================================================
-[2] Richard Portnow, ‘The Sopranos’ Actor, Dies at 79
+[4] Richard Portnow, ‘The Sopranos’ Actor, Dies at 79
 Source: Variety | Status: expanded | Words: 451
 Published: 2026-12-22T00:54:33+00:00
 URL: https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012
@@ -261,7 +303,7 @@ Portnow was born Jan. 26, 1947, in Brooklyn. He is survived by his nieces Samara
 If you or anyone you know is having thoughts of suicide, please call the National Suicide Prevention Lifeline by dialing 988 or go to SpeakingOfSuicide.com/resources.
 
 ============================================================
-[3] HBO's Harry Potter Star Reveals He Only Watched Half of the First Movie And Stopped
+[5] HBO's Harry Potter Star Reveals He Only Watched Half of the First Movie And Stopped
 Source: ComicBook.com | Status: expanded | Words: 632
 Published: 2026-12-22T00:54:18+00:00
 URL: https://comicbook.com/tv-shows/news/hbos-harry-potter-star-reveals-he-only-watched-half-of-the-first-movie-and-stopped
@@ -289,7 +331,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] 'Avengers: Doomsday' Post-Credits Scene Added to All Showings After Fan Pushback
+[6] 'Avengers: Doomsday' Post-Credits Scene Added to All Showings After Fan Pushback
 Source: The Hollywood Reporter | Status: expanded | Words: 429
 Published: 2026-12-22T00:48:03+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767
@@ -313,7 +355,7 @@ Doomsday launched opposite Warner Bros. and Legendary's Dune: Part Three as part
 The Marvel Cinematic Universe heads back to the big screen next December with Avengers: Secret Wars , which sees the Russo brothers returning to helm. Robert Downey Jr. stars in Doomsday as Doctor Doom and leads a roster of more than 40 Marvel characters for the star-studded spectacle.
 
 ============================================================
-[5] Richard Portnow, Prolific Character Actor Seen on 'The Sopranos,' Dies at 79
+[7] Richard Portnow, Prolific Character Actor Seen on 'The Sopranos,' Dies at 79
 Source: The Hollywood Reporter | Status: summary_only | Words: 20
 Published: 2026-12-22T00:41:35+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/richard-portnow-dead-the-sopranos-actor-79-1236781781
@@ -325,7 +367,7 @@ CONTENT / EXTRACTED DETAILS:
 The Brooklyn native played attorney Harold Melvoin on the HBO drama during a screen career of more than four decades.
 
 ============================================================
-[6] MrBeast and James Patterson Accused of Using AI in Their Bestselling Book as Pangram Debate Intensifies
+[8] MrBeast and James Patterson Accused of Using AI in Their Bestselling Book as Pangram Debate Intensifies
 Source: The Hollywood Reporter | Status: expanded | Words: 1389
 Published: 2026-12-22T00:38:10+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639
@@ -353,7 +395,7 @@ The discussion devolved further when the Nigerian poet Adedayo Agarau called Cha
 Tony Maglio contributed to this report
 
 ============================================================
-[7] Tinx Reflects On Hosting 'The Circle' After Finale: "Cannot Believe It's Over"
+[9] Tinx Reflects On Hosting 'The Circle' After Finale: "Cannot Believe It's Over"
 Source: Deadline | Status: expanded | Words: 344
 Published: 2026-12-22T00:36:17+00:00
 URL: https://deadline.com/2026/12/tinx-reflects-hosting-the-circle-finale-hulu-1237256179
@@ -377,7 +419,7 @@ The Circle &#xA0;Season 8 (its first on Hulu) was filmed in Atlanta, and Tinx sa
 The Circle featured 15 contestants, a mix of celebrities and civilians, vying for the cash prize of $100,000, with the public ultimately crowning one winner. The five finalists who made it to the end were Cyrus Irani, Dominic DeAngelis (cosplaying as Lisa Vanderpump), Hannah Brown, Jolina Hamdan, and Justin Hinsley. Find out who won here .
 
 ============================================================
-[8] 5 TV Shows That Had Us All Obsessed In 2026 (#2 Is One of the Greatest Spin-Offs of All Time)
+[10] 5 TV Shows That Had Us All Obsessed In 2026 (#2 Is One of the Greatest Spin-Offs of All Time)
 Source: ComicBook.com | Status: expanded | Words: 1324
 Published: 2026-12-22T00:31:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-tv-shows-that-had-us-all-obsessed-in-2026-2-is-one-of-the-greatest-spin-offs-of-all-time
@@ -415,7 +457,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] After Milly Alcock’s Supergirl Struggled At The Box Office, Melissa Benoist Comments On A Return
+[11] After Milly Alcock’s Supergirl Struggled At The Box Office, Melissa Benoist Comments On A Return
 Source: CinemaBlend | Status: expanded | Words: 174
 Published: 2026-12-22T00:31:00+00:00
 URL: https://www.cinemablend.com/television/after-milly-alcock-supergirl-struggled-box-office-melissa-benoist-comments-return
@@ -431,7 +473,7 @@ Well, I guess that means Supergirl is returning on the 2027 TV schedule ? I'm jo
 There have been a handful of Supergirl actresses, and there will likely be more in the future. Whether that happens in the near future is up in the air, as Skydance recently removed James Gunn from his role as head of DC . There are far more questions about what's coming up than ever before, as Skydance looks to restructure and reprioritize what franchises they hold most dear.
 
 ============================================================
-[10] Richard Portnow, Sopranos &#038; Se7en Actor, Dead at 79
+[12] Richard Portnow, Sopranos &#038; Se7en Actor, Dead at 79
 Source: ComicBook.com | Status: expanded | Words: 242
 Published: 2026-12-22T00:13:19+00:00
 URL: https://comicbook.com/tv-shows/news/richard-portnow-sopranos-se7en-actor-dead-at-79
@@ -449,7 +491,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[11] Britney Spears Responds to 'Timberlake' Docuseries, Asks for People to "Leave Justin Alone"
+[13] Britney Spears Responds to 'Timberlake' Docuseries, Asks for People to "Leave Justin Alone"
 Source: The Hollywood Reporter | Status: expanded | Words: 879
 Published: 2026-12-22T00:05:21+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762
@@ -487,7 +529,7 @@ The third episode saw the Social Network actor then revealing publicly for the f
 &#x201C;It took me a long time to sort of come to terms with what it actually was because you&#x2018;re a kid. It&#x2018;s still a blur," he said about being involved in the Georgian Hills sex abuse case , in which a daycare center in Frayser, Tennessee, was shut down after an investigation of allegations involving 19 preschool-aged children at the church-operated facility. The fourth and final episode of Timberlake will release on Wednesday, Dec. 23.
 
 ============================================================
-[12] Seth Meyers Brought His Daughter On Late Night, And It’s Christmas Content I Didn’t Know I Needed
+[14] Seth Meyers Brought His Daughter On Late Night, And It’s Christmas Content I Didn’t Know I Needed
 Source: CinemaBlend | Status: expanded | Words: 1300
 Published: 2026-12-22T00:01:00+00:00
 URL: https://www.cinemablend.com/television/seth-meyers-brought-his-daughter-on-late-night-and-its-christmas-content-i-didnt-know-i-needed
@@ -533,7 +575,7 @@ Television Two Decades After Dick In A Box, SNL Just Gave Us A New Christmas Ban
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[13] Peter Sorel Dies: Set Photographer For 'Cuckoo's Next,' 'Close Encounters,' 'Die Hard,' 'Easy Rider' &#038; 100-Plus Other Pics Was 88
+[15] Peter Sorel Dies: Set Photographer For 'Cuckoo's Next,' 'Close Encounters,' 'Die Hard,' 'Easy Rider' &#038; 100-Plus Other Pics Was 88
 Source: Deadline | Status: expanded | Words: 569
 Published: 2026-12-21T23:58:14+00:00
 URL: https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101
@@ -561,7 +603,7 @@ He was decorated by the Hungarian Republic in 1996 and had his work exhibited at
 Sorel is survived by his son, Eric. A memorial service will be held in early next year in Chicago.
 
 ============================================================
-[14] 5 DC Heroes Who Definitely Belong on the Naughty List
+[16] 5 DC Heroes Who Definitely Belong on the Naughty List
 Source: ComicBook.com | Status: expanded | Words: 1334
 Published: 2026-12-21T23:50:00+00:00
 URL: https://comicbook.com/comics/list/5-dc-heroes-who-definitely-belong-on-the-naughty-list
@@ -601,7 +643,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[15] Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for 'Business Purposes': 'I Wish People Would Leave Justin Alone'
+[17] Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for 'Business Purposes': 'I Wish People Would Leave Justin Alone'
 Source: Variety | Status: expanded | Words: 563
 Published: 2026-12-21T23:49:40+00:00
 URL: https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933
@@ -623,7 +665,7 @@ She said that writing the book was "the fucking last thing I would ever do" and 
 Spears makes it clear that her intention wasn't to "shame Justin by any means" and that "he's exactly correct and right" about his experience with the abortion. "I took part in it too, but I do think beyond science and words and bullshit there's a higher calling and spiritual reason I spoke on it !!! Maybe to forgive myself too !!! Although he immediately said no, I still was a brilliant young lady !!! I could have made my own decision, so by no means should the media put him in such embarrassing situations !!! I think the pain on that specific day is honestly a reconciliation and revelation on all parallel worlds in the higher upper worlds and 100 percent for it to be acknowledged from his own perspective !!!"
 
 ============================================================
-[16] ‘Ray Gunn’s Brad Bird On Supporting Original Films, The Price Of Fame &#038; Creating Utopia
+[18] ‘Ray Gunn’s Brad Bird On Supporting Original Films, The Price Of Fame &#038; Creating Utopia
 Source: Deadline | Status: expanded | Words: 2580
 Published: 2026-12-21T23:32:11+00:00
 URL: https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119
@@ -695,7 +737,7 @@ Back to the Future was a risk. Star Wars was a risk that only one studio was wil
 And I think that when films like Backrooms and Obsession come out, that&#x2019;s really good for the industry because they&#x2019;re unpredictable and they&#x2019;re taking advantage of the medium and they&#x2019;re making it exciting. People are talking about it again, and that&#x2019;s what you want. And if it&#x2019;s some 17th version of something, people are not really talking about it. They can go see it, and it&#x2019;s good. They have a little popcorn and a little refreshment, but it doesn&#x2019;t stay with them. And you want movies to stick around.
 
 ============================================================
-[17] NYT's Sprawling David Ellison Profile: 5 Takeaways + Comcast Getting Screwed Over By The Saudis
+[19] NYT's Sprawling David Ellison Profile: 5 Takeaways + Comcast Getting Screwed Over By The Saudis
 Source: Deadline | Status: expanded | Words: 1659
 Published: 2026-12-21T23:31:03+00:00
 URL: https://deadline.com/2026/12/david-ellison-profile-takeaways-1237255898
@@ -763,7 +805,7 @@ That debt, no matter how you count it, slice it, get some cash from Elon Musk, o
 Widespread. Aggressive. Scorched Earth, you get it.
 
 ============================================================
-[18] Vanessa Kirby Called Pedro Pascal Mid-Interview To Prove A Sweet Point, And I Love The Video
+[20] Vanessa Kirby Called Pedro Pascal Mid-Interview To Prove A Sweet Point, And I Love The Video
 Source: CinemaBlend | Status: expanded | Words: 280
 Published: 2026-12-21T23:31:00+00:00
 URL: https://www.cinemablend.com/movies/vanessa-kirby-called-pedro-pascal-mid-interview-prove-sweet-point-i-love-video
@@ -781,13 +823,13 @@ Adding to the wholesome moment was the obvious love they all had for their Dooms
 The exchange is further proof why this is one "fantastic" MCU couple. The two offer something special to the universe that I’ve been hoping for since the 2005 iteration of the Fantastic Four . It’s obvious in the video that there’s a lot of love between the two co-stars, and I can’t get enough of their friendship.
 
 ============================================================
-[19] Everything We Know Was Removed from Avengers: Doomsday’s 3-Hour Cut for the Theatrical Release
+[21] Everything We Know Was Removed from Avengers: Doomsday’s 3-Hour Cut for the Theatrical Release
 Source: ComicBook.com | Status: expanded | Words: 2199
 Published: 2026-12-21T23:29:41+00:00
 URL: https://comicbook.com/movies/news/everything-we-know-was-removed-from-avengers-doomsdays-3-hour-cut-for-the-theatrical-release
 ------------------------------------------------------------
 SUMMARY:
-Marvel Studios Avengers: Doomsday is quickly turning into one of the most (if not the most) controversial Marvel movies of all time. The critics have eviscerated the film, and fans aren't all that pleased either, with audience scores on major sites (IMDb, Rotten Tomatoes CinemaScore) dipping lower than those of most Marvel Cinematic Universe films. Then there's […]
+Marvel Studios Avengers: Doomsday is quickly turning into one of the most (if not the most) controversial Marvel movies of all time. The critics have eviscerated the film, and fans aren't all that pleased, with audience scores on major sites (IMDb, Rotten Tomatoes CinemaScore) dipping lower than those of most Marvel Cinematic Universe films. Then there's the […]
 
 CONTENT / EXTRACTED DETAILS:
 &nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday is quickly turning into one of the most (if not the most) controversial Marvel movies of all time. The critics have eviscerated the film, and fans aren't all that pleased either , with audience scores on major sites (IMDb, Rotten Tomatoes CinemaScore) dipping lower than those of most Marvel Cinematic Universe films. Then there's the growing drumbeat on social media about what was done to Doomsday in the editing room.
@@ -847,7 +889,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] Tom Holland Reveals "Horrendous" Cut of Spider-Man: Brand New Day Was Made After Test Screenings
+[22] Tom Holland Reveals "Horrendous" Cut of Spider-Man: Brand New Day Was Made After Test Screenings
 Source: ComicBook.com | Status: expanded | Words: 642
 Published: 2026-12-21T23:15:23+00:00
 URL: https://comicbook.com/marvel/news/spider-man-brand-new-day-horrendous-cut-edits-test-screenings
@@ -881,7 +923,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] Everything Coming to Hulu For January 2027
+[23] Everything Coming to Hulu For January 2027
 Source: ComicBook.com | Status: expanded | Words: 375
 Published: 2026-12-21T23:07:41+00:00
 URL: https://comicbook.com/movies/news/everything-coming-to-hulu-for-january-2027
@@ -935,7 +977,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[22] 10 Most Anticipated New 2027 Anime You Need to Watch (#1 Is a Big Debut)
+[24] 10 Most Anticipated New 2027 Anime You Need to Watch (#1 Is a Big Debut)
 Source: ComicBook.com | Status: expanded | Words: 1835
 Published: 2026-12-21T23:07:00+00:00
 URL: https://comicbook.com/anime/news/10-most-anticipated-new-2027-anime-you-need-to-watch-1-is-a-big-debut
@@ -995,7 +1037,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[23] The Beast Games Season 3 Theme Has Added Unexpected Excitement For The Season
+[25] The Beast Games Season 3 Theme Has Added Unexpected Excitement For The Season
 Source: CinemaBlend | Status: expanded | Words: 247
 Published: 2026-12-21T23:05:00+00:00
 URL: https://www.cinemablend.com/streaming-news/beast-games-season-3-theme-added-unexpected-excitement
@@ -1013,7 +1055,7 @@ We see a lot of ruthless gameplay on Beast Games Season 3. However, we also see 
 I am not someone who has a ton of American pride. I often question Americans and their decisions, but I almost always become Team USA in country vs. country challenges. I feel so much American pride during the Olympics. Therefore, I was automatically rooting for the American during the Beast Games .
 
 ============================================================
-[24] I Didn't Know The Voice Season 30 Finale Would Spoil Riley Green’s Holiday Plans (But They Sound Great)
+[26] I Didn't Know The Voice Season 30 Finale Would Spoil Riley Green’s Holiday Plans (But They Sound Great)
 Source: CinemaBlend | Status: expanded | Words: 339
 Published: 2026-12-21T23:01:00+00:00
 URL: https://www.cinemablend.com/television/i-didnt-know-the-voice-season-30-finale-would-spoil-riley-greens-holiday-plans-but-they-sound-great
@@ -1031,7 +1073,7 @@ That felt like a very Queen response, having a little fun herself while also try
 This may have been Riley Green’s first season as a coach on The Voice , but he’s already been confirmed to return for Season 31’s The Voice: Celebrity on February 1 at 8 p.m. ET on NBC. You can also stream the next day with a Peacock subscription , in order to see him in his Big Red Chair alongside Joe Jonas .
 
 ============================================================
-[25] 'Doomsday' Post Credits Scene Now Included On Standard Non-Infinity Vision Screens
+[27] 'Doomsday' Post Credits Scene Now Included On Standard Non-Infinity Vision Screens
 Source: Deadline | Status: expanded | Words: 495
 Published: 2026-12-21T23:00:28+00:00
 URL: https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088
@@ -1059,7 +1101,7 @@ During the September bow of Endgame: Encore, Infinity Vision ticket holders were
 Spoiler alert: if you're wondering what's in the post-credits scene and need a further analysis, please check out the thorough dissertation written by Deadline's Dessi Gomez .
 
 ============================================================
-[26] Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’
+[28] Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’
 Source: Variety | Status: expanded | Words: 438
 Published: 2026-12-21T22:32:47+00:00
 URL: https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863
@@ -1085,7 +1127,7 @@ As for what was actually in the letter , McLaughlin later revealed that his pred
 The upcoming &#x201C;Harry Potter&#x201D; series, covering the events of &#x201C;Harry Potter and the Philosopher&#x2019;s Stone,&#x201D; premieres on Christmas Day.
 
 ============================================================
-[27] Wendi McLendon-Covey Still Gets Paid (Very Little) for Her Cut 'Magic Mike' Cameo
+[29] Wendi McLendon-Covey Still Gets Paid (Very Little) for Her Cut 'Magic Mike' Cameo
 Source: The Hollywood Reporter | Status: expanded | Words: 1785
 Published: 2026-12-21T22:32:20+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-features/wendi-mclendon-covey-cut-magic-mike-scene-1236781622
@@ -1153,7 +1195,7 @@ Have you ever attended a high school reunion?
 I went to my 10-year and my 20-year. And then I decided &#x2026; I still live where I grew up. I see everybody I need to see. Why do I need to go to a hotel ballroom and watch you eat chicken?
 
 ============================================================
-[28] Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027
+[30] Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027
 Source: Variety | Status: expanded | Words: 988
 Published: 2026-12-21T22:31:21+00:00
 URL: https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860
@@ -1191,7 +1233,7 @@ Now, such anger is over AI&#x2019;s apocalyptic capabilities, making adoption ev
 Chalamet began his remarks by noting he was using the &#x201C;big platform&#x201D; &#x201C;SNL&#x201D; gave him to make his plea. As millions watched him do so, and as &#x201C;Artificial&#x201D; heads to theaters on Friday before it opens wide next month, it seems Hollywood&#x2019;s anti-AI sentiment may fester into 2027.
 
 ============================================================
-[29] Why Bari Weiss’ Recent London Trip Is Reportedly Rubbing CBS News Staffers The Wrong Way
+[31] Why Bari Weiss’ Recent London Trip Is Reportedly Rubbing CBS News Staffers The Wrong Way
 Source: CinemaBlend | Status: expanded | Words: 230
 Published: 2026-12-21T22:31:00+00:00
 URL: https://www.cinemablend.com/television/bari-weiss-london-trip-upsets-cbs-news-staffers
@@ -1207,7 +1249,7 @@ Weiss did reportedly talk to employees amid her trip but apparently didn’t spe
 Bari Weiss was named E-I-C by Skydance’s David Ellison in October 2025 and, since then, some have questioned the Free Press founder’s hiring due to her lack of prior broadcast journalism experience. Various reports have swirled around Weiss, with sources offering up different takes on what it’s like working with her . While some have shared positive thoughts on Weiss, others claimed that, at one point, her morning meetings were even becoming stressful .
 
 ============================================================
-[30] Alan Ritchson’s New ‘Reacher’ Replacement Draws 1.1 Billion Minutes Watched on Prime Video
+[32] Alan Ritchson’s New ‘Reacher’ Replacement Draws 1.1 Billion Minutes Watched on Prime Video
 Source: Collider | Status: summary_only | Words: 21
 Published: 2026-12-21T22:30:12+00:00
 URL: https://collider.com/alan-ritchson-the-man-with-the-bag-nielsen-ratings-1-billion-minutes-viewed-prime-video
@@ -1219,7 +1261,7 @@ CONTENT / EXTRACTED DETAILS:
 Alan Ritchson's new Prime Video movie draws over 1 billion minutes watched in a single week during its debut on streaming.
 
 ============================================================
-[31] 28 Years Ago, The Most Important Dungeons &#038; Dragons Video Game Ever Released and Helped Reshape RPGs
+[33] 28 Years Ago, The Most Important Dungeons &#038; Dragons Video Game Ever Released and Helped Reshape RPGs
 Source: ComicBook.com | Status: expanded | Words: 987
 Published: 2026-12-21T22:30:00+00:00
 URL: https://comicbook.com/gaming/feature/28-years-ago-the-most-important-dungeons-dragons-video-game-ever-released-and-helped-reshape-rpgs
@@ -1255,7 +1297,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] 45 Years Ago, Marvel Comics Introduced a Popular Teenage Duo Who Received a TV Show 37 Years Later
+[34] 45 Years Ago, Marvel Comics Introduced a Popular Teenage Duo Who Received a TV Show 37 Years Later
 Source: ComicBook.com | Status: expanded | Words: 828
 Published: 2026-12-21T22:25:00+00:00
 URL: https://comicbook.com/comics/feature/45-years-ago-marvel-comics-introduced-a-popular-teenage-duo-who-received-a-tv-show-37-years-later
@@ -1289,7 +1331,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[33] Avengers: Doomsday's Post-Credits Scene Was Only Seen By 21% of the Audience
+[35] Avengers: Doomsday's Post-Credits Scene Was Only Seen By 21% of the Audience
 Source: ComicBook.com | Status: expanded | Words: 588
 Published: 2026-12-21T22:08:24+00:00
 URL: https://comicbook.com/movies/news/avengers-doomsdays-post-credits-scene-was-only-seen-by-21-of-the-audience
@@ -1317,7 +1359,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[34] 6 Classic '60s Movies That Are Still Perfect Today
+[36] 6 Classic '60s Movies That Are Still Perfect Today
 Source: Collider | Status: summary_only | Words: 27
 Published: 2026-12-21T22:08:12+00:00
 URL: https://collider.com/classic-60s-movies-still-perfect
@@ -1329,7 +1371,7 @@ CONTENT / EXTRACTED DETAILS:
 The '60s gave us many iconic masterpieces of cinema, and classic movies like Psycho and Le SamouraÏ are still as perfect today as they were back then.
 
 ============================================================
-[35] Rob Liefeld's Scrapped Cable Comic Would Have Changed Two Major Pieces of X-Men History
+[37] Rob Liefeld's Scrapped Cable Comic Would Have Changed Two Major Pieces of X-Men History
 Source: ComicBook.com | Status: expanded | Words: 606
 Published: 2026-12-21T22:04:46+00:00
 URL: https://comicbook.com/comics/news/rob-liefelds-scrapped-cable-comic-would-have-changed-two-major-pieces-of-x-men-history
@@ -1363,7 +1405,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] Switchboard Magazine Acquires Oscar-Shortlisted ‘Water Cooler,’ Emma V.F.’s Chilling Examination Of ICE Agents AT NYC Courthouse
+[38] Switchboard Magazine Acquires Oscar-Shortlisted ‘Water Cooler,’ Emma V.F.’s Chilling Examination Of ICE Agents AT NYC Courthouse
 Source: Deadline | Status: expanded | Words: 603
 Published: 2026-12-21T22:01:46+00:00
 URL: https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031
@@ -1391,7 +1433,7 @@ Director Emma V.F. is a New York-based filmmaker and journalist. Her 2023 featur
 Switchboard magazine entered into a first-look deal with Hulu earlier this year. Water Cooler joins a growing slate of Oscar-shortlisted films for Switchboard, including the nonfiction short The Boys and the Bees , directed by Arielle Knight, and the live action short Callback , directed by Matthew Puccini and starring Justin H. Min, Michael Hsu Rosen, and Brayden Raque&#xF1;o.
 
 ============================================================
-[37] Ken Jennings Finally Answered Why Celebrity Jeopardy Has A Perk Regular Jeopardy Doesn’t
+[39] Ken Jennings Finally Answered Why Celebrity Jeopardy Has A Perk Regular Jeopardy Doesn’t
 Source: CinemaBlend | Status: expanded | Words: 183
 Published: 2026-12-21T22:01:00+00:00
 URL: https://www.cinemablend.com/television/ken-jennings-finally-answered-why-celebrity-jeopardy-has-perk-regular-jeopardy-doesnt
@@ -1407,7 +1449,7 @@ Of course, he was joking. Or, maybe half-joking? I mean, those things are true a
 Of course, that makes sense (and it was the obvious reason), but you have to appreciate Jennings making the joke before explaining the reason. It’s moments like these that really show how charming Jennings is as the host and why it's clear that Sony Television ultimately made the correct choice in a host after the merry-go-round that happened in the wake of Alex Trebek ’s death in 2020.
 
 ============================================================
-[38] Anya Taylor-Joy’s Very Fun Sci-Fi Movie Scores 860 Million Minutes Watched in Netflix Debut
+[40] Anya Taylor-Joy’s Very Fun Sci-Fi Movie Scores 860 Million Minutes Watched in Netflix Debut
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-21T22:00:12+00:00
 URL: https://collider.com/anya-taylor-joy-super-mario-galaxy-movie-nielsen-ratings-860-million-minutes-viewed-netflix
@@ -1419,7 +1461,7 @@ CONTENT / EXTRACTED DETAILS:
 Anya Taylor-Joy's very fun new sci-fi movie scores over 850 million minutes viewed in a single week during its debut on Netflix.
 
 ============================================================
-[39] 5 Upcoming Open-World Games That Could End Up Rivaling GTA 6
+[41] 5 Upcoming Open-World Games That Could End Up Rivaling GTA 6
 Source: ComicBook.com | Status: expanded | Words: 1523
 Published: 2026-12-21T22:00:00+00:00
 URL: https://comicbook.com/gaming/list/5-upcoming-open-world-games-that-could-end-up-rivaling-gta-6
@@ -1469,7 +1511,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[40] Daniel Radcliffe Shuts Down Harry Potter Return in ‘Cursed Child’: “I Don’t Want to Be Harry Again”
+[42] Daniel Radcliffe Shuts Down Harry Potter Return in ‘Cursed Child’: “I Don’t Want to Be Harry Again”
 Source: The Hollywood Reporter | Status: expanded | Words: 520
 Published: 2026-12-21T21:58:41+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/arts/daniel-radcliffe-return-harry-potter-cursed-child-1236781650
@@ -1497,7 +1539,7 @@ Radcliffe previously expressed his lack of interest in Harry Potter , telling th
 Since exiting the Harry Potter franchise in 2011, Radcliffe has starred in a wide variety of projects, including his Emmy-nominated performance in Weird: The Al Yankovic Story , Tony Award-nominated role in Every Brilliant Thing and his Tony-winning performance in Merrily We Roll Along. He currently stars as Arthur Tobin in the Tina Fey-executive-produced mockumentary The Fall and Rise of Reggie Dinkins on NBC.
 
 ============================================================
-[41] 'Star Wars: Knights of the Old Republic' Remake Team on Player Character Changes, 'Very Difficult 24 Hours' Amid Pre-Game Awards Leak
+[43] 'Star Wars: Knights of the Old Republic' Remake Team on Player Character Changes, 'Very Difficult 24 Hours' Amid Pre-Game Awards Leak
 Source: Variety | Status: expanded | Words: 1698
 Published: 2026-12-21T21:53:37+00:00
 URL: https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651
@@ -1535,7 +1577,7 @@ The game directors also warned that fans might want to keep watching that offici
 &#x201C;Even in this trailer, which is just a small glimpse of that, we intentionally put some things there that are different and they let me be very clear: they have good reason to be different, so it&#x2019;s not like shock value or anything,&#x201D; Banje&#x161;evi&#x107; said. &#x201C;When you see the actual game, when you go play it, you will understand the reasoning behind it. But we were worried: Are people going to react to it and say, like, &#x2018;Oh, this is not the game we remember&#x2019;? And the fact that the response was so overwhelmingly positive just gives us the confidence to continue what we&#x2019;re doing, which is to create a game as you remember it, not how it was exactly 20 years ago. There were good reasons for each change, and the voice protagonist was one of these reasons. We don&#x2019;t think that silent protagonists are outdated or that this is automatically better. We believe that it is the right choice for our game, and there are pros and cons to every approach.&#x201D;
 
 ============================================================
-[42] Kaiju No. 8 Reveals First Look at New Movie Return
+[44] Kaiju No. 8 Reveals First Look at New Movie Return
 Source: ComicBook.com | Status: expanded | Words: 603
 Published: 2026-12-21T21:53:00+00:00
 URL: https://comicbook.com/anime/news/kaiju-no-8-reveals-first-look-at-new-movie-return
@@ -1561,7 +1603,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] Inside SAG's Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots
+[45] Inside SAG's Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots
 Source: Variety | Status: expanded | Words: 2705
 Published: 2026-12-21T21:50:00+00:00
 URL: https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733
@@ -1673,7 +1715,7 @@ Female Actor in a Limited Series or TV Movie Linda Cardellini, &#x201C;DTF St. L
 Stunt Ensemble in a Drama or Comedy Series &#x201C;Cupertino&#x201D; (CBS) &#x201C;A Knight of the Seven Kingdoms&#x201D; (HBO Max) &#x201C;Lanterns&#x201D; (HBO Max) &#x201C;The Pitt&#x201D; (HBO Max) &#x201C;Widow&#x2019;s Bay&#x201D; (Apple TV) ***
 
 ============================================================
-[44] ‘Mr. Irrelevant’ Review: David Corenswet’s Winning Charm Carries An Affecting But Predictable NFL Drama
+[46] ‘Mr. Irrelevant’ Review: David Corenswet’s Winning Charm Carries An Affecting But Predictable NFL Drama
 Source: The Playlist | Status: summary_only | Words: 107
 Published: 2026-12-21T21:49:31+00:00
 URL: https://theplaylist.net/mr-irrelevant-review-david-corenswet-20261221
@@ -1685,7 +1727,7 @@ CONTENT / EXTRACTED DETAILS:
 The inspirational sports movie and the illness movie make for strange but fitting bedfellows. One extols the triumphant virtues of the human body in achieving success. The other laments its ultimate fallibility. The balance within a film usually tilts decidedly in favor of the cheerier aspects, so it’s noticeable that Jonathan Levine ’s “Mr. Irrelevant” nets out as a tie game between the two opposing forces. It’s a good thing that the charms of star David Corenswet are powerful enough to linger through the noticeable mid-movie tonal shift. Continue reading ‘Mr. Irrelevant’ Review: David Corenswet’s Winning Charm Carries An Affecting But Predictable NFL Drama at The Playlist.
 
 ============================================================
-[45] The 10 Most Universally Loved Thrillers of the Last 30 Years, Ranked
+[47] The 10 Most Universally Loved Thrillers of the Last 30 Years, Ranked
 Source: Collider | Status: summary_only | Words: 21
 Published: 2026-12-21T21:48:12+00:00
 URL: https://collider.com/most-universally-loved-thriller-movies-last-30-years-ranked
@@ -1697,7 +1739,7 @@ CONTENT / EXTRACTED DETAILS:
 From the wickedly clever Knives Out to the chilling Get Out, these universally loved thrillers keep audiences glued to the screen.
 
 ============================================================
-[46] 3 Elite Netflix Series to Binge This Week (Dec 21-25)
+[48] 3 Elite Netflix Series to Binge This Week (Dec 21-25)
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-21T21:47:12+00:00
 URL: https://collider.com/netflix-shows-binge-week-december-21-2026
@@ -1709,7 +1751,7 @@ CONTENT / EXTRACTED DETAILS:
 Sorry for Your Loss, Unaccustomed Earth, and Eastbound & Down make up our list of the best Netflix shows to binge this week.
 
 ============================================================
-[47] Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88
+[49] Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88
 Source: The Hollywood Reporter | Status: expanded | Words: 562
 Published: 2026-12-21T21:46:24+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647
@@ -1745,68 +1787,6 @@ His images have been displayed at the Academy of Motion Picture Arts & Sciences 
 In 2014, Sorel published a book titled Lake/Sky , a collection of still life photos of Lake Michigan taken from the balcony of his Chicago lakefront apartment.
 
 He is survived by his son, Eric. A memorial service will be held in Chicago in early 2027.
-
-============================================================
-[48] Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract
-Source: The Hollywood Reporter | Status: expanded | Words: 329
-Published: 2026-12-21T21:46:15+00:00
-URL: https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653
-------------------------------------------------------------
-SUMMARY:
-The current Independent Production Agreement was to have expired on Jan. 31, 2027.
-
-CONTENT / EXTRACTED DETAILS:
-The Writers Guild of Canada and the Canadian Media Producers Association, representing local indie film and television producers, have struck a surprise tentative deal to extend their current labor agreement for another two years.
-
-The current Independent Production Agreement was to have expired on Jan. 31, 2027, and the country's screenwriters and indie producers chose an extension over negotiating down to the wire on a new and customary three year-deal.
-
-Terms of the drama-free tentative agreement to extend the current IPA unveiled in May 2024 were not available as it awaits a review and vote by WGC members and the CMPA's board of directors. The IPA covers rates and workplace conditions for Canadian writers, story editors and story consultants. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; });
-
-Negotiations on the current IPA three years ago faced stumbling blocks that included securing fair compensation for writers, protections against evolving artificial intelligence technologies on live-action and animation projects, and minimum writers&#x2019; room staffing on domestic TV series.
-
-Canadian screenwriters face the same challenges of industry consolidation, cost-cutting and the use of generative AI among them that occupies their American counterparts. In addition, U.S. digital giants continue to tighten their grip on Canada&#x2019;s media landscape as cord-cutting and cord-nevers erode the audience share of private Canadian broadcasters.
-
-That in turn has led by local networks tightening their expenditures on homegrown indie drama production, on which WGA members depend for work. And the federal government in Ottawa has so far failed to compel Hollywood studios and streamers to put money into local indie production as part of new digital-era legislation and regulatory obligations. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
-
-The deal extension with Canadian indie producers also ensures continuing labor peace north of the border, where major studios and streamers maintain longstanding production hubs.
-
-============================================================
-[49] Hulk vs. Doomsday: Who Wins &#038; Which Monster Is Truly Unstoppable
-Source: ComicBook.com | Status: expanded | Words: 1166
-Published: 2026-12-21T21:41:00+00:00
-URL: https://comicbook.com/comics/feature/hulk-vs-doomsday-who-wins-which-monster-is-truly-unstoppable
-------------------------------------------------------------
-SUMMARY:
-Image Courtesy of Marvel Comics and DC Comics When it comes to Hulk and Doomsday, they share a lot in common because both of the characters are considered unbeatable and pretty much immortal. Both have been beaten before, but came back stronger than ever, and it seems impossible to keep either of them down. Hulk has been shown in alternate-world storylines to survive […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google When it comes to Hulk and Doomsday , they share a lot in common because both of the characters are considered unbeatable and pretty much immortal. Both have been beaten before, but came back stronger than ever, and it seems impossible to keep either of them down. Hulk has been shown in alternate-world storylines to survive to the extinction of all humanity thanks to his healing powers and extreme durability. Doomsday was actually made to survive and constantly resurrect, created to be the ultimate weapon against Darkseid. Both are S-tier characters in their comic book lines.
-
-But who would win a fight between Hulk and Doomsday? If a Marvel and DC crossover happened, which one would actually come out on top in a fight? Would Hulk prove to be the strongest there is, as he always claims to be, or would Doomsday's genetic makeup make it impossible for even the Green Goliath to keep him down?
-
-It's important to understand Doomsday's origin when looking at his power levels, especially compared to someone like the Hulk. In the beginning, Doomsday was created by a scientist named Bertron. At this time in history, Krypton was a harsh and violent world, and the humanoid Kryptonian race had yet to gain dominance and create a society on the planet. Knowing that no one could survive on Krypton at this time, Bertron decided to create the perfect creature that could survive the Kryptonian environment. He performed cruel experiments on his creation, killing the child over and over again, and every time Doomsday returned, he couldn't die the same way a second time.
-
-For most of his existence, everyone believed that Doomsday was an instrument of evil and destruction, a being who hated all life because of his own past. In 2025, DC Comics revealed that was not true. It turns out that Doomsday was actually created to be a hero . Through the experiments that caused Doomsday to die and resurrect constantly, he would become the Time Trapper and survive to the end of time. His ultimate fate was to defeat a god. His ultimate fate was to fight, and hopefully defeat, King Omega Darkseid.
-
-For his powers, Doomsday's greatest strength is his reactive evolution and adaptation. This means he can't be killed by a specific weapon, environment, or energy type twice because he evolves to become resistant or immune to it. Of course, this means he needs to die for this to happen. His strength is on the level where he can trade blows with Superman, and he actually fought Superman to the death before. He has unlimited stamina and a high healing factor. Doomsday has the same powers as Hulk when it comes to brute strength and durability, but there is more to Doomsday than this.
-
-Doomsday also has toxikinesis, and he can emit lethal toxins or spores that weaken his enemies. He has hellfire control, energy absorption, and even telepathic boosts in some storylines. Also, as the Time Trapper, he has access to time travel, time manipulation, teleportation, and telekinesis. So, in the end, Doomsday has Superman-level strength, the ability to fight literal gods like Darkseid, and he has peak god-tier power thanks to his evolution.
-
-Unlike Doomsday, Hulk is a monster born from a human man after a gamma explosion. Bruce Banner was a brilliant scientist who was changed following an explosion when he tried to save a young man named Rick Jones who wandered onto a testing site. What resulted was Banner turning into Hulk when he was injured, angry, or otherwise agitated. Depending on the timeframe, Hulk has been an unstoppable force of nature , a rage-fueled destructive machine, or, in some cases, an intelligent, yet still immensely powerful hero.
-
-Hulk's only real powers for much of his existence are his physical strength, durability, and regeneration and healing factor. Honestly, there is a chance that Hulk is more powerful than Doomsday in these areas for one main reason. Hulk has no ceiling to how powerful he becomes. His rage increases his strength, and as the comics have shown more than once, when he loses his mental faculties, there is nothing he can't do and no one he can't beat in a physical fight. It has been said that Hulk could destroy an entire planet with his strength, and he is deemed a cosmic-level threat.
-
-It has also been shown that Hulk can survive anything and will always come back , even from the dead. Unlike Doomsday, he doesn't evolve into something more powerful or become immune to previous attacks, but he is someone who doesn't need that because when angered, there is no limit to his strength. With that said, he also has a limitation because he doesn't have the more cosmic powers that Doomsday possesses. If Hulk and Doomsday were to fight, it would have to come down to pure strength for Hulk to win. In a pure fight, Hulk would beat Doomsday because Hulk is stronger than Superman when he loses all control. Plus, Hulk could kill Doomsday. However, in a rematch, it is Doomsday who would then be able to even the playing field.
-
-As for who would win a fight between Hulk and Doomsday, it is complicated. As mentioned, if these two behemoths fought for the first time, Hulk would overpower Doomsday and win the fight. When it comes to who is truly unstoppable, in the first fight, it would easily be Hulk, who has no limits to his powers. When it comes to who is unstoppable in the long term, Doomsday wins any prolonged war between the two because he would develop a defense against anything Hulk throws at him in the future. But this does not mean Doomsday would be able to stop the Hulk for good either.
-
-This would become a war that escalates to an almost unbearable level. Hulk would kill Doomsday and win the first fight, but Doomsday is literally unstoppable since he will always resurrect with new defenses. Doomsday could then beat Hulk in a rematch, but Hulk is also mostly unstoppable and would also resurrect. After this, the two would continue to fight forever. Who would win between Hulk and Doomsday is almost impossible to answer, but who would lose would always be humanity and the Earth. This is one battle that would leave the entire planet broken. Neither can kill the other, and they would fight to the end of time, destroying everything in their path.
-
-Do you agree with our assessment of what would happen if Hulk fought Doomsday? Let us know how you think the fight would end up in the comments below.
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
 [50] Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!
