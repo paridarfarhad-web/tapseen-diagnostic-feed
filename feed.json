@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T22:33:52.484Z"
+    "updated_at": "2026-12-22T22:41:54.608Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 428,
       "extracted_at": "2026-12-22T22:33:34.177014+00:00",
       "updated_at": "2026-12-22T22:33:34.177014+00:00"
+    },
+    {
+      "id": "86d9611f-6190-4c92-bfb0-8c598697e46a",
+      "title": "Marvel's Kevin Feige Officially Confirms the MCU’s Next Full “Reset”",
+      "summary": "Marvel boss Kevin Feige has officially confirmed that Avengers: Secret Wars will effectively “reset” the MCU, meaning no more multiverses or variants",
+      "content": "Marvel boss Kevin Feige has officially confirmed that Avengers: Secret Wars will effectively “reset” the MCU, meaning no more multiverses or variants",
+      "source": "Collider",
+      "source_url": "https://collider.com/avengers-secret-wars-mcu-reboot-confirmed-kevin-feige",
+      "published_at": "2026-12-22T22:25:29+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 22,
+      "extracted_at": "2026-12-22T22:41:34.513166+00:00",
+      "updated_at": "2026-12-22T22:41:34.513166+00:00"
     },
     {
       "id": "22b6a926-0f7e-42b6-b3d0-603008d1d621",
@@ -97,6 +112,21 @@
       "word_count": 523,
       "extracted_at": "2026-12-22T22:03:33.058456+00:00",
       "updated_at": "2026-12-22T22:03:33.058456+00:00"
+    },
+    {
+      "id": "136e6eeb-3375-44f4-9043-ef15225aac04",
+      "title": "Netflix Officially Removes All 8 Seasons of CBS’ ‘S.W.A.T.’ in 10 Days",
+      "summary": "All eight seasons of Shemar Moore's hit CBS police procedural S.W.A.T. are leaving Netflix in the United States at the beginning of January 2027.",
+      "content": "All eight seasons of Shemar Moore's hit CBS police procedural S.W.A.T. are leaving Netflix in the United States at the beginning of January 2027.",
+      "source": "Collider",
+      "source_url": "https://collider.com/swat-all-8-seasons-leaving-netflix-january-2027",
+      "published_at": "2026-12-22T22:01:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 24,
+      "extracted_at": "2026-12-22T22:41:34.522215+00:00",
+      "updated_at": "2026-12-22T22:41:34.522215+00:00"
     },
     {
       "id": "eae64cd2-1e97-45f6-818e-a006a7859f59",
@@ -234,6 +264,21 @@
       "updated_at": "2026-12-22T22:03:33.709316+00:00"
     },
     {
+      "id": "d66ba348-2f1f-4cb1-b1bf-fd3a8355004c",
+      "title": "Netflix Officially Adds One of the Greatest Spy Trilogies Ever Next Month",
+      "summary": "The entire Kingsman franchise is officially coming to Netflix in January 2027 as fans wait for a fourth film. Read on for more.",
+      "content": "The entire Kingsman franchise is officially coming to Netflix in January 2027 as fans wait for a fourth film. Read on for more.",
+      "source": "Collider",
+      "source_url": "https://collider.com/kingsman-trilogy-streaming-netflix-january-2027",
+      "published_at": "2026-12-22T21:03:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 23,
+      "extracted_at": "2026-12-22T22:41:34.52654+00:00",
+      "updated_at": "2026-12-22T22:41:34.52654+00:00"
+    },
+    {
       "id": "515bb12a-fe89-4f14-8fd7-d3967d635d6f",
       "title": "Avengers: Doomsday's Latest Box Office Record Ties the Russos With an Oscar-Winning Genius",
       "summary": "Image Courtesy of Marvel Studios Avengers: Doomsday has officially crossed the $1 billion mark at the global box office, giving co-directors Anthony and Joe Russo their fourth movie to reach this epic milestone. Though more than sixty movies have managed to achieve this feat in the history of movies, only so many of them actually hail from repeat directors. The […]",
@@ -247,6 +292,21 @@
       "word_count": 555,
       "extracted_at": "2026-12-22T21:03:30.752992+00:00",
       "updated_at": "2026-12-22T21:03:30.752992+00:00"
+    },
+    {
+      "id": "285d440a-855d-4b38-a413-6ec502b48af7",
+      "title": "HBO Max Is Losing One of the Best Christmas Horror Movies Ever Made",
+      "summary": "Gremlins and Gremlins 2: The New Batch are scheduled to leave HBO Max in the U.S. on December 31, 2026.",
+      "content": "Gremlins and Gremlins 2: The New Batch are scheduled to leave HBO Max in the U.S. on December 31, 2026.",
+      "source": "Collider",
+      "source_url": "https://collider.com/gremlins-gremlins-2-leaving-hbo-max-december-2026",
+      "published_at": "2026-12-22T21:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-22T22:41:34.531709+00:00",
+      "updated_at": "2026-12-22T22:41:34.531709+00:00"
     },
     {
       "id": "ad17b71b-1237-473d-8ef3-efa4a779972a",
@@ -399,6 +459,36 @@
       "updated_at": "2026-12-22T20:27:29.909074+00:00"
     },
     {
+      "id": "7d04a73c-b47b-42d4-9281-0ee98656a551",
+      "title": "6 Greatest Christmas Movies Released Since 2010, Ranked",
+      "summary": "From the Paul Giamatti comedy The Holdovers to the horror holiday film Krampus, these are the greatest Christmas movies released since 2010.",
+      "content": "From the Paul Giamatti comedy The Holdovers to the horror holiday film Krampus, these are the greatest Christmas movies released since 2010.",
+      "source": "Collider",
+      "source_url": "https://collider.com/best-christmas-movies-since-2010-ranked",
+      "published_at": "2026-12-22T20:23:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 22,
+      "extracted_at": "2026-12-22T22:41:34.537533+00:00",
+      "updated_at": "2026-12-22T22:41:34.537533+00:00"
+    },
+    {
+      "id": "50461158-0ef0-44f2-9a9a-a6868ef68f0f",
+      "title": "The Greatest Sitcom of All Time Was Nearly Cancelled After 2 Seasons",
+      "summary": "In the '90s, Rob Reiner, co-founder of Castle Rock Entertainment, saved Seinfeld from cancellation by NBC and changed television history forever.",
+      "content": "In the '90s, Rob Reiner, co-founder of Castle Rock Entertainment, saved Seinfeld from cancellation by NBC and changed television history forever.",
+      "source": "Collider",
+      "source_url": "https://collider.com/seinfeld-rob-reiner-saved-from-cancellation",
+      "published_at": "2026-12-22T20:21:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-22T22:41:34.542274+00:00",
+      "updated_at": "2026-12-22T22:41:34.542274+00:00"
+    },
+    {
       "id": "6ac36c2b-9568-4c97-ac3e-843f6d6c85c6",
       "title": "Why I’m Excited For Digger’s VOD Release (And Not Just The Obvious Reason)",
       "summary": "I've been waiting for Digger to arrive on digital!",
@@ -519,6 +609,21 @@
       "updated_at": "2026-12-22T20:03:29.227907+00:00"
     },
     {
+      "id": "327aaf0f-1469-4977-a519-3b8d87129d1b",
+      "title": "Scarlett Johansson’s Sci-Fi Blockbuster Is Officially Leaving Netflix This Weekend",
+      "summary": "Scarlett Johansson’s Jurassic World: Rebirth is leaving Netflix in just a few days. Read on for all the details.",
+      "content": "Scarlett Johansson’s Jurassic World: Rebirth is leaving Netflix in just a few days. Read on for all the details.",
+      "source": "Collider",
+      "source_url": "https://collider.com/scarlett-johansson-jurassic-world-rebirth-leaving-netflix-december-2026",
+      "published_at": "2026-12-22T20:00:13+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 19,
+      "extracted_at": "2026-12-22T22:41:34.551794+00:00",
+      "updated_at": "2026-12-22T22:41:34.551794+00:00"
+    },
+    {
       "id": "c3348a03-f05b-40cb-9b41-07912b0f4de0",
       "title": "'Baywatch' Gets Early Premiere Following Fox NFL Doubleheader",
       "summary": "Baywatch, Fox's anticipated upcoming reboot, is getting a special preview on Sunday, Jan. 3 immediately following the Fox NFL doubleheader. It will air at 8 p.m. ET/live to all time zones following the game and The OT on Fox and Fox One, next day on Hulu. Check out a new promo below. Baywatch will have […]",
@@ -637,111 +742,6 @@
       "word_count": 181,
       "extracted_at": "2026-12-22T19:31:26.442396+00:00",
       "updated_at": "2026-12-22T19:31:26.442396+00:00"
-    },
-    {
-      "id": "2b9ff2c6-75c1-4dbc-b9b3-992dc16a0dad",
-      "title": "What MCU Movies &#038; Shows to Watch Before Seeing Doomsday (From Someone Who Has Seen The Movie)",
-      "summary": "Avengers: Doomsday isn't just a culminating event for the Marvel Cinematic Universe; it builds on decades of Marvel movies that have been made outside of the franchise too. The latest billion-dollar movie from Marvel Studios continues the trajectory of what came before it not only by building on the stories that they've already told but […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday isn't just a culminating event for the Marvel Cinematic Universe ; it builds on decades of Marvel movies that have been made outside of the franchise too. The latest billion-dollar movie from Marvel Studios continues the trajectory of what came before it not only by building on the stories that they've already told but by pushing things into new territory for what comes next. The trouble here is that these films become such cultural touchstones that it's easy for fans who aren't hardcore about their MCU devotion to lose sight of what's needed.\n\nGiven how vast the MCU has become over the last 18 years, now encompassing 38 feature films, more than 15 different TV shows , and even a Christmas special, it's super easy to get lost in the sauce and not know what's important for the larger context of a new release. The good news for any prospective audience member eager to go see Avengers: Doomsday and who wants to know what they should watch first is that there are a few different answers, at least depending on how much spare time you have.\n\nThe shortest possible answer for what to watch before Avengers: Doomsday that gets you ready and into the theater with plenty of context is just one movie, 2019's Avengers: Endgame . Even though Marvel has released seventeen movies since then, this is really the only film that is mandatory viewing ahead of Avengers: Doomsday .\n\nThe reason here is simple: Doomsday builds off the narrative choices made in Endgame in major ways, taking the details that made that film feel like a proper conclusion to more than a decade of storytelling and giving it an added layer that reveals more story directly related to those choices . For the best possible viewing experience, watch the \"Encore\" edition streaming on Disney+.\n\nThe good news is that even if you decide you don't have time to watch Avengers: Endgame , which would be silly, it's a great movie; there's still plenty of context built into Avengers: Doomsday itself to make it enjoyable. Will you come away from Doomsday with an easier understanding of everything if you HAVE seen Endgame ? Yes. Will you be so confused you don't know what's going on if you don't? Doubtful.\n\nNow, if you've got a little more time in your schedule to fit in more than just one movie before Avengers: Doomsday , there are a few others worth adding to the list, and most of them are from the past few years of the Marvel Cinematic Universe.\n\nFirst, start with Avengers: Endgame , then jump to these three titles: Doctor Strange in the Multiverse of Madness , Thunderbolts* , and The Fantastic Four: First Steps. All three of these will not only set up most of the teams that make up Doomsday 's roster of Marvel superheroes, but will introduce you to the multiverse concepts that become key to the larger plot of the film itself.\n\nIf you've got a little extra time to spend before you see Avengers: Doomsday , then you can also add both seasons of Marvel's Loki to your list. With twelve episodes total, watching this series can be knocked out in a day if you start early enough (and put off your bedtime). Watching this series adds some extra dimension to key moments from Doomsday but isn't completely mandatory. These four movies and 1 TV show offer a pretty complete picture ahead of seeing the latest Marvel movie.\n\nThere's a reason that a major criticism of the MCU in recent years has been that it requires \"homework,\" and that fans \"won't be able to understand the movie\" unless they've seen a slew of other titles. This is, largely, nonsense. The MCU's connectivity is simply a web of characters and stories that interact with each other across movies and TV shows, just like the comic books they're based on. At almost no turn is there a long list of movies required in order to \"understand\" the next one; they largely just add layers. Even Avengers: Endgame could be watched without Avengers: Infinity War …if you wanted to do that.\n\nNow, with that said, there is a very long list of movies and TV shows that Avengers: Doomsday builds on in one way or another. Some of them are small, and others (like the ones listed above) are much more important, but watching all of these titles would at least give you something that gets paid off in Avengers: Doomsday in a noticeable way. The full list of Doomsday essentials includes:\n\nAll told, watching all these could take you quite a while, but it's worth stressing that all of these are not required to understand Avengers: Doomsday . In truth, the movie can be enjoyed just jumping in as your first Marvel movie ever. Now, if you do that, will it have the same impact that it will for Marvel fans that have been keeping up for almost three decades? Probably not, so time to catch up.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/feature/what-mcu-movies-shows-to-watch-before-seeing-doomsday-from-someone-who-has-seen-the-movie",
-      "published_at": "2026-12-22T19:25:44+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 901,
-      "extracted_at": "2026-12-22T19:27:26.487879+00:00",
-      "updated_at": "2026-12-22T19:27:26.487879+00:00"
-    },
-    {
-      "id": "2800f5bc-e114-4abf-b18c-4ab33b03a357",
-      "title": "Naruto's Creator May Have Just Teased Madara's Return as the New Manga's Villain",
-      "summary": "Naruto: Shadow Rising may have the perfect villain in Madara Uchiha, and Masashi Kishimoto may have already hinted at it. The story details for the new manga that the original author is returning with in 2027 were shared at the recent Jump Festa 2027 event. Not only that, but the creator also shared the inspiration […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Naruto: Shadow Rising may have the perfect villain in Madara Uchiha, and Masashi Kishimoto may have already hinted at it. The story details for the new manga that the original author is returning with in 2027 were shared at the recent Jump Festa 2027 event. Not only that, but the creator also shared the inspiration behind this new manga. The intriguing detail from Kishimoto's message was how much thought and consideration had gone into crafting this story.\n\nHe explained in the interview that while he was willing to draw a new Naruto manga to celebrate the live-action project, he had certain conditions. If the story couldn't naturally position Naruto as a meaningful protagonist, he wouldn't force it. It seems the creator has found the right elements to bring this story to life, describing it as a narrative about Naruto's resolve to become Hokage, where he will overcome a major obstacle and receive acknowledgement from the one person whose recognition remains. There is merit in thinking that this villain and the person who will acknowledge Naruto could be Madara Uchiha, and the details seem to suggest so.\n\nThe story details unveiled by the creator reveal that the trio will be embarking on a journey to discover the secrets surrounding the First Hokage, Hashirama Senju. While it could be anything, the series has already revealed that Madara used Hashirama's cells to survive for decades before emerging as the villain in the final arc. Perhaps the secret surrounding Hashirama Senju is that Madara is still alive, having survived through the use of the First Hokage's cells. This theory is further supported by another detail, which states that there will be one individual whose acknowledgement Naruto still needs to earn to solidify his position as Hokage. That individual could very well be Madara.\n\nThis stems from the fact that Madara was one of the main founders of Konoha Village alongside Hashirama, and the two were instrumental in establishing the position of Hokage. Given that Madara never actually acknowledged Naruto in the main story, this could be the perfect opportunity for him to recognize Naruto's worthiness as Hokage, comparing him to Hashirama and proving that he is just as worthy, if not more, than the previous Hokage. While this would make for a compelling narrative, Madara's return as the main villain could also redeem Shippuden 's ending.\n\nOne of the reasons Naruto 's ending is not considered satisfying is the emergence of Kaguya Otsutsuki as the main villain, which stole the spotlight from Madara. The legendary Uchiha was praised by fans for his position as the villain, with all the factors making him a cool and compelling antagonist. Kaguya's emergence made his actions feel obsolete, something that fans could never quite digest. While there is no way to completely redeem that decision, positioning Madara as the main villain in this manga could help fulfill fans' wishes to some extent.\n\nThis would be especially rewarding if the story ends with Madara acknowledging Naruto, just as he acknowledged Hashirama at the end of Shippuden . This could redeem Madara's role as a villain and reinforce how his vision was always about creating a better future for the shinobi, something he once placed his faith in the First Hokage to achieve and could now entrust to Naruto. What do you think of Madara's possible return as the villain in the new Naruto manga? Would he be a better choice than introducing someone entirely new? Let us know your thoughts in the comments below.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/anime/feature/narutos-creator-may-have-just-teased-madaras-return-as-the-new-mangas-villain",
-      "published_at": "2026-12-22T19:22:43+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 643,
-      "extracted_at": "2026-12-22T19:23:26.511516+00:00",
-      "updated_at": "2026-12-22T19:23:26.511516+00:00"
-    },
-    {
-      "id": "7a4be77b-50d8-47aa-bd62-07963cf73bc3",
-      "title": "Chris Hemsworth Has A Message For The Fans After His 10th Marvel Movie Appearance",
-      "summary": "Thor's story in Doomsday was a tear-jerker.",
-      "content": "MASSIVE spoilers ahead for Avengers: Doomsday .\n\nPrior to the Avengers movie's release release, fans worried that Doomsday might be Hemsworth's final appearance in the MCU. That might be true, as he was killed by Doom and wasn't in his collection of heroes at the end of the film. The actor hasn't actually confirmed this, but his message on Instagram definitely felt like a goodbye. He started off by thanking fans for the movie's wild success at the box office, offering:\n\nIt's wild to think of these humble beginnings, as Hemsworth became one of the most beloved character in the entire MCU. His prior appearances (which are streaming with a Disney+ subscription ) mostly saw the God of Thunder come out on top, but that wasn't the case for Doomsday . While he almost killed RDJ's title character, seeing his old friend Tony Stark's face distracted him enough to be killed by the Latverian villain.\n\nI'm not crying, you're crying. Thor's death in Doomsday was super tragic, especially when you consider that he left his adopted daughter Love without a father (again). Perhaps we'll see her in Secret Wars , but right now it doesn't seem like Chris Hemsworth is going to show up in The Russo Brothers ' upcoming Marvel movie . He's definitely done his time as his signature character, but that doesn't make his loss any less devastating for longtime fans.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/chris-hemsworth-has-message-for-fans-after-10th-marvel-movie-appearance-doomsday-thor",
-      "published_at": "2026-12-22T19:20:12+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/nVTgnetDdAjmCh77XhcPJ4-1920-80.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 234,
-      "extracted_at": "2026-12-22T19:27:26.220833+00:00",
-      "updated_at": "2026-12-22T19:27:26.220833+00:00"
-    },
-    {
-      "id": "acf70a70-3e9e-4f8b-b6ec-2134eb62d38f",
-      "title": "Taylor Sheridan Refuses to Attend His Own L.A. Premieres Over City's \"Corrupting\" Nature",
-      "summary": "The 'Landman' and 'Tulsa King' creator says he avoids the \"stupid red carpet thing\" and explains how he can write a TV episode in just 12 hours.",
-      "content": "Don't take it personally if Taylor Sheridan doesn't want to come to your movie premiere.\n\nHe apparently won't even go to a premiere for his own TV show &#x2014; if the event is held in Los Angeles, that is.\n\nThe ultra-prolific writer-producer-director whose stable of hits includes eight active scripted series such as Landman and Tulsa King says in a new interview that he avoids L.A. premieres due to the town's \"corrupting, superficial nature.\"\n\n\"I don't know how couples stay together in my industry in Los Angeles,\" Sheridan says on a new episode of the Shawn Ryan Show . \"And I don't know that we would have … The second I sold [the script for] Hell or High Water , we packed up and we moved to Wyoming. We were gone. I didn't tell anybody. I didn't tell my agents. I didn't tell anyone. I would drive [to L.A.] for meetings. I would try and schedule them &#x2014; like lump them together … [Then I would] get the hell out of there.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories TV Samuel L. Jackson Brings the Heat and the Funk to 'Frisco King' TV Where to Watch 'Frisco King,' Taylor Sheridan's 'Tulsa King' Spinoff Starring Samuel L. Jackson\n\nSheridan added, \"I won't do premieres in that town,\" and explained: \"There is a corrupting, superficial nature to [Hollywood]. It rewards the wrong thing. And celebrity is a commodity. It's a currency &#x2014; which it shouldn't be. Most of the people I know that are really successful and have fame will tell you the fame is the one part they wish they could [give] back. Yet it's rewarded there. It's revered … everybody is trying to be famous. They all want that recognition.\"\n\nSheridan has seemingly skipped several L.A. premieres for his shows in recent years, such as the 2024 premiere of Landman at the Paramount Theatre, the premiere of 1923 season 2 in 2025 at the Harmony Gold and the 2026 premiere of Marshals at Autry Museum of the American West. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThat said, Sheridan has graced a Hollywood red carpet or two in the past. He attended the world premieres of Wind River in 2017 and the premiere of Yellowstone in 2018. He also recently made headlines by dropping out of attending a Dec. 10 congressional hearing where he was slated to testify in support of a film and TV tax credit.\n\nSince moving to Texas in 2020, Sheridan has led the purchase of a 266,000-acre working ranch and helped establish a sprawling, 450,000-square-foot film and television production hub in Fort Worth.\n\n\"I live in a place where [fame] has no value,\" he said. \"It's a liability, if anything. None of my friends are in the industry. They're horse trainers or run cattle. Am I somebody they will call if they got a flat [tire] at 3 in the morning? That's how you value yourself there, not a stupid red carpet thing. I don't do them.\"\n\nOn another topic, Sheridan gave some insight into how he manages to churn out so many shows. Sherid boasted that he can write an episode of television in just 12 hours &#x2014; and yet he's never received a network note across hundreds of episodes.\n\n\"I can write an episode of TV in about four days, spending about three hours a day on it,\" he said. \"I don't know that anyone's had the freedom I've had in television ever. At this point, I've written 200 episodes of television. And I've never received a note from the network.\"\n\nBreaking down his daily workflow, Sheridan said, \"I'm a one-man band. I have [writers' rooms] on a couple of these TV shows, and you'll have nine people sitting around a table talking out ideas and then a person peeling off over here and trying to execute it. To me, I don't understand it. I wake up in the morning, we work horses early &#x2014; that takes hours. Then I go to the gym &#x2014; that takes hours. It's a lot of time to think. And so I'll have an idea honed, and now all I have to do is sit down and [write] that. So I've gotten really efficient at writing in what seems like a very short period of time, but I've spent a lot of time thinking about it while I'm doing other stuff.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', [\"btf\",\"mid-articleX\",\"mid\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-articleX\") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .addSizeSupplement([[1030,590]]) .setLazyLoadMultiplier(2) .setClsOptimization(\"disable\") ; });\n\nNext up for Sheridan is the fifth and final season of Mayor of Kingstown , coming Jan. 15 to Paramount+.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/taylor-sheridan-interview-premieres-scripts-1236782419",
-      "published_at": "2026-12-22T19:17:23+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 807,
-      "extracted_at": "2026-12-22T19:19:27.89182+00:00",
-      "updated_at": "2026-12-22T19:19:27.89182+00:00"
-    },
-    {
-      "id": "ee241d4a-9a26-4b6f-bc2d-0ab8d919b402",
-      "title": "This Mego Star Trek Lot Is a One-of-a-Kind Find — If You Can Figure Out How to Display It",
-      "summary": "Typically, an auction house listing for a one-of-a-kind, fifty-year-old collectible would be the subject of an immediate bidding war. But this Mego warehouse find might warrant a little more thought: it's an opened case of two dozen Captain Kirk action figures from the Mego Star Trek line, all twenty-four still mint on card. In the […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Typically, an auction house listing for a one-of-a-kind, fifty-year-old collectible would be the subject of an immediate bidding war. But this Mego warehouse find might warrant a little more thought: it's an opened case of two dozen Captain Kirk action figures from the Mego Star Trek line, all twenty-four still mint on card. In the world of toy collecting, there is a long-standing fascination with retailer packaging like this, with many collectors prizing it for its rarity. A plain brown shipping box is worth a fortune if there's a vintage action figure inside, though in this case, it does come with a challenge. The case is several feet long and about eight inches wide, and the two-dozen figures within are identical. If a collector chooses to display the case as-is, it's an enormous, open cardboard box about the size of your average coffee table. If a collector elects to open it up, they are left with the question of where to put two dozen identical Captain Kirk action figures.\n\nThe other — most plausible — option is that the case will be purchased by a reseller, who will break up the case across several years and toy shows. The Mego Captain Kirk is highly sought-after by Mego and Star Trek collectors alike, being both one of the most iconic Mego figures and one of the most iconic Star Trek figures ever produced. While it commands only a modest price mint-on-card (around $125-150), that price-tag adds up to a healthy profit twenty-four times over, especially if the case sells for less than the combined value of twenty-four individual Kirks. It's previous complete case finds like this one that have furnished the modest aftermarket prices for the Mego Captain Kirk. Dead stock was found at former a Mego warehouse in Canada during the 1980s after the company closed its doors , consisting of numerous solid-pack cases like this one. The provenance of the case currently on auction at Heritage can likely be traced back to that warehouse find.\n\nMego’s Star Trek line came at a time when licensed film and television tie-in action figure lines were not just uncommon, they were virtually unheard of. In 1974, Mego helped usher in the era of the licensed figure line with their Planet of the Apes toys, trading off of the recently-discovered appeal of the adult-geared science fiction franchise to children. Hoping lightning would strike twice, Mego Vice President of Research and Development Neal Kublan suggested pursuing the Star Trek license, recognizing the series’ popularity with his own sons (a helpful feature of having pre-teen boys while working in Research and Development for an action figure company: free market research). The license was obtained for a $5,000 fee, and Mego’s Star Trek line was on shelves everywhere in time for Christmas of 1974.\n\nThe original 1974 wave consisted of five characters: Mister Spock, Doctor McCoy, Scotty, Captain Kirk, and a generic Klingon. The four Enterprise crew made use of identical plastic bodies, while the Klingon's was slightly different, with his boots a separate sculpted accessory rather than molded on the legs. This shared tooling was the secret of Mego's success, as it kept development costs for the figures down, and enabled them to take risks with their licenses. For the Star Trek figures, the body sculpt they developed for their 1972 World's Greatest Super-Heroes was modified slightly: the lower legs were resculpted to molded boots. Oddly, despite the line's success, this shared tooling was not used to add Sulu or Chekov to the crew. Lieutenant Uhura was, however, added to the line in 1975, with the lieutenant making history again as the first ever mass market action figure of a Black woman.\n\nThough the discovery of full cases of Mego Star Trek figures was initially damaging to their secondary market value, the price has settled in the past two decades, making the initial six Mego Star Trek figures an approachable entry point for new Mego collectors. As any collector will tell you, this creates a dangerous precedent, as completing the easy-to-find set will set you down a path of seeking out rarer, higher-priced items — of which Mego's Star Trek line has many, including the vanishingly rare second wave of \" Star Trek Aliens\" released in 1976 . Virtually the opposite of the initial six figures, this line saw uneven distribution and limited production, exacerbated by a request from Paramount to Mego to stop production on Star Trek: The Original Series -branded merchandise. Like Kenner's Star Wars and its Power of the Force figures , the prevalence of the popular early-line characters serves only to heighten the collectability of scarce, end-of-line figures.\n\nShould this case of Kirk end up in a private collection, it would serve as a fascinatingly emblematic piece of Mego history for display. It was this Captain Kirk figure that, alongside the aforementioned Planet of the Apes and Super-Heroes lines, helped launch Mego into a decade of toy aisle dominance. The fact that Kirk was even shipped in solid cases of two dozen is a reminder of just how popular the line was: retailers were confident they could sell through that many units of the figure. At the end of the seventies, it was also Star Trek that helped sink Mego, with the strong sales of the Original Series -based line contributing to a dramatic overestimate of demand for Star Trek: The Motion Picture toys. The following decade, the widespread availability of the Mego Star Trek figures jump-started the Mego collector market, still strong fifty years later.\n\nWhat's your favorite Star Trek action figure? Leave a comment below and join the conversation now in the ComicBook Forum !\n\nThe Ray and Uncle Sam have memorable ones.\n\nBatman. The Goth Kid among Superheroes ^^",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/collectibles/news/this-mego-star-trek-lot-is-a-one-of-a-kind-find-if-you-can-figure-out-how-to-display-it",
-      "published_at": "2026-12-22T19:08:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 982,
-      "extracted_at": "2026-12-22T19:09:26.101696+00:00",
-      "updated_at": "2026-12-22T19:09:26.101696+00:00"
-    },
-    {
-      "id": "3b9aa9a1-de25-4fbe-a273-7948ddbb6b48",
-      "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
-      "summary": "Grand Theft Auto 6 could have had a much bigger soundtrack than the one players got at launch. A new datamine points to more than 500 songs potentially being removed during development. That's a staggering amount of music left behind during development, especially for a series where the radio is practically a character of its […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Grand Theft Auto 6 could have had a much bigger soundtrack than the one players got at launch. A new datamine points to more than 500 songs potentially being removed during development. That's a staggering amount of music left behind during development , especially for a series where the radio is practically a character of its own.\n\nGTAForums user MGgames100 uncovered the findings after digging through the game's internal TrackID listings. Gaps in those listings suggest hundreds of tracks may have been cut before release, though the figure remains an estimate. Rockstar Games hasn't confirmed the number, and not every missing entry necessarily represents a song that was licensed and then removed.\n\nThe apparent cuts aren't evenly distributed across the game's radio stations. Vice City FM stands out with an estimated 117 missing tracks. Flash FM follows with 74, while Dirty South Classics has another 43. V-Rock's numbers are less certain. The station appears to have at least 32 missing entries, though that estimate could climb as high as 88 depending on how the gaps are counted.\n\nSome of the song references are especially interesting. David Bowie's \"Modern Love\" appears in the files, as does Billy Ocean's \"Caribbean Queen (No More Love on the Run).\" Barry Gibb's \"Desire\" also shows up in the findings. It's hard not to wonder what a few of those tracks might have added to the atmosphere of Leonida .\n\nThere is an important distinction between finding a song reference and confirming that it was part of Rockstar's original soundtrack plans. Some entries could have been just placeholders. Others may have been moved to different stations or never cleared licensing in the first place. MGgames100 has described the total as a rough estimate, so the 500-plus figure shouldn't be taken as a definitive count of songs Rockstar removed.\n\nMore cut songs from GTA 6 have been discovered through datamining, with the estimated number of tracks cut from the game now over 500. (via @MGgames100 on GTAForums) pic.twitter.com/Z9DLlDpDde\n\nThe staggering discovery gives us a fascinating look at the scale of the game's potentially planned music library. Rockstar previously described GTA 6 's soundtrack as the largest in franchise history, with 742 song listings spread across 21 radio stations. That is already a considerable selection. The possibility that hundreds of additional tracks were considered during development makes the final lineup all the more impressive.\n\nWhether the missing music was dropped over licensing complications or simply didn't make the cut for creative reasons remains unknown. Either way, the cut content offer a glimpse into how much music Rockstar considered for GTA 6 before settling on its final soundtrack.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/gta-6-leak-reveals-over-500-cut-songs-from-game",
-      "published_at": "2026-12-22T19:04:09+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 497,
-      "extracted_at": "2026-12-22T19:05:26.328355+00:00",
-      "updated_at": "2026-12-22T19:05:26.328355+00:00"
-    },
-    {
-      "id": "84bbc0af-f830-4b3c-96de-c84c0a44f8db",
-      "title": "CNN Renews 'Have I Got News For You' With Expanded Sixth Season",
-      "summary": "Have I got news for you about \"Have I Got News For You.\" CNN has renewed the comedy-news program — one of the most-watched and most-streamed series on its schedule — for a sixth cycle. The series will return on Saturday, January 30, with 20 new episodes. combining what have been typically been two separate […]",
-      "content": "Have I got news for you about \"Have I Got News For You.\"\n\nCNN has renewed the comedy-news program — one of the most-watched and most-streamed series on its schedule — for a sixth cycle. The series will return on Saturday, January 30, with 20 new episodes. combining what have been typically been two separate outings in spring and fall into a single block. The series is hosted by Roy Wood Jr ., who holds forth alongside Amber Ruffin and Michael Ian Black. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories RTL Boss Clément Schwebig on TF1’s $2.1 Billion Bid to Acquire M6, Streaming Ambitions and Challenging YouTube With 'A Proper Alternative for Advertisers' Instagram, YouTube, TikTok and More to Be Banned for U.K. Teens Under 16 Starting in May\n\nCNN has bet on the appeal of the format of &#x201C;Have I Got News For You,\" based on a long-running British program, to lure viewers on Saturday nights with content that isn't straight news. The show airs in tandem with repeats of Bill Maher's \"Real Time\" from sister Skydance outlet HBO. CNN doesn't treat the show like hours anchored by Jake Tapper or Pamela Brown. \"&#x201C;We&#x2019;ve been sequestered from the rest of the CNN, which I think is for the best. For both parties,&#x201D; Black told Variety earlier this year. &#x201C;They don&#x2019;t want clowns running up and down their hallways squirting seltzer bottles. And I think we would like to avoid this sort of serious newsy vibe that&#x2019;s going on over there.\"\n\n&#x201C;When we brought 'Have I Got News For You to CNN,' we saw an opportunity to build a distinctly American comedy franchise around what we know best — the news,&#x201D; said Amy Entelis, executive vice president of talent, CNN Originals and creative development for CNN Worldwide, in a statement. &#x201C;Five seasons in, Roy, Amber and Michael have built a loyal and growing audience and made the show a destination for some of the very people making headlines. With no shortage of material, we&#x2019;re bringing all 20 episodes together in one extended season, giving fans an even longer stretch of Saturday nights with Roy, Amber and Michael.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe series debuted on CNN in 2024. The show hinges on the headlines, but has fun with them. A mix of lawmakers, comedians and cultural figures joins the program's lead trio for a series of games that test their knowledge of the news, as well as their ability to be funny on the fly.\n\n&#x201C;We like to have on people who may not know s&#x2013;t. Because that also matches the American voter to some degree,&#x201D; Wood Jr. told Variety earlier this year. &#x201C;You don&#x2019;t have to know everything about everything, but you know good versus bad. You know right from wrong. And if you know that, then I feel like we have a show that&#x2019;s probably the most relatable. And you&#x2019;re most likely to see someone who looks and even feels like you. I mean, we&#x2019;re probably the closest thing you could get to, say, the man on the street.&#x201D;\n\nGuests from season five of included New York City Mayor Zohran Mamdani; Virginia Governor Abigail Spanberger; David Alan Grier; former Congressman Adam Kinzinger; Kara Swisher; Michelle Wolf; Larry Wilmore; Dave Foley; Jon Lovett; Sam Jay; John Hodgman; Gianmarco Soresi; Julia Ioffe; David Pakman,; Aaron Parnas; Moshe Kasher; Adam Mockler; Ashley Allison; Rosebud Baker; Josh Gondelman; and Jenny Hagel.\n\n\"We are very proud to be making season six of 'Have I Got News For You for CNN,&#x201D; said Jimmy Mulville, executive producer. &#x201C;It is after all the home of serious news reporting. Well, it is until Saturday nights at 9.00pm. Then they let us loose.&#x201D;\n\nHave I Got News For You is executive produced by Jim Biederman, Jimmy Mulville and Richard Wilson for Hat Trick Productions.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/HYs03Be20_00106_Roy-Mamdani_Edited.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 670,
-      "extracted_at": "2026-12-22T19:01:29.207034+00:00",
-      "updated_at": "2026-12-22T19:01:29.207034+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
