@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T01:13:04.436Z"
+    "updated_at": "2026-12-22T01:29:20.419Z"
   },
   "articles": [
     {
@@ -415,7 +415,7 @@
     },
     {
       "id": "26cc75c5-f94f-4013-a800-aabb54001671",
-      "title": "'Doomsday' Post Credits Scene Now Included On Standard Non-Infinity Vision Screens",
+      "title": "'Doomsday' Post-Credits Scene Now Included On Standard Non-Infinity Vision Screens",
       "summary": "EXCLUSIVE: Disney may want to go back and conduct a new round of audience exits for Marvel's Avengers: Doomsday. Why's that? Because starting today we hear from exhibition sources, that Disney is allowing the post credits scene to run on all Doomsday showtimes, not just Infinity Vision. Over the weekend, those fans who watched the […]",
       "content": "EXCLUSIVE: Disney may want to go back out and conduct a new round of audience exits for Marvel's Avengers: Doomsday .\n\nWhy's that? Because starting today we hear from exhibition sources, that Disney is allowing the post credits scene to run on all Doomsday showtimes, not just Infinity Vision . Over the weekend, those fans who watched the Russo Brothers movie in standard 2D, hulked out when they learned that they weren't treated to a post-credits scene. Some exhibitors informed us they had to deal with angry customers and ticket refunds.\n\nWe've reached out to Disney for further comment and will update when we hear back. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Theater Chains Celebrate As \"Dunesday\" Combo Shatters Weekend Records News 'Doomsday' Global Opening Higher At $977M+, Still 2nd Best Of All-Time Behind 'Endgame'; 'Dune 3' $181M WW - Box Office Update\n\nAn email we've seen sent to exhibition reads, \"The post-credit end scene will be available to all locations to program on their non-Infinity Vision screens. Keys will be sent unencrypted, and we'd like this content on screen as soon as it arrives.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nDoomsday didn't receive glowing audience exits ala Avengers: Endgame (A+) and Avengers: Infinity War (A), landing a B CinemaScore and 82% with crowds on Rotten Tomatoes ( Endgame received 96% while Infinity War was graded 92%).\n\nThe standard 2D showtimes repped 65% of Doomsday 's $365M opening weekend domestic record whereas Infinity Vision repped 21% (or $77M). The remaining percentage of standard screenings were 3D (13%) and motion (1%).\n\nDisney announced Infinity Vision at CinemaCon and CineEurope, a certification classification for those premium large format screens playing Avengers: Endgame: Encore and Doomsday. This was all about pointing fans in the right direction of premium screens since the Russo Brothers' film wasn't available in Imax (those auditorium exclusive to Warner Bros/Legendary's Dune: Part Three ). While Infinity Vision sounds all fun, good, and brand-worthy, the devil in the details is that those who purchased Infinity Vision tickets over the weekend were the only ones being spoiled with the end-credits tag.\n\nDuring the September bow of Endgame: Encore, Infinity Vision ticket holders were treated to a custom introduction, additional new footage, and a special end tag exclusive to Infinity Vision and Imax releases. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nSpoiler alert: if you're wondering what's in the post-credits scene and need a further analysis, please check out the thorough dissertation written by Deadline's Dessi Gomez .",
       "source": "Deadline",
@@ -425,8 +425,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 495,
-      "extracted_at": "2026-12-21T23:06:36.78181+00:00",
-      "updated_at": "2026-12-21T23:06:36.78181+00:00"
+      "extracted_at": "2026-12-22T01:20:41.938876+00:00",
+      "updated_at": "2026-12-22T01:20:41.938876+00:00"
     },
     {
       "id": "0e395df0-ea7a-4651-8e62-1a5948e1f2cc",
