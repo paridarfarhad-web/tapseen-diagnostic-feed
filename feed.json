@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T22:20:11.809Z"
+    "updated_at": "2026-12-22T22:33:52.484Z"
   },
   "articles": [
+    {
+      "id": "6094eb94-b910-4826-9a31-77e6c1286946",
+      "title": "I’ve Been Surprised By Blue Bloods Characters Being Recast. Boston Blue EP Explains The Latest One",
+      "summary": "I wasn't expecting this most recent character casting shift.",
+      "content": "Boston Blue may be a spinoff of Blue Bloods , but the team behind the sequel series hasn’t minded making a few changes that differentiate it from its parent show. One of the ways in which the producers have done that is by recasting a few characters, which has been surprising to me. Those who’ve been watching the last few episodes of Boston are likely aware that another actor has taken on the role of Arturo Muñoz. Series co-creator Brandon Sonnier recently shed some light on the decision to recast that role.\n\nFrom the outside looking in, I would've thought it would just be simpler to tap Villa to reprise the role. Sonnier’s explanation, however, seems to indicate that he and the creative team wanted to showcase a more evolved version of Arturo, which I can understand. I can also fully admit that Nolasco plays the role with conviction and helps humanize Arturo. That’s not to say that Villa isn’t good in the role, of course, but to Sonnier’s point, this is a different take on the crime lord. Sonnier also said this about Nolasco’s performance:\n\nRecasting characters is no small feat, and the reactions to such changes can certainly vary. Ahead of its first season, Boston Blue made headlines in a big way when it was announced that the character of Sean Reagan would be recast. Mika Amonsen ultimately took over the role from Blue Bloods alum Andrew Terraciano, and fans appeared to be shocked by the decision . Eventually, Amonsen addressed the backlash he faced over his casting, though he also acknowledged those who had supported his version of Sean. As for Terracino, he revealed that he officially learned about the recasting from Donnie Wahlberg himself and described the chat as a “beautiful moment.”\n\nSince a few characters have already been cast, I’m now wondering if Boston ’s producers might do the same with others as the show progresses. There are so many Blue Bloods characters that could possibly be pulled into the spinoff, and I couldn’t even begin to predict who else might be recast. While it’s surprising that a few key characters are now being played by different actors, I’m not opposed to more changes, mind you. I just hope that such alterations continue to make sense for the series.\n\nBoston Blue is currently on hiatus, but it will return to CBS amid the 2027 TV schedule on Friday, January 15 at 10 p.m. ET. In the meantime, catch up on the show by streaming all of the episodes using a Paramount+ subscription .",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/boston-blue-ep-talks-latest-blue-bloods-recasting",
+      "published_at": "2026-12-22T22:31:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/tCF768TPNW2WZw5u3Ruytc-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 428,
+      "extracted_at": "2026-12-22T22:33:34.177014+00:00",
+      "updated_at": "2026-12-22T22:33:34.177014+00:00"
+    },
     {
       "id": "22b6a926-0f7e-42b6-b3d0-603008d1d621",
       "title": "With 'You Can See Everything,' 'Dune 3,' 'Tony' and More, Canadian Directors Had a Busy 2026",
@@ -551,7 +566,7 @@
     {
       "id": "f3555762-d999-44c0-b157-0146a10b1d59",
       "title": "CNN Renews 'Have I Got News For You' For Sixth Season",
-      "summary": "CNN has renewed Have I Got News For You for a sixth season, with the series returning on Jan. 30 for an expanded run of 20 new episodes. The network is bringing its traditional spring and fall seasons together for the single extended run this year. The 9 p.m. ET Saturday night show, hosted by […]",
+      "summary": "CNN has renewed Have I Got News for You for a sixth season, with the series returning on January 30 for an expanded run of 20 new episodes. The network is bringing its traditional spring and fall seasons together for the single extended run this year. The 9 p.m. ET Saturday night show, hosted by […]",
       "content": "CNN has renewed Have I Got News For You for a sixth season, with the series returning on Jan. 30 for an expanded run of 20 new episodes.\n\nThe network is bringing its traditional spring and fall seasons together for the single extended run this year.\n\nThe 9 p.m. ET Saturday night show, hosted by Roy Wood Jr. along with Amber Ruffin and Michael Ian Black , features an irreverent take on each week&#x2019;s stories. It debuted in 2024 and has been part of efforts by cable news networks to offer more entertainment flair on Saturday evenings.\n\n\"Five seasons in, Roy, Amber and Michael have built a loyal and growing audience and made the show a destination for some of the very people making headlines,\" said Amy Entelis, executive vice president of talent, CNN Originals and creative development for CNN Worldwide. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe show is produced by Hat Trick Productions for CNN Originals. Jim Biederman, Jimmy Mulville and Richard Wilson are executive producers.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/cnn-renews-have-i-got-news-for-you-1237256776",
@@ -560,8 +575,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 235,
-      "extracted_at": "2026-12-22T19:51:27.674643+00:00",
-      "updated_at": "2026-12-22T19:51:27.674643+00:00"
+      "extracted_at": "2026-12-22T22:25:33.956641+00:00",
+      "updated_at": "2026-12-22T22:25:33.956641+00:00"
     },
     {
       "id": "4f7ef8dc-6529-4e9c-8aa9-8848d703e87e",
@@ -727,21 +742,6 @@
       "word_count": 670,
       "extracted_at": "2026-12-22T19:01:29.207034+00:00",
       "updated_at": "2026-12-22T19:01:29.207034+00:00"
-    },
-    {
-      "id": "d546d422-3d59-4433-b933-6ba0c98cd748",
-      "title": "I Only Just Learned Red-Nosed Reindeer Like Rudolph Aren’t Uncommon At All",
-      "summary": "He's less of a misfit than he thought.",
-      "content": "As one of the best Christmas movies , Rudolph the Red-Nosed Reindeer is a mandatory watch around the holidays. Personally, I'm on my 37th year of watching it, and I spend way too much time dissecting it, criticizing it , and thinking way too deeply about the little reindeer who became a hero one foggy night. So, I'm shocked it's taken me this long to look up whether red-nosed reindeer exist in real life, and it's totally a thing.\n\nI went down the rabbit hole, assuming there was no way red-nosed reindeer were real. I mean, c'mon, the fact that it's so unheard of is the crux of why Rudolph is ostracized! So, imagine my shock at learning that red-nosed reindeer not only exist but are actually not all that uncommon.\n\nApparently, the North Pole was lacking in diversity amongst its reindeer population, because the Smithsonian reports some concrete details on red-nosed reindeer. While it's not a vast majority, there is a fraction of reindeer born with red noses, and there is a scientific reason behind it!\n\nAnother article from The Smithsonian also revealed that Rudolph's nose wouldn't have been red, had the executives approving author Robert May's story had their way. In the 1930s, a red nose was synonymous with alcoholism, and the heads of the department store approving the story feared that people would think Rudolph was some sort of drunk.\n\nUltimately, Rudolph the Red-Nosed Reindeer isn't about any of that, but it's more of a statement about bullying. As Rudolph stars have pointed out , the special goes on to shame those responsible for humiliating Rudolph, including Santa, and ends up making him the hero of the story.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/red-nosed-reindeer-like-rudolph-arent-uncommon",
-      "published_at": "2026-12-22T18:59:07+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/gByajUwfxejdjuKJfmfke5-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 281,
-      "extracted_at": "2026-12-22T19:05:25.478339+00:00",
-      "updated_at": "2026-12-22T19:05:25.478339+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
