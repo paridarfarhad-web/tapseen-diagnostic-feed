@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T00:39:01.572Z"
+    "updated_at": "2026-12-22T00:42:57.281Z"
   },
   "articles": [
+    {
+      "id": "d85378e3-d602-4716-a09e-58de950923ce",
+      "title": "Richard Portnow, Prolific Character Actor Seen on 'The Sopranos,' Dies at 79",
+      "summary": "The Brooklyn native played attorney Harold Melvoin on the HBO drama during a screen career of more than four decades.",
+      "content": "The Brooklyn native played attorney Harold Melvoin on the HBO drama during a screen career of more than four decades.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/richard-portnow-dead-the-sopranos-actor-79-1236781781",
+      "published_at": "2026-12-22T00:41:35+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-22T00:42:40.941033+00:00",
+      "updated_at": "2026-12-22T00:42:40.941033+00:00"
+    },
     {
       "id": "df749fd4-be00-42d2-8344-43937d8a65fa",
       "title": "MrBeast and James Patterson Accused of Using AI in Their Bestselling Book as Pangram Debate Intensifies",
@@ -727,21 +742,6 @@
       "word_count": 526,
       "extracted_at": "2026-12-21T21:32:32.9545+00:00",
       "updated_at": "2026-12-21T21:32:32.9545+00:00"
-    },
-    {
-      "id": "49b280fb-7c35-4b49-8aed-70c0b7f51419",
-      "title": "Netflix’s 7-Part ‘Yellowstone’ Replacement Breaks Taylor Sheridan’s Western Formula",
-      "summary": "The Abandons is Netflix's answer to Taylor Sheridan's Western goliath, Yellowstone, with its raw power struggles and antiheroic characters.",
-      "content": "The Abandons is Netflix's answer to Taylor Sheridan's Western goliath, Yellowstone, with its raw power struggles and antiheroic characters.",
-      "source": "Collider",
-      "source_url": "https://collider.com/netflix-the-abandons-taylor-sheridan-western",
-      "published_at": "2026-12-21T21:24:13+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 19,
-      "extracted_at": "2026-12-21T22:38:35.581898+00:00",
-      "updated_at": "2026-12-21T22:38:35.581898+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
