@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-22T23:57:58.118Z"
+    "updated_at": "2026-12-23T00:03:58.683Z"
   },
   "articles": [
+    {
+      "id": "37155d95-2836-4272-8f98-7dd6aae07849",
+      "title": "Emma Stone’s Four-Word Take On La La Land's Ending Just Answered A Question I’ve Always Had",
+      "summary": "This movie gets me every time.",
+      "content": "SPOILERS ahead for La La Land .\n\nOne of the best things about La La Land is that the way someone feels about the finale is based on their own interpretation and experiences. Stone's Mia and Ryan Gosling 's Sebastian don't end up staying together, but their breakup results in both of them following their Hollywood dreams. Mia becomes a famous actress, while Sebastian opens his jazz club. But, what does it mean when Mia looks back at Sebastian, and they make brief eye contact after they run into each other five years later? Here's what Stone shared on Good Hang with Amy Poehler :\n\nWhat happens in the scene is heart wrenching. After we've been following and rooting for the couple the whole movie, they reach a natural converging point when Mia is offered the opportunity to go to Paris, France to star in her first movie. Rather than the movie walking us through everything that happens next, La La Land picks up years later. It's then that viewers quickly learn Mia has become a movie star, is married and has started a family with someone else. She and her husband eventually stumble upon Sebastian's club, and Mia and Seb suddenly find themselves unexpectedly reunited after years apart.\n\nHowever, rather than the pair sharing their feelings through a conversation, Sebastian plays their theme on the piano and a montage of the life they could have shared together is shown.\n\nI have always thought the ending highlights how \"having it all\" isn't often possible, especially if both parties ambitious artistic dream. Or, how many of us have important partners in life that don't end up being there for a lifetime, but remain important to us. I love Stone's answer regarding how the moment is Mia's way of saying \"thank you\" to her ex for supporting her during that time rather than the pair trying to make it work and each compromising their ambitions. And, to think, this pitch for this movie was initially disliked by producer Fred Burger.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/emma-stone-four-word-take-la-la-land-ending-answered-question-mia-sebastian",
+      "published_at": "2026-12-23T00:01:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/49xJhxw27ZZTBEjxFhwoPH-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 338,
+      "extracted_at": "2026-12-23T00:03:37.804194+00:00",
+      "updated_at": "2026-12-23T00:03:37.804194+00:00"
+    },
     {
       "id": "a81034aa-621a-4152-ab76-0b168d17ddef",
       "title": "5 Marvel Heroes Who Have Made Literal Deals With the Devil Who Aren’t Spider-Man",
@@ -727,21 +742,6 @@
       "word_count": 511,
       "extracted_at": "2026-12-22T20:07:28.826434+00:00",
       "updated_at": "2026-12-22T20:07:28.826434+00:00"
-    },
-    {
-      "id": "42c13859-b6ff-42d9-8e0c-5b0eff443844",
-      "title": "'The Murder of JonBenét Ramsey' Jumps 52%, Hitting 12 Million Views in Second Week on Netflix",
-      "summary": "\"The Murder of JonBenét Ramsey,\" the Netflix true crime series starring Melissa McCarthy, hit a strong 12 million views on Netflix between Dec. 14-20. With that total, the series ranks as the streamer's most-watched TV series of the week, marking a 52% jump after debuting at No. 3 with 7.9 million views the week before. […]",
-      "content": "\"The Murder of JonBen&#xE9;t Ramsey,\" the Netflix true crime series starring Melissa McCarthy, hit a strong 12 million views on Netflix between Dec. 14-20.\n\nWith that total, the series ranks as the streamer's most-watched TV series of the week, marking a 52% jump after debuting at No. 3 with 7.9 million views the week before.\n\nThe No. 1 title overall during the Dec. 14-20 viewing window was on the movies chart, where \"Bad Day\" starring Cameron Diaz hit 24.3 million views, up slightly from its 23.5 million-view debut. It was closely followed by Taraji P. Henson's \"Give Me Some Sugah,\" which opened with 21.2 million views. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-ratings-netflix-1236983108",
-      "published_at": "2026-12-22T20:06:10+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/JBR_103_CL_1029_0480r.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 128,
-      "extracted_at": "2026-12-22T20:07:32.492578+00:00",
-      "updated_at": "2026-12-22T20:07:32.492578+00:00"
     },
     {
       "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
