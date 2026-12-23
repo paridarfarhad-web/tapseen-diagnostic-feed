@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-23T18:34:56.570Z"
+    "updated_at": "2026-12-23T18:37:16.594Z"
   },
   "articles": [
+    {
+      "id": "d9270ec0-e5d7-4d69-8b4b-5287c49c29f5",
+      "title": "Leonardo DiCaprio Remembers His 'J. Edgar' Director Clint Eastwood: \"A Legend And An Absolute Original\"",
+      "summary": "Leonardo DiCaprio is paying tribute to Clint Eastwood, his director on the 2011 biographical drama J. Edgar, which starred DiCaprio as longtime FBI director J. Edgar Hoover.. \"Clint was a legend and an absolute original,\" DiCaprio wrote on his Instagram account alongside a photo of Eastwood from Dirty Harry. \"Despite all he had accomplished, he […]",
+      "content": "Leonardo DiCaprio is paying tribute to Clint Eastwood , his director on the 2011 biographical drama J. Edgar, which starred DiCaprio as longtime FBI director J. Edgar Hoover..\n\n\"Clint was a legend and an absolute original,\" DiCaprio wrote on his Instagram account alongside a photo of Eastwood from Dirty Harry. \"Despite all he had accomplished, he never lost his curiosity or his love of filmmaking. He had a remarkable instinct for storytelling and unwavering trust in his actors. I feel incredibly honored to have worked with him on J. Edgar.\n\n\"My heartfelt condolences to his family and all those who loved him.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nEastwood's spokesperson Susie Arons.confirmed his death Tuesday in a family statement. &#x201C;It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96. He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old growth oaks, madrones and pines.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nDiCaprio is among numerous tributes to the legendary filmmaker, including Steven Spielberg, Hilary Swank, Arnold Schwarzenegger, Robert Patrick and many more.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479",
+      "published_at": "2026-12-23T18:36:14+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/eo-DiCaprio-and-Clint-Eastwood.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 248,
+      "extracted_at": "2026-12-23T18:36:35.945645+00:00",
+      "updated_at": "2026-12-23T18:36:35.945645+00:00"
+    },
+    {
+      "id": "5820f018-1772-4c71-80bb-90586209da00",
+      "title": "‘Timberlake’ Review: Fisher Stevens’ Deceptively Layered Portrait Of A Pop Superstar Turns Our Rush To Judgment Against Us",
+      "summary": "After watching the first two episodes of Fisher Stevens’ four-part Apple TV documentary “Timberlake” —cannily, the only two released to the press—it’s easy to form a take and decide what you’ll say. My initial thought was something along the lines of “Justin Timberlake’s Desperate Attempt At Image Rehabilitation Is A Fascinatingly Delusional Exercise In Self-Sabotage.” A little wordy, admittedly, but I figured I had another two episodes to whittle it down. Continue reading ‘Timberlake’ Review: Fisher Stevens’ Deceptively Layered Portrait Of A Pop Superstar Turns Our Rush To Judgment Against Us at The Playlist.",
+      "content": "After watching the first two episodes of Fisher Stevens’ four-part Apple TV documentary “Timberlake” —cannily, the only two released to the press—it’s easy to form a take and decide what you’ll say. My initial thought was something along the lines of “Justin Timberlake’s Desperate Attempt At Image Rehabilitation Is A Fascinatingly Delusional Exercise In Self-Sabotage.” A little wordy, admittedly, but I figured I had another two episodes to whittle it down. Continue reading ‘Timberlake’ Review: Fisher Stevens’ Deceptively Layered Portrait Of A Pop Superstar Turns Our Rush To Judgment Against Us at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/timberlake-review-justin-timberlake-fisher-stevens-20261223",
+      "published_at": "2026-12-23T18:34:52+00:00",
+      "image_url": "https://www.youtube.com/embed/sDMNuKvCXOc",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 94,
+      "extracted_at": "2026-12-23T18:36:38.598424+00:00",
+      "updated_at": "2026-12-23T18:36:38.598424+00:00"
+    },
     {
       "id": "7a995730-411c-456c-af03-f45dc21b722f",
       "title": "Resident Evil Requiem DLC Details Reveal Sequel Story &#038; New Protagonist",
@@ -712,36 +742,6 @@
       "word_count": 1424,
       "extracted_at": "2026-12-23T16:32:30.609073+00:00",
       "updated_at": "2026-12-23T16:32:30.609073+00:00"
-    },
-    {
-      "id": "b11c6ead-7127-4e57-9404-767c5be381ce",
-      "title": "Clint Eastwood: His Life in Pictures",
-      "summary": "A look at the actor-director-producer, who died Dec. 22 at age 96, through the years.",
-      "content": "A look at the actor-director-producer, who died Dec. 22 at age 96, through the years.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/gallery/clint-eastwood-life-career-pictures-1236783137",
-      "published_at": "2026-12-23T16:24:46+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 15,
-      "extracted_at": "2026-12-23T16:26:31.086936+00:00",
-      "updated_at": "2026-12-23T16:26:31.086936+00:00"
-    },
-    {
-      "id": "08c38514-23c8-4e87-8f6f-23017bef92a0",
-      "title": "Russo Brothers Suggest ‘Doomsday’ Deaths Will Stick &#038; ‘Secret Wars’ Will Prioritize Existing Characters",
-      "summary": "Given everything audiences have experienced so far in the Marvel Cinematic Universe, death isn’t exactly an ironclad concept, especially since the multiverse entered the picture. So, you’d be forgiven for being a little skeptical about the considerable body count in “ Avengers: Doomsday ” (read our review). But directors Joe and Anthony Russo suggest Marvel isn’t planning to hit the undo button this time. Major spoilers for “Avengers: Doomsday” follow. Continue reading Russo Brothers Suggest ‘Doomsday’ Deaths Will Stick & ‘Secret Wars’ Will Prioritize Existing Characters at The Playlist.",
-      "content": "Given everything audiences have experienced so far in the Marvel Cinematic Universe, death isn’t exactly an ironclad concept, especially since the multiverse entered the picture. So, you’d be forgiven for being a little skeptical about the considerable body count in “ Avengers: Doomsday ” (read our review). But directors Joe and Anthony Russo suggest Marvel isn’t planning to hit the undo button this time. Major spoilers for “Avengers: Doomsday” follow. Continue reading Russo Brothers Suggest ‘Doomsday’ Deaths Will Stick & ‘Secret Wars’ Will Prioritize Existing Characters at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/russo-brothers-avengers-doomsday-deaths-secret-wars-characters-20261223",
-      "published_at": "2026-12-23T16:23:29+00:00",
-      "image_url": "https://www.youtube.com/embed/uAD0FUQkaX8",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 89,
-      "extracted_at": "2026-12-23T16:24:31.190037+00:00",
-      "updated_at": "2026-12-23T16:24:31.190037+00:00"
     },
     {
       "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
