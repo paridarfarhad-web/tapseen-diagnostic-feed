@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-23T02:42:05.631Z"
+    "updated_at": "2026-12-23T02:52:15.129Z"
   },
   "articles": [
+    {
+      "id": "8e4fa76f-ae1c-4bd5-a727-c8c5b919de70",
+      "title": "Hollywood Mourns Clint Eastwood: Tributes From Arnold Schwarzenegger, Robert Patrick &#038; More",
+      "summary": "Hollywood has lost one of its shining stars with the news of Clint Eastwood's death at 96. \"It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,\" a rep for Eastwood said in a statement. \"He passed away peacefully at his ranch in Carmel, California, […]",
+      "content": "Hollywood has lost one of its shining stars with the news of Clint Eastwood 's death at 96.\n\n\"It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,\" a rep for Eastwood said in a statement. \"He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old growth oaks, madrones and pines.\"\n\nFollowing Eastwood's death, tributes have started pouring in, remembering the late actor from films like&#xA0; Dirty Harry , Mystic River , The Good, the Bad and the Ugly , Gran Torino , Million Dollar Baby , and many more. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nArnold Schwarzenegger took to X to share he admired Eastwood as a teenager in Austria, saying, \"When I moved to America and wore cowboy boots everywhere, I was thinking of Clint. When I made my move into movies, people asked me what I wanted to be. I told them I wanted to be another Clint Eastwood.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nSchwarzenegger went on to say, \"Then the craziest thing happened. The man on the screen became my friend. My teacher. I could ask him anything, and he never held back. He gave the best advice in the world. I know how lucky I am. As kids, we all dream about meeting our idols. Somehow, I turned mine into my buddy.\"\n\n\"They say you should never meet your heroes. They never met Clint,\" he wrote. \"I could go on and on about what he meant to me and the world, and fill page after page with stories. But Clint was famously impatient, and I know what he&#x2019;d say: 'Arnold, cut the crap and let&#x2019;s get going.' Thank you for everything, my friend. I'll miss you.\"\n\nRobert Patrick called Eastwood \"one of my heroes\" and \"one of the guys I wanted to emulate when I came to Hollywood,\" remembering he met him at a party for Schwarzenegger.\n\n\"I had the great honor and privilege of working under his direction on Flags of Our Fathers . An absolute dream come true,\" Patrick recalled. \"I got to work with him again on Trouble with the Curve , directed by his producing partner Rob Lorenz. Getting to go toe-to-toe with Clint as an actor was something pretty special.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nHe continued, \"I even managed to make him laugh so hard during a take that members of his crew told me they hadn&#x2019;t seen him laugh like that in 25 years. Boy, did I get a kick out of that! It&#x2019;s tough losing your friends. It&#x2019;s tough losing your heroes. Clint was an incredibly talented actor, a remarkable director and an absolute gentleman. I cherished every opportunity I had to work with him. God bless you, Clint. My heart goes out to your family. Rest in peace, my friend.\"\n\nMario Lopez : \"They simply don&#x2019;t make &#x2019;em like Clint Eastwood anymore. An absolute legend, an American icon and one of my all-time favorites. What an extraordinary life and impact on cinema. Truly the end of an era&#x2026; Sending so much love and prayers to my brother Scott and the entire Eastwood family.\"",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090",
+      "published_at": "2026-12-23T02:50:33+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 612,
+      "extracted_at": "2026-12-23T02:51:56.131376+00:00",
+      "updated_at": "2026-12-23T02:51:56.131376+00:00"
+    },
     {
       "id": "d15fd109-c8c1-4350-bbbb-0bd254807323",
       "title": "Clint Eastwood Remembered by Hollywood Following His Death at 96: \"One of the Greatest Filmmakers and Stars of All Time\"",
@@ -742,21 +757,6 @@
       "word_count": 523,
       "extracted_at": "2026-12-22T22:03:33.058456+00:00",
       "updated_at": "2026-12-22T22:03:33.058456+00:00"
-    },
-    {
-      "id": "136e6eeb-3375-44f4-9043-ef15225aac04",
-      "title": "Netflix Officially Removes All 8 Seasons of CBS’ ‘S.W.A.T.’ in 10 Days",
-      "summary": "All eight seasons of Shemar Moore's hit CBS police procedural S.W.A.T. are leaving Netflix in the United States at the beginning of January 2027.",
-      "content": "All eight seasons of Shemar Moore's hit CBS police procedural S.W.A.T. are leaving Netflix in the United States at the beginning of January 2027.",
-      "source": "Collider",
-      "source_url": "https://collider.com/swat-all-8-seasons-leaving-netflix-january-2027",
-      "published_at": "2026-12-22T22:01:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 24,
-      "extracted_at": "2026-12-22T22:41:34.522215+00:00",
-      "updated_at": "2026-12-22T22:41:34.522215+00:00"
     }
   ]
 }
