@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-23T17:31:04.318Z"
+    "updated_at": "2026-12-23T17:33:11.242Z"
   },
   "articles": [
+    {
+      "id": "0f0e901a-cb77-41db-bdb9-69fe76c7bfd0",
+      "title": "Hilary Swank &#038; Morgan Freeman Share Tributes To Late 'Million Dollar Baby' Director &#038; Co-Star Clint Eastwood",
+      "summary": "While the late Clint Eastwood , who sadly died yesterday at the age of 96, earned a slew of accolades over the years, \" Million Dollar Baby \" is certainly one of his standout projects. The sports drama featured Eastwood as a grizzled boxing trainer and manager, who reluctantly agrees to oversee the budding career of an older female boxer played by Hilary Swank , only to see it end tragically. Continue reading Hilary Swank & Morgan Freeman Share Tributes To Late 'Million Dollar Baby' Director & Co-Star Clint Eastwood at The Playlist.",
+      "content": "While the late Clint Eastwood , who sadly died yesterday at the age of 96, earned a slew of accolades over the years, \" Million Dollar Baby \" is certainly one of his standout projects. The sports drama featured Eastwood as a grizzled boxing trainer and manager, who reluctantly agrees to oversee the budding career of an older female boxer played by Hilary Swank , only to see it end tragically. Continue reading Hilary Swank & Morgan Freeman Share Tributes To Late 'Million Dollar Baby' Director & Co-Star Clint Eastwood at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/hilary-swank-morgan-freeman-tributes-to-clint-eastwood-20261223",
+      "published_at": "2026-12-23T17:30:59+00:00",
+      "image_url": "https://www.youtube.com/embed/5_RsHRmIRBY",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 93,
+      "extracted_at": "2026-12-23T17:32:35.704458+00:00",
+      "updated_at": "2026-12-23T17:32:35.704458+00:00"
+    },
     {
       "id": "cdc64cba-7b6f-4f3b-9cad-da8bca125ed4",
       "title": "Harold Perrineau Celebrates 'From' Getting Billions Of Views On Netflix; Teases \"A Lot Of People Will Die\" In Final Season",
@@ -727,21 +742,6 @@
       "word_count": 31,
       "extracted_at": "2026-12-23T15:20:27.902685+00:00",
       "updated_at": "2026-12-23T15:20:27.902685+00:00"
-    },
-    {
-      "id": "3ddaee61-428c-4340-99cc-9f7d481a05cd",
-      "title": "'Avengers: Doomsday' Continues To Conquer Records With $43M+ Tuesday; 'Dune 3' Nears $100M - Box Office",
-      "summary": "EXCLUSIVE: B CinemaScore? What B CinemaScore? Disney/Marvel's Avengers: Doomsday continues to mow down records, with the Joe and Anthony Russo directed Marvel all-stars movie charting a record Tuesday of $43.5M at the North American box office. The running cume for Doomsday rises to $456.1M at 4,020 theaters. That easily beats the previous all-time Tuesday record […]",
-      "content": "EXCLUSIVE: B CinemaScore? What B CinemaScore? Disney/Marvel's Avengers: Doomsday continues to mow down records, with the Joe and Anthony Russo directed Marvel all-stars movie charting a record Tuesday of $43.5M at the North American box office. The running cume for Doomsday rises to $456.1M at 4,020 theaters.\n\nThat easily beats the previous all-time Tuesday record set by Spider-Man: Brand New Day on Aug. 4 of $42M.\n\nWith discount Tuesday in effect yesterday, good luck finding good seats in metro areas like NYC and LA. Working to the movie's benefit now is that the famed Marvel Cinematic Universe end credits scene is now included on standard screenings, not just the Disney Branded PLF Infinity Vision screens. Fans in the flyover states with access to mere standard 2D screens raised torches and pitchforks when they noticed there was a MCU tag missing. Disney corrected course, as we first told you, on Monday. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Chris Hemsworth Reflects On Playing Thor Amid 'Avengers: Doomsday's Box Office Success: \"It Has Been An Absolute Honor And A Privilege\" News U.S. Box Office Crosses $10B For The First Time Since 2019\n\nAlso a big draw yesterday was Warner Bros/Legendary's Dune: Part Three with an estimated $11M at 3,602 theaters, which is higher than Dune 2 's $8.1M Tuesday, and propels the Denis Villeneuve directed sci-fi threequel to a running cume of $99.4M (that's after previews which began on Monday Dec. 14th, with the pic fully opening on Friday, Dec. 18). Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nWith Christmas falling on a Friday and five other wide entries on the schedule -Sony's Jumanji: Open World, Focus Features' Werwulf, A24's The Debut, Paramount/Rovio's The Angry Birds Movie 3 and Skydance Sports' Mr Irrelevant — we could see a record-breaking Christmas frame at the domestic box office with more than $297M. The previous record was Christmas 2015 at $296.7M when Star Wars: Force Awakens led the box office.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314",
-      "published_at": "2026-12-23T15:17:18+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 387,
-      "extracted_at": "2026-12-23T15:18:28.35402+00:00",
-      "updated_at": "2026-12-23T15:18:28.35402+00:00"
     },
     {
       "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
