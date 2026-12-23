@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-23T01:04:18.777Z"
+    "updated_at": "2026-12-23T01:08:52.013Z"
   },
   "articles": [
     {
@@ -322,6 +322,21 @@
       "word_count": 1289,
       "extracted_at": "2026-12-22T23:03:35.369431+00:00",
       "updated_at": "2026-12-22T23:03:35.369431+00:00"
+    },
+    {
+      "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
+      "title": "Influencer Pierson Wodzynski Takes On All 6 Disney Resorts In Epic Theme Park Challenge!",
+      "summary": "Influencer Pierson Wodzynski took her Disney obsession to a whole new level! The content creator has been documenting an ambitious mission to visit ALL SIX Disney resorts and experience EVERY attraction across their 12 theme parks as part of her…",
+      "content": "Influencer Pierson Wodzynski took her Disney obsession to a whole new level! The content creator has been documenting an ambitious mission to visit ALL SIX Disney resorts and experience EVERY attraction across their 12 theme parks as part of her…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/22/pierson-wodzynski-six-disney-resorts-challenge",
+      "published_at": "2026-12-22T23:00:39+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 40,
+      "extracted_at": "2026-12-23T01:05:41.28066+00:00",
+      "updated_at": "2026-12-23T01:05:41.28066+00:00"
     },
     {
       "id": "12198c24-acdf-43f7-9ffa-8ce465eb9079",
@@ -742,21 +757,6 @@
       "word_count": 434,
       "extracted_at": "2026-12-22T20:35:30.019094+00:00",
       "updated_at": "2026-12-22T20:35:30.019094+00:00"
-    },
-    {
-      "id": "d39d8d4a-1aa2-4f75-9f86-3f60df0ea89b",
-      "title": "Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!",
-      "summary": "\"O Christmas tree, O Christmas tree, how lovely are your\" celebrity-approved Christmas Trees this year?! Swipe through this year's trees, they're LIT -- Kylie Jenner, Mark Consuelos and Kelly Ripa ... and Brittany Cartwright are sparkling in the…",
-      "content": "\"O Christmas tree, O Christmas tree, how lovely are your\" celebrity-approved Christmas Trees this year?! Swipe through this year's trees, they're LIT -- Kylie Jenner, Mark Consuelos and Kelly Ripa ... and Brittany Cartwright are sparkling in the…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/20/celebrity-christmas-tree-pictures",
-      "published_at": "2026-12-20T08:01:19+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 38,
-      "extracted_at": "2026-12-20T13:01:02.509092+00:00",
-      "updated_at": "2026-12-20T13:01:02.509092+00:00"
     }
   ]
 }
