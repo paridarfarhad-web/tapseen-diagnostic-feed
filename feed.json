@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-23T01:24:01.755Z"
+    "updated_at": "2026-12-23T01:33:59.246Z"
   },
   "articles": [
+    {
+      "id": "51d8b357-34e0-4aa9-93a9-91a30e0c0207",
+      "title": "I Just Learned David Letterman Would Give An Unusual Gift To Guests If An Interview Went Wrong",
+      "summary": "David Letterman has an interesting way of apologizing.",
+      "content": "David Letterman has been a television host for about 50 years, having made his mark on the late-night landscape during his time on The Late Show at CBS. For 22 years on that series, he worked to make guests feel comfortable and look their best, always with the thought of wanting them to be willing to return in the future. However, things didn’t always turn out that way, and he had a unique way of apologizing for it.\n\nI have to say, sending someone a lemon tree is certainly an unusual and unexpected way to smooth things over after an interview went wrong. However, because David Letterman himself admits he violated his own guidelines for how he treated his late-night guests, it’s not surprising that he had a way to handle it. Still, a lemon tree is certainly an interesting choice...\n\nIt was actually a 2007 episode when David Letterman asked Paris Hilton repeatedly about her 22-day stint in prison for violating parole. She smiled her way through the appearance but pleaded with him to drop the subject, which was understandably traumatic for her. It was noticeably uncomfortable, especially the longer he persisted and the more laughs he got. So, I absolutely understand why she received an apology gift, but in that specific case, it was more of a metaphorical lemon tree. The former host of The Late Show explained why her gift was a bit different from the others:\n\nWhile David Letterman hung up his late-night hosting hat in 2015, the show itself continued with Stephen Colbert picking up where he left off. A late-night era came to a close when The Late Show got axed from the 2026 TV schedule , but not before the My Next Guest Needs No Introduction host took the opportunity to rather amusingly compare The Late Show ending to an adult bookstore coming in .",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/david-letterman-give-unusual-gift-guests-interview-went-wrong",
+      "published_at": "2026-12-23T01:31:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/FN9YhofKyjvx8LJeo8xuiE-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 312,
+      "extracted_at": "2026-12-23T01:33:41.304842+00:00",
+      "updated_at": "2026-12-23T01:33:41.304842+00:00"
+    },
     {
       "id": "c66ea319-f562-46f8-9e6a-d01030fedd00",
       "title": "5 Retro Sci-Fi Movies That Promised Sequels in Their Final Scenes, But Never Delivered",
@@ -742,21 +757,6 @@
       "word_count": 487,
       "extracted_at": "2026-12-22T20:43:30.501877+00:00",
       "updated_at": "2026-12-22T20:43:30.501877+00:00"
-    },
-    {
-      "id": "d34da012-aab9-4b6e-9f00-014627f2263f",
-      "title": "Donald Trump Picks Jarrod Agen As Next White House Communications Director",
-      "summary": "Donald Trump has picked Jarrod Agen to serve as his next White House communications director, succeeding Steven Cheung. Agen has served as executive director of the National Energy Dominance Council and is an adviser to Interior Secretary Doug Burghum. He will join an overhauled White House communications operation, with Mike Waltz set to begin as […]",
-      "content": "Donald Trump has picked Jarrod Agen to serve as his next White House communications director, succeeding Steven Cheung .\n\nAgen has served as executive director of the National Energy Dominance Council and is an adviser to Interior Secretary Doug Burghum.\n\nHe will join an overhauled White House communications operation, with Mike Waltz set to begin as press secretary in the new year.\n\nCheung announced his resignation earlier this month, having held various positions with Trump inside and outside of the White House for the past decade. He had served as communications director since the start of Trump&#x2019;s second term. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nAgen posted on X, \"Tough act to follow! Thanks to my longtime friend & absolute PATRIOT @StevenCheung47 !\" Axios first reported on his appointment. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/jarrod-agen-trump-white-house-communications-director-1237256851",
-      "published_at": "2026-12-22T20:40:49+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2296580632.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 196,
-      "extracted_at": "2026-12-22T20:41:29.889422+00:00",
-      "updated_at": "2026-12-22T20:41:29.889422+00:00"
     }
   ]
 }
