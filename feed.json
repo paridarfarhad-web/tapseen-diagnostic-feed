@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-23T16:24:49.586Z"
+    "updated_at": "2026-12-23T16:26:48.091Z"
   },
   "articles": [
+    {
+      "id": "b11c6ead-7127-4e57-9404-767c5be381ce",
+      "title": "Clint Eastwood: His Life in Pictures",
+      "summary": "A look at the actor-director-producer, who died Dec. 22 at age 96, through the years.",
+      "content": "A look at the actor-director-producer, who died Dec. 22 at age 96, through the years.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/gallery/clint-eastwood-life-career-pictures-1236783137",
+      "published_at": "2026-12-23T16:24:46+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 15,
+      "extracted_at": "2026-12-23T16:26:31.086936+00:00",
+      "updated_at": "2026-12-23T16:26:31.086936+00:00"
+    },
     {
       "id": "08c38514-23c8-4e87-8f6f-23017bef92a0",
       "title": "Russo Brothers Suggest ‘Doomsday’ Deaths Will Stick &#038; ‘Secret Wars’ Will Prioritize Existing Characters",
@@ -727,21 +742,6 @@
       "word_count": 1028,
       "extracted_at": "2026-12-23T14:06:27.261799+00:00",
       "updated_at": "2026-12-23T14:06:27.261799+00:00"
-    },
-    {
-      "id": "5059aee5-0d98-4707-b098-61d26e1aaa49",
-      "title": "Trump Remembers Clint Eastwood By Posting His \"Empty Chair\" Speech, But The 2012 RNC Moment Proved A \"Silly\" Blip In A Legendary Career",
-      "summary": "UPDATED: President Donald Trump remembered Clint Eastwood by sharing a video on Truth Social of one of the actor-director’s viral moments: his \"conversation\" with an empty chair at the 2012 Republican National Convention. Eastwood's bit at the RNC was meant to be a satire on Barack Obama's tenure in his first term, but the humor […]",
-      "content": "President Donald Trump remembered Clint Eastwood by sharing a video of one of the actor-director&#x2019;s viral moments: his conversation with an empty chair at the 2012 Republican National Convention.\n\nIn addition to video of the speech, Trump reposted a tribute to Eastwood with the line, \"Never forget this legend had Obama figured out immediately. Clint knew exactly what Obama was.\"\n\nEastwood, who died on Tuesday, was remembered as one of the legendary Hollywood figures of all time whose politics veered right but libertarian. He briefly served as mayor of Carmel in the 1980s, and his RNC address, meant to be a comedy satire on Barack Obama&#x2019;s presidency, instead had politicos scratching their heads. It also overshadowed nominee Mitt Romney &#x2019;s speech later that evening. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Clint Eastwood Appreciation: Why His Final Film Was One Of His Best News Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More\n\nStuart Stevens, who was senior adviser to Romney&#x2019;s campaign, said in a 2016 interview with Sam Stein that Eastwood had shown up earlier in the summer at a Romney event in Sun Valley and he spoke and \"was fantastic.\" Eastwood showed up at another event and also was \"fantastic.\" Then he was invited to speak at the convention. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nEastwood originally was to speak on Wednesday night, the evening before the finale, but a hurricane earlier in the week scrambled the schedule. There was still some question as to whether Eastwood would show up, and he did, Stevens said.\n\nStevens recalled that Eastwood didn't want to use a teleprompter, but was exacting about the time he had allotted: four minutes and 30 seconds. \"It was total pro stuff,\" Stevens said.\n\nBut Eastwood was then there by the stage and decided \"to do this other thing.\"\n\n\"I was there with Mitt. It was bizarre,\" Stevens said.\n\nEastwood&#x2019;s speech was a sensation — but not in a good way for the Romney campaign. As it went on, in the press area of the Tampa arena, reporters wondered what was going on. After Romney finished his speech, the convention finale, correspondents hounded departing attendees not on what the nominee said but on what Eastwood did. Bob Newhart posted on Twitter, \"I heard that Clint Eastwood was channeling me at the RNC. My lawyers and I are drafting our lawsuit …\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nEastwood later told Esquire that the speech was \"silly.\"\n\nEastwood said in 2016 , \"I was standing backstage and I&#x2019;m hearing everybody say the same thing: &#x2018;Oh, this guy&#x2019;s a great guy.&#x2019; Great, he&#x2019;s a great guy. I&#x2019;ve got to say something more. And so I&#x2019;m listening to an old Neil Diamond thing and he&#x2019;s going, &#x2018;And no one heard at all / Not even the chair.&#x2019; And I&#x2019;m thinking, That&#x2019;s Obama. He doesn&#x2019;t go to work. He doesn&#x2019;t go down to Congress and make a deal. What the hell&#x2019;s he doing sitting in the White House? If I were in that job, I&#x2019;d get down there and make a deal. Sure, Congress are lazy bastards, but so what? You&#x2019;re the top guy. You&#x2019;re the president of the company. It&#x2019;s your responsibility to make sure everybody does well. It&#x2019;s the same with every company in this country, whether it&#x2019;s a two-man company or a two-hundred-man company &#x2026;. And that&#x2019;s the pussy generation &#x2014; nobody wants to work.\"\n\nIronically enough, one person who did not get a speaking slot at that convention was Trump, who instead held an event off-site. Four years later, when Trump was the nominee, Eastwood said he&#x2019;d probably vote for him and although he talked of the refreshing nature of Trump&#x2019;s way of speaking, he also was critical of some of his rhetoric. In 2020, as Trump was seeking reelection, Eastwood endorsed Mike Bloomberg for president. He called on Trump to act \"in a more genteel way, without tweeting and calling people names.\"\n\nDespite commentary that the moment would hurt Eastwood&#x2019;s career, it proved to be just a blip. He went on to make some of the most critically acclaimed films on his long r&#xE9;sum&#xE9;, including American Sniper and Sully .",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/trump-clint-eastwood-empty-chair-1237257263",
-      "published_at": "2026-12-23T13:49:02+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood-.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 781,
-      "extracted_at": "2026-12-23T16:02:29.392596+00:00",
-      "updated_at": "2026-12-23T16:02:29.392596+00:00"
     },
     {
       "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
