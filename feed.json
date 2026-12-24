@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-24T17:35:50.931Z"
+    "updated_at": "2026-12-24T17:45:47.170Z"
   },
   "articles": [
+    {
+      "id": "9a9ad88e-6a56-432c-9a7a-2dfd998c1bb5",
+      "title": "'The Gilded Age' Courts Another Series Viewership High For Season 4 Finale",
+      "summary": "The Gilded Age ended its fourth season on a dazzling note with nearly 5.4 million U.S. cross-platform viewers in its first three days of availability across HBO and HBO Max. Per parent company Skydance, that's a series high audience for The Gilded Age since the finale eked past the penultimate episode by just a few […]",
+      "content": "The Gilded Age ended its fourth season on a dazzling note with nearly 5.4 million U.S. cross-platform viewers in its first three days of availability across HBO and HBO Max.\n\nPer parent company Skydance, that's a series high audience for The Gilded Age since the finale eked past the penultimate episode by just a few thousand viewers . Episode 407 scored 5.37 million viewers compared to 408's 5.39 million.\n\nTo date, Season 4 is averaging 8 million U.S. cross-platform viewers. While that average continues to grow, it is currently outpacing the third season by 10%, Skydance adds. For comparison, Season 3 went on to average 8.8 million U.S. viewers within the 90-day measurement window. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nSkydance says that Season 4 of The Gilded Age is also pacing ahead of Seasons 1 and 2 by 33% and 41%, respectively, at this point in time. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThis is a nice cherry on top of a successful fall run for HBO's hit period drama from creator Julian Fellowes, which was already renewed for a fifth season early into Season 4's tenure. The series set several viewership highs in its fourth season, including for the penultimate episode , before besting itself yet again for the finale.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/the-gilded-age-season-4-finale-viewership-hbo-1237258147",
+      "published_at": "2026-12-24T17:44:59+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/donna-murphy-ashlie-atkinson-taissa-farmiga-e1796666459483.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 273,
+      "extracted_at": "2026-12-24T17:45:31.878347+00:00",
+      "updated_at": "2026-12-24T17:45:31.878347+00:00"
+    },
+    {
+      "id": "0fd157f5-7f68-46f5-89c6-be54275c8028",
+      "title": "The Biggest Entertainment Stories Of 2026",
+      "summary": "To put it simply, like most of this decade, 2026 was exhausting for the entertainment business. There was genuine good news. There were talent breakthroughs. And there was a small spark of hope for film and television production in the United States. But this year, like most of the year before it, was dominated by David Ellison and Skydance's hostile bid for Warner Bros. Discovery. Before we go down that depressing hole, let's reflect on the happier news first, though. Continue reading The Biggest Entertainment Stories Of 2026 at The Playlist.",
+      "content": "To put it simply, like most of this decade, 2026 was exhausting for the entertainment business. There was genuine good news. There were talent breakthroughs. And there was a small spark of hope for film and television production in the United States. But this year, like most of the year before it, was dominated by David Ellison and Skydance's hostile bid for Warner Bros. Discovery. Before we go down that depressing hole, let's reflect on the happier news first, though. Continue reading The Biggest Entertainment Stories Of 2026 at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/the-biggest-entertainment-stories-of-2026-20261224",
+      "published_at": "2026-12-24T17:36:41+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/23162805/2026-biggest-news-stories-1024x619.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 91,
+      "extracted_at": "2026-12-24T17:37:30.906359+00:00",
+      "updated_at": "2026-12-24T17:37:30.906359+00:00"
+    },
     {
       "id": "b8567907-dc8e-43c4-a27f-31d1eab41dfd",
       "title": "3 Movies from 2026 That Future Generations Could Call Classics",
@@ -712,36 +742,6 @@
       "word_count": 362,
       "extracted_at": "2026-12-24T13:47:21.285996+00:00",
       "updated_at": "2026-12-24T13:47:21.285996+00:00"
-    },
-    {
-      "id": "3bb516ef-bbc8-4d54-af44-ba3aee4211cf",
-      "title": "Bruce Willis Can No Longer Say His Most Famous Die Hard Line",
-      "summary": "Emma Heming Willis wants you to think about Bruce this holiday season.",
-      "content": "I’ve been thinking a lot about outcomes this year, and how some people don’t get the fair shake others do. I’ve been thinking about the NFL’s Chris Johnson, and Bruce Willis, who can no longer even say his most famous Die Hard line. His wife Emma Heming Willis has been tireless in her care and devotion, and has been a huge advocate for those with frontotemporal dementia . She just doesn’t want you to forget the icon this holiday season.\n\nDie Hard came out back in 1988, and it’s wonderful it’s still a Christmas staple almost 40 years later. Heming Willis acknowledged this, as well as the constant “is it a Christmas movie” debate (her writing this essay now makes me think she thinks it is), but it’s hard for her to process Die Hard at this time of year, too.\n\nHeming Willis has previously called it “a blessing and a curse’ that Bruce doesn’t know he has FTP. His family has been there for him in the years since he retired from acting in 2022 . That includes Heming Willis, their two girls, but also his daughters from his marriage to Demi Moore : Rumer, Scout and Tallulah. His relationship with ex Demi is fine too .",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/bruce-willis-yippee-ki-yay-famous-die-hard-line-ftp-issues-awareness-emma-heming",
-      "published_at": "2026-12-24T13:27:51+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/Fbu25oC6gv2nX5FpRPuT7m-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 208,
-      "extracted_at": "2026-12-24T13:33:20.563335+00:00",
-      "updated_at": "2026-12-24T13:33:20.563335+00:00"
-    },
-    {
-      "id": "9debcf16-1737-4d9e-8b27-a7129cda3352",
-      "title": "Nickelodeon's Strangest Christmas Special Hails From a Cult Animator With Lord of the Rings History",
-      "summary": "Animated Christmas stories always have a special place in my heart. I’ve enjoyed all kinds of animated Christmas stories since I was a kid, ranging from talking snowmen, iconic characters experiencing some holiday magic and the classic stories with Santa, Elves, and reindeer. But occasionally, a holiday special comes along and stops you in your […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Animated Christmas stories always have a special place in my heart. I’ve enjoyed all kinds of animated Christmas stories since I was a kid, ranging from talking snowmen, iconic characters experiencing some holiday magic and the classic stories with Santa, Elves, and reindeer. But occasionally, a holiday special comes along and stops you in your tracks. You might even pause and wonder if the creators came up with the idea after having a bit too much eggnog. Nickelodeon has never been shy about unusual animation styles, but one forgotten Christmas adventure is so bizarre that, even by Nickelodeon standards, it feels like it was made for a different channel. The characters look weird, the logic of the film works according to an unusual set of rules, and the director has an unconventional link to the fantasy movie genre.\n\nThis director also made an animated fantasy film in the 1970s that was years ahead of its time. So how does the director of such an idiosyncratic version of Middle-earth end up directing one of Nickelodeon's oddball Christmas specials ? It's a story that involves an overlooked era of animation and a Christmas special that, quite literally, got lost in the shuffle.\n\nChristmas in Tattertown , released in 1988, stems from the creative mind of Ralph Bakshi. If you're an animation fan, you might recognize the name. Bakshi established a reputation for exploring unusual avenues in animation through films such as Fritz the Cat , Wizards , and The Lord of the Rings . His animated features rarely fit the mold of Disney-style animated family fare. Instead, Bakshi's films feature odd characters and unconventional narratives in a distinctly unpolished environment. This would make him an unusual choice for a Christmas TV special. Instead of another cookie-cutter Christmas story, Bakshi envisioned a world made up of abandoned and forgotten toys and objects that come to life in a place known as Tattertown.\n\nOn the surface, Tattertown seems to be a place made for outcasts and those who are strangely unique. Bakshi lends the special his usual visual flair in a very recognizable style. The characters and settings have a peculiar American look and feel that was both classic and modern for its time. The product is wonderfully Bakshi, even when he's manipulating Christmas decorations and toys instead of wizards and warriors. Check out this promo from Nickelodeon and you can decide if you want to watch this Christmas cartoon episode .\n\nHow Christmas in Tattertown Became One of Nickelodeon's Most Unusual Holiday Specials By this point in the late 1980s, Nickelodeon was still in the process of creating an image that would one day make it one of the most recognizable brands in kids' entertainment on television. One of its strangest holiday offerings came from Ralph Bakshi and followed a young girl named Debbie who discovers a magical world where lost and discarded things come to life. After falling into Tattertown through a mysterious book with her stuffed dog and doll Miss Muffet, Debbie discovers that her toys have rather different ideas about what happens next. Miss Muffet embraces her newfound freedom and decides she no longer wants to answer to her owner. Things get even stranger when she teams up with a villainous spider and begins plotting to take over the town. Meanwhile, Debbie discovers that nobody in Tattertown has ever celebrated Christmas. She decides to introduce the holiday to its unusual residents, but Muffet has other plans.\n\nPart of the reason Christmas in Tattertown is such an intriguing bit of animation history is simply that its director, Ralph Bakshi, had already established a reputation for animated films that defied conventions in terms of both style and audience. With Christmas in Tattertown , he had an opportunity to adapt that approach for an audience of young children. The special never achieved the status of a traditional holiday classic, and that's partly what makes it so endearing. It's pleasant to discover obscure television gems that don't really slot into any particular pattern, and Nickelodeon would one day come to be celebrated for cartoon shows that were unusual and unconventional. Christmas in Tattertown , with Ralph Bakshi attached to it, is, in some respects, a vision from the future.\n\nIf you haven't seen this year, are you planning on giving it a watch? If you already saw it, what do you think about it now? Share your words in the comments below!\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/tv-shows/feature/nickelodeons-strangest-christmas-special-hails-from-a-cult-animator-with-lord-of-the-rings-history",
-      "published_at": "2026-12-24T13:27:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 796,
-      "extracted_at": "2026-12-24T13:29:20.644702+00:00",
-      "updated_at": "2026-12-24T13:29:20.644702+00:00"
     },
     {
       "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
