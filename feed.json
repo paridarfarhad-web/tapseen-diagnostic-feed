@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-24T14:47:41.000Z"
+    "updated_at": "2026-12-24T14:59:42.440Z"
   },
   "articles": [
+    {
+      "id": "949c7198-d972-4963-8d94-68cb3871d667",
+      "title": "Kathryn Newton Accidentally Started A Chris Pratt Doomsday Rumor While Talking About Golf",
+      "summary": "Marvel fans are always looking for clues!",
+      "content": "Now that Avengers: Doomsday is playing in theaters, I imagine the cast can finally exhale without fear of spoiling the latest movie. The cast can enjoy a little peace and quiet before picking up press for the upcoming Marvel movie Secret Wars in the new year. But, man, keeping all those secrets sounds so stressful. When we talked to Kathryn Newton, she gave us a sense of just how touchy things can get on a Marvel press tour, even when bringing up seemingly innocuous people and topics like Chris Pratt and golf. Yes, golf.\n\nJust about everyone in the Avengers: Doomsday cast recently jetted across the globe to promote a film they hadn't seen until the Los Angeles world premiere just days before its theatrical release, and prior to that several cast members were put on the spot more than once, with Newton sharing with us:\n\nAs Kathryn Newton told CinemaBlend, while she was in London, she found herself unintentionally contributing to the rumor mill, and she can thank her life-long passion for golf for the gaffe (Editor Note: she's the self-proclaimed best golfer in the MCU ).\n\nI mean, how wild is it that the little red carpet moment suddenly got fans talking about the return of Chris Pratt's Star-Lord?\n\nSPOILERS AHEAD FOR AVENGERS: DOOMSDAY! Don't say I didn't warn ya.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/kathryn-newton-accidentally-dropped-chris-pratt-avengers-doomsday-rumor-talking-golf",
+      "published_at": "2026-12-24T14:53:35+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/CoGDwtxsAffGZyVFeAc46C-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 222,
+      "extracted_at": "2026-12-24T14:59:24.235393+00:00",
+      "updated_at": "2026-12-24T14:59:24.235393+00:00"
+    },
     {
       "id": "94952a72-2f6a-4d7c-965b-49f25a31bd71",
       "title": "James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
@@ -727,21 +742,6 @@
       "word_count": 1050,
       "extracted_at": "2026-12-24T02:14:53.474262+00:00",
       "updated_at": "2026-12-24T02:14:53.474262+00:00"
-    },
-    {
-      "id": "82a911ac-5970-470b-b0c2-cb728944bbe6",
-      "title": "Taylor Sheridan Refunded Jennifer Lawrence After One Acting Lesson When She Was 17-Years-Old",
-      "summary": "The writer-director told the 'Hunger Games' star's mother that she'd \"have an Academy Award in five or 10 years\" after the lesson.",
-      "content": "Taylor Sheridan has revealed he once refunded Jennifer Lawrence after she took one acting class with him at 17-years-old.\n\nDuring a Monday appearance on the Shawn Ryan Show , the writer-director recalled being asked by an agency to work with a young actress, and she ended up shocking him during their session, so much so that he told her mother she'd have an Oscar in five to 10 years. (Sheridan recounted the experience without naming Lawrence until the end of the story.)\n\n\"One of my favorite stories is, I get a call to coach this girl. She'd just come to town and I say, 'OK, send her over.' Her agency called and they send this girl over,\" he began. \"The first thing I would do is have the actor, I said, 'Let's just read through this and let me just get a sense of you and a sense of the material and then we'll start really working.'\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories TV Taylor Sheridan Refuses to Attend His Own L.A. Premieres Over City's \"Corrupting\" Nature TV Samuel L. Jackson Brings the Heat and the Funk to 'Frisco King'\n\nSheridan said the actress began and he couldn't \"even keep up with the lines [because] she's so captivating, and her choices are so nuanced and she's 17-years-old, this kid. But her choices are so rare and so natural that I'm losing my place in the sides.\"\n\nAfter going through the sides, he spoke with her mother and refunded her what she paid for the lesson. He explained, \"Her mom had written me a check, and I hand her the check back, and I say, 'You don't need a coach. You don't need anything. And if anyone tells you you do, don't listen to them. Never take an acting class. Don't do it. You are perfect. Just go do that and you're going to have an Academy Award in five or 10 years.'\"\n\n\"That was Jennifer Lawrence,\" Sheridan revealed after sharing the story. \"And she sure did [win an Oscar] within about five or six years.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe Hunger Games star won her first Academy Award in 2013 tied to her performance in Silver Linings Playbook . Her win made her the second-youngest best actress Oscar winner, winning at 22-years-old. Lawrence has since been nominated for three additional Academy Awards.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/taylor-sheridan-jennifer-lawrence-refund-acting-lesson-17-1236783593",
-      "published_at": "2026-12-24T01:22:13+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 427,
-      "extracted_at": "2026-12-24T01:22:52.393378+00:00",
-      "updated_at": "2026-12-24T01:22:52.393378+00:00"
     },
     {
       "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
