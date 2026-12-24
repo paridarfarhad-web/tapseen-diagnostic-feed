@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-24T18:03:53.658Z"
+    "updated_at": "2026-12-24T18:19:53.806Z"
   },
   "articles": [
+    {
+      "id": "751a7171-d373-482d-bdee-b7536522ac4b",
+      "title": "Felicia Day's 'The Guild: Ren Faire'd' Feature Film Brings Web Series Original Cast Back Together",
+      "summary": "EXCLUSIVE: Felicia Day has turned her web series, The Guild, into a feature film, The Guild: Ren Faire'd in celebration of the show's 20th anniversary, reteaming with the series original cast. For the first time since the web comedy series concluded in 2013, the original Knights of Good reunite for an all-new adventure with Day […]",
+      "content": "EXCLUSIVE: Felicia Day has turned her web series, The Guild , into a feature film, The Guild: Ren Faire'd in celebration of the show's 20th anniversary, reteaming with the series original cast.\n\nFor the first time since the web comedy series concluded in 2013, the original Knights of Good reunite for an all-new adventure with Day as &#x2018;Codex&#x2019;, Jeff Lewis ( The Guild, Kenan ) as &#x2018;Vork&#x2019;, Vince Caso ( We're Alive, LA By Night ) as &#x2018;Bladezz&#x2019;, Sandeep Parikh ( Community, DesiQuest ) as &#x2018;Zaboo&#x2019;, Robin Thorsen ( Parks and Rec, After Lately ) as &#x2018;Clara&#x2019; and Amy Okuda ( How To Get Away With Murder, Atypical ) as &#x2018;Tink&#x2019;. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News 'The Traitors' Season 5 Premiere & Ariana Grande 'Eternal Sunshine' Concert Film Get NBC Airings; 'Reggie Dinkins' Dates Season 2 Finale News 'The Gilded Age' Courts Another Series Viewership High For Season 4 Finale\n\nThe pic takes the series' characters into the world of a Renaissance Faire. In July 2026, Day launched a landmark Kickstarter campaign to bring The Guild back as a feature film. The campaign made history as the most-funded movie project in Kickstarter history, raising $6.82 million during its main campaign in August 2026 and ultimately surpassing $7 million with late pledges. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nDay made a point to keep production for the film in Los Angeles. &#x201C;Making The Guild movie has been one of the most joyful experiences of my career. Getting to reunite with so many of our original cast members, welcome incredible new talent, and bring this world back to life nearly 20 years after it began has been an absolute dream. Despite not receiving the California film tax credit, we made a conscious decision to keep production in Los Angeles. This is where The Guild was born, and it was incredibly important to us to support the talented artists and crew who make this city such a special place to create. Thanks to the generosity of our fans, we were able to do exactly that.&#x201D; Joining the original cast are Steve Agee ( Peacemaker, New Girl ), Misha Collins ( Supernatural ), Nathan Fillion ( The Rookie, Lanterns ), Harvey Guill&#xE9;n ( What We Do In The Shadows, Companion ), Erika Ishii ( Worlds Beyond Number , Ghost of Yotei), Curt Mega ( NCIS, Glee ), Tawny Newsome ( Star Trek: Lower Decks, Space Force ), Ify Nwadiwe ( Twisted Metal, Grand Crew ), Molly Quinn ( Castle, We&#x2019;re The Millers ), and Ming-Na Wen ( The Mandalorian, The Joy Luck Club ). Sean Becker directs from an original screenplay by Day. The film is produced by Day, Ryan Copple and Kim Evey, with Dan Kaplow serving as executive producer. Day is repped by Hello Sailor Media; Lewis is repped by Joseph Le Talent Agency and LG Management; Parikh is repped by Crimson Media and Zero Gravity; Thorsen is repped by Sandstone Artists; Agee is repped by AKA Talent Agency and 11:11 Entertainment; Collins is repped by UTA, Greenlight Management and Ziffren Brittenham LLP; Fillion is repped by CAA and Michelle Chapman at Three3Three Management; Gillian is repped by Innovative Artists and Ryan Goodell at Yorn, Levine, Barnes, Krintzman, Rubenstein, Kohner, Endlich & Gellman; Ishii is repped by 5 Points Talent; Mega is repped by House of Representatives and ESI Network; Newsome is repped by CAA, Artists First and Hansen, Jacobson, Teller, Hoberman; Nwadiwe is repped by CAA and OPE; Quinn is repped by Paradigm Talent Agency, 11:11 Entertainment and Brecheen Feldman Breimer Silver Thompson; and Wen is repped by Innovative Artists and Link Entertainment.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156",
+      "published_at": "2026-12-24T18:03:53+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Felicia-Day-photo-credit-Emily-Sandifer-copy.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 667,
+      "extracted_at": "2026-12-24T18:05:31.689129+00:00",
+      "updated_at": "2026-12-24T18:05:31.689129+00:00"
+    },
     {
       "id": "0d1c7acc-a482-474c-ade7-ffb4751b6993",
       "title": "'The Studio' Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
@@ -727,21 +742,6 @@
       "word_count": 3626,
       "extracted_at": "2026-12-24T14:47:25.187812+00:00",
       "updated_at": "2026-12-24T14:47:25.187812+00:00"
-    },
-    {
-      "id": "8cf3d1e0-f189-4053-b5a0-d50d42efd36d",
-      "title": "Olivia Colman's Twisted HBO True Crime Series Takes Less Than 5 Hours to Binge",
-      "summary": "Olivia Colman's HBO true-crime series Landscapers, about an unassuming couple hiding a shocking murder, is still the perfect weekend binge.",
-      "content": "Olivia Colman's HBO true-crime series Landscapers, about an unassuming couple hiding a shocking murder, is still the perfect weekend binge.",
-      "source": "Collider",
-      "source_url": "https://collider.com/olivia-colman-landscapers-hbo-crime-drama-binge",
-      "published_at": "2026-12-24T14:17:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-24T16:43:28.300229+00:00",
-      "updated_at": "2026-12-24T16:43:28.300229+00:00"
     },
     {
       "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
