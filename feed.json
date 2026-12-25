@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-25T16:24:24.787Z"
+    "updated_at": "2026-12-25T16:32:21.247Z"
   },
   "articles": [
+    {
+      "id": "ee8fc1c3-419c-43c5-b80f-28e10bf7d1fa",
+      "title": "How HBO's 'Harry Potter' Series Introduces Paapa Essiedu's Professor Severus Snape",
+      "summary": "SPOILER ALERT! This post contains details from the first two episodes of HBO's Harry Potter and the Philosopher's Stone. Harry Potter and the Philosopher's Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu's Professor Severus Snape. After a unique opening, […]",
+      "content": "SPOILER ALERT! This post contains details from the first two episodes of HBO 's Harry Potter and the Philosopher's Stone.\n\nHarry Potter and the Philosopher's Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu's Professor Severus Snape.\n\nAfter a unique opening, the first episode unfolds largely in line with the first 20 minutes of the film and the first five chapters of the book, meaning that it ends with Harry (played in this adaptation by Dominic McLaughlin) and Hagrid (Nick Frost) arriving at Diagon Alley. Harry and his fellow classmates don't arrive at Hogwarts until the last third of the second episode, which does not leave much time for interactions inside the castle. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News HBO's 'Harry Potter' TV Series Distinguishes Itself With Key Changes In Premiere Episode Books TV Show Book Adaptations Arriving In 2027\n\nAfter the sorting hat sequence, Harry and the rest of the students have sat down for their feast with the teachers seated at the head of the Great Hall. Everyone is there except for Essiedu's Snape. As he enters the hall and approaches the table, he catches Harry's eye. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThose who are familiar with the franchise will already know what happens next, as it plays out almost identically to the film and the book.\n\nAs Snape approaches the table and makes eye contact with Harry, the young wizard feels a shooting pain run through his head, which he blames on the Potionsmaster, paying no mind to the man beside him &#x2014; Professor Quirinus Quirrell (played by Luke Thallon).\n\nEssiedu has big shoes to fill playing Snape in the television show, stepping into the shoes of Alan Rickman, who played the professor to great acclaim in the movies. In a recent interview, the actor told Deadline that he has been reading Madly, Deeply: The Alan Rickman Diaries during production on Season 2 of Harry Potter .\n\n&#x201C;I&#x2019;m reading his diaries at the moment, which are incredible. I would recommend [them] to anybody. What a witty, human, huge-hearted man, as we can kind of feel through his roles,&#x201D; Essiedu said. &#x201C;There&#x2019;s something about looking behind the candelabra that&#x2019;s incredible. So yeah, I mean, for me, he&#x2019;s an icon. He&#x2019;s a legend. I&#x2019;d just love to meet him and spend time with him.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nHarry Potter and the Philosopher&#x2019;s Stone will premiere with two episodes at midnight PT/3 a.m. ET on Christmas Day. After debut, there&#x2019;s a 10-day break before the remaining six episodes roll out weekly on Sundays at 5 p.m. PT / 8 p.m. ET.\n\nDeadline's Harry Potter coverage is here .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777",
+      "published_at": "2026-12-25T16:30:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 537,
+      "extracted_at": "2026-12-25T16:31:56.376282+00:00",
+      "updated_at": "2026-12-25T16:31:56.376282+00:00"
+    },
     {
       "id": "8fc2d209-3e36-4bf9-824a-9fdbe07425e3",
       "title": "Before Brendan Fraser's The Mummy Returns, This Original Book of the Dead Just Found a New Owner",
@@ -727,21 +742,6 @@
       "word_count": 603,
       "extracted_at": "2026-12-25T10:01:40.815664+00:00",
       "updated_at": "2026-12-25T10:01:40.815664+00:00"
-    },
-    {
-      "id": "183b4b30-055d-4d6d-9b55-4d4724efdb0a",
-      "title": "HBO’s ‘Harry Potter’ Is Officially Building One of Season 2’s Most Iconic Locations",
-      "summary": "Collider explores HBO’s Harry Potter Flourish and Blotts set, featuring 13,000 books and 536 custom covers ahead of Season 2.",
-      "content": "Collider explores HBO’s Harry Potter Flourish and Blotts set, featuring 13,000 books and 536 custom covers ahead of Season 2.",
-      "source": "Collider",
-      "source_url": "https://collider.com/hbos-harry-potter-is-already-building-one-of-season-2s-most-iconic-locations",
-      "published_at": "2026-12-25T10:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-25T10:49:42.098479+00:00",
-      "updated_at": "2026-12-25T10:49:42.098479+00:00"
     },
     {
       "id": "f08fd4a5-e385-4838-9494-b5b5af7ab246",
