@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-25T01:02:20.572Z"
+    "updated_at": "2026-12-25T01:10:07.332Z"
   },
   "articles": [
+    {
+      "id": "c3cdbbca-cb17-48b6-8088-1265b7f2b294",
+      "title": "'Artificial's Ike Barinholtz Explains His Elon Musk Portrayal Is Not \"A Straight Impression\"",
+      "summary": "Although Elon Musk has proven a tough critic when it comes to celebrity impressions of himself, Ike Barinholtz went for a less obvious approach. The Emmy nominee, who plays Musk in Luca Guadagnino's Artificial, explained that he didn't \"want to do just a straight impression\" of the trillionaire SpaceX mogul for the film about his […]",
+      "content": "Although Elon Musk has proven a tough critic when it comes to celebrity impressions of himself, Ike Barinholtz went for a less obvious approach.\n\nThe Emmy nominee, who plays Musk in Luca Guadagnino 's Artificial , explained that he didn't \"want to do just a straight impression\" of the trillionaire SpaceX mogul for the film about his and Sam Altman's (Andrew Garfield) co-founding of OpenAI.\n\n\"At the time I talked to Luca, Elon was at the height of DOGE mania and he was a very extreme character, I would say,\" he told The AV Club, recalling that Guadagnino assured him the film was set when Musk \"was this beloved Tony Stark-esque figure who had Barack Obama on speed dial.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nSet \"behind closed doors\" as Musk strives to become \"the first person to achieve AGI,\" Barinholtz explained that the movie depicts him \"as we've never really seen him before, which is trying to [out-]alpha everyone, Altman and Yura [Borisov] and [Greg] Brockman, and really seeing what he's like in some of these meetings behind the scenes, which is like he is the man and they worshiped him.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBarinholtz explained how he approached the character, instead of offering another impersonation . \"If you weren't giving him the answer he wanted, he was going to get in your face and call you a moron,\" he said.\n\n\"We had rehearsals early on and as I presented [Guadagnino] with 'This is how I see Elon.' He's like, 'I love this. This is perfect.' We knew we did not want to do just a straight impression of Elon, because that would feel out of place in the movie, strangely, even though the character as he is feels out of place in the movie by design,\" added Barinholtz. \"He's supposed to feel out of place. He's the outsider in this group of outsiders.\n\nWritten by Simon Rich, Artificial centers around the controversial firing and subsequent rehiring of Sam Altman (Garfield) by OpenAI's board of directors within a span of five days in November 2023, after he co-founded the company with Musk, Greg Brockman (Cooper Hoffman) and Ilya Sutskever (Yura Borisov). blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nPremiering Christmas Day in theaters, the cast also includes Monica Barbaro, Jason Schwartzman, Chris O'Dowd, Mark Rylance, Zosia Mamet, Cooper Koch and Billie Lourd.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457",
+      "published_at": "2026-12-25T01:08:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Ike-Barinholtz-Artificial.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 472,
+      "extracted_at": "2026-12-25T01:09:48.832207+00:00",
+      "updated_at": "2026-12-25T01:09:48.832207+00:00"
+    },
     {
       "id": "b3548c57-3c9d-425e-a4ee-f4ac14f069ee",
       "title": "Avengers: Doomsday Is Winning the Box Office Battle, but Dune Is a Streaming War Success",
@@ -727,21 +742,6 @@
       "word_count": 1041,
       "extracted_at": "2026-12-24T19:01:36.497733+00:00",
       "updated_at": "2026-12-24T19:01:36.497733+00:00"
-    },
-    {
-      "id": "9a577729-c5ec-4a1e-990a-f51332f3fa94",
-      "title": "The Best New Sci-Fi Show on Apple TV Got Cancelled After a Major Cliffhanger",
-      "summary": "Apple TV's best new sci-fi show of 2026 was quietly cancelled this summer, meaning that the cliffhanger found at the end of Star City will go unanswered. One of the most consistent hits on the streaming service since it launched in 2019 has been the alternate-history sci-fi series For All Mankind. Earlier this year, when […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Apple TV's best new sci-fi show of 2026 was quietly cancelled this summer, meaning that the cliffhanger found at the end of Star City will go unanswered . One of the most consistent hits on the streaming service since it launched in 2019 has been the alternate-history sci-fi series For All Mankind . Earlier this year, when the show's fifth season wrapped up , setting the stage for its final season, Apple TV rolled out a spinoff set decades before For All Mankind 's latest series that told the tale of how Russia won the space race in this universe, and now we're left with more questions.\n\nDeadline brings word of a slew of streaming TV shows that were quietly axed over the year, including other Apple TV shows like Brothers , Dark Matter , and Sugar . The reality is that Star City , like these other shows, wasn't \"officially\" cancelled by the streamer, who opted instead to simply not renew it and allow the talent's contracts to lapse, meaning that the show has come to an end without Apple needing to make any kind of public statement. The trouble with Star City 's conclusion on Apple TV, though, is that the series fully ended on a cliffhanger .\n\nIt's unfortunately a little easy to see why Star City was cancelled. Though the series was well received by critics, earning a 94% approval rating on Rotten Tomatoes , the barrier for entry was a little high for newcomers. Despite Star City being designed to be enjoyed even if you have never seen For All Mankind , the series is set in the '60s against the backdrop of Soviet Russia and is the spinoff of a show with 50 episodes. It's easy to see why some may not check it out if they've never seen the flagship series.\n\nAs noted, though, this is a pretty epic tragedy for fans of the series, as the final episode ended with a slew of dangling plot threads. Among them, Sergei and the Chief Designer were about to be sent away to a prison camp, Sasha and Anastasia were captured after a daring escape, and Tanya had successfully fled to Paris, only to have a KGB spy on her tail.\n\nEven with the handful of characters from Star City that also appear in For All Mankind , the only one who was part of these cliffhangers that we know makes it out alive is Sergei, but the circumstances of what happened in the immediate aftermath remain to be seen.\n\nPerhaps there is hope that the final season of For All Mankind may spend some of its time filling in the little details of Star City 's big story plan, and maybe clue us in to the fate of some of its characters. It's probably a pipe dream to hope for that, though, since the series has its own storylines to manage, but we can dream. With that said, it's more important that Apple TV's longest-running sci-fi show land the plane successfully rather than try to shoehorn in anything that doesn't make sense.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/tv-shows/news/the-best-new-sci-fi-show-on-apple-tv-got-cancelled-after-a-major-cliffhanger",
-      "published_at": "2026-12-24T18:56:22+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 576,
-      "extracted_at": "2026-12-24T18:57:33.998116+00:00",
-      "updated_at": "2026-12-24T18:57:33.998116+00:00"
     },
     {
       "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
