@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-25T01:10:07.332Z"
+    "updated_at": "2026-12-25T01:14:11.321Z"
   },
   "articles": [
     {
@@ -609,6 +609,21 @@
       "updated_at": "2026-12-24T20:13:37.273064+00:00"
     },
     {
+      "id": "d837e00a-dc4f-4c5a-96f1-80a3143e3dcd",
+      "title": "Ethan Klein's Alleged Mistress Spotted at Disney World",
+      "summary": "Tamara Joseph is trying to end her year on a more positive note ... hitting The Most Magical Place on Earth for some fun after her alleged affair apparently ended a marriage. Ethan Klein's alleged mistress was spotted at Disney World on Sunday…",
+      "content": "Tamara Joseph is trying to end her year on a more positive note ... hitting The Most Magical Place on Earth for some fun after her alleged affair apparently ended a marriage. Ethan Klein's alleged mistress was spotted at Disney World on Sunday…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/24/tamara-joseph-seen-at-disney-world",
+      "published_at": "2026-12-24T19:44:41+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 43,
+      "extracted_at": "2026-12-25T01:13:49.991232+00:00",
+      "updated_at": "2026-12-25T01:13:49.991232+00:00"
+    },
+    {
       "id": "91b439ab-97da-4135-af73-c3f50fd76b90",
       "title": "55 Years Ago, Spider-Man Had His First Iconic Team-Up, and It Was With the Perfect Partner",
       "summary": "Image Courtesy of Marvel Spider-Man quickly became one of the most popular Marvel superheroes thanks to his age and relatability. This made Marvel want to find a way to get him into more comics, and the most interesting idea came 55 years ago when Marvel Team-Up debuted. This was a title that saw Spider-Man teaming up with a different […]",
@@ -742,21 +757,6 @@
       "word_count": 1041,
       "extracted_at": "2026-12-24T19:01:36.497733+00:00",
       "updated_at": "2026-12-24T19:01:36.497733+00:00"
-    },
-    {
-      "id": "6aa0eba8-8d23-452a-9c2e-5b6da5eee5eb",
-      "title": "Influencer Pierson Wodzynski Takes On All 6 Disney Resorts In Epic Theme Park Challenge!",
-      "summary": "Influencer Pierson Wodzynski took her Disney obsession to a whole new level! The content creator has been documenting an ambitious mission to visit ALL SIX Disney resorts and experience EVERY attraction across their 12 theme parks as part of her…",
-      "content": "Influencer Pierson Wodzynski took her Disney obsession to a whole new level! The content creator has been documenting an ambitious mission to visit ALL SIX Disney resorts and experience EVERY attraction across their 12 theme parks as part of her…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/22/pierson-wodzynski-six-disney-resorts-challenge",
-      "published_at": "2026-12-22T23:00:39+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 40,
-      "extracted_at": "2026-12-23T01:05:41.28066+00:00",
-      "updated_at": "2026-12-23T01:05:41.28066+00:00"
     }
   ]
 }
