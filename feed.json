@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-25T13:02:15.434Z"
+    "updated_at": "2026-12-25T13:08:08.644Z"
   },
   "articles": [
+    {
+      "id": "844bb8c3-fb87-4486-922d-3af26c0a32cd",
+      "title": "There's One Lowkey Impressive Gag In Home Alone, And I Looked Up How They Did It",
+      "summary": "A simple scene that works perfectly.",
+      "content": "Home Alone and Home Alone 2 are must-watches for me every holiday season. I will never tire of either movie, nor can I get enough cool facts about how each was made. So when I saw someone on X talking about one particular gag in the first movie, I had to find out how they did it.\n\nWatching two bumbling burglars fail on repeat against a kid may be funny, but none of what they go through is very relatable. However, Kevin's bags giving out right when he's literally hitting his stride as a kid flying solo for the holidays feels all too real—at least for those of us who have risked overstuffing our grocery bags before we learned better.\n\nMan, I love a creative practical effect. As unlikely as it might be that both bags would give out at the exact same time, it's such an underrated bit in a movie overflowing with big gags and wild stunts.\n\nAs Culkin mentioned, he just had to let go of the strings inside the bag in order to get the bottoms to fall out. It sounds pretty simple, at least from his perspective, but a lot of credit surely goes to whoever rigged up the bags in a way that would allow the accident to seem realistic and funny and be timed perfectly. All Culkin had to do was let go of the strings and look dejected. Mission accomplished.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/home-alone-gag-lowkey-impressive-how-they-did-it",
+      "published_at": "2026-12-25T13:05:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/hPHTZLRvRAVg6MT6srXxdY-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 238,
+      "extracted_at": "2026-12-25T13:07:47.660047+00:00",
+      "updated_at": "2026-12-25T13:07:47.660047+00:00"
+    },
     {
       "id": "be658cff-e1ff-4e83-8c7d-5c13d616d4b8",
       "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
@@ -727,21 +742,6 @@
       "word_count": 25,
       "extracted_at": "2026-12-25T04:43:57.062625+00:00",
       "updated_at": "2026-12-25T04:43:57.062625+00:00"
-    },
-    {
-      "id": "4f368e76-7ce6-46dd-bf19-8495b1e0f9bb",
-      "title": "‘Arrival’ Meets ‘Contact’ in Netflix’s 8-Episode Sci-Fi Series Made for Your Next Binge",
-      "summary": "3 Body Problem is proving to be a major hit for Netflix, thanks to its ensemble cast and approach to a long-standing sci-fi trope.",
-      "content": "3 Body Problem is proving to be a major hit for Netflix, thanks to its ensemble cast and approach to a long-standing sci-fi trope.",
-      "source": "Collider",
-      "source_url": "https://collider.com/netflix-3-body-problem-sci-fi-series",
-      "published_at": "2026-12-25T02:23:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 24,
-      "extracted_at": "2026-12-25T04:43:57.064726+00:00",
-      "updated_at": "2026-12-25T04:43:57.064726+00:00"
     },
     {
       "id": "f08fd4a5-e385-4838-9494-b5b5af7ab246",
