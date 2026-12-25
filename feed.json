@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-25T15:16:11.879Z"
+    "updated_at": "2026-12-25T15:30:17.718Z"
   },
   "articles": [
+    {
+      "id": "b7acd095-dc09-49f6-8f4b-f1dc56adbfb7",
+      "title": "‘Disney’s Oswald’ Trailer: Jon Favreau Revives Walt Disney’s Lucky Rabbit In February",
+      "summary": "Before Mickey Mouse, there was Oswald the Lucky Rabbit. Nearly a century after his creation, filmmaker Jon Favreau is bringing the classic animated character back in “ Disney’s Oswald ,” a three-episode live-action/animation hybrid series for Disney+ . READ MORE: The 110 Most Anticipated Television Shows Of 2027 “Most people think Disney started with Mickey Mouse, but a character came before: Oswald the Lucky Rabbit,” Favreau said. Continue reading ‘Disney’s Oswald’ Trailer: Jon Favreau Revives Walt Disney’s Lucky Rabbit In February at The Playlist.",
+      "content": "Before Mickey Mouse, there was Oswald the Lucky Rabbit. Nearly a century after his creation, filmmaker Jon Favreau is bringing the classic animated character back in “ Disney’s Oswald ,” a three-episode live-action/animation hybrid series for Disney+ . READ MORE: The 110 Most Anticipated Television Shows Of 2027 “Most people think Disney started with Mickey Mouse, but a character came before: Oswald the Lucky Rabbit,” Favreau said. Continue reading ‘Disney’s Oswald’ Trailer: Jon Favreau Revives Walt Disney’s Lucky Rabbit In February at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/disneys-oswald-trailer-jon-favreau-20261225",
+      "published_at": "2026-12-25T15:28:39+00:00",
+      "image_url": "https://www.youtube.com/embed/RUEoBAXjhls",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 84,
+      "extracted_at": "2026-12-25T15:29:53.607864+00:00",
+      "updated_at": "2026-12-25T15:29:53.607864+00:00"
+    },
     {
       "id": "b72be907-3f2e-430d-bebc-22134d55f692",
       "title": "We’ve Been Getting Shaun of the Dead All Wrong, According to Simon Pegg",
@@ -727,21 +742,6 @@
       "word_count": 598,
       "extracted_at": "2026-12-25T05:31:58.92722+00:00",
       "updated_at": "2026-12-25T05:31:58.92722+00:00"
-    },
-    {
-      "id": "4215963e-3c0a-4f17-9c39-34f5b7f9bac3",
-      "title": "Apple TV’s ‘Dark Matter’ &#038; ‘Sugar’ Canceled As Streamers Quietly Axe A Slew Of Series, Including ‘Citadel’",
-      "summary": "Well, here’s a lousy Christmas present for television fans. Apple TV has quietly canceled “Dark Matter,” starring Joel Edgerton and Jennifer Connelly , and “ Sugar ,” starring Colin Farrell , after two seasons apiece. And in the case of the former, one of our favorite television shows of the year, audiences will be left hanging on a particularly agonizing cliffhanger. The news comes via a larger Deadline report detailing the growing number of streaming series that have been quietly canceled without any formal announcement from their respective platforms. Continue reading Apple TV’s ‘Dark Matter’ & ‘Sugar’ Canceled As Streamers Quietly Axe A Slew Of Series, Including ‘Citadel’ at The Playlist.",
-      "content": "Well, here’s a lousy Christmas present for television fans. Apple TV has quietly canceled “Dark Matter,” starring Joel Edgerton and Jennifer Connelly , and “ Sugar ,” starring Colin Farrell , after two seasons apiece. And in the case of the former, one of our favorite television shows of the year, audiences will be left hanging on a particularly agonizing cliffhanger. The news comes via a larger Deadline report detailing the growing number of streaming series that have been quietly canceled without any formal announcement from their respective platforms. Continue reading Apple TV’s ‘Dark Matter’ & ‘Sugar’ Canceled As Streamers Quietly Axe A Slew Of Series, Including ‘Citadel’ at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/dark-matter-sugar-citadel-streaming-tv-shows-canceled-20261224",
-      "published_at": "2026-12-25T03:44:23+00:00",
-      "image_url": "https://www.youtube.com/embed/zhB6_1UbR7s",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 111,
-      "extracted_at": "2026-12-25T03:45:54.945126+00:00",
-      "updated_at": "2026-12-25T03:45:54.945126+00:00"
     },
     {
       "id": "f08fd4a5-e385-4838-9494-b5b5af7ab246",
