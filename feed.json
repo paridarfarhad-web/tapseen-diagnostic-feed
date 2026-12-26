@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-26T19:26:19.889Z"
+    "updated_at": "2026-12-26T19:36:19.824Z"
   },
   "articles": [
+    {
+      "id": "211e6d36-b46e-4d18-848b-99e295a7218c",
+      "title": "A TV Network Is Under Fire For Allegedly Inserting AI Ad Into Jim Carrey’s Grinch Movie",
+      "summary": "This is a wild situation.",
+      "content": "Jim Carrey 's How the Grinch Stole Christmas has been going viral on social media as of late, but not for the reason someone would probably assume. It would seem a TV network allegedly spiked AI-generated ads into one of the best Christmas movies . As a result, X users in South America are sharing the clip all around, in which the Grinch is force-fed a bunch of chicken with mayonnaise on it.\n\nViewers don't seem to be pleased, based on the myriad of responses posted to X . As of writing, there has been no official statement from the television network, sponsor or Universal Pictures. It's unclear at this time whether the marketing approach was previously agreed upon by the studio and the network, or what agreement was in place.\n\nWhat is known is that AI-generated scenes have been a hot-button topic when it comes movies as of late, especially similar stunts like this one. George Lucas was reportedly unhappy when a beer company in Chile did something similar, as it injected ads for its product into actual Star Wars movies rather than cutting away to a commercial.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/tv-network-backlash-ai-ad-jim-carrey-grinch-movie",
+      "published_at": "2026-12-26T19:30:32+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Jbuqs7qRmxvd3LGQpBCzUB-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 189,
+      "extracted_at": "2026-12-26T19:36:01.679945+00:00",
+      "updated_at": "2026-12-26T19:36:01.679945+00:00"
+    },
     {
       "id": "d82803d9-1011-4d9f-8b55-5617ba8fe602",
       "title": "Even With Its New Movie, All You Need Is Kill Still Doesn't Have a Faithful Adaptation",
@@ -727,21 +742,6 @@
       "word_count": 1027,
       "extracted_at": "2026-12-26T14:45:50.089925+00:00",
       "updated_at": "2026-12-26T14:45:50.089925+00:00"
-    },
-    {
-      "id": "f2463428-e50e-4c81-8bde-44bfd1759e0a",
-      "title": "Drew Goddard Revisits The \"Empathy &#038; Compassion\" Inherent To 'Project Hail Mary' [Interview]",
-      "summary": "Drew Goddard may have the touch. For the most part, whatever project he is a part of ends up demanding your attention. As a writer on \"Cloverfield,\" \"World War Z,\" and that first Oscar nomination for adapting \"The Martian.\" As a director, he brought the breakout \"The Cabin in the Woods\" and the underrated \"Bad Times at the El Royale\" to life. And on television, he created the original, acclaimed \"Dardevil\" for Netflix and, more recently, the hit series \"High Potential\" for ABC. Continue reading Drew Goddard Revisits The \"Empathy & Compassion\" Inherent To 'Project Hail Mary' [Interview] at The Playlist.",
-      "content": "Drew Goddard may have the touch. For the most part, whatever project he is a part of ends up demanding your attention. As a writer on \"Cloverfield,\" \"World War Z,\" and that first Oscar nomination for adapting \"The Martian.\" As a director, he brought the breakout \"The Cabin in the Woods\" and the underrated \"Bad Times at the El Royale\" to life. And on television, he created the original, acclaimed \"Dardevil\" for Netflix and, more recently, the hit series \"High Potential\" for ABC. Continue reading Drew Goddard Revisits The \"Empathy & Compassion\" Inherent To 'Project Hail Mary' [Interview] at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/drew-goddard-revisits-the-empathy-compassion-inherent-to-project-hail-mary-interview-20261226",
-      "published_at": "2026-12-26T14:45:00+00:00",
-      "image_url": "https://www.youtube.com/embed/Q2UjkMU_ZWQ",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 101,
-      "extracted_at": "2026-12-26T14:51:49.975951+00:00",
-      "updated_at": "2026-12-26T14:51:49.975951+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
