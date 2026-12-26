@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-26T22:56:31.419Z"
+    "updated_at": "2026-12-26T23:02:32.040Z"
   },
   "articles": [
+    {
+      "id": "b83d3607-40b3-4e62-a3d5-cf6ce71aa818",
+      "title": "'Yellowjackets' Director Aisha Tyler On The \"Pure Unadulterated Horror\" In Wilderness Origin Scene: \"I Got To Pay Off So Much Of The Lore\"",
+      "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode \"Other Ty\" With less than half a season left for Yellowjackets fans, this week's episode featured a much anticipated glimpse of the wilderness before the team's arrival. Aisha Tyler, who directed this week's episode \"Other Ty,\" told Deadline at last month's red carpet premiere […]",
+      "content": "SPOILERS: This post contains details about the Yellowjackets , Season 4 episode \"Other Ty\"\n\nWith less than half a season left for Yellowjackets fans, this week's episode featured a much anticipated glimpse of the wilderness before the team's arrival.\n\nAisha Tyler , who directed this week's episode \"Other Ty,\" told Deadline at last month's red carpet premiere that she \"got to pay off so much of the lore\" as the episode was bookended with a flashback to 1808.\n\n\"I caught a really good episode and I knew it because I got to pay off so much of the lore of the show in my episode, including going back in time, including getting my characters to speak a different language,\" she said. \"I get to play a lot and I was a fan of the show before I got to direct it. I've been really lucky. I've gotten to direct so many shows that I loved.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nTyler added, \"And when you're a fan and you love the show and you've seen every episode, to get an episode where you get to pay off so much of the deep love of the show was just the best time. I loved it so much. I loved directing the show, I connected with the actors so intensely. It was just, it was an incredible experience.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThe episode begins with a French-Canadian father (Sebastien Roberts) and his son (Tony Hiu Joong Giroux) in 1808, searching the woods for his lost daughter Yvette (&#xC9;lodie Doumenc) before their colony moves south to avoid an oncoming storm.\n\n\"You know these woods better than anyone. They swallow you, turn you around,\" says the son, urging the father turn around before it's too late.\n\nThe pair finds the body of Yvette's close friend Lusa, with a familiar symbol carved in her stomach, the same one that the Yellowjackets have seen all over the woods.\n\nAt the end of the episode, they wander into the cave that previously gave the team a hallucinatory vision, where they find Yvette with black eyes, carving the symbol into the walls. \"I thought I was lost too, Papa. So I made a map,\" she tells him. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\n\"And I finally understand. A loop,\" says Yvette. \"This place is a loop. You leave… and you always return to the same place.\"\n\nYvette then stabs her father to death and tosses her brother into a seemingly bottomless hole, offering the wilderness \"blood, just like you wanted.\" It's the same hole where the Yellowjackets hide the bones of their dead teammates while awaiting rescue.\n\nFor Tyler, the horror element of the flashback was right up her alley. \"It's pure horror. That's just pure unadulterated horror, those beats,\" she noted.\n\n\"It was just so fun to shoot,\" added Tyler. \"And then we got to really play with the caves and everything, and do a lot of blood work. I mean, it was just everything that I love about directing. I'm a genre director and I love horror, and so for me, it was incredible.\"\n\nIn Yellowjackets , a 1996 New Jersey soccer team's plane crashes in the Canadian wilderness, where they struggle to survive while they're stranded for 19 months as a dark supernatural force seemingly lurks in the woods. Meanwhile, their adult counterparts cope with the memories of what went down in the wilderness.\n\nWith new episodes available to stream Fridays on Paramount+ with Premium Plan, the fourth and final season sees the Yellowjackets rescued and returned home, where they must adjust to civilization and take their secrets to the grave.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913",
+      "published_at": "2026-12-26T23:01:33+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Yellowjackets_406_DS_0519_0814_RT.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 687,
+      "extracted_at": "2026-12-26T23:02:12.73004+00:00",
+      "updated_at": "2026-12-26T23:02:12.73004+00:00"
+    },
     {
       "id": "1aefcdea-b299-42d3-bdf7-471cda4332e1",
       "title": "After Wonder Man, Yahya Abdul-Mateen II's Other 2026 Streaming Hit Just Got Canceled",
@@ -727,21 +742,6 @@
       "word_count": 532,
       "extracted_at": "2026-12-26T17:11:55.75994+00:00",
       "updated_at": "2026-12-26T17:11:55.75994+00:00"
-    },
-    {
-      "id": "54e735c5-5bcb-4305-a01c-d335418db563",
-      "title": "HBO’s New ‘Harry Potter’ Golden Trio Officially Gets the Funko Pop! Treatment",
-      "summary": "Funko has unveiled three new Harry Potter collectibles based on Dominic McLaughlin, Arabella Stanton, and Alastair Stout's versions of the Golden Trio",
-      "content": "Funko has unveiled three new Harry Potter collectibles based on Dominic McLaughlin, Arabella Stanton, and Alastair Stout's versions of the Golden Trio",
-      "source": "Collider",
-      "source_url": "https://collider.com/harry-potter-hbo-series-funko-pop-harry-ron-hermione-first-look",
-      "published_at": "2026-12-26T17:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2026-12-26T18:09:57.87603+00:00",
-      "updated_at": "2026-12-26T18:09:57.87603+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
