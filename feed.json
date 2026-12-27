@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-27T04:16:57.210Z"
+    "updated_at": "2026-12-27T04:32:42.672Z"
   },
   "articles": [
+    {
+      "id": "19f8ebde-18cc-4cc3-932e-6589bfa84fa5",
+      "title": "Robert Eggers Says His &#038; Willem Dafoe's 'A Christmas Carol' Was Shelved Because Ti West &#038; Johnny Depp \"Beat Us To It\"",
+      "summary": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make. The Werwulf co-writer/director recently revealed what happen to his adaptation of A Christmas Carol, which was set to star his longtime collaborator Dafoe as Ebenezer Scrooge. \"I mean, Willam […]",
+      "content": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make.\n\nThe Werwulf co-writer/director recently revealed what happen to his adaptation of A Christmas Carol , which was set to star his longtime collaborator Dafoe as Ebenezer Scrooge.\n\n\"I mean, Willam and I were intending to do Christmas Carol . But there was another director/actor duo [that] beat us to it,\" said Eggers on the Stavvy's World podcast, adding, \"You can see how Christmas Carol can appeal to me, of course.\"\n\nEggers' update comes after Ti West 's Ebenezer premiered last month in theaters, starring Johnny Depp as the titular grump. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nIn October 2025, Deadline exclusively announced West and Depp's take on the Charles Dickens classic from Paramount, following the company's Skydance merger.\n\nEarlier that year in June, we also broke the news that Eggers was developing his Christmas Carol adaptation for Warner Bros, marking his and Dafoe's followup to The Lighthouse (2019), The Northman (2022) and Nosferatu (2024).\n\nBut with Werwulf announced in January 2025, Eggers and Dafoe were already committed to the Focus Features medieval folk-horror. Production kicked off last October, just before we announced Ebenezer .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945",
+      "published_at": "2026-12-27T04:30:52+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Robert-Eggers-Ebenezer.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 277,
+      "extracted_at": "2026-12-27T04:32:24.439398+00:00",
+      "updated_at": "2026-12-27T04:32:24.439398+00:00"
+    },
     {
       "id": "d2877dac-a17f-4dae-86d3-cf3324981379",
       "title": "Before Jason Momoa Brought Aquaman to the Big Screen, Another Actor Was Cast as the Hero &#038; Never Got a Chance to Make a Splash",
@@ -727,21 +742,6 @@
       "word_count": 507,
       "extracted_at": "2026-12-26T22:30:09.665401+00:00",
       "updated_at": "2026-12-26T22:30:09.665401+00:00"
-    },
-    {
-      "id": "3b1c67b2-93c4-475d-854b-1a971308bf36",
-      "title": "Mariska Hargitay Was ‘Intimidated’ By Ice-T When They Started On SVU. How Things Changed",
-      "summary": "That's a long time to work with someone.",
-      "content": "2026 is coming to an end, but that just means that the 2027 TV schedule is filled to the brim with new and returning favorites. This includes Law & Order: SVU , which will be returning in a matter of weeks to continue its 28 th season. The beloved spinoff is continuing to reign as the longest-running primetime live-action series in the country, as Mariska Hargitay and Ice-T continue their reigns as the longest-running L&O actors in the franchise . Interestingly, Hargitay is now revealing she was initially intimidated by the rapper when they first started, but things have changed.\n\nYeah, I definitely get where Hargitay is coming from. SVU was only in its second season, and the show was still finding its legs. Then here comes an established rapper with several hit albums under his belt joining a pretty serious series. Of course, by the time Ice-T landed SVU , he had already made his mark on both film and TV along with the music industry. But it was probably hard to predict what to expect with him on a show like SVU . Luckily, the nerves went away not long after Ice-T was formally introduced to the cast and the ball started rolling, as Hargitay recalled:\n\nHargitay and Ice-T’s friendship is one of my favorite things to come out of SVU . The fact that they have been doing the show together for almost three decades is pretty crazy, and it’s even crazier that neither has indicated that they’re ready to let go. I love that Hargitay has so much respect for Ice-T, and the rapper shared the same sentiment back, proving that Olivia and Fin are as close as ever, on-screen and off:\n\nDespite working together for over 25 years, it’s refreshing to know that Hargitay and Ice-T still very much love and respect each other. Even though there was a point where Ice-T thought he would be written off the show due to not being in it as much, I’m glad that it didn’t happen and that Fin is still very much part of the Manhattan Special Victims Unit. While we don’t get many scenes featuring just Olivia and Fin these days, brief passings in the bullpen are much better than the alternative.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/mariska-hargitay-intimidated-by-ice-t-when-starting-svu",
-      "published_at": "2026-12-26T22:27:15+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/WT2SBhREsw4L8RMXSCarhR-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 377,
-      "extracted_at": "2026-12-26T22:34:09.444487+00:00",
-      "updated_at": "2026-12-26T22:34:09.444487+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
