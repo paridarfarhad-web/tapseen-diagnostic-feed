@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-27T18:33:13.504Z"
+    "updated_at": "2026-12-27T18:35:14.498Z"
   },
   "articles": [
     {
@@ -52,6 +52,21 @@
       "word_count": 750,
       "extracted_at": "2026-12-27T18:11:25.206369+00:00",
       "updated_at": "2026-12-27T18:11:25.206369+00:00"
+    },
+    {
+      "id": "8b0ecfcb-94eb-4907-85e6-8a2474eb1fde",
+      "title": "Jim Caviezel’s ‘Passion of the Christ’ Replacement Officially Removed from 2,000+ Theaters",
+      "summary": "Jim Caviezel's Zero A.D.: The Birth of Christ is hoping for a Christmastime bump at the box office as it loses more theaters.",
+      "content": "Jim Caviezel's Zero A.D.: The Birth of Christ is hoping for a Christmastime bump at the box office as it loses more theaters.",
+      "source": "Collider",
+      "source_url": "https://collider.com/jim-caviezel-zero-ad-birth-of-christ-removed-from-2000-theaters-box-office",
+      "published_at": "2026-12-27T18:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 23,
+      "extracted_at": "2026-12-27T18:34:55.712207+00:00",
+      "updated_at": "2026-12-27T18:34:55.712207+00:00"
     },
     {
       "id": "6eb14bab-cc81-40b8-af94-f574e7f93f6f",
@@ -127,6 +142,21 @@
       "word_count": 561,
       "extracted_at": "2026-12-27T17:35:24.499329+00:00",
       "updated_at": "2026-12-27T17:35:24.499329+00:00"
+    },
+    {
+      "id": "6ed5ff4f-8196-4ce2-be89-cd402e2a97ad",
+      "title": "‘Fallout’ Star’s New Fantasy Movie Officially Removed From 2,000 Theaters",
+      "summary": "Faced with fresh competition from The Angry Birds Movie 3, Disney's Hexed is losing more theaters this week after an underwhelming box-office run.",
+      "content": "Faced with fresh competition from The Angry Birds Movie 3, Disney's Hexed is losing more theaters this week after an underwhelming box-office run.",
+      "source": "Collider",
+      "source_url": "https://collider.com/walton-goggins-hexed-removed-from-2000-theaters-box-office",
+      "published_at": "2026-12-27T17:30:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 23,
+      "extracted_at": "2026-12-27T18:34:55.717003+00:00",
+      "updated_at": "2026-12-27T18:34:55.717003+00:00"
     },
     {
       "id": "8de4a544-f261-4614-8505-f4632fa3ec0a",
@@ -234,6 +264,21 @@
       "updated_at": "2026-12-27T17:02:53.237236+00:00"
     },
     {
+      "id": "3e6087fc-0d55-43c3-8dd2-516ccb59e20b",
+      "title": "Robert De Niro’s $90M Sequel Officially Passes a Very Big Box Office Milestone",
+      "summary": "The legacy sequel Focker In-Law is losing theaters amid a crowded Christmastime frame at the box office. Find out more.",
+      "content": "The legacy sequel Focker In-Law is losing theaters amid a crowded Christmastime frame at the box office. Find out more.",
+      "source": "Collider",
+      "source_url": "https://collider.com/robert-de-niro-focker-in-law-box-office-120-million",
+      "published_at": "2026-12-27T17:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-27T18:34:55.720946+00:00",
+      "updated_at": "2026-12-27T18:34:55.720946+00:00"
+    },
+    {
       "id": "df4ba52d-dc54-4e24-ab9c-4b22d9547dfb",
       "title": "Jumanji 3's CinemaScore Grade Breaks an Unwanted Record as It Ties with Dwayne Johnson’s Superhero Flop",
       "summary": "Courtesy of Sony Pictures After seven years, Dwayne Johnson is back in the jungle one last time as Jumanji: Open World finally arrived in theaters. The final chapter of Jake Kasdan's sequel trilogy to the 1995 Robin Williams classic looks to be breaking records for both the right and wrong reasons, though, after opening day audiences gave it the […]",
@@ -249,6 +294,36 @@
       "updated_at": "2026-12-27T16:56:53.005102+00:00"
     },
     {
+      "id": "42e38214-b9e7-4511-b1f9-e0b8f2b255d2",
+      "title": "Denis Villeneuve’s Final Dune Movie Officially Passes New Box Office Milestone",
+      "summary": "Anya Taylor-Joy’s Dune: Part Three has officially recouped its reported budget at the box office. Read on for more details.",
+      "content": "Anya Taylor-Joy’s Dune: Part Three has officially recouped its reported budget at the box office. Read on for more details.",
+      "source": "Collider",
+      "source_url": "https://collider.com/dune-part-three-box-office-150-million",
+      "published_at": "2026-12-27T16:55:13+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-27T18:34:55.724153+00:00",
+      "updated_at": "2026-12-27T18:34:55.724153+00:00"
+    },
+    {
+      "id": "7fd99fba-6ffd-47f9-953e-4ecc2bbd496d",
+      "title": "7 Years Before Batman, This Superhero Actor Was an Unrecognizable Western Hero",
+      "summary": "Before Adam West became Batman, he played Doc Holliday in a pilot for a Warner Bros. Western series that never got picked up.",
+      "content": "Before Adam West became Batman, he played Doc Holliday in a pilot for a Warner Bros. Western series that never got picked up.",
+      "source": "Collider",
+      "source_url": "https://collider.com/batman-adam-west-frontier-world-of-doc-holliday-western",
+      "published_at": "2026-12-27T16:54:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 23,
+      "extracted_at": "2026-12-27T18:34:55.727893+00:00",
+      "updated_at": "2026-12-27T18:34:55.727893+00:00"
+    },
+    {
       "id": "e4c91056-2ba2-4f1c-9d96-40417b5a3fce",
       "title": "Rockstar Explains What's Still Missing From GTA 6's \"Massive\" Final Safehouse",
       "summary": "Courtesy of Rockstar Games Grand Theft Auto 6 gives players access to one of the most extravagant safehouses in the franchise's history, but Rockstar Games says there's a pretty important reason why it might not feel like the ultimate reward. Despite its luxurious accommodations and impressive collection of amenities, Jason and Lucia's final penthouse is missing something that neither […]",
@@ -262,6 +337,21 @@
       "word_count": 462,
       "extracted_at": "2026-12-27T16:48:52.788896+00:00",
       "updated_at": "2026-12-27T16:48:52.788896+00:00"
+    },
+    {
+      "id": "0293c915-039a-49f5-842d-33f33f3b10c2",
+      "title": "‘Stranger Things’ Star’s New Action Thriller Leaves 2,500 More Theaters After Christmas",
+      "summary": "The action-fantasy sequel Violent Night 2, starring David Harbour, is having to make room for new releases in a crowded Christmastime window.",
+      "content": "The action-fantasy sequel Violent Night 2, starring David Harbour, is having to make room for new releases in a crowded Christmastime window.",
+      "source": "Collider",
+      "source_url": "https://collider.com/david-harbour-violent-night-2-removed-from-2500-theaters-box-office",
+      "published_at": "2026-12-27T16:30:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 22,
+      "extracted_at": "2026-12-27T18:34:55.732977+00:00",
+      "updated_at": "2026-12-27T18:34:55.732977+00:00"
     },
     {
       "id": "99e5527a-4b7f-40d2-bb52-49322475b974",
@@ -339,6 +429,21 @@
       "updated_at": "2026-12-27T17:41:56.072283+00:00"
     },
     {
+      "id": "6b3581de-589d-448b-b81e-bd450bc964e0",
+      "title": "‘Avengers: Doomsday’ Passes Another Box Office Milestone as New ‘Jumanji’ Hits Theaters",
+      "summary": "Avengers: Doomsday is still making a killing at the box office, now grossing over 7x the amount of one of the MCU’s biggest bombs.",
+      "content": "Avengers: Doomsday is still making a killing at the box office, now grossing over 7x the amount of one of the MCU’s biggest bombs.",
+      "source": "Collider",
+      "source_url": "https://collider.com/avengers-doomsday-box-office-600-million",
+      "published_at": "2026-12-27T16:15:51+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 24,
+      "extracted_at": "2026-12-27T18:34:55.739888+00:00",
+      "updated_at": "2026-12-27T18:34:55.739888+00:00"
+    },
+    {
       "id": "4cc12945-85c8-4e0c-9851-488ce72e6667",
       "title": "I Didn’t Think I’d Wake Up To An ‘Is Batman Or Superman Sexier’ Debate, But Thanks David Corenswet",
       "summary": "Can we get Lois and Selina on the phone?",
@@ -352,6 +457,21 @@
       "word_count": 256,
       "extracted_at": "2026-12-27T16:06:50.757772+00:00",
       "updated_at": "2026-12-27T16:06:50.757772+00:00"
+    },
+    {
+      "id": "85413ab3-4888-4c3d-a924-9212f5ec2eff",
+      "title": "The \"Feel-Bad Movie of Christmas\" Just Beat 'Ebenezer's Box-Office Record",
+      "summary": "As Avengers: Doomsday, Dune: Part Three, and Jumanji: Open World battle for the top spot, Robert Eggers’ Werwulf has also debuted.",
+      "content": "As Avengers: Doomsday, Dune: Part Three, and Jumanji: Open World battle for the top spot, Robert Eggers’ Werwulf has also debuted.",
+      "source": "Collider",
+      "source_url": "https://collider.com/robert-eggers-werwulf-box-office-20-million",
+      "published_at": "2026-12-27T16:01:46+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-27T18:34:55.743275+00:00",
+      "updated_at": "2026-12-27T18:34:55.743275+00:00"
     },
     {
       "id": "f3abb058-03e8-49a7-ae32-2923b1a88c59",
@@ -622,126 +742,6 @@
       "word_count": 19,
       "extracted_at": "2026-12-27T12:10:42.435078+00:00",
       "updated_at": "2026-12-27T12:10:42.435078+00:00"
-    },
-    {
-      "id": "3c1fe16f-8d30-4abd-9d6f-7f84232e7a27",
-      "title": "Netflix’s 24-Episode Dystopian Fantasy Series Is a Masterclass in Worldbuilding",
-      "summary": "Netflix’s Sweet Tooth pairs a hopeful post-apocalyptic world with consistent, carefully crafted worldbuilding.",
-      "content": "Netflix’s Sweet Tooth pairs a hopeful post-apocalyptic world with consistent, carefully crafted worldbuilding.",
-      "source": "Collider",
-      "source_url": "https://collider.com/sweet-tooth-netflix-dystopian-fantasy-worldbuilding-masterclass",
-      "published_at": "2026-12-27T11:44:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 13,
-      "extracted_at": "2026-12-27T12:10:42.43865+00:00",
-      "updated_at": "2026-12-27T12:10:42.43865+00:00"
-    },
-    {
-      "id": "c703f2cf-b20b-4698-8854-10e3779a0ccf",
-      "title": "‘NCIS’ International Spin-Off Returns for Season 4 in January",
-      "summary": "NCIS’ hit spin-off series is set to return in the new year, this time with a new Tuesday timeslot. Read on for more.",
-      "content": "NCIS’ hit spin-off series is set to return in the new year, this time with a new Tuesday timeslot. Read on for more.",
-      "source": "Collider",
-      "source_url": "https://collider.com/ncis-sydney-tuesday-timeslot-january-2027",
-      "published_at": "2026-12-27T11:30:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 23,
-      "extracted_at": "2026-12-27T12:10:42.442517+00:00",
-      "updated_at": "2026-12-27T12:10:42.442517+00:00"
-    },
-    {
-      "id": "75f17d12-d0b4-4724-85ca-7a5c9ded40dd",
-      "title": "Before Black Mirror, This '90s Sci-Fi Show Explored the Terrifying Possibility of Entering Someone Else's Mind",
-      "summary": "What if you could literally invade someone's head? Not just overhear their thoughts or figure out what they're hiding. What if you could journey into their subconscious, diving into memories and nightmares they would never confide in another living soul? A bit Black Mirror-ish, for sure. Such a concept would seem like the perfect premise […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google What if you could literally invade someone's head? Not just overhear their thoughts or figure out what they're hiding. What if you could journey into their subconscious, diving into memories and nightmares they would never confide in another living soul? A bit Black Mirror -ish, for sure. Such a concept would seem like the perfect premise for a streaming thriller today. But television has a habit of exploring odd, sometimes disturbing concepts, and in the 1990s, it experimented with virtual reality in some pretty trippy ways.\n\nWhat's truly fascinating is how quickly an innocent tech indulgence can escalate. What if delving into another person's mind for fun developed into a way to manipulate their behavior? What if someone else discovered this new power and sought to exploit it? These questions got a serious airing in an unfairly forgotten sci-fi show, decades before we all became fascinated with digital consciousness and control. The concept was unusual enough to make you stop and think, even when compared to other sci-fi shows .\n\nVR.5 was a short-lived science-fiction series that premiered on Fox in 1995. It explored virtual reality in a far more unusual way than simply putting on a headset and entering a digital environment. Sydney Bloom, played by Lori Singer, was a low-key telephone technician who spent much of her free time messing around with computers. One such experiment led her to discover that, through VR.5 (an advanced form of virtual reality), she can pull other people into an advanced virtual-reality environment through telephone lines. Events within that environment can influence their waking behavior and reveal subconscious information.\n\nAt that time, most science-fiction television shows were exploring talking computers or robots that might one day enslave the world. VR.5 envisioned a far more personal nightmare. What if someone could delve into parts of your mind that you hadn't fully understood yourself? The main character Sydney made this discovery, but then a shadowy organization known as the Committee found out about her. They quickly became interested in exploiting Sydney's unique ability, and that helped take the series to another dimension. Sydney wasn't just discovering intriguing technology in a vacuum. She was entering a world where other people had very different ideas about how she should use that technology and what its consequences might be. And not everyone had good intentions.\n\nWhat I find interesting about revisiting VR.5 isn't its technological concept. By today's standards, the show may seem outdated, but it was well ahead of its time in the 1990s. And if you can forgive that, you'll find a genuine science-fiction drama here . Black Mirror often deals with technology invading our privacy and intimacy. But VR.5 was toying with these notions long before the social media and smartphone eras. Its virtual reality wasn't about escaping into an alternate reality for entertainment purposes, either. It explored something far more intimate. The idea that someone could explore another person's memories and subconscious as if they were physical places was far more disturbing than yet another video game with dazzling graphics.\n\nThe cast was excellent, too. Singer imparted an attractive frailty to Sydney, and David McCallum and Louise Fletcher brought real depth to the family subplot. Michael Easton and Anthony Stewart Head rounded out a cast that created a hybrid of science fiction, psychological thriller, and conspiracy. Head's mysterious portrayal of the Committee and its intentions was especially compelling. Only ten of the thirteen episodes were shown by Fox during its 1995 run, with the other three eventually airing on the Sci-Fi Channel in 1997. This still leaves VR.5 as one of those oddly appealing cult TV experiments that never fully gelled as a series, and maybe didn't need to. It didn't forecast all the technological horrors that Black Mirror would eventually delve into, but its core premise is still profoundly disturbing.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/tv-shows/feature/before-black-mirror-this-90s-sci-fi-show-explored-the-terrifying-possibility-of-entering-someone-elses-mind",
-      "published_at": "2026-12-27T11:23:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 696,
-      "extracted_at": "2026-12-27T11:24:40.6638+00:00",
-      "updated_at": "2026-12-27T11:24:40.6638+00:00"
-    },
-    {
-      "id": "6d795820-ed09-4906-85b9-fd1966856cca",
-      "title": "7 Movies Like Dune, but Better",
-      "summary": "The Fifth Element, Serenity, Star Wars: Episode IV - A New Hope, and more make up our list of movies that are even better than Dune.",
-      "content": "The Fifth Element, Serenity, Star Wars: Episode IV - A New Hope, and more make up our list of movies that are even better than Dune.",
-      "source": "Collider",
-      "source_url": "https://collider.com/movies-like-dune-but-better",
-      "published_at": "2026-12-27T11:01:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 26,
-      "extracted_at": "2026-12-27T12:10:42.447151+00:00",
-      "updated_at": "2026-12-27T12:10:42.447151+00:00"
-    },
-    {
-      "id": "e52e8bc9-b5f0-445d-9efd-bcda72e8b4c7",
-      "title": "Clint Eastwood’s Hit Tom Hanks Movie Officially Debuts on Netflix in January",
-      "summary": "Sully, the 2016 biopic directed by Clint Eastwood, is streaming on Netflix this January. Read on for more.",
-      "content": "Sully, the 2016 biopic directed by Clint Eastwood, is streaming on Netflix this January. Read on for more.",
-      "source": "Collider",
-      "source_url": "https://collider.com/clint-eastwood-sully-streaming-netflix-january-2027",
-      "published_at": "2026-12-27T11:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 18,
-      "extracted_at": "2026-12-27T12:10:42.451928+00:00",
-      "updated_at": "2026-12-27T12:10:42.451928+00:00"
-    },
-    {
-      "id": "21043f1b-535c-46a0-a0cf-745a368ce2dd",
-      "title": "‘Blue Eye Samurai’ Finally Returns in Early 2027",
-      "summary": "Blue Eye Samurai is officially set to arrive on Netflix next month following a lengthy three-year wait for Mizu's next bloody adventure.",
-      "content": "Blue Eye Samurai is officially set to arrive on Netflix next month following a lengthy three-year wait for Mizu's next bloody adventure.",
-      "source": "Collider",
-      "source_url": "https://collider.com/blue-eye-samurai-season-2-streaming-return-netflix-january-19-2027",
-      "published_at": "2026-12-27T10:46:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2026-12-27T12:10:42.456104+00:00",
-      "updated_at": "2026-12-27T12:10:42.456104+00:00"
-    },
-    {
-      "id": "bedfd93f-ecf7-48a0-a251-60f9aab50c10",
-      "title": "5 Sci-Fi TV Shows Finally Coming Back With New Episodes in 2027",
-      "summary": "It is currently a great time to be a fan of television because so many high quality shows are released each year. That is true across every genre, yet sci-fi feels like the best place to find creative, impressive series. 2026 alone featured the debut of Lanterns, Blade Runner 2099, and VisionQuest, as well as […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google It is currently a great time to be a fan of television because so many high quality shows are released each year. That is true across every genre, yet sci-fi feels like the best place to find creative, impressive series . 2026 alone featured the debut of Lanterns, Blade Runner 2099, and VisionQuest , as well as new seasons of great sci-fi projects like Silo, X-Men '97, and Fallout . Again, while every year these days sees the arrival of tremendous sci-fi television, 2027 is set to be bigger than most. A major reason is the return of several long-awaited new seasons.\n\nFor the most part, the days of getting 22-episode seasons each year are gone. One of the main complaints about television today is that it often takes several years to get a new season. That is especially true with the sci-fi genre, as many high-concept projects are difficult to produce and take a lot of time. There are a handful of sci-fi shows, whether on Netflix, Apple TV+, or another streaming service, coming back for new episodes after a few years without any. There's also one that hasn't taken that long, but remains an underrated gem, and we're still excited for new episodes in 2027.\n\nDavid Benioff and D.B. Weiss are major names in TV thanks to Game of Thrones and their first project after that iconic series concluded was 3 Body Problem . The Netflix series is based on the Chinese novel series Remembrance of Earth's Past and focuses on a group of characters who come across an extraterrestrial civilization. This changes everything about their lives and leads to several major threats for the planet.\n\nSeason 1 of 3 Body Problem , which premiered in 2024, was a big hit for Netflix, drawing millions of viewers despite a few notable controversies. The show was renewed for two more seasons, yet it has taken nearly three years for Season 2 to arrive. A trailer has finally been released and the new season arrives on January 14, 2027. All the big stars of this Emmy-nominated show are back, from Eiza González to Benedict Wong to Liam Cunningham, setting up an exciting sophomore season.\n\nThe only show on this list to have aired in 2026 is For All Mankind . That said, we're happy to have more from this hidden gem, especially since it is slated to be the final season. For All Mankind debuted in 2019 with the launch of Apple TV+ and tells an alternate version of history where the Soviet Union won the space race in the '60s. The outcome forces America to go all-in on its space program, leading to remarkable advances in science and space travel.\n\nAlthough it began in the '60s, For All Mankind has jumped significantly, with each season covering a new decade. We have seen space hotels, characters reach Mars, and so much more throughout the series. The latest season took place in the 2010s, with Season 6, set to premiere in 2027, expected to cover the 2020s. Humanity has discovered microbial life on Saturn's moon, while a ceasefire offers intriguing hope for Mars. Even after For All Mankind concludes , the spin-off series Star City is worth checking out.\n\nThe Alien franchise is one of the best and most consistent in sci-fi history. While the films got a revival with Alien: Romulus in 2024, the franchise also moved to the small screen with FX's Alien: Earth . The show doesn't fully adhere to the movies' timeline and could exist in its own universe, though the events take place a couple of years before 1979's Alien .\n\nThe series focuses on humanity's pursuit of immortality, shown through cyborgs (humans enhanced with biometric body parts), synthetics (fully artificial beings), and hybrids (synthetic bodies containing transferred human consciousness). Alien: Earth sees Wendy, the first hybrid, lead a group of fellow prototype hybrids as they crash on Earth and make a discovery that puts them at risk. It has been two years since the show premiered and Season 2 is expected to arrive late in 2027, with production beginning late this year or early in 2027.\n\nDespite the faults people have had with Star Wars on the big screen lately, its television output has been pretty strong. Andor is a legitimate classic , The Mandalorian was a hit, and they always deliver in animation. Ahsoka is another strong series, centering on the titular character and acting as a continuation of the well-received Star Wars: Rebels animated show. Season 1 premiered in August 2023, and we're finally getting more in early 2027.\n\nAhsoka Season 1 left off with Grand Admiral Thrawn still at large, Ahsoka and Sabine on another world, Ezra and Hera together, and Baylan Skoll finding statues of the Mortis Gods. We have also learned that Hayden Christensen will be back as Anakin Skywalker and we will see flashbacks again to the Clone Wars. Star Wars may not be firing on all cylinders these days, but shows like Ahsoka , which returns for Season 2 on January 20, 2027, prove that it can still be great.\n\nIt's hard to find a more intriguing, acclaimed, and popular sci-fi show right now than Severance . The series has a wild premise: it follows a group of employees at Lumon Industries who have undergone the titular procedure, which splits their memories between their work and personal lives. The contrast between these personalities and Lumon Industries' sinister experiments makes for a show filled with incredible twists and turns.\n\nSeverance has had a long production road, with Season 1 in 2022 and Season 2 airing in early 2025. It looks like the wait for Season 3 will be a bit shorter, with a window slated for 2027, though not much else is known. This season will deal with the fallout of Gemma escaping Lumon and the fact that Mark's \"innie\" chose to stay with \"innie\" Helly rather than go with Gemma. There are also still many questions surrounding Harmony Cobel and Mr. Milchick.\n\nWhich sci-fi show returning in 2027 are you most looking forward to? Let us know in the comments!\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/tv-shows/list/5-sci-fi-tv-shows-finally-coming-back-with-new-episodes-in-2027",
-      "published_at": "2026-12-27T10:39:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 1080,
-      "extracted_at": "2026-12-27T10:40:39.043486+00:00",
-      "updated_at": "2026-12-27T10:40:39.043486+00:00"
-    },
-    {
-      "id": "ac234e90-595f-4e0b-90c0-2d1c98cbc49b",
-      "title": "Daniel Radcliffe’s Hit Sitcom Returns in 2027 as HBO’s ‘Harry Potter’ Debuts",
-      "summary": "NBC's hit comedies St. Denis Medical and The Fall and Rise of Reggie Dinkins are both due to return together on January 4. Here's what to expect.",
-      "content": "NBC's hit comedies St. Denis Medical and The Fall and Rise of Reggie Dinkins are both due to return together on January 4. Here's what to expect.",
-      "source": "Collider",
-      "source_url": "https://collider.com/st-denis-medical-fall-and-rise-of-reggie-dinkins-midseason-return-nbc-january-2027",
-      "published_at": "2026-12-27T10:30:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 27,
-      "extracted_at": "2026-12-27T12:10:42.459837+00:00",
-      "updated_at": "2026-12-27T12:10:42.459837+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
