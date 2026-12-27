@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-27T20:17:21.208Z"
+    "updated_at": "2026-12-27T20:21:15.199Z"
   },
   "articles": [
+    {
+      "id": "48f6bc25-d846-4033-a03f-61ac1a2858d0",
+      "title": "Billie Lourd Marks The 10th Anniversary Of Carrie Fisher’s Death With A Candid Post: ‘Some Days I Feel Angry’",
+      "summary": "We all feel grief in different ways.",
+      "content": "The holiday season tends to be a time when we reflect on family and loved ones, but it’s also when actress Billie Lourd pays tribute to her mother, Carrie Fisher. December 27 always seems to be a difficult day for the American Horror Story star. With that, Lourd took to social media to share her thoughts on loss and grief on the 10 th anniversary of her mother's death, posting about how Fisher strengthened the love she now has to give her own children.\n\nAlong with her daughter, Fisher’s loved ones continue to pay tribute to her on the anniversary of her death, and fans express their own feelings about the loss felt around the world. Even though Lourd is expressing her own personal experience in the post about her mother, the apparent emotions feel very universal.\n\nIf you’ve lost a parent (which I have), you know that it doesn’t matter if it’s been 10 years or 10 days, regardless of your relationship, it will make you think about some things. While Billie Lourd and Carrie Fisher had a special bond that we’ve all gotten to see, she’s right in saying that there is no time limit on grief and you never know how it’s going to hit you, sometimes all at once. She continued:\n\nBecause I’ve lost a parent myself, I can absolutely relate to having conflicting feelings of sadness over what could have been, anger at the loss, and joy for the memories of what was, sometimes all in the same day, even in the same moment. Grief can talk many forms, but it’s heartwarming to know that the Last Showgirl star is able to embrace Fisher’s light and pass that along to her children. If anything, she seems to appreciate every little moment that much more. She went on to say:\n\nBillie Lourd has posted frequently about her mother’s sense of humor and the lessons she learned from her from a parenting perspective. With two young kids and now a third on the way, with husband Austen Rydell, who knows if she’ll keep posting about the “sparkle” her mother’s love brought to her life and that she now passes along to her own children. But I hope she finds comfort in seeing how her candid reflections touch others and that Fisher’s loved ones continue to spread her message .",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/billie-lourd-10th-anniversary-carrie-fisher-death-post",
+      "published_at": "2026-12-27T20:15:45+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/NE4vXjYfADdmRA2cHRBgZ4-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 392,
+      "extracted_at": "2026-12-27T20:20:59.933592+00:00",
+      "updated_at": "2026-12-27T20:20:59.933592+00:00"
+    },
     {
       "id": "0245b7e7-eff9-4c24-8f51-204f2d840bcd",
       "title": "Billie Lourd Reflects On Complicated Relationship With Grief On 10-Year Anniversary of Mom Carrie Fisher's Death",
@@ -727,21 +742,6 @@
       "word_count": 573,
       "extracted_at": "2026-12-27T15:41:20.339662+00:00",
       "updated_at": "2026-12-27T15:41:20.339662+00:00"
-    },
-    {
-      "id": "bd699fd6-64c1-4897-9056-63a9fcda4df2",
-      "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
-      "summary": "Marvel's Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it's the sixth time they've crossed that threshold in their history. Disney previously clicked past $6B in 2016, 2017, 2018, […]",
-      "content": "Marvel's Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it's the sixth time they've crossed that threshold in their history.\n\nThe Walt Disney Studios has been the world's #1 studio in 10 of the last 11 years.\n\n\"Moviegoing is alive and well, and we're grateful to everyone who came to theaters this year,&#x201D; said Alan Bergman, Chairman, Disney Entertainment, Studios. \"Across our seven studios, we were privileged to bring audiences a range of stories and once again saw the enduring connection between great storytelling and the big screen. We're proud of these films and thankful to the filmmakers and talent, our world-class marketing and distribution teams, and everybody who made it possible.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News CAPE's 35th Anniversary Gala Raises $350K As Randall Park, Manny Jacinto, The Women Of 'The Pitt' & More Celebrate News Walt Disney Studios Promotes Melissa Stone To SVP Publicity\n\nMarvel Studios' Avengers: Doomsday is the latest driver of the milestone. The film recently set a string of records, including the biggest domestic opening weekend in box-office history, the second-biggest global opening weekend of all time behind Avengers: Endgame , and the biggest opening day of all time. It also delivered the biggest domestic preview day ever and the biggest opening weekend in Europe and Latin America. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nOther major successes this year include:",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971",
-      "published_at": "2026-12-27T15:36:18+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2023/10/Walt-Disney-Studios.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 316,
-      "extracted_at": "2026-12-27T15:41:20.465558+00:00",
-      "updated_at": "2026-12-27T15:41:20.465558+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
