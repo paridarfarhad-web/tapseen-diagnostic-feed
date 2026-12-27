@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-27T17:07:14.738Z"
+    "updated_at": "2026-12-27T17:12:12.084Z"
   },
   "articles": [
+    {
+      "id": "657f0fe7-01c6-49f1-b16d-c297d6cb339e",
+      "title": "'Terrifier's David Howard Thornton Reacts To Robert Eggers' Criticism With Scathing 'Werwulf' Dig",
+      "summary": "As Werwulf howled into theaters this weekend, Robert Eggers might have sparked a feud of modern horror icons. Following Eggers comments that \"I hate a Terrifier movie,\" Art the Clown himself has issued a scathing response about the subject matter of the writer/director's latest film, which is now playing in theaters. \"We don't have to […]",
+      "content": "As Werwulf howled into theaters this weekend, Robert Eggers might have sparked a feud of modern horror icons.\n\nFollowing Eggers comments that \"I hate a Terrifier movie,\" Art the Clown himself has issued a scathing response about the subject matter of the writer/director's latest film, which is now playing in theaters.\n\n\"We don't have to rely on child and animal SA in our films to push boundaries,\" wrote Terrifier star David Howard Thornton on Facebook . \"We just believe in old school slasher film fun.\"\n\nThe post came after Eggers used Damien Leone's clown slasher franchise as an example of the kind of \"glorification of the gore\" in horror movies. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"You have to trust your own sensibilities. Some people will find it's too much,\" he told Time . \"For me, like I hate a Terrifier movie. No disrespect to people who are into that. But when I see people getting chainsawed just for the glorification of the gore, I want to turn it off.\"\n\nEggers added, \"But bring on Michael Haneke, bring on Gaspar No&#xE9;. If you're trying to have an honest discussion about what it is to be human with other human beings, even if that's the darkest aspect of humanity, I'm there for that.\"\n\nThe Werwulf co-writer/director spared none of those dark aspects with his latest title, which has been called his \" most repulsive and grisliest movie yet ,\" with Aaron Taylor-Johnson's Man undergoing a beastly transformation, which seemingly serves as a personification of the nameless character's trauma from being abused as a child.\n\nWith a coveted holiday release, Werwulf saw a $20M opening weekend, about on par with his Christmas 2024 release of Nosferatu at $21.6M.\n\nMeanwhile, Leone announced in January 2025 that Terrifier 4 is \" in the works \" after the franchise has grossed $104M since Art the Clown made his debut in the 2008 short The 9th Circle , which was incorporated along with the 2011 short Terrifier into Leone's 2013 anthology film All Hallow's Eve .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994",
+      "published_at": "2026-12-27T17:09:41+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Terrifier-Werwulf-2-shot.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 407,
+      "extracted_at": "2026-12-27T17:11:23.302239+00:00",
+      "updated_at": "2026-12-27T17:11:23.302239+00:00"
+    },
     {
       "id": "d42b6f2b-deca-46db-a141-f71b4c761e8d",
       "title": "Marvel Needs to Fix the Biggest Problem with Modern Spider-Man Villains",
@@ -727,21 +742,6 @@
       "word_count": 21,
       "extracted_at": "2026-12-27T06:10:27.723777+00:00",
       "updated_at": "2026-12-27T06:10:27.723777+00:00"
-    },
-    {
-      "id": "13609c4d-5eb6-4b9f-99f2-3372267e76ca",
-      "title": "Denzel Washington’s 138-Minute Psychological Thriller Still Delivers a Masterclass in Tension",
-      "summary": "Oscar winner Denzel Washington delivers a rare vulnerable performance in the tense 2012 thriller/drama Flight.",
-      "content": "Oscar winner Denzel Washington delivers a rare vulnerable performance in the tense 2012 thriller/drama Flight.",
-      "source": "Collider",
-      "source_url": "https://collider.com/denzel-washington-flight-thriller-streaming-paramount-plus-december-2026",
-      "published_at": "2026-12-27T04:03:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 15,
-      "extracted_at": "2026-12-27T06:10:27.728615+00:00",
-      "updated_at": "2026-12-27T06:10:27.728615+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
