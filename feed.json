@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-27T06:10:47.427Z"
+    "updated_at": "2026-12-27T07:46:48.577Z"
   },
   "articles": [
     {
@@ -610,7 +610,7 @@
     },
     {
       "id": "a8a10f4a-d88c-40af-a2b6-3d2aa5df2221",
-      "title": "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
+      "title": "J.K. Rowling Sparks Backlash Over Response To Anti-Trans Parody Account",
       "summary": "As Harry Potter makes its way to HBO, J.K. Rowling is continuing to stir up anti-trans sentiment on social media. After sharing her family's response to the series on X, the author came under fire for her interaction with an LGBTQ parody account posing as a trans activist, which many believe to be a sock […]",
       "content": "As Harry Potter makes its way to HBO, J.K. Rowling is continuing to stir up anti- trans sentiment on social media.\n\nAfter sharing her family's response to the series on X, the author came under fire for her interaction with an LGBTQ parody account posing as a trans activist, which many believe to be a sock puppet account run by Rowling herself.\n\n\"I litcherally died twice whilst watching it,\" wrote the parody user Dr. Dame Katy Denise CH GBE, to which Rowling quipped : \"If only.\"\n\nDespite many arguing that Rowling was joking, the backlash was swift as many took issue with the glib nature of the joke, given her frequent online attacks against the trans community. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"Remember when people attacked me for saying that JK Rowling wanted us dead?\" one person posted on X with Rowling's tweet.\n\n\"'You're missing the point, JK Rowling often interacts with that account which mocks trans people' oh well that's fucking normal,\" another wrote .\n\n\"Personally don't think it matters if it's an inside joke - that somehow makes it kinda worse that she is intentionally and outwardly saying things like this,\" another reasoned . \"Human rights shouldn't be mocked&#x2026;.everyone should have them.\"\n\nAnother called on HBO to take action, \"They fired Rosanne from her own show and canceled it for tweeting bullshit. Surely, the same can be done for JK.\"\n\nRowling's latest online antics comes after she insisted there was \" no banishment \" as she skipped the Harry Potter premiere, which was met with trans rights protesters .\n\nSeries showrunner Francesca Gardiner addressed the elephant in the room earlier this month at a press conference for the show. \"It's obviously a really sensitive topic, and everybody's entitled to their opinion, and I certainly wouldn't want to discount anyone&#x2019;s idea of what's right or wrong with this,\" she said.\n\n\"I can only talk about my opinion, which is that I think that, for me, Hogwarts has always been a place where everybody who feels like an outsider belongs,\" added Gardiner. \"And I love the books because they're so full of compassion and empathy and I really feel very strongly that our show is for everyone.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nMeanwhile, series stars John Lithgow , Janet McTeer , Paapa Essiedu and Bel Powley have expressed their disagreement with Rowling's anti-trans views.\n\nAdditionally, BBC is working on a two-part documentary about Rowling that explores the rise of Harry Potter and the author's use of her platform to fight trans rights .",
       "source": "Deadline",
@@ -620,8 +620,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 508,
-      "extracted_at": "2026-12-27T00:14:13.8075+00:00",
-      "updated_at": "2026-12-27T00:14:13.8075+00:00"
+      "extracted_at": "2026-12-27T07:34:33.030852+00:00",
+      "updated_at": "2026-12-27T07:34:33.030852+00:00"
     },
     {
       "id": "18e52549-5991-418f-9df9-22e4bf2200b2",
