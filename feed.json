@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-27T21:53:23.586Z"
+    "updated_at": "2026-12-27T22:03:36.864Z"
   },
   "articles": [
+    {
+      "id": "dac34fda-9178-4de3-bbd5-b5397ac8aa7d",
+      "title": "Emma Watson Graduates From Oxford With Creative Writing Master's, Launches Poetry Substack",
+      "summary": "After 25 years of sharing her onscreen talents with the world, Emma Watson has added writer to her resume with her latest degree. The actress revealed that she recently graduated from Oxford University with a master's degree in creative writing, which she celebrated with the launch of a self-titled Substack poetry newsletter. \"This picture was […]",
+      "content": "After 25 years of sharing her onscreen talents with the world, Emma Watson has added writer to her resume with her latest degree.\n\nThe actress revealed that she recently graduated from Oxford University with a master's degree in creative writing, which she celebrated with the launch of a self-titled Substack poetry newsletter .\n\n\"This picture was taken the day I graduated,\" she wrote, posting a photo of herself from The Shift magazine. \"Today I found out I have officially completed my Master's in Creative Writing from Oxford University.\"\n\n\"Getting to come home, do this Master's and just be a student was a dream for me. Thank you to @theshiftison and everyone who made it possible, especially the students and teachers who so kindly and thoughtfully let me go about my business like everyone else. I appreciate you.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nWatson added, \"You might have noticed I've started a Substack. I'm making a little home for words over there! If you like poems, follow along. With love, Emma\"\n\nThe career shift comes after Watson's last major role was that of Meg in Greta Gerwig's 2019 Netflix adaptation of Little Women , having previously earned her Bachelor of Arts degree in English literature from Brown University in 2014.\n\nLast year, Watson explained that although she feels she \"really won the lottery\" with her onscreen career, she's come to find the business side of acting \"quite soul-destroying.\"\n\n\"But I do very much miss using my skill set, and I very much miss the art,\" added Watson. \"I just found I got to do so little of the bit that I actually enjoyed.\"",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082",
+      "published_at": "2026-12-27T22:01:38+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/P115K6W9-e1798408558821.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 340,
+      "extracted_at": "2026-12-27T22:03:07.164201+00:00",
+      "updated_at": "2026-12-27T22:03:07.164201+00:00"
+    },
     {
       "id": "37700a9e-ca4b-4ee4-8bdf-6fc89ab7fb51",
       "title": "5 DC and Marvel Villains Who Were Ripped Straight from Classic Mythology, Including an MCU Favorite",
@@ -727,21 +742,6 @@
       "word_count": 483,
       "extracted_at": "2026-12-27T17:02:53.237236+00:00",
       "updated_at": "2026-12-27T17:02:53.237236+00:00"
-    },
-    {
-      "id": "3e6087fc-0d55-43c3-8dd2-516ccb59e20b",
-      "title": "Robert De Niro’s $90M Sequel Officially Passes a Very Big Box Office Milestone",
-      "summary": "The legacy sequel Focker In-Law is losing theaters amid a crowded Christmastime frame at the box office. Find out more.",
-      "content": "The legacy sequel Focker In-Law is losing theaters amid a crowded Christmastime frame at the box office. Find out more.",
-      "source": "Collider",
-      "source_url": "https://collider.com/robert-de-niro-focker-in-law-box-office-120-million",
-      "published_at": "2026-12-27T17:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-27T18:34:55.720946+00:00",
-      "updated_at": "2026-12-27T18:34:55.720946+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
