@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-27T00:08:48.731Z"
+    "updated_at": "2026-12-27T00:10:27.387Z"
   },
   "articles": [
     {
@@ -52,6 +52,21 @@
       "word_count": 569,
       "extracted_at": "2026-12-27T00:04:13.405659+00:00",
       "updated_at": "2026-12-27T00:04:13.405659+00:00"
+    },
+    {
+      "id": "ea00ce87-f869-4769-af54-f0ec6f59f501",
+      "title": "The Original ‘Friday the 13th’ Officially Leaves Netflix on New Year’s Day",
+      "summary": "Friday the 13th is sinking back into the depths of Crystal Lake in a few days. Read on for more.",
+      "content": "Friday the 13th is sinking back into the depths of Crystal Lake in a few days. Read on for more.",
+      "source": "Collider",
+      "source_url": "https://collider.com/friday-the-13th-leaving-netflix-january-2027",
+      "published_at": "2026-12-27T00:00:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 20,
+      "extracted_at": "2026-12-27T00:10:13.079979+00:00",
+      "updated_at": "2026-12-27T00:10:13.079979+00:00"
     },
     {
       "id": "ddc69d9b-f460-483a-8371-3f706bbdc24a",
@@ -174,6 +189,21 @@
       "updated_at": "2026-12-26T23:12:10.956444+00:00"
     },
     {
+      "id": "5bf3c68e-84b6-40dc-879f-be91a0a5862d",
+      "title": "8 Fantasy Shows With Pilot Episodes That Are 10/10, No Notes",
+      "summary": "Fantasy shows like Supernatural, Interview with the Vampire, and Game of Thrones masterfully start their series with a bang and never let up.",
+      "content": "Fantasy shows like Supernatural, Interview with the Vampire, and Game of Thrones masterfully start their series with a bang and never let up.",
+      "source": "Collider",
+      "source_url": "https://collider.com/fantasy-shows-pilot-episodes-perfect",
+      "published_at": "2026-12-26T23:08:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 23,
+      "extracted_at": "2026-12-27T00:10:13.084332+00:00",
+      "updated_at": "2026-12-27T00:10:13.084332+00:00"
+    },
+    {
       "id": "3bda6d83-9706-46fa-b630-c6791eddc0df",
       "title": "Fans Think Robert Downey Jr. Is Teasing Secret Wars Cameos, And I Love The Names That Keep Coming Up",
       "summary": "I wouldn't mind if these characters showed up.",
@@ -217,6 +247,36 @@
       "word_count": 514,
       "extracted_at": "2026-12-26T22:56:10.403215+00:00",
       "updated_at": "2026-12-26T22:56:10.403215+00:00"
+    },
+    {
+      "id": "cc399dc7-28d1-4ae6-b076-10b22a1298e9",
+      "title": "AMC's 4-Season Western Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes",
+      "summary": "AMC's Western thriller Dark Winds has released four critically acclaimed seasons to date, all of which have earned a coveted 100% on Rotten Tomatoes.",
+      "content": "AMC's Western thriller Dark Winds has released four critically acclaimed seasons to date, all of which have earned a coveted 100% on Rotten Tomatoes.",
+      "source": "Collider",
+      "source_url": "https://collider.com/dark-winds-amc-western-thriller-perfect-rotten-tomatoes-score",
+      "published_at": "2026-12-26T22:48:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 24,
+      "extracted_at": "2026-12-27T00:10:13.087945+00:00",
+      "updated_at": "2026-12-27T00:10:13.087945+00:00"
+    },
+    {
+      "id": "d41d7d48-4a6f-4a9c-ba71-98ae6bc40e8f",
+      "title": "5 Sci-Fi Books That Predicted the Future a Little Too Well",
+      "summary": "These prophetic sci-fi books foresaw some of the most troubling aspects of modern life, from Fahrenheit 451 to Brave New World.",
+      "content": "These prophetic sci-fi books foresaw some of the most troubling aspects of modern life, from Fahrenheit 451 to Brave New World.",
+      "source": "Collider",
+      "source_url": "https://collider.com/sci-fi-books-predicted-future",
+      "published_at": "2026-12-26T22:42:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-27T00:10:13.091838+00:00",
+      "updated_at": "2026-12-27T00:10:13.091838+00:00"
     },
     {
       "id": "b198653a-43c7-4903-af0a-b00ad90039d3",
@@ -279,6 +339,21 @@
       "updated_at": "2026-12-26T22:28:10.199762+00:00"
     },
     {
+      "id": "004d8b77-845b-4e86-b30f-73eb41f59933",
+      "title": "'Andor' Meets 'Firefly' in This Forgotten 47-Year-Old Sci-Fi Space Opera",
+      "summary": "Blake's 7 was a groundbreaking sci-fi series for the genre with stories that rival Andor and Firefly in intensity and heart.",
+      "content": "Blake's 7 was a groundbreaking sci-fi series for the genre with stories that rival Andor and Firefly in intensity and heart.",
+      "source": "Collider",
+      "source_url": "https://collider.com/blakes-7-sci-fi-space-opera-andor-meets-firefly",
+      "published_at": "2026-12-26T22:10:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 21,
+      "extracted_at": "2026-12-27T00:10:13.096199+00:00",
+      "updated_at": "2026-12-27T00:10:13.096199+00:00"
+    },
+    {
       "id": "c4f64ff1-69f8-4f10-81ac-d01450c629d5",
       "title": "Widow's Bay Season 2 Filming Update Means a Long Wait for Return of Apple TV's Best Show",
       "summary": "Widow's Bay is very much the breakout show that no one saw coming, and it's certainly one of Apple TV's best ever, up there with the likes of Severance and Pluribus. It's skyrocketed in popularity, sparking a resurgence in the horror-comedy genre (Curry Barker's Anything But Ghosts, anyone?) and thrusting its actors into the spotlight. […]",
@@ -339,6 +414,21 @@
       "updated_at": "2026-12-26T21:44:07.933756+00:00"
     },
     {
+      "id": "274001bb-b873-4594-9527-60880e15c326",
+      "title": "Every Jurassic Park Movie, Ranked Once and for All",
+      "summary": "The Jurassic Park franchise has been an icon of blockbuster cinema since the 90s, but not every entry in the beloved dinosaur series is created equal.",
+      "content": "The Jurassic Park franchise has been an icon of blockbuster cinema since the 90s, but not every entry in the beloved dinosaur series is created equal.",
+      "source": "Collider",
+      "source_url": "https://collider.com/jurassic-park-movies-ranked",
+      "published_at": "2026-12-26T21:38:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 26,
+      "extracted_at": "2026-12-27T00:10:13.09977+00:00",
+      "updated_at": "2026-12-27T00:10:13.09977+00:00"
+    },
+    {
       "id": "991c9b48-54a3-4418-8b51-2886e4c46dbb",
       "title": "90 Day Fiancé: The Other Way Revealed Vittorio’s Big Secret, And I Think It’s Actually A Good Thing",
       "summary": "This actually sounds like some unexpected good news.",
@@ -367,6 +457,21 @@
       "word_count": 360,
       "extracted_at": "2026-12-26T21:12:06.069641+00:00",
       "updated_at": "2026-12-26T21:12:06.069641+00:00"
+    },
+    {
+      "id": "794913c0-186e-42ee-8f2b-820875f32f80",
+      "title": "We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time",
+      "summary": "There have been a lot of great movies that have blended sci-fi and horror over the years, including Frankenstein, Annihilation, and The Thing.",
+      "content": "There have been a lot of great movies that have blended sci-fi and horror over the years, including Frankenstein, Annihilation, and The Thing.",
+      "source": "Collider",
+      "source_url": "https://collider.com/best-sci-fi-horror-movies",
+      "published_at": "2026-12-26T21:05:12+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 23,
+      "extracted_at": "2026-12-27T00:10:13.103306+00:00",
+      "updated_at": "2026-12-27T00:10:13.103306+00:00"
     },
     {
       "id": "345050c7-e131-4328-aaf4-74adfbee5083",
@@ -637,111 +742,6 @@
       "word_count": 771,
       "extracted_at": "2026-12-26T18:52:00.397032+00:00",
       "updated_at": "2026-12-26T18:52:00.397032+00:00"
-    },
-    {
-      "id": "6755f836-48f5-48af-99da-04417f21b5f2",
-      "title": "Will Alfred Molina Return as Doc Ock in Secret Wars? The Actor Responds to His Future Playing the Villain",
-      "summary": "With Doomsday officially behind us and Secret Wars still on the horizon, theories about the true finale of the Multiverse Saga are hitting a fever pitch—even though the movie isn't set to release for another year (and filming hasn't even started yet). With characters like Tobey Maguire's Peter Parker having already returned, fans are left […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google With Doomsday officially behind us and Secret Wars still on the horizon , theories about the true finale of the Multiverse Saga are hitting a fever pitch—even though the movie isn't set to release for another year ( and filming hasn't even started yet ). With characters like Tobey Maguire's Peter Parker having already returned, fans are left wondering whether other characters might make a comeback in Secret Wars , such as Alfred Molina's Otto Octavius.\n\nBut Molina says it's not that simple. Speaking with Page Six , the prolific actor admitted that he isn't sure if he'd return to the role that made him popular with comic fans everywhere. “Personally, I’m not sure it will happen again,” he said, claiming that his age is partially responsible for those feelings. He went on to add, “I think it might be time for another actor to kind of take that job on.” While it's not the answer fans of the original Spider-Man movies were hoping for, or the fans Molina gained when he appeared in Spider-Man: No Way Home , it's not entirely surprising. But he also hasn't ruled out a return to the franchise.\n\n“If Doctor Octopus does come back in a movie, then you know, who knows, but I’m not kind of waiting for it,” he elaborated, though it seems that his return isn't something fans should hold their breath for—Molina certainly isn't, though he does fondly remember joining the franchise, saying, “It’s a huge privilege to be in those movies because they have such an afterlife. I did my first Spider-Man movie in 2004, and people are still coming up to me with images of Doc Ock, wanting me to sign it.” And while fans love Molina and his portrayal, some are glad that the actor is willing to set aside the mantle for a new take on the character. \"I respect an actor who understands that the character should outlive their portrayal,\" said one fan on X.\n\nThe details that we know for sure about Secret Wars , Doc Ock's return notwithstanding, are still few and far between. We do know that Doom will be returning as God Emperor Doom, and that the film is meant to wrap up the very tangled threads of everything that came before it, including Fox's X-Men stories, and lead into one streamlined universe that will contain all of the teams that have been introduced so far, such as the Avengers, the X-Men, and the Fantastic Four—as well as whatever variants remain at the end of the film. Steve Rogers will be returning as Nomad after Doom's sacrifice of his son James to create Battleworld. As for the other heroes we've come to know and love, their fates are still up in the air, and there's no telling who will, or won't, be returning for the epic Multiverse finale.\n\nWould you want to see Alfred Molina come back as Doc Ock? Or do you think that it's time for someone new to take on the role? Let us know in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/will-alfred-molina-return-as-doc-ock-in-secret-wars-the-actor-responds-to-his-future-playing-the-villain",
-      "published_at": "2026-12-26T18:39:17+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 568,
-      "extracted_at": "2026-12-26T18:39:59.969836+00:00",
-      "updated_at": "2026-12-26T18:39:59.969836+00:00"
-    },
-    {
-      "id": "f69128d7-d184-4880-affb-849c1b9fcca6",
-      "title": "Why Does Cameron Diaz Wear Heels In The Holiday? Nancy Meyers Finally Gave Us An Answer",
-      "summary": "What was with the heels?",
-      "content": "Even 20 years after its release, The Holiday is still considered one of the best Christmas movies of all time . And how could it not be when you have unforgettable rom-com pairings like Cameron Diaz & Jude Law and Kate Winslet & Jack Black ? But I've got to say Diaz is one of the most memorable leads of the ensemble film. Not only because of how funny and loving she is as Amanda, but for enduring those high heels throughout filming. I’m sure fans have been dying to know the reason for the fashion choice, and director Nancy Meyers finally gave an answer.\n\nI would say. Amanda is supposed to be the wealthy owner of an L.A. movie trailer company, so she's definitely conscious of her appearance. Also, given her her character stays in a delightful English cottage, wearing dress shoes would definitely make her a real standout.\n\nSo, while the Charlie’s Angels actress wore pumps in the beginning, she would later drag her suitcase down the snow and run to the cottage in high-heeled boots. I can interpret this as symbolism, meaning Amanda may still have been all about the pumps. But at least those heels came in the form of boots, which ultimately may have signaled that she learned she couldn't survive the snowy trails without them.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/why-cameron-diaz-wears-heels-the-holiday-nancy-meyers-explains",
-      "published_at": "2026-12-26T18:37:47+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/BTUCwt2AngXQVSEXPZ8vcU-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 221,
-      "extracted_at": "2026-12-26T18:41:59.194432+00:00",
-      "updated_at": "2026-12-26T18:41:59.194432+00:00"
-    },
-    {
-      "id": "fecc0487-3e3b-4e9a-82be-f6ca35423337",
-      "title": "'Avengers: Doomsday' Tops Christmas Day Box Office As 'Jumanji: Open World' Knocks 'Dune: Part Three' To No. 3",
-      "summary": "As predicted, \"Avengers: Doomsday\" took the Christmas Day box office. The Marvel Studios blockbuster pulled in another $38.6 million, bringing its total to $557 million domestically so far. That's the second-largest Christmas Day gross ever after \"Star Wars: The Force Awakens'\" $49.3 million in 2015. Worldwide, \"Doomsday\" has earned over $1.32 billion. It is likely slowing down from its record pace, and that's partially because of a slew of new films arriving in theaters. Continue reading 'Avengers: Doomsday' Tops Christmas Day Box Office As 'Jumanji: Open World' Knocks 'Dune: Part Three' To No. 3 at The Playlist.",
-      "content": "As predicted, \"Avengers: Doomsday\" took the Christmas Day box office. The Marvel Studios blockbuster pulled in another $38.6 million, bringing its total to $557 million domestically so far. That's the second-largest Christmas Day gross ever after \"Star Wars: The Force Awakens'\" $49.3 million in 2015. Worldwide, \"Doomsday\" has earned over $1.32 billion. It is likely slowing down from its record pace, and that's partially because of a slew of new films arriving in theaters. Continue reading 'Avengers: Doomsday' Tops Christmas Day Box Office As 'Jumanji: Open World' Knocks 'Dune: Part Three' To No. 3 at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/avengers-doomsday-tops-christmas-day-box-office-as-jumanji-open-world-knocks-dune-part-three-to-no-3-20261226",
-      "published_at": "2026-12-26T18:25:52+00:00",
-      "image_url": "https://www.youtube.com/embed/zhApeaHMvfs",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 97,
-      "extracted_at": "2026-12-26T18:34:00.759634+00:00",
-      "updated_at": "2026-12-26T18:34:00.759634+00:00"
-    },
-    {
-      "id": "e973f0ac-2df1-4152-a39b-cd1d391124e1",
-      "title": "5 New Free PS5 Games Now Available on the PlayStation Store",
-      "summary": "Not one, not two, but five free PS5 and PS4 games have been released on the PlayStation Store for those who just got a PS5 for Christmas and need something new to play, or those who don't have any money left after the holiday season. And for free games dumped onto the PlayStation Store, they […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Not one, not two, but five free PS5 and PS4 games have been released on the PlayStation Store for those who just got a PS5 for Christmas and need something new to play, or those who don't have any money left after the holiday season. And for free games dumped onto the PlayStation Store, they are getting decent user review scores from PS5 and PS4 users.\n\nIn addition to a 2005 PS2 classic being available for $2 , the following free games have been released via PS5 and PS4 on the PlayStation Store: Rage Swarm, Aquapark io, Conquest 2027, Hero Making Tycoon , and W4IFU Station . Naturally, these aren't the greatest games, but they all have review scores in the 3/5s, and a couple are close to 4. To this end, there are plenty of 5/5 star reviews for each of the games above, so each has resonated with some PlayStation users. Below, you can check out\n\nRage Swarm is a fast-paced, action-packed shooter where you take on waves of enemies with a huge arsenal of weapons. It has 339 user reviews so far on the PlayStation Store, with an average rating of 3.94 out of 5 stars.\n\nAquapark io is a casual yet competitive waterslide racing game that supports up to four players, though it can also be played solo. It has 284 user reviews so far, and across these reviews, it has a 3.72 out of 5 stars.\n\nConquest 2027 is a futuristic vehicle-combat game where pilot speeders, giant walkers, and big tanks all meet on the battlefield in competitive 8-player matches across three different modes. It has a 3.01 PlayStation Store score after 122 user reviews.\n\nHero Making Tycoo n is an idle management and strategy game where players are put in charge of a factory that takes potato-shaped villagers and turns them into powerful heroes. On the PlayStation Store, it has 3.47 out of 5 stars after 94 user reviews.\n\nW4IFU Station , as its name implies, is a risqué interactive dating and adventure game, where you play as a remote tech support for a secret space station and help various women with tech problems. So far, it has 219 user reviews, with a 3.56 out of 5 star rating.\n\nIf none of these free PS5 games tickle your fancy, there are other options. To this end, a 2023 PS5 game that was previously locked behind a purchase on the PS Store has been made 100% free .\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/ps5-playstation-5-free-games-playstation-store-december-2026",
-      "published_at": "2026-12-26T18:22:51+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 471,
-      "extracted_at": "2026-12-26T18:23:58.90409+00:00",
-      "updated_at": "2026-12-26T18:23:58.90409+00:00"
-    },
-    {
-      "id": "f9c8afcd-4e64-422e-99f3-2ff25dd3e8c1",
-      "title": "7 Major Things Harry Potter’s First Two Episodes Changed Or Added",
-      "summary": "These changes from the first book and movie stood out the most.",
-      "content": "Whether the story is being brought to the big screen or small, when it comes to any book-to-screen adaptation , changes are inevitable, and HBO's Harry Potter series isn't immune to that. Having read the books countless times, part of the fun for me with these first two episodes was spotting what details were included in the series, especially if they'd been left out of the original movie. There were also numerous additions to the start of Harry Potter and the Philosopher's Stone that weren't even in the book (or if they were, they were just a mention, not necessarily a scene).\n\nI absolutely love how much time we got with the Dursleys at the start of Season 1, and how funny some of their scenes are. Oh, this family is as unlikable as they were in the original movie, but the TV show gives us so much more to detest (and laugh at).\n\nIt's no secret in the books or the movies that Harry longs for his parents, but the first two episodes of this new series really illustrate how much he misses them. At the zoo, he watches supportive moms dote on their kids while he sits alone. And late at night, he sneaks out to call random Potters he finds in the phone book in the hopes that he'll find relatives who might have known his parents.\n\nI don't think I can express enough how happy I am about screen time Hermione got in these first few episodes. In the books and the movies, Hermione's visibility is limited to what Harry sees of her, and since they don't become friends until a little bit later into the school year, that isn't much. The show is clearly getting a head start on allowing us to get to know her.\n\nI hate to admit this, but it actually took me a second viewing to really appreciate Ron's set-up in these first two episodes. It's no secret that the youngest Weasley boy exists in the shadow of his numerous older brothers (and one younger sister), and the series' first two episodes illustrated that in a couple of key ways that we don't see in the book or original movie.\n\nThe Burrow isn't introduced until Harry Potter and the Chamber of Secrets , however the series took us there in Episode 1 to show us Ron getting his Hogwarts letter. This is a big moment for a wizard, but Ron's is overshadowed by the fact that Percy has been named a Gryffindor house Prefect. No one is really paying much attention to him when he receives his letter, which gets covered in ketchup. Though it's clear he's loved. His mother assures him he'll get a gift to celebrate his letter.\n\nUnlike the movie, which introduces Draco Malfoy to Harry (and us) at Hogwarts, the series takes the book's approach and introduces Malfoy when Harry is getting his school robes. I get why a scene like this would be excluded from the film, but I always like that Harry's first impression of Malfoy happens when Draco had no idea who Harry is, and Harry's still very new to knowing he's a wizard.\n\nHedwig's introduction in the movie is brief (Hagrid picks her up while Harry's getting his robes,) and it's not much more elaborate in the book (Harry is with Hagrid when he gets Hedwig, but there isn't much said about who chose her.) In the TV show, Hedwig chooses Harry, and we get to see a bit of her personality shine from the start. She hoots at him as he and Hagrid are passing by, calling his attention to her and then keeping it on her when Harry tries to greet another owl.\n\nWe get to see a lot more of the goings on with the break-in at Gringotts in the second episode. While the books and movie focus only on what Harry sees (Hagrid collecting the contents of the secret vault, then later learning that the vault was broken into), the show not only reveals glimpses of the actual break-in, but we also get to see a bit of Dumbledore's investigation and clever interrogation. That includes Dumbledore using some kind of tuning fork device to gather information. I'm looking forward to seeing more of Dumbledore's side of this story (and more glimpses of his cool magical gadgets) as the season goes on.\n\nThe next new episode of Harry Potter and the Philosopher's Stone arrives January 3. Watch the first two episodes on HBO or streaming with an HBO Max subscription . If you haven't seen it already, before to check out the newest trailer, which shows off what's coming up for Harry Potter in the weeks ahead.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/harry-potter-changes-added-first-two-episodes-season-1",
-      "published_at": "2026-12-26T18:17:11+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/T7pojph6setRULQN7h6wB-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 787,
-      "extracted_at": "2026-12-26T18:21:58.282488+00:00",
-      "updated_at": "2026-12-26T18:21:58.282488+00:00"
-    },
-    {
-      "id": "73294074-d0d6-4e0b-9344-b46e9dc445cf",
-      "title": "5 More Awesome Characters We Almost Got In Kenner's Super Powers Line",
-      "summary": "As I've discussed before, there's a reason it's been forty years and comic book fans still can't get enough of Kenner's Super Powers. Although it wasn't the first time DC's characters were immortalized in plastic, Super Powers was the first DC Comics line to truly feel like it spanned the DC Universe. Fans could assemble […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google As I've discussed before , there's a reason it's been forty years and comic book fans still can't get enough of Kenner's Super Powers . Although it wasn't the first time DC's characters were immortalized in plastic, Super Powers was the first DC Comics line to truly feel like it spanned the DC Universe. Fans could assemble the complete original line-up of the Justice League of America , including longtime holdouts like the Flash. Jack Kirby's Fourth World pantheon sprang from the pages of Super Powers ' Kirby-drawn spin-off comic and onto retail shelves. And with characters like Plastic Man or Doctor Fate in the line, no DC hero felt outside the realm of possibility. With hundreds of characters to draw on, Super Powers brimmed with potential, and comic book fans dreamed of the places it could go.\n\nEven DC's staffers were excited about Super Powers , discussing the line in letter pages and teasing future figures — including some that never made it to production. When Super Powers was discontinued in 1986, it left behind a handful of unproduced DC heroes and villains who were strongly rumored, explicitly hinted at, or just seemed like obvious gaps. Fans spent decades speculating on exactly who Kenner had up their sleeve for 1986 and beyond, and almost twenty years later received their answer. Official internal presentations from Kenner leaked to the public, revealing a treasure trove of concept art and prototypes for additional Super Powers characters, playsets, and vehicles. Like everything else in a toyline that gave us Golden Pharaoh but not Supergirl, many of Kenner's picks ranged from unexpected to downright bizarre. But strange as some of these decisions might have been, every unproduced figure is undeniably just as colorful, creative, and downright fun as those thirty-four characters that make up the classic line.\n\nIf you say \"colorful\" and \"creative\" to any longtime DC fan, their head will likely go to the Creeper , one of the most enduring characters to emerge from Steve Ditko's brief stint at DC. First appearing in 1968's Showcase #73, the Creeper functioned almost as a heroic version of the Joker, just as manic and unpredictable as the Ace of Knaves. While this made Creeper a natural foil for Batman, the Creeper wasn't exactly a \"Batman character\" at the time he was under consideration for Super Powers . Though the pair were teamed shortly after Creeper's debut in 1968's Brave and the Bold #80, and memorably re-teamed in several seventies Detective Comics stories, Creeper was more often seen flying solo. He appeared in World's Finest Comics throughout the late seventies, and briefly assumed the mantle of The Flash 's back-up feature in 1983.\n\nBy 1986, when the Kenner figure was conceptualized, Creeper wasn't appearing much of anywhere. He made his requisite cameo in a few issues of Crisis on Infinite Earths , as well as one in Red Tornado's solo mini-series. His only major roles in the mid-eighties were in an issue of DC Comics Presents and in Blue Devil Annual #1 (which cast him as a member of DC's prototype for the Justice League Dark). What helped Creeper stand out was Ditko's singularly bizarre costume, which provided Kenner their spring-board for a \"super power\" gimmick. Creeper's red, furry cape was to have been translated into four plastic suction-cups, enabling the figure to cling to windows and other surfaces. A similar gimmick was later used by Toy Biz for several of their Marvel figures, most memorably Nightcrawler .\n\nGiven the wild popularity of Marv Wolfman and George Perez's New Teen Titans through the eighties, it's surprising Kenner didn't draw more from the team's roster for Super Powers . Robin and Cyborg were the only Teen Titans Kenner produced, though they would have been joined by Kid Flash if the line had continued. Interestingly, Kid Flash is still the only member of the Teen Titans to appear in Kenner's plans for Super Powers ' continuation. His action feature was to have been the same as Kenner's Flash, using a simple mechanic to make his legs appear to \"run\" when squeezed.\n\nKid Flash's potential inclusion in the line comes with several interesting caveats for the pedantic comic book fan. Were he produced, he would have been the first action figure made of a superhero who was no longer featured in the comics: Wally West had retired the \"Kid Flash\" mantle in New Teen Titans #39. After Crisis on Infinite Earths , Wally assumed the identity of the Flash, making a Super Powers Kid Flash doubly out-of-place. Kid Flash was likely chosen over his teammates because he required less complex tooling, as well as Kenner's overpowering bias against female characters (just two made the cut for 1986 forward: Supergirl and Jayna of the Wonder Twins). In another odd note, there were actually more Teen Titans supporting characters planned for Super Powers than Teen Titans.\n\nDeathstroke is among the most natural choices included in Kenner's plans, despite being both a fairly new character (debuting in 1980). The character has an inarguably \"toyetic\" look, and his identity as an assassin only enhances it. Deathstroke invited gadget-laden accessories, guns, and other weapons, enabling Kenner emulate competitor Hasbro's wildly popular G.I. Joe . In many ways, Deathstroke serves as the reverse of Kenner's other gambles on new-comer characters like Shockwave : Deathstroke only rose in prominence after Super Powers ' end, heading his own title in the grim and gritty gun smoke haze of early nineties comics. If he had seen production, Deathstroke may have been a real break-out hit with collectors and kids, the \"Boba Fett\" of the Super Powers line.\n\nBy the same token, Vigilante appears in concept art for Super Powers . The emphasis on his arsenal of machine guns suggests the same logic behind his potential inclusion as Deathstroke. Were the figure released, it would have come at the arguable peak of Vigilante's popularity and relevance, as the anti-hero headlined his own comic from 1983 to 1988. The series was one of DC's more mature offerings of the period, as even the above image suggests. Still, if there was any decade to get away with selling a toy of such a character, it was the eighties, a time when Rambo had his own cartoon series and toy line .\n\nThe tone of Vigilante's comic actually makes him an especially interesting potential choice for the line. Vigilante is emblematic of DC's ongoing effort to distance itself from their reputation as less grown-up than Marvel, emblemized by their adoption of slogans like \"Comics aren't just for kids.\" 1986 is usually pin-pointed by comic fans as the moment this mindset crystallized, demonstrated through DC's Dark Knight Returns . Bright and fun, Super Powers was distinctly child-geared, and a Super Powers figure of Vigilante would have captured DC's own identity crisis in this era nicely. McFarlane later gave us one in their Super Powers revival line, offered in a three-pack with Peacemaker and Judomaster.\n\nAlthough John Stewart was introduced in 1971, DC didn't really figure out what to do with him for more than a decade. In 1984's Green Lantern #182, Stewart took over full-time as Green Lantern from Hal Jordan, making him the DC Universe's primary Green Lantern for much of Super Powers ' lifetime. Stewart shared the spotlight (and the Green Lantern comic) with Jordan during its final, Crisis On Infinite Earths tie-in issues, and during its subsequent reboot as Green Lantern Corps . Still, given his prominence during the era, Stewart is one of the most surprising omissions from Super Powers — especially given that he and Jordan shared a costume, meaning that a figure was just a new head away. Based on Kenner's concept art , this was exactly the plan.\n\nLike Vigilante and Deathstroke, John Stewart ultimately joined Super Powers through its McFarlane Toys revival (though in a more modern costume). McFarlane's Super Powers quelled many of fans' biggest \"what if\" wants from the line — though not fully, as it still left teams like the satellite-era Justice League and the New Teen Titans incomplete. Today, rumors abound that Super Powers is set to inspire another action figure reboot with Mattel, whose upcoming DC toyline may feature its own Super Powers tribute.\n\nIt's just another reminder that the line's influence and legacy are inescapable, forever part of what many comic book fans pictures when you mention DC Comics toys. Perhaps it's the emphasis on classic, Jose Luis Garcia-Lopez style guide designs. Maybe it's the excitement of having a Martian Manhunter or Green Lantern for the first time. No matter what the reason, this is the line that set the standard for comic book toylines for decades, and it will keep fans talking about what it did — and didn't — do for decades more.\n\nWho do you wish made it into Kenner's Super Powers line? Leave a comment below and join the conversation now in the ComicBook Forum !\n\nAs of now the Kingdom Come suit\n\nThat's a great suit! I just read that one a couple of weeks ago for the first time.",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/collectibles/news/5-more-awesome-characters-we-almost-got-in-kenners-super-powers-line",
-      "published_at": "2026-12-26T18:09:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 1537,
-      "extracted_at": "2026-12-26T18:09:58.376142+00:00",
-      "updated_at": "2026-12-26T18:09:58.376142+00:00"
-    },
-    {
-      "id": "4a70ce4d-7f73-40c2-8088-b1fc5d01c0a8",
-      "title": "Taylor Sheridan Says HBO Thought ‘Yellowstone’ Was Too “Red-State-y” &#038; Recalls How Critiquing ‘John Wick’ Landed Him ‘Wind River’",
-      "summary": "It’s one of the more spectacular missed opportunities in recent television history. Before “Yellowstone” became the foundation of Taylor Sheridan ’s sprawling television empire at Paramount , HBO was developing the neo-Western, but executives apparently couldn’t get past the cowboy hats. During an extensive conversation on The Shawn Ryan Show, Sheridan revisited the origins of the series and the unlikely circumstances that led to his directing the acclaimed 2017 thriller “ Wind River .” READ MORE: ‘Yellowstone’: Taylor Sheridan’s Series Originally Had Robert Redford Committed At HBO Initially developed with “ Sons Of Anarchy ” executive producer John Linson , “Yellowstone” came out of conversations about creating a contemporary equivalent of classic television Westerns like “Bonanza” and “Rawhide.” Sheridan described the concept as essentially dropping “ The Godfather ” onto the biggest ranch in Montana. Continue reading Taylor Sheridan Says HBO Thought ‘Yellowstone’ Was Too “Red-State-y” &#038; Recalls How Critiquing ‘John Wick’ Landed Him ‘Wind River’ at The Playlist.",
-      "content": "It’s one of the more spectacular missed opportunities in recent television history. Before “Yellowstone” became the foundation of Taylor Sheridan ’s sprawling television empire at Paramount , HBO was developing the neo-Western, but executives apparently couldn’t get past the cowboy hats. During an extensive conversation on The Shawn Ryan Show, Sheridan revisited the origins of the series and the unlikely circumstances that led to his directing the acclaimed 2017 thriller “ Wind River .” READ MORE: ‘Yellowstone’: Taylor Sheridan’s Series Originally Had Robert Redford Committed At HBO Initially developed with “ Sons Of Anarchy ” executive producer John Linson , “Yellowstone” came out of conversations about creating a contemporary equivalent of classic television Westerns like “Bonanza” and “Rawhide.” Sheridan described the concept as essentially dropping “ The Godfather ” onto the biggest ranch in Montana. Continue reading Taylor Sheridan Says HBO Thought ‘Yellowstone’ Was Too “Red-State-y” &#038; Recalls How Critiquing ‘John Wick’ Landed Him ‘Wind River’ at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/taylor-sheridan-yellowstone-hbo-rejection-john-wick-wind-river-20261226",
-      "published_at": "2026-12-26T18:04:39+00:00",
-      "image_url": "https://www.youtube.com/embed/H5vbd-BMEYQ",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 159,
-      "extracted_at": "2026-12-26T18:05:58.464139+00:00",
-      "updated_at": "2026-12-26T18:05:58.464139+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
