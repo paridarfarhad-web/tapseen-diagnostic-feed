@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-28T16:16:08.575Z"
+    "updated_at": "2026-12-28T16:32:05.571Z"
   },
   "articles": [
     {
@@ -115,8 +115,8 @@
     },
     {
       "id": "da5ef12a-99fa-466b-bfe2-7ea95b8f2e0d",
-      "title": "Donald Trump Insists U.S. Airstrikes On Cuba Were In Response To \"Direct Threat\" And Warns \"We're Not Finished\"",
-      "summary": "Donald Trump insisted that the U.S. airstrikes on Cuba early Monday were in response to a threat as the country built up drone capability and warned, \"We’re not finished,\" if talks with the regime fail. But the president’s latest attack on a foreign country was met with skepticism from Democrats and some Republicans on the […]",
+      "title": "Donald Trump Insists U.S. Airstrike On Cuba Was In Response To \"Direct Threat\" And Warns \"We're Not Finished\"",
+      "summary": "Donald Trump insisted that the U.S. airstrike on Cuba early Monday was in response to a threat as the country built up drone capability and warned, \"We’re not finished,\" if talks with the regime fail. But the president’s latest attack on a foreign country was met with skepticism from Democrats and some Republicans on the […]",
       "content": "Donald Trump insisted that the U.S. airstrikes on Cuba early Monday were in response to a threat as the country built up drone capability and warned, \"We&#x2019;re not finished,\" if talks with the regime fail.\n\nBut the president&#x2019;s latest attack on a foreign country was met with skepticism from Democrats and some Republicans on the justification for the strikes and the ultimate endgame.\n\nTrump, though, vowed that Cuba would be \"free,\" suggesting that the goals were regime change.\n\n\"The terms of that discussion are clear, and our patience is not unlimited,\" Trump told reporters at a press conference at Mar-a-Lago. \"We want something to happen. We want Cuba to be fixed. We want Cuba to be open, free and we want our people to be able to go back and see their relatives, if their relatives haven't already been killed.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Trump Declares \"Precision Strike Against Cuba\"; BBC First With News, As POTUS Promises More To Come If Island State \"Makes Any Offensive Moves\" Politics Trump Remembers Clint Eastwood By Posting His \"Empty Chair\" Speech, But The 2012 RNC Moment Proved A \"Silly\" Blip In A Legendary Career\n\n\"Cuba's leaders should understand just how serious we are,\" he said. \"All options are always on the table to protect and defend American people, and we're willing to talk to them for a short period of time. But then we're going to act.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nMultiple times, Trump said that Cuba's construction of drones and torpedoes was unbelievably sophisticated.\"\n\nIncoming congressional leaders called into question just how imminent the threat was. Chuck Schumer, set to become Senate majority leader next week, said in a statement, \"Donald Trump&#x2019;s reckless military adventurism has now brought us to the point of attacking a neighboring country without presenting a shred of evidence ahead of time to justify it.\"\n\nAsked what was the evidence that the weapons were about to be used against the U.S., Trump told reporters, \"Did we find a statement somewhere along the line that they would be attacking? No. But when you have that kind of weaponry … what are you using? You&#x2019;re using them to knock out ships going down the sea lanes.\"\n\n\"So we had a very strong indication that, based upon fact, that something would have happened at some point.\"",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/trump-cuba-press-conference-1237259187",
@@ -125,8 +125,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 453,
-      "extracted_at": "2026-12-28T15:53:47.751011+00:00",
-      "updated_at": "2026-12-28T15:53:47.751011+00:00"
+      "extracted_at": "2026-12-28T16:23:47.712265+00:00",
+      "updated_at": "2026-12-28T16:23:47.712265+00:00"
     },
     {
       "id": "80ce3cac-d015-42e9-9a1d-82893cbc2427",
