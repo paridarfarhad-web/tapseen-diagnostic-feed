@@ -1,9 +1,111 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-28T20:16:15.671Z
+Last Updated: 2026-12-28T20:20:16.893Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101
+[1] NBC News Anchor Tom Llamas Talks About Covering U.S. Attack On Havana &#038; How His Cuban Background Prepared Him: "I've Lived It My Entire Life"
+Source: Deadline | Status: expanded | Words: 2449
+Published: 2026-12-28T20:18:58+00:00
+URL: https://deadline.com/2026/12/tom-llamas-nbc-news-u-s-cuba-attack-1237259222
+------------------------------------------------------------
+SUMMARY:
+NBC Nightly News anchor Tom Llamas was at his parents’ home in Miami around 2 a.m. ET on Monday when he got the call: The U.S. had conducted an airstrike on Cuba. He first got on the air via phone, then started anchoring from sister network Telemundo Studios shortly before 4 a.m. ET. The story […]
+
+CONTENT / EXTRACTED DETAILS:
+NBC Nightly News anchor Tom Llamas was at his parents&#x2019; home in Miami around 2 a.m. ET on Monday when he got the call: The U.S. had conducted an airstrike on Cuba .
+
+He first got on the air via phone, then started anchoring from sister network Telemundo Studios shortly before 4 a.m. ET.
+
+The story is also personal: Llamas&#x2019; father and mother each fled the regime shortly after Fidel Castro took power, migrated to Florida and have relatives still in Cuba. As he mobilized to cover the story, they started contacting relatives in the country, he said. Related Stories News Donald Trump Insists U.S. Airstrike On Cuba Was In Response To "Direct Threat" And Warns "We're Not Finished" News Trump Declares "Precision Strike Against Cuba"; BBC First With News, As POTUS Promises More To Come If Island State "Makes Any Offensive Moves"
+
+"They were trying to reach Cuba to basically make sure that the family over there is OK to see how they're doing and what people are hearing there," Llamas told Deadline. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+His own background, he said, has helped provide context for the unfolding story, but also a bit of perspective on what happens next. As momentous a story as the U.S. strike is, Llamas cautions over trying to predict what happens next.
+
+"Cubans have been through this before," Llamas said. "Not a military strike, but they've been through the nights and the days where there was hope that there might be democratic change in Cuba and nothing occurred and nothing changed."
+
+Llamas spoke to Deadline on Monday about the lingering questions about the airstrikes, the future of the Cuban government and how his background has helped inform him about the breaking news story.
+
+DEADLINE: When the announcement was made of this strike, where were you?
+
+TOM LLAMAS: I was in my bed in my parents&#x2019; home, visiting for the holiday with my family and when the phone rang and I saw who it was, I just knew immediately what was going down. When you get a call at 2 o&#x2019;clock in the morning and it&#x2019;s a work call, you kind of know what&#x2019;s happening. I&#x2019;m here in Miami, so it&#x2019;s good to be here because I can go down to Little Havana. I can be there, and I can get a pulse of the people who are down there and talk to them. And also, a lot of the players in the Cuban American community are down here, so we&#x2019;re going to be talking to them and interviewing them for Nightly News tonight. So it&#x2019;s a good place to be, and it&#x2019;s a story I&#x2019;ve been preparing for and a story I know because I&#x2019;ve lived it my entire life. And so I was a local reporter here in Miami, but I&#x2019;m also Cuban American. My parents are Cuban refugees, and so I&#x2019;ve been talking and watching and learning and understanding Cuba for the 47 years I&#x2019;ve been on this planet. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', ["mid-article2","mid-articleX","mid-article","mid","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization("minsize") ; });
+
+DEADLINE: What are the lingering questions for you about this strike?
+
+LLAMAS: The questions for me are: What happens next, number one. What happens in Congress? You already have Ro Khanna demanding that President Trump be impeached. President Trump saying that he&#x2019;s going to wait and see what the Cubans say, and if they don&#x2019;t like it, he doesn&#x2019;t like what they say, that "we are not finished."
+
+I have covered situations in Cuba before. Never a military strike, but I&#x2019;ve been here in Miami and in South Florida when major news events have happened and there are times when you think maybe great change is going to happen in Cuba and nothing happens. And it&#x2019;s been that way for about 68 years, that this community thinks, &#x2018;Oh, this may be a turning point&#x2019; and then nothing really changes as far as the regime is concerned. The poor people in Cuba just keep suffering more and more as the decades go on. So for me, it&#x2019;s what happens next. How does Congress react to the strike? And what happens inside of Cuba? Do the Cuban leaders continue conversations with the Trump administration? Do some of them leave in exile? Do they stay and try to fight and try to wait out Trump?
+
+DEADLINE: Did this surprise you?
+
+LLAMAS: You have this ramp-up of the military over the past few weeks. You have a ramp-up in the rhetoric, and you have to wonder, would they just keep doing this just to kind of pressure Cuba without taking any action? Am I surprised? Yeah, I&#x2019;m always surprised when the military attacks in the dead of night. That&#x2019;s the whole reason why they do that is for the element of surprise. But we had seen a buildup. I had been on the phone all week talking to sources and talking to our colleagues at NBC News about what everyone was hearing and what people were thinking, just to kind of game the situation out … There were kind of at least three solid plans that were in place. Everyone knew exactly where I was at what time, and so if this were to happen, where do I go and how do I get on the air fastest? I happened to be in Miami, and so I&#x2019;m 15 minutes from the Telemundo Center.
+
+DEADLINE: Growing up, did your parents say this is going to happen someday?
+
+LLAMAS: I think every Cuban American has waited for some type of peaceful transition, some kind of democratic transition, for 68 years. Imagine losing your entire country. Imagine in some cases losing your family, losing your businesses, losing your livelihood and coming and starting in this new and incredible country that gave all these Cubans a second chance. … There is a tradition among many Cuban Americans. You toast to the New Year and well wishes and all that, but for a lot of Cubans, they say … maybe next year that change will come. For my parents and my grandparents, who aren't around anymore, 68 years of waiting. This New Year's may take sort of a different tone because of what's just happened. But again, Cubans have been through this before. Not a military strike, but they've been through the nights and the days where there was hope that there might be democratic change in Cuba and nothing occurred and nothing changed. So look, we'll wait and see. But I definitely know that the toast in the new year for many Cuban Americans will be one of "I'll see you next year in Cuba," and maybe they'll actually mean it.
+
+DEADLINE: When you were very young, what were you told about the Cuban regime and what happened there and in a way that you could understand it? blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid2' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; });
+
+LLAMAS: I saw it with my own eyes. I saw the rafter crisis. I saw families that would come from Cuba, and we would have cousins that would come in and my dad would take me and my brother to go visit them … They were incredibly thin. I have visual memories of cousins of mine being probably close to eight, nine, 10 years old, I can&#x2019;t remember exactly, walking up to their mother and still breastfeeding because they had no food.
+
+DEADLINE: You have shared that your family would regularly send Kool-Aid in greeting cards.
+
+LLAMAS: We used to do that so they wouldn't sort of find what you were sending, and so you would learn to send Lipton packets, Kool-Aid packets, soup packets, so they would have some type of nutrition. To this day, my mom is still sending clothes and money to Cuba. To this day, that still happens. A lot of the clothes of my kids and my brother&#x2019;s kids end up in Cuba. They get donated. We send them to my mom, and my mom sends them in a big package there so they can have fresh clothes.
+
+DEADLINE: What do you make of President Trump's quote that he just said in his press conference, that this [attack] should have been done a long time ago?
+
+LLAMAS: I cover this as an objective journalist. I think that I've heard presidents, and we've reported on presidents, saying similar things before in the past. President Obama went to Cuba hoping to usher in a new era, and there was a lot of hope then. And then nothing changed. And there have been a lot of Republican presidents that have used the same rhetoric, and nothing's changed. I personally don't have an opinion on the U.S. policy toward Cuba. I just report it out, but for a lot of the Cuban American community, they have been here before. They have seen this before, but they've never seen a military strike and that's what's different this time.
+
+I think what I bring, just like my other colleagues who are Cuban American, like Jose Diaz-Balart and Gabe Gutierrez, is that I can bring an infinite amount of context. I can bring a lifetime of context because I have not only reported on the story, I have lived the story. And so this is something that I studied. I took a college course at the University of Miami about Raul Castro, about Cuban American voters. I covered the Cuban American community. I've covered the refugee crisis here in Miami. I have covered President Trump. I've interviewed Nicol&#xE1;s Maduro in Venezuela. I've interviewed Secretary of State Marco Rubio about Cuba. So this is something that I would say has infinite context about, and I can provide that context because I've lived this story. I don't ever put my perspective on my reporting. And as quickly as I report that President Trump says, 'We want to free Cuba,' I'm also going to report that the Democrats are calling for his impeachment. Ro Khanna is calling for his impeachment because of this military strike. I'm there just to give the facts. Here are the facts. Here's what has happened over the last 68 years. Here's what both sides are saying, and here's what I can tell you has happened in the past.
+
+DEADLINE: What do you think is the biggest misperception about the situation right now?
+
+LLAMAS: I think the biggest misconception is that the military has now hit Cuba, that the Cuban government will just bow down to their knees and give up and the people will take over and will usher in a democratic transition. I would be incredibly shocked if that happens. It is very hard to turn a country that hasn't seen a democracy in more than 70 years and try to just introduce a democracy immediately. The people in Cuba, they need so many things, including food, including energy, including fuel, including human rights. And once you give them that, then you can hope that there is some kind of transition toward a democracy for them. But it is a long time away, and the Cuban government has shown that they are patient and they have withstood a lot. They have seen that country go from being prosperous to being what it is right now — which, to quote anybody who has studied Cuba, is a crippled state right now, a crippled economy right now, a place that cannot feed its population and a place where the agriculture has been decimated. Trade has been decimated. The power grid is from decades ago. Medical equipment there is from decades ago. I was speaking to somebody from the Cuban government, and they were explaining to me in a hospital how you may have one machine that is from Germany and another machine from Russia and they don't speak to each other. The machines don't work together. And it's just kind of mixing and matching all these different parts just to run the country. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-articleX-uid3' ) .setTargeting( 'pos', ["mid-articleX","mid-article","btf","300x251"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,366]]) .exemptFromSleep() ; });
+
+DEADLINE: Do you think there is a possibility of a refugee crisis?
+
+LLAMAS: You never know what could happen, and you never know what the Cuban government can do. More than a million people have left Cuba over the last three years. They've left any way they can. We haven't seen sort of a rafting or a smuggling crisis like we did in the 90s and then in the mid-2000s, where there was that smuggling crisis where people were coming over on fast boats. You don't &#x2014; you just don't have those resources anymore. There's no fuel in Cuba. There's nothing in Cuba. There's no food in Cuba. So to get up and try to leave the country right now would be very, very difficult, but you never know what could happen. You never know what the Cuban government could say if they sort of like in Mariel [in 1980], where they invited people to leave and told them they could leave, and that led to the Mariel refugee crisis.
+
+DEADLINE: Will you be making an attempt to get into Cuba and report from there?
+
+LLAMAS: I have tried for a very long time to report from Cuba. A very long time. I have been pretty much everywhere around Cuba, reporting on Cuba, but in Cuba, the closest I was able to get was with the U.S. Coast Guard. I was embedded with them when I was a local reporter here in Miami, and I was with them during an interdiction mission when they were stopping smugglers who were smuggling Cuban refugees into the country. And I was with them when they would stop these boats in the middle of the Florida Strait, international waters. [They] put a giant spotlight on them, and you just saw, 20, 30 people crammed in a very small boat, just in complete fear of what they were going through. I have tried to report to Cuba in many iterations at different points of my career, and I&#x2019;ve never been allowed in. But that could change. You never know.
+
+============================================================
+[2] Every Warner Bros. Movie That Coyote vs. Acme Made More Money Than
+Source: ComicBook.com | Status: expanded | Words: 861
+Published: 2026-12-28T20:17:00+00:00
+URL: https://comicbook.com/movies/feature/every-warner-bros-movie-that-coyote-vs-acme-made-more-money-than
+------------------------------------------------------------
+SUMMARY:
+The saga of Coyote vs. Acme is one of the most well-known stories to come out of Hollywood in recent years. Warner Bros. decided to shelve its already finished movie based on the iconic Looney Tunes franchise, with the studio instead claiming a tax loss of around $30 million. The film, which was originally set […]
+
+CONTENT / EXTRACTED DETAILS:
+&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google The saga of Coyote vs. Acme is one of the most well-known stories to come out of Hollywood in recent years. Warner Bros. decided to shelve its already finished movie based on the iconic Looney Tunes franchise, with the studio instead claiming a tax loss of around $30 million. The film, which was originally set to release in 2023, was pulled from the schedule in 2022 and was expected to remain unreleased indefinitely.
+
+Luckily, Ketchup Entertainment stepped up to the plate. After the small distributor's release of The Day the Earth Blew Up: A Looney Tunes Movie in 2025, Ketchup acquired the distribution rights for Coyote vs. Acme for around $50 million, meaning that the movie would finally see the light of day on August 28, 2026 (via Deadline ).
+
+Despite competing against the highest-grossing movie of the year, Spider-Man: Brand New Day , Coyote vs. Acme went on to be a moderate success. The film made $120.1 million against a budget of $70 million, meaning that Ketchup made money off of the release, and Warner Bros. may have as well had they released it. This is far better than many expected a Looney Tunes film to do in 2026, although the buzz surrounding the movie's development definitely boosted its box office.
+
+2026 has been an awful year for Warner Bros.'s box office, and ironically, Coyote vs. Acme outgrossed so many of its original studio's releases. The lowest-grossing movie that Warner Bros. distributed for a wide theatrical release in 2026 was They Will Kill You , which hit theaters on March 27, 2026. The film only made $19.4 million against its $20 million budget, meaning that it was a disappointment. The second-lowest-grossing release was The Bride! , which hit theaters on March 6, 2026, and only made $23.9 million against a budget of $80 million.
+
+Warner Bros.'s third lowest-grossing movie of the year was Digger , which has become one of the biggest box office bombs of all time. The film hit theaters on October 2, 2026, and made only $51.3 million against a budget of $125 million. The fourth lowest-grossing movie is Evil Dead Burn , which was released on July 10, 2026, and made only $72.4 million against a budget of $20 million, making it one of the few movies on this list that was actually profitable.
+
+Lee Cronin's The Mummy comes in fifth place; it was released on April 17, 2026, and made $90.6 million against a budget of $22 million. Then, the fifth-place film is The Cat in the Hat , which was released on November 6, 2026, and made $92.8 million against a budget of $86 million. The sixth and final Warner Bros. release that grossed less than Coyote vs. Acme is Practical Magic 2 , which hit theaters on September 10, 2026, and made $106.1 million against a budget of $75 million.
+
+Now, Coyote vs. Acme wasn't a smash hit, proving how rough a year that Warner Bros. has had. However, it is interesting to note that Warner Bros. had enough faith in these films to release them, yet they weren't willing to release Coyote vs. Acme themselves, leaving Ketchup Entertainment to pick up the slack.
+
+Looney Tunes is one of the most iconic properties in animation history, and it is shocking the extent to which Warner Bros. has mismanaged them over the past few decades. Throughout the '90s, extensive merchandising and projects like Space Jam made the characters seem like nothing more than advertisements, but at least they sold well. In the 2000s and 2010s, the franchise had an identity crisis, with Warner Bros. releasing the very meta movie Looney Tunes: Back in Action , the sci-fi series Duck Dodgers , and the incredibly odd, edgy superhero series Loonatics Unleashed . This led to a generation of kids who didn't know what Looney Tunes was supposed to be, as they weren't exposed to the classic animated shorts.
+
+The 2020s have featured a massive shift in the right direction, yet Warner Bros. keeps trying to sabotage it. Looney Tunes Cartoons finally saw more animated shorts get produced, while The Day the Earth Blew Up and Coyote vs. Acme featured the same type of humor as the original cartoons. However, Warner Bros. refused to release the first two projects itself, and it cancelled Bye Bye Bunny , a Looney Tunes musical feature that would have focused on the franchise's most iconic character and Warner Bros. Animation's mascot . The mismanagement of the Looney Tunes franchise is shocking, and as a longtime fan of the characters, it hurts to see how Warner Bros. has squandered the potential that the property has.
+
+Do you think that Coyote vs. Acme 's box office performance will change how Warner Bros. treats Looney Tunes ? Let us know on the ComicBook Forum !
+
+Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
+
+By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
+
+============================================================
+[3] Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101
 Source: Variety | Status: expanded | Words: 385
 Published: 2026-12-28T20:15:10+00:00
 URL: https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227
@@ -27,7 +129,7 @@ Along with her acting career, she was also a licensed speech pathologist, a voic
 In addition to her son, she is survived by her daughter, Nina; grandchildren Carissa and Brendon; and great-granddaughter Hazel. She was married to the late Edwin Brenner for about 20 years before their divorce.
 
 ============================================================
-[2] 'Harry Potter' TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days
+[4] 'Harry Potter' TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days
 Source: Deadline | Status: expanded | Words: 416
 Published: 2026-12-28T20:13:50+00:00
 URL: https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303
@@ -51,7 +153,7 @@ As often happens, the series is also providing a boost to the film franchise. HB
 This is a somewhat expected win for the series, considering early reports that the premiere reached the biggest UK audience for an HBO premiere in more than seven years. New episodes of the eight-episode season will debut on HBO and stream on HBO Max Sundays at 8 p.m. ET from January 3 through February 7.
 
 ============================================================
-[3] Sony Music Entertainment Japan Pulls Down AI Fan-Made 'Demon Slayer' Pic; Creator Cops To Borrowing "Characters That Aren't Mine"
+[5] Sony Music Entertainment Japan Pulls Down AI Fan-Made 'Demon Slayer' Pic; Creator Cops To Borrowing "Characters That Aren't Mine"
 Source: Deadline | Status: expanded | Words: 557
 Published: 2026-12-28T20:07:40+00:00
 URL: https://deadline.com/2026/12/demon-slayer-ai-fan-film-sony-pulled-1237259291
@@ -79,7 +181,7 @@ In a post yesterday, Ezjie, explained, "This is just a non-profit fan animation 
 The creator summed, "Totally get that AI isn't everyone's cup of tea, if it's not for you just scroll past, no hard feelings at all."
 
 ============================================================
-[4] Major Netflix Anime Officially Announces Season 3 Right After Its Epic Season 2 Finale
+[6] Major Netflix Anime Officially Announces Season 3 Right After Its Epic Season 2 Finale
 Source: ComicBook.com | Status: expanded | Words: 587
 Published: 2026-12-28T20:05:04+00:00
 URL: https://comicbook.com/anime/news/major-netflix-anime-officially-announces-season-3-right-after-its-epic-season-2-finale
@@ -105,13 +207,13 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[5] 'Harry Potter' HBO Series Hits a Record 46.8 Million Global Viewers in Three Days
+[7] 'Harry Potter' HBO Series Hits a Record 46.8 Million Global Viewers in Three Days
 Source: Variety | Status: expanded | Words: 559
 Published: 2026-12-28T20:03:47+00:00
 URL: https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154
 ------------------------------------------------------------
 SUMMARY:
-After receiving many positive reviews upon its debut, HBO's new "Harry Potter and the Philosopher's Stone" adaptation has scored another big win: The premiere reached 46.8 million crossplatform global viewers in its first three days of availability — a record for HBO and HBO Max, which also boasted "unprecedented subscriber acquisition, making it a historical […]
+After receiving many positive reviews upon its debut, HBO's new "Harry Potter and the Philosopher's Stone" adaptation has scored another big win: The Christmas day premiere reached 46.8 million crossplatform global viewers in its first three days of availability — a record for HBO and HBO Max, which also boasted "unprecedented subscriber acquisition, making it […]
 
 CONTENT / EXTRACTED DETAILS:
 After receiving many positive reviews upon its debut, HBO 's new " Harry Potter " adaptation has scored another big win: The premiere reached 46.8 million crossplatform global viewers in its first three days of availability &#x2014; a record for HBO and HBO Max , whih also boasted "unprecedented subscriber acquisition, making it a historical moment for HBO."
@@ -131,7 +233,7 @@ On Rotten Tomatoes , "Harry Potter" scored a 75% based on 28 reviews. Though lar
 Based on J.K. Rowling's books, "Harry Potter" is written by Francesca Gardiner, who serves as executive producer alongside director Mark Mylod; Rowling, Neil Blair and Ruth Kenley-Letts of Bront&#xEB; Film and TV; David Heyman of Heyday Films; Laura Neal; and Jon Brown. Warner Bros. Television is the studio.
 
 ============================================================
-[6] Luca Guadagnino Talks David Fincher’s A.I. Philosophy &#038; Reveals He Spent Two Years Developing DC’s ‘Sgt. Rock’
+[8] Luca Guadagnino Talks David Fincher’s A.I. Philosophy &#038; Reveals He Spent Two Years Developing DC’s ‘Sgt. Rock’
 Source: The Playlist | Status: summary_only | Words: 95
 Published: 2026-12-28T19:51:15+00:00
 URL: https://theplaylist.net/uca-guadagnino-david-fincher-ai-sgt-rock-20261228
@@ -143,7 +245,7 @@ CONTENT / EXTRACTED DETAILS:
 With “ Artificial ” now in theaters, Luca Guadagnino has inevitably found himself fielding questions about the ethics of artificial intelligence and its potential applications in filmmaking. And while the director respects the positions of fellow filmmakers David Fincher and David Cronenberg , he has little interest in adopting their approach. Speaking to The New Yorker while visiting a Constantin Brancusi exhibition, Guadagnino reflected on the relationship between artistic process and human creativity. Continue reading Luca Guadagnino Talks David Fincher’s A.I. Philosophy & Reveals He Spent Two Years Developing DC’s ‘Sgt. Rock’ at The Playlist.
 
 ============================================================
-[7] Aaron Taylor-Johnson Reacts To Robert Pattinson's James Bond Casting After Being Touted As Frontrunner: "A Brilliant Collaboration"
+[9] Aaron Taylor-Johnson Reacts To Robert Pattinson's James Bond Casting After Being Touted As Frontrunner: "A Brilliant Collaboration"
 Source: The Playlist | Status: summary_only | Words: 103
 Published: 2026-12-28T19:46:47+00:00
 URL: https://theplaylist.net/aaron-taylor-johnson-reacts-robert-pattinsons-james-bond-20261228
@@ -155,7 +257,7 @@ CONTENT / EXTRACTED DETAILS:
 For more than a couple of years leading up to the full real-deal auditioning process for " Bond 26 ", actor Aaron Taylor-Johnson was being touted by British tabloids and Hollywood trades alike as a "frontrunner" to play the next 007, only for his name to suddenly vanish when Amazon MGM Studios , director Denis Villeneuve and producers were on a true hunt for the next James Bond actor, leading to the hiring of Robert Pattinson in that coveted franchise role. Continue reading Aaron Taylor-Johnson Reacts To Robert Pattinson's James Bond Casting After Being Touted As Frontrunner: "A Brilliant Collaboration" at The Playlist.
 
 ============================================================
-[8] You Can Still Buy the Dune Sandworm Popcorn Bucket (Plus, Other Must-Have Merch)
+[10] You Can Still Buy the Dune Sandworm Popcorn Bucket (Plus, Other Must-Have Merch)
 Source: ComicBook.com | Status: expanded | Words: 668
 Published: 2026-12-28T19:44:35+00:00
 URL: https://comicbook.com/crate/crate-collectibles/news/best-dune-collectibles-merch
@@ -189,7 +291,7 @@ Two figures form the core of any Dune Funko collection. Paul Atreides appears as
 The best fandom clothing works even for people who miss the reference. Hot Topic's See the Future hoodie manages it with a sandy cream color and comes in sizes S to 3XL. Among the tees, choose the Lisan al-Gaib design for a deeper cut, since the name refers to the prophesied figure the Fremen believe Paul to be. The title logo shirt is the better choice for clean minimalism.
 
 ============================================================
-[9] MCU Fan Video Proves Avengers: Doomsday Would Be So Much Better With A Few Logical Story Changes
+[11] MCU Fan Video Proves Avengers: Doomsday Would Be So Much Better With A Few Logical Story Changes
 Source: ComicBook.com | Status: expanded | Words: 575
 Published: 2026-12-28T19:41:05+00:00
 URL: https://comicbook.com/movies/news/mcu-fan-video-proves-avengers-doomsday-would-be-so-much-better-with-a-few-logical-story-changes
@@ -219,7 +321,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[10] Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement
+[12] Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement
 Source: Variety | Status: expanded | Words: 429
 Published: 2026-12-28T19:34:01+00:00
 URL: https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222
@@ -243,7 +345,7 @@ While the original links on YouTube and X have been taken down, the fan film is 
 Sony Pictures released the first &#x201C;Demon Slayer&#x201D; film, &#x201C;Kimetsu No Yaiba Infinity Castle,&#x201D; in U.S. theaters on Sept. 15. The film opened to over $70 million domestically and went on to gross over $790 million worldwide.
 
 ============================================================
-[11] See Kat Dennings Hilariously Show Off Getting Drunk The Night 2 Broke Girls Got Cancelled
+[13] See Kat Dennings Hilariously Show Off Getting Drunk The Night 2 Broke Girls Got Cancelled
 Source: CinemaBlend | Status: expanded | Words: 164
 Published: 2026-12-28T19:30:06+00:00
 URL: https://www.cinemablend.com/television/see-kat-dennings-hilariously-show-off-getting-drunk-night-2-broke-girls-got-cancelled
@@ -259,7 +361,7 @@ The photo shows them drinking wine and eating pizza without any regrets as the p
 You can feel the friendship, and it makes me even more excited to see their reunion. The post also successfully had fans up in their feels, with several mourning their “comfort show,” and others hoping to see it return for a Season 7.
 
 ============================================================
-[12] 'Rose': Read The Screenplay That Transforms Sandra Hüller Into A 17th Century Soldier Defying Gender Conventions
+[14] 'Rose': Read The Screenplay That Transforms Sandra Hüller Into A 17th Century Soldier Defying Gender Conventions
 Source: Deadline | Status: expanded | Words: 890
 Published: 2026-12-28T19:30:00+00:00
 URL: https://deadline.com/2026/12/rose-script-read-the-screenplay-sandra-huller-movie-1237258881
@@ -303,7 +405,7 @@ For Braun, who was selected from more than 700 applicants for the role of Suzann
 Reflecting on Suzanna&#x2019;s own rebellion against the societal conventions imposed on women of the period, Braun added, &#x201C;She struggles with this: how much freedom can I take without losing everything?&#x201D;
 
 ============================================================
-[13] Emily Deschanel &#038; James Roday Rodriguez Star In Sarah Smick's 'Thoughts And Prayers' Inspired By Director's Palisades Fire Experience
+[15] Emily Deschanel &#038; James Roday Rodriguez Star In Sarah Smick's 'Thoughts And Prayers' Inspired By Director's Palisades Fire Experience
 Source: Deadline | Status: expanded | Words: 388
 Published: 2026-12-28T19:28:57+00:00
 URL: https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268
@@ -315,7 +417,7 @@ CONTENT / EXTRACTED DETAILS:
 EXCLUSIVE: Writer-director Sarah Smick has wrapped production on her second feature, Thoughts and Prayers , inspired by her real life during the Pacific Palisades fire . The pic stars Emily Deschanel ( Bones ), James Roday Rodriguez ( Psych ) and Emily Mitchell ( The Murder of JonBen&#xE9;t Ramsey ), with Alanna Ubach ( Euphoria ) and Colleen Camp ( Club Kid ), who also executive produced. Shot in and around the fire-ravaged Pacific Palisades with a local Los Angeles crew, the film takes place the day after Christmas as a mother (Deschanel) tries to break the news to her 8-year-old daughter (Mitchell) that she needs heart surgery in 48 hours. While her husband (Roday Rodriguez) tackles their dreaded insurance spreadsheet back at their rental, mother and daughter navigate the scorched streets of their one-time hometown in an after Hours-esque odyssey, eventually reuniting with him and returning to their empty lot together for the first time since the fire. Smick&#x2019;s husband, Ian Michaels, produced the film, and the story draws on their own family&#x2019;s ordeal. After an unexpected diagnosis, their young daughter underwent heart surgery, and just months later, the Palisades Fire reduced their home to a pile of ash. Deschanel has similarly personal ties to the material, having lost her childhood home in the blaze. "This isn&#x2019;t a film about the fire itself," says Smick. "It&#x2019;s about what comes after: processing the trauma and coming to terms with the terrifying uncertainty of life, with an if-I-don&#x2019;t-laugh-I&#x2019;ll-cry humor that makes us all feel less alone." "I really connected to this film since my parents lost everything in the Palisades Fire," says Deschanel. "The script&#x2019;s humor mixed with the overwhelming double-whammy of losing your home and facing your child&#x2019;s life-threatening health condition resonated with me and I am thrilled to work with writer/director Sarah Smick on this personal story." Deschanel is repped by Gersh and Principal Entertainment LA; Roday Rodriguez by CAA and Principal Entertainment LA; Mitchell by TalentWorks and Warden Talent; Ubach by Gersh and Margrit Polak Management; and Camp by Gersh. Smick and Michaels are repped by Sloane, Offer, Weber & Dern. Related Stories Casting Emily Deschanel, Ryder Allen, Carrie Brownstein & Nick Thune Among New Additions To Coming-Of-Age Dramedy 'Friend Thing' Casting Emily Deschanel To Lead NBC's Crime Drama Pilot From Dean Georgaris & John Fox
 
 ============================================================
-[14] I Want Jordan Peele And Keegan-Michael Key To Reunite For A Horror Film. What The Latter Thinks
+[16] I Want Jordan Peele And Keegan-Michael Key To Reunite For A Horror Film. What The Latter Thinks
 Source: CinemaBlend | Status: expanded | Words: 228
 Published: 2026-12-28T19:21:56+00:00
 URL: https://www.cinemablend.com/movies/i-want-jordan-peele-keegan-michael-key-reunion-horror-film-interview-2026
@@ -333,7 +435,7 @@ I actually appreciate this answer. It would be easy for the two to reunite simpl
 Anyone familiar with Key & Peele knows how effortlessly Key can shift between exaggerated comedy and something surprisingly unsettling. Some of their old sketches even flirted with horror , long before Peele made Get Out . Their last movie together was 2022's Wendell & Wild , which reunited them as the voices of two mischievous demons. Before that, they starred in 2016's Keanu , their last live-action movie together.
 
 ============================================================
-[15] Zelda Boss Teases How the Next Game in the Series Will Be Better Than Ocarina of Time Remake
+[17] Zelda Boss Teases How the Next Game in the Series Will Be Better Than Ocarina of Time Remake
 Source: ComicBook.com | Status: expanded | Words: 607
 Published: 2026-12-28T19:17:07+00:00
 URL: https://comicbook.com/gaming/news/zelda-game-new-switch-2-ocarina-of-time-remake-better-aonuma
@@ -359,7 +461,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[16] Jujutsu Kaisen Beats One Piece to Become the Most-Read Manga of 2026
+[18] Jujutsu Kaisen Beats One Piece to Become the Most-Read Manga of 2026
 Source: ComicBook.com | Status: expanded | Words: 593
 Published: 2026-12-28T18:57:59+00:00
 URL: https://comicbook.com/anime/feature/jujutsu-kaisen-beats-one-piece-to-become-the-most-read-manga-of-2026
@@ -385,7 +487,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[17] Former Variety Editor and Paramount Exec Peter Bart Working on Hollywood Memoir
+[19] Former Variety Editor and Paramount Exec Peter Bart Working on Hollywood Memoir
 Source: The Hollywood Reporter | Status: expanded | Words: 381
 Published: 2026-12-28T18:56:37+00:00
 URL: https://www.hollywoodreporter.com/business/business-news/peter-bart-memoir-future-in-hollywood-1236786421
@@ -409,7 +511,7 @@ The book's description makes it sound like it will include quite a bit of report
 "Bart traces the forces that dismantled the traditional studio system&#x2014;from corporate consolidation and blockbuster economics to mergers and the rise of 'content'&#x2014;before confronting Hollywood&#x2019;s next transformation," the description states. "As Netflix, YouTube, social media, and artificial intelligence reshape storytelling, Bart asks what happens to Hollywood and its storytellers in an entertainment world increasingly governed by technology and algorithms."
 
 ============================================================
-[18] Disney Crosses $6 Billion At Global Box Office In 2026
+[20] Disney Crosses $6 Billion At Global Box Office In 2026
 Source: The Playlist | Status: summary_only | Words: 124
 Published: 2026-12-28T18:56:25+00:00
 URL: https://theplaylist.net/disney-crosses-6-billion-at-global-box-office-in-2026-20261228
@@ -421,7 +523,7 @@ CONTENT / EXTRACTED DETAILS:
 While we're about to change over to 2027 this week, we still have a few 2026 stories to tell. One of those is Walt Disney Studios being the first studio to cross $6 billion dollars, surpassing Universal Pictures to become the top dog at the global box office. In an official milestone announcement from Disney, they're quick to cite that while " Avengers: Doomsday " has been doing the heavy lifting, crossing $1.5 billion on its own, other titles like " Toy Story 5 " ($1.149 billion), " The Devil Wears Prada 2 " ($693.5 million), and " Hoppers " ($390 million) helped push them across the finish line. Continue reading Disney Crosses $6 Billion At Global Box Office In 2026 at The Playlist.
 
 ============================================================
-[19] Marvel Keeps Trying to Make Teen Superteams Happen, but It Already Has One That Works
+[21] Marvel Keeps Trying to Make Teen Superteams Happen, but It Already Has One That Works
 Source: ComicBook.com | Status: expanded | Words: 1307
 Published: 2026-12-28T18:56:00+00:00
 URL: https://comicbook.com/comics/feature/marvel-keeps-trying-to-make-teen-superteams-happen-but-it-already-has-one-that-works
@@ -459,7 +561,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[20] Harry Potter Snuck In A Super Early Clue In The First Episode, And Fans Are Floored
+[22] Harry Potter Snuck In A Super Early Clue In The First Episode, And Fans Are Floored
 Source: CinemaBlend | Status: expanded | Words: 405
 Published: 2026-12-28T18:55:40+00:00
 URL: https://www.cinemablend.com/television/harry-potter-super-early-clue-first-episode-peter-pettigrew
@@ -481,7 +583,7 @@ I'd say it's possible it's just a random rat, but honestly, do rats scurry aroun
 Details like these are one of the things I'm most excited about this series, and I'm just as excited to see fan reactions to them. I also absolutely loved seeing the lit up does and stags projected on the walls and circling baby Harry in his bedroom.
 
 ============================================================
-[21] CNN’s Man in Cuba Has Been Preparing for Monday’s Attacks: “The Phone Rang And I Knew”
+[23] CNN’s Man in Cuba Has Been Preparing for Monday’s Attacks: “The Phone Rang And I Knew”
 Source: The Hollywood Reporter | Status: expanded | Words: 2032
 Published: 2026-12-28T18:52:11+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/cnn-patrick-oppmann-cuba-interview-trump-airstrikes-1236786397
@@ -537,7 +639,7 @@ It speaks to CNN that they they've maintained the bureau over the years, and tha
 That's the industry, and yet we're still here, and days like today just show that it's not something you can kind of flip a switch and start an operation from scratch. It's taken us years to improve things where you can be live around the clock and have communication. Even in years where I know money's tight, they continue to invest in that core reporting.
 
 ============================================================
-[22] Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50
+[24] Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50
 Source: Variety | Status: expanded | Words: 412
 Published: 2026-12-28T18:50:12+00:00
 URL: https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211
@@ -559,7 +661,7 @@ Carey celebrated her song&#x2019;s return to No. 1 in an Instagram post on Chris
 The song was originally released on Carey&#x2019;s &#x201C;Merry Christmas&#x201D; album in 1994 but the song did not top the Hot 100 until 25 years later with a three-week run in 2019. It has since become a chart-topping perennial, returning to the No. 1 spot every holiday season: for two weeks in 2020, three in 2021, four in 2022, two in 2023 and four each in 2024, 2025 and this year. The song's record of weeks at No. 1 was beaten earlier this year by Ella Langley's blockbuster "Choosin' Texas."
 
 ============================================================
-[23] I’m Pumped For The Thomas Crown Affair, But There Are SO Many Great Heist Movies Coming In 2027
+[25] I’m Pumped For The Thomas Crown Affair, But There Are SO Many Great Heist Movies Coming In 2027
 Source: CinemaBlend | Status: expanded | Words: 248
 Published: 2026-12-28T18:43:49+00:00
 URL: https://www.cinemablend.com/movies/pumped-for-the-thomas-crown-affair-there-many-great-heist-movies-coming-2027-michael-b-jordan-denzel-washington
@@ -575,7 +677,7 @@ There may be more than just these, but as I scanned through everything we know a
 Then comes The Thomas Crown Affair on March 5. This remake dropped its first full trailer a month ago, and it looks like everything I wanted. As I said, I adore the 1999 version, though I don’t love the original 1968 version starring Steve McQueen. This Michael B. Jordan flick looks like it takes most of its inspiration from the former, and that’s awesome. It also has a banger of a cast with Jordan, Adria Arjona, Kenneth Branagh , and Lily Gladstone.
 
 ============================================================
-[24] Travis Knight Says Laika Releasing 'Wildwood' Was "Very Scary" But The Success Has Been "Liberating" [Interview]
+[26] Travis Knight Says Laika Releasing 'Wildwood' Was "Very Scary" But The Success Has Been "Liberating" [Interview]
 Source: The Playlist | Status: summary_only | Words: 124
 Published: 2026-12-28T18:40:26+00:00
 URL: https://theplaylist.net/travis-knight-laika-releasing-wildwood-scary-success-liberating-interview-20261228
@@ -587,7 +689,7 @@ CONTENT / EXTRACTED DETAILS:
 After almost 16 years, Travis Knight has almost pushed "Wildwood" across the finish line. The acclaimed stop-motion animated feature first entered the filmmaker and studio CEO's orbit when Laika acquired the rights to Colin Meloy and Carson Ellis's in 2011. It took over a decade for Knight and his team to have the confidence they could tell the story justice from a technical standpoint. This past September, it debuted to rave reviews and so far has earned $56.4 million in the U.S., the studio's second-highest-grossing domestic film after "Coraline." And, unbeknownst to most moviegoers, Knight and Fathom Events essentially self-distributed the picture themselves. Continue reading Travis Knight Says Laika Releasing 'Wildwood' Was "Very Scary" But The Success Has Been "Liberating" [Interview] at The Playlist.
 
 ============================================================
-[25] Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101
+[27] Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101
 Source: The Hollywood Reporter | Status: expanded | Words: 686
 Published: 2026-12-28T18:33:59+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408
@@ -629,7 +731,7 @@ Brenner also was a &#x201C;cherished member&#x201D; of the L.A.-based Interact T
 &#x201C;As impressive as her artistic legacy was, it was Eve herself who captured our hearts,&#x201D; the company noted on Instagram. &#x201C;Her warmth, wit and sheer joy for life inspired us all. What a privilege it was to have shared the stage with her, and how fortunate we were to have had her in our lives.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-thr-article-mid-articleX-uid2' ) .setTargeting( 'pos', ["btf","mid-articleX","mid","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-articleX") .addSize([[300,250],[300,251],[620,350],[320,480],[620,366],[300,450],[4,4]]) .addSizeSupplement([[1030,590]]) .setLazyLoadMultiplier(2) .setClsOptimization("disable") ; });
 
 ============================================================
-[26] Boots Southerland, Legendary Western Actor, Dead at 80
+[28] Boots Southerland, Legendary Western Actor, Dead at 80
 Source: ComicBook.com | Status: expanded | Words: 555
 Published: 2026-12-28T18:31:05+00:00
 URL: https://comicbook.com/tv-shows/news/boots-southerland-legendary-western-actor-dead-at-80
@@ -655,7 +757,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] Pokemon Winds and Waves Leak Suggests Battles Could Look a Little Different
+[29] Pokemon Winds and Waves Leak Suggests Battles Could Look a Little Different
 Source: ComicBook.com | Status: expanded | Words: 530
 Published: 2026-12-28T18:27:58+00:00
 URL: https://comicbook.com/gaming/news/pokemon-winds-and-waves-leak-suggests-battles-could-look-a-little-different
@@ -683,7 +785,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[28] ‘Lord of the Rings’ Legend Ian McKellen Had 3 Perfect Words for the New Aragorn
+[30] ‘Lord of the Rings’ Legend Ian McKellen Had 3 Perfect Words for the New Aragorn
 Source: Collider | Status: summary_only | Words: 24
 Published: 2026-12-28T18:20:19+00:00
 URL: https://collider.com/jamie-dornan-lord-of-the-rings-hunt-for-gollum-advice-ian-mckellen
@@ -695,7 +797,7 @@ CONTENT / EXTRACTED DETAILS:
 Jamie Dornan reveals Ian McKellen’s heartfelt three-word message before filming as the new Aragorn in The Lord of the Rings: The Hunt for Gollum.
 
 ============================================================
-[29] ‘Wolf Cre3k’ Teaser Trailer: Outback Horror Franchise Returns This March
+[31] ‘Wolf Cre3k’ Teaser Trailer: Outback Horror Franchise Returns This March
 Source: The Playlist | Status: summary_only | Words: 90
 Published: 2026-12-28T18:19:20+00:00
 URL: https://theplaylist.net/wolf-cre3k-teaser-trailer-20261228
@@ -707,7 +809,7 @@ CONTENT / EXTRACTED DETAILS:
 " Wolf Creek " is back with the third installment, " Wolf Cre3k ," which is gearing up to debut in 2027, and a first-look teaser trailer has made its way online. John Jarratt is back in the role of serial killer Mick Taylor and is reunited with creator/director Greg McLean ("Rogue," "The Belko Experiment," "Jungle"), who also produces alongside Kristian Moliere ("The Babadook"), Bianca Martino ("The Darkness") and Jeremy Bolt ("Resident Evil," "Death Race"). Continue reading ‘Wolf Cre3k’ Teaser Trailer: Outback Horror Franchise Returns This March at The Playlist.
 
 ============================================================
-[30] Coming-of-Age Shows That Are Perfect From Beginning to End, Ranked
+[32] Coming-of-Age Shows That Are Perfect From Beginning to End, Ranked
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-28T18:17:27+00:00
 URL: https://collider.com/best-coming-of-age-tv-shows-ranked
@@ -719,7 +821,7 @@ CONTENT / EXTRACTED DETAILS:
 From One Tree Hill to Malcolm in the Middle and Stranger Things, these coming-of-age television series are perfect from beginning to end.
 
 ============================================================
-[31] HBO’s 'Harry Potter' Audience Score Surges After Apparent Review Bombing
+[33] HBO’s 'Harry Potter' Audience Score Surges After Apparent Review Bombing
 Source: The Hollywood Reporter | Status: expanded | Words: 636
 Published: 2026-12-28T18:15:36+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/hbo-harry-potter-audience-score-reviews-1236786383
@@ -747,7 +849,7 @@ U.S. ratings for the show aren't out yet, but some early viewership numbers from
 The next episode of Harry Potter and the Philosopher's Stone drops Sunday, Jan. 3.
 
 ============================================================
-[32] Emma Watson Has Just Graduated With Her Master’s. So What’s Her Latest Take On Acting Again?
+[34] Emma Watson Has Just Graduated With Her Master’s. So What’s Her Latest Take On Acting Again?
 Source: CinemaBlend | Status: expanded | Words: 244
 Published: 2026-12-28T18:14:29+00:00
 URL: https://www.cinemablend.com/movies/emma-watson-graduated-masters-latest-take-acting-again
@@ -769,7 +871,7 @@ Emma Watson also previously talked about acting last year. Here's one blunt comm
 In 2023, she also communicated having no regrets for stepping away from Hollywood to pursue life outside of acting. At the time, she also said she's “happy to sit and wait for the next right thing" when it comes to acting again.
 
 ============================================================
-[33] One Piece's New Reboot Should Restore One of the Anime's Biggest Sacrifices
+[35] One Piece's New Reboot Should Restore One of the Anime's Biggest Sacrifices
 Source: ComicBook.com | Status: expanded | Words: 606
 Published: 2026-12-28T18:14:00+00:00
 URL: https://comicbook.com/anime/feature/one-pieces-new-reboot-should-restore-one-of-the-animes-biggest-sacrifices
@@ -795,7 +897,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[34] 10 Miniseries Masterpieces You Can Finish in One Day, Ranked
+[36] 10 Miniseries Masterpieces You Can Finish in One Day, Ranked
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-28T18:12:19+00:00
 URL: https://collider.com/best-miniseries-binge-one-day-masterpieces-ranked
@@ -807,7 +909,7 @@ CONTENT / EXTRACTED DETAILS:
 Baby Reindeer, The Penguin, Adolescence, Unbelievable, and more make up our list of the best miniseries masterpieces you can binge in one day.
 
 ============================================================
-[35] Jonah Hill To Produce Lil Wayne Biopic For A24, ‘The Inspection’ Filmmaker Elegance Bratton To Write
+[37] Jonah Hill To Produce Lil Wayne Biopic For A24, ‘The Inspection’ Filmmaker Elegance Bratton To Write
 Source: The Playlist | Status: summary_only | Words: 90
 Published: 2026-12-28T18:11:52+00:00
 URL: https://theplaylist.net/jonah-hill-lil-wayne-biopic-a24-elegance-bratton-20261228
@@ -819,7 +921,7 @@ CONTENT / EXTRACTED DETAILS:
 Catching up with some news that got lost in the holiday shuffle. The music biopic boom is showing no signs of slowing down, and now one of the most influential rappers of the 21st century is apparently getting the A24 treatment. Jonah Hill is attached to produce a biopic about Lil Wayne , with filmmaker Elegance Bratton (“ The Inspection ,” “ By Any Means ”) writing the screenplay. Continue reading Jonah Hill To Produce Lil Wayne Biopic For A24, ‘The Inspection’ Filmmaker Elegance Bratton To Write at The Playlist.
 
 ============================================================
-[36] ‘Dig’ Renewed For Season 2 At Peacock
+[38] ‘Dig’ Renewed For Season 2 At Peacock
 Source: Deadline | Status: expanded | Words: 435
 Published: 2026-12-28T18:00:00+00:00
 URL: https://deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145
@@ -847,7 +949,7 @@ Schur serves as showrunner alongside J.J. Philbin and the pair exec produce alon
 &#x201C;We are thrilled that audiences have responded to this unique workplace comedy which hilariously and authentically explores female friendships,&#x201D; added Lisa Katz, President, Scripted Content, NBC & Peacock. &#x201C;We&#x2019;re so grateful to Amy, Mike, J.J., Morgan and all of the cast, writers, producers and crew who made it possible.&#x201D;
 
 ============================================================
-[37] 'Dig' Unearths Second Season Renewal at Peacock
+[39] 'Dig' Unearths Second Season Renewal at Peacock
 Source: The Hollywood Reporter | Status: expanded | Words: 409
 Published: 2026-12-28T18:00:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/dig-renewed-season-2-peacock-1236786368
@@ -875,7 +977,7 @@ Added Schur and Philbin, "We're thrilled to make another season of &#x2018;Dig&#
 Dig logged two weeks among Nielsen's top 10 original streaming series, totaling 774 million minutes of viewing over that span. Its premiere week drew 495 million viewing minutes, a solid total for a first-year comedy.
 
 ============================================================
-[38] Amy Poehler’s Peacock Comedy 'Dig' Renewed for Season 2
+[40] Amy Poehler’s Peacock Comedy 'Dig' Renewed for Season 2
 Source: Variety | Status: expanded | Words: 444
 Published: 2026-12-28T18:00:00+00:00
 URL: https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914
@@ -901,7 +1003,7 @@ Poehler is an EP on &#x201C;Dig,&#x201D; along with co-showrunners Schur and Phi
 Universal TV is the studio behind &#x201C;Dig,&#x201D; which is produced by Fremulon, Paper Kite, Duck Duck Films, Dunshire, 3 Arts and Ocean Avenue.
 
 ============================================================
-[39] 'Harry Potter': Kit Harington Says JK Rowling's Anti-Trans Controversy "Requires A Lot Of Compassion" &#038; "Nuance"
+[41] 'Harry Potter': Kit Harington Says JK Rowling's Anti-Trans Controversy "Requires A Lot Of Compassion" &#038; "Nuance"
 Source: The Playlist | Status: summary_only | Words: 119
 Published: 2026-12-28T17:46:34+00:00
 URL: https://theplaylist.net/harry-potter-kit-harington-jk-rowling-20261228
@@ -913,7 +1015,7 @@ CONTENT / EXTRACTED DETAILS:
 JK Rowling has made it public that the money she is earning from the " Harry Potter " reboot series would be used for the authors' push toward funding political action, policies, and politicians in the United Kingdom with the goal of harming the trans community, which has led a stream of fans to boycott the HBO Max series and forgo their participation in the franchise (leading Universal Studios to push a really tasteless ad called " Super Fans " trying to coax the LGBTQ+ community to attend the "Harry Potter" park and to get over Rowling's bigotry). Continue reading 'Harry Potter': Kit Harington Says JK Rowling's Anti-Trans Controversy "Requires A Lot Of Compassion" & "Nuance" at The Playlist.
 
 ============================================================
-[40] Forget ‘The Wire,’ Netflix’s Best Crime Thriller Is the Perfect Binge Before Season 3
+[42] Forget ‘The Wire,’ Netflix’s Best Crime Thriller Is the Perfect Binge Before Season 3
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-28T17:45:11+00:00
 URL: https://collider.com/the-wire-replacement-series-netflix-blood-coast-january-2027
@@ -925,7 +1027,7 @@ CONTENT / EXTRACTED DETAILS:
 Netflix’s French crime thriller Blood Coast follows a rogue police squad in Marseille. Here’s why it’s worth catching up before Season 3.
 
 ============================================================
-[41] AMC Clocks 6.2M+ Admissions Over Christmas Frame, Best Attendance Since 2019
+[43] AMC Clocks 6.2M+ Admissions Over Christmas Frame, Best Attendance Since 2019
 Source: Deadline | Status: expanded | Words: 545
 Published: 2026-12-28T17:45:00+00:00
 URL: https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220
@@ -949,7 +1051,7 @@ Adam Aron, Chairman and CEO of AMC Entertainment, beamed, "What an extraordinary
 The biggest Christmas weekend record at the domestic box office continues to be owned by Dec. 25-27, 2015 which minted $296.7M. In addition, the biggest Christmas Day as the North American B.O. still belongs to 2015 with $103.5M; that's when Disney/Lucasfilm's Star Wars: The Force Awakens dominated the box office.
 
 ============================================================
-[42] 'One Night in Idaho' Season 2 Wasn't Supposed to Happen — Not Now at Least
+[44] 'One Night in Idaho' Season 2 Wasn't Supposed to Happen — Not Now at Least
 Source: The Hollywood Reporter | Status: expanded | Words: 831
 Published: 2026-12-28T17:45:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/one-night-in-idaho-season-2-catching-a-killer-interview-1236782224
@@ -995,7 +1097,7 @@ King says she would have that chat as well, but it feels unlikely.
 One Night in Idaho: The College Murders and One Night in Idaho: Catching a Killer , from Amazon/MGM, Paramount, Liz Garbus' Story Syndicate and others, are available to stream on Prime Video.
 
 ============================================================
-[43] I Would Have Loved To See One Thing From David Boreanaz’s Scrapped Buffy Reboot
+[45] I Would Have Loved To See One Thing From David Boreanaz’s Scrapped Buffy Reboot
 Source: CinemaBlend | Status: expanded | Words: 291
 Published: 2026-12-28T17:44:37+00:00
 URL: https://www.cinemablend.com/television/one-thing-from-david-boreanaz-scrapped-buffy-reboot
@@ -1013,7 +1115,7 @@ Well, color me intrigued. While David Boreanaz hadn't been confirmed to return a
 Sarah Michelle Gellar said that Buffy: New Sunnydale was scrapped because of a Hulu exec who wasn't a fan of the show, which makes the entire situation all the more maddening for fans. Clearly the fandom is still invested, as are the actors who brought the original show to life. So what was David Boreanaz's pitch for Angel?
 
 ============================================================
-[44] The 48 Hrs. Scene Eddie Murphy Performed That Convinced The Director He Was A Superstar: ‘We’re Rich’
+[46] The 48 Hrs. Scene Eddie Murphy Performed That Convinced The Director He Was A Superstar: ‘We’re Rich’
 Source: CinemaBlend | Status: expanded | Words: 358
 Published: 2026-12-28T17:40:57+00:00
 URL: https://www.cinemablend.com/movies/eddie-murphy-48-hrs-scene-convinced-director-he-was-superstar
@@ -1031,7 +1133,7 @@ As an Eddie Murphy fan, I certainly won’t argue with the assertion that the ac
 Fans may not be surprised to hear that Murphy’s behind-the-scenes contributions to Hill’s film aren’t limited to the bar segment. Hill also credited the former stand-up comedian for saving Reggie’s introduction scene from being “dull.” After Hill suggested Murphy make some kind of noise to liven up the first scene of Reggie in prison, the actor decided to sing “Roxanne” by The Police. It ultimately worked and, thanks to Murphy (and the producers for securing the rights to the song, of course), the scene works perfectly.
 
 ============================================================
-[45] New LEGO Star Wars Report Reveals Multiple Sets Planned to Release in 2028
+[47] New LEGO Star Wars Report Reveals Multiple Sets Planned to Release in 2028
 Source: ComicBook.com | Status: expanded | Words: 535
 Published: 2026-12-28T17:40:32+00:00
 URL: https://comicbook.com/collectibles/news/lego-star-wars-sets-new-2028-report
@@ -1053,7 +1155,7 @@ As for when we might hear more about these potential LEGO Star Wars models, it l
 What do you think about these new LEGO Star Wars sets that could be launching in 2028? And which other Star Wars moments are you still hoping to see receive LEGO iterations in the future? Be sure to let me know down in the comments.
 
 ============================================================
-[46] Alan Ritchson’s Long-Running Military Thriller Is Officially Climbing Streaming Charts
+[48] Alan Ritchson’s Long-Running Military Thriller Is Officially Climbing Streaming Charts
 Source: Collider | Status: summary_only | Words: 21
 Published: 2026-12-28T17:40:11+00:00
 URL: https://collider.com/reacher-alan-ritchson-prime-video-streaming-success-december-2026
@@ -1065,7 +1167,7 @@ CONTENT / EXTRACTED DETAILS:
 Alan Ritchson's hit military thriller Reacher is climbing the streaming charts again, months after its fourth season premiered on Prime Video.
 
 ============================================================
-[47] 5 Justice League Costumes DC Really Needs to Update in 2027
+[49] 5 Justice League Costumes DC Really Needs to Update in 2027
 Source: ComicBook.com | Status: expanded | Words: 1137
 Published: 2026-12-28T17:35:00+00:00
 URL: https://comicbook.com/comics/list/5-justice-league-costumes-dc-really-needs-to-update-in-2027
@@ -1101,38 +1203,6 @@ Which Justice Leaguer do you think needs a design overhaul? Let us know in the c
 Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
 
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
-
-============================================================
-[48] Robert Downey Jr. (And Guy Ritchie) Were Finally Asked About Another Sherlock Holmes Sequel
-Source: CinemaBlend | Status: expanded | Words: 334
-Published: 2026-12-28T17:24:58+00:00
-URL: https://www.cinemablend.com/movies/robert-downey-jr-guy-ritchie-finally-asked-about-another-sherlock-holmes-sequel
-------------------------------------------------------------
-SUMMARY:
-Could the long-awaited threequel happen?
-
-CONTENT / EXTRACTED DETAILS:
-Sherlock Holmes is a character that's fascinated audiences for many years now, and he's gotten a number of book to screen adaptations as a result. While recent addition include Benedict Cumberbatch 's TV show (which is streaming with a Disney+ subscription ) and the Enola Holmes movies (which require a Netflix subscription ), there are still fans who want to see Robert Downey Jr. get a threequel as the beloved detective. It's unclear if that'll ever happen, but both RDJ and director Guy Ritchie have spoke about that possibility in the last year.
-
-Fresh off his Iron Man comeback, RDJ brought this signature charisma and wit to the role of Sherlock Holmes. He crushed it in the 2009 movie and its sequel, but has been away from the role for a number of years. In an interview with The Associated Press earlier this year he was asked if the threequel will ever happen, responding with:
-
-The "she" that the Oscar-winning actor is talking about is none other than his wife Susan Downey, who was a producer on the first two Sherlock Holmes movies. While RDJ doesn't seem opposed to returning to the role, it sounds like the power is ultimately out of his hands. Still, there are moviegoers who are hoping that the third movie eventually happens sometime in the future.
-
-Filmmaker Guy Ritchie helmed both of the Sherlock Holmes movies, so what does he think about the possibility of getting back behind the camera for a threequel? During an interview with Collider , the Aladdin director gushed about the chance to make the franchise into a full-blown trilogy, offering:
-
-Honestly, points were made. Downey's career has been thriving for decades now, partly thanks to his acclaimed tenure in the MCU. While he's returned to the shared universe as Doctor Doom in Avengers: Doomsday , there are plenty of moviegoers who would likely love to see him solving mysteries and kicking ass in a third Sherlock Holmes film. So make it happen, you cowards!
-
-============================================================
-[49] Sylvester Stallone Is Officially Kicking ‘NCIS’ Out of Its Tuesday Night Timeslot on CBS
-Source: Collider | Status: summary_only | Words: 23
-Published: 2026-12-28T17:20:11+00:00
-URL: https://collider.com/ncis-tuesday-night-schedule-change-sylvester-stallone-cbs
-------------------------------------------------------------
-SUMMARY:
-Sylvester Stallone and Melissa McCarthy are taking over NCIS’ usual Tuesday night timeslot on CBS as the network shakes up its January schedule.
-
-CONTENT / EXTRACTED DETAILS:
-Sylvester Stallone and Melissa McCarthy are taking over NCIS’ usual Tuesday night timeslot on CBS as the network shakes up its January schedule.
 
 ============================================================
 [50] Reality TV Star Sbahle Mpisane Found Stabbed to Death on Christmas Eve
