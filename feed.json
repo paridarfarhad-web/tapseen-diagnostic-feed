@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-28T19:52:24.414Z"
+    "updated_at": "2026-12-28T20:04:14.678Z"
   },
   "articles": [
+    {
+      "id": "a2b4514f-5bef-4751-bf9b-d581086e7e41",
+      "title": "'Harry Potter' HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+      "summary": "After receiving many positive reviews upon its debut, HBO's new \"Harry Potter\" adaptation has scored another big win: The premiere reached 46.8 million crossplatform global viewers in its first three days of availability — a record for HBO and HBO Max, whih also boasted \"unprecedented subscriber acquisition, making it a historical moment for HBO.\" That […]",
+      "content": "After receiving many positive reviews upon its debut, HBO 's new \" Harry Potter \" adaptation has scored another big win: The premiere reached 46.8 million crossplatform global viewers in its first three days of availability &#x2014; a record for HBO and HBO Max , whih also boasted \"unprecedented subscriber acquisition, making it a historical moment for HBO.\"\n\nThat total comes from a combination of Nielsen's measurement of viewers who tuned into HBO's cable channel plus Skydance's own tally of streams on HBO Max. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Taylor Swift Makes Surprise Appearance at Academy and Chanel Women's Luncheon in Los Angeles ’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’\n\n&#x201C;The embrace of this story across the world exceeded even our highest expectations. Mark, Francesca and the entire team dove deep into the remarkable work of J.K. Rowling and delivered. We cannot wait for fans to see what&#x2019;s to come,&#x201D; said Casey Bloys, Co-Chair and Chief Content Officer of Skydance Direct-to-Consumer.\n\nThough the appeal of \"Harry Potter\" to children as well as adults gives it a broader target audience than more mature franchises, the new series would best be compared to \"House of the Dragon,\" the \"Game of Thrones\" prequel series that, within HBO's slate, most closely rivals \"Harry Potter\" in terms of budget and IP recognition. In the summer, \"House of the Dragon\" Season 3 opened with 21.5 million global viewers &#x2014; 62.5% below the \"Harry Potter\" premiere &#x2014;&#xA0;and closed with 21 million.\n\nThough smaller in budget and scope, other recent franchise titles (for which stats are only available in terms of U.S. viewers, not global viewers like \"Harry Potter\") include the DC series \"Lanterns,\" which opened with 9.3 million global viewers and concluded with a high of 10.5 million in the fall; \"Game of Thrones\" prequel \"A Knight of the Seven Kingdoms,\" which closed its first season with 9.5 million viewers in February; and \"It: Welcome to Derry,\" which debuted with 5.7 million viewers and finished with 6.5 million viewers last December. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nHigh-performing HBO/HBO Max titles also include \"The Pitt,\" which closed its second season with 9.7 million U.S. viewers in April, and \"Euphoria,\" which hit 8.7 million U.S. viewers with its series finale in June.\n\nOn Rotten Tomatoes , \"Harry Potter\" scored a 75% based on 28 reviews. Though largely positive, critics' opinions ran the gamut . For example, Variety 's Aramide Tinubu wrote that \"Harry Potter\" is &#x201C;gorgeously textured and immensely detailed&#x201D; and demonstrates that \"even the most well-known stories can feel fresh and original\"; by contrast, IndieWire's review posits that \"the series feels so focused on recreation that it&#x2019;s forgotten how to create\" and that \"nothing about the introductory episodes… suggests any real magic is waiting to be uncovered.\"\n\nBased on J.K. Rowling's books, \"Harry Potter\" is written by Francesca Gardiner, who serves as executive producer alongside director Mark Mylod; Rowling, Neil Blair and Ruth Kenley-Letts of Bront&#xEB; Film and TV; David Heyman of Heyday Films; Laura Neal; and Jon Brown. Warner Bros. Television is the studio.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154",
+      "published_at": "2026-12-28T20:03:47+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin_314116.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 559,
+      "extracted_at": "2026-12-28T20:03:57.987395+00:00",
+      "updated_at": "2026-12-28T20:03:57.987395+00:00"
+    },
     {
       "id": "27759326-6a7b-46f2-b362-6f8afc0f7f3e",
       "title": "Luca Guadagnino Talks David Fincher’s A.I. Philosophy &#038; Reveals He Spent Two Years Developing DC’s ‘Sgt. Rock’",
@@ -70,8 +85,8 @@
     },
     {
       "id": "dd6bfcc0-d797-4226-aa1b-b5cb269870c8",
-      "title": "Sony Pictures Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
-      "summary": "Sony Pictures pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a fan-made imagining of the “Sunrise Countdown” arc of the highly popular “Demon Slayer” movie and manga series. […]",
+      "title": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+      "summary": "Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a fan-made imagining of the “Sunrise Countdown” arc of the highly popular “Demon Slayer” movie and […]",
       "content": "Sony Pictures pulled down a viral 103-minute AI &#x201C; Demon Slayer &#x201D; movie, which the creator said took five days and roughly $2,000 worth of credits to make.\n\nThe film, which was posted on X on Dec. 26, is a fan-made imagining of the &#x201C;Sunrise Countdown&#x201D; arc of the highly popular &#x201C;Demon Slayer&#x201D; movie and manga series. The final chapters, which are meant to be the conclusion to the long-running franchise, are out in manga form, but have yet to be adapted into film. The creator, who goes by Ezjie on X, said they made the film &#x201C;for fun while we wait for the official movies.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Emma Watson Earns Master's Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’ ‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: 'It Would Be Great'\n\nSony Pictures did not immediately respond to a request for comment.\n\n&#x201C;I made the entire 'Demon Slayer Sunrise Countdown' finale into a 103-minute movie by myself,&#x201D; they wrote in the X post announcing the project . &#x201C;No team, took about 5 days and nearly 200k credits with Kling 4.5, Antigravity, Claude and original music made in Suno. 1,519 generated clips in total, and that's not even counting all the failed runs. Full Japanese voice acting and EN/JP subs.&#x201D;\n\nIn a follow-up post , they added, &#x201C;This is purely a non-profit fan animation bringing the manga finale to life for fun while we wait for the official movies (and I'll be in the theater day one just like everyone else). Nothing AI makes will ever replace real hand-drawn animation or the amazing work of real artists. Really grateful for all the love from most of you, and to anyone who isn't into AI stuff, I totally respect that too, feel free to just scroll past. Peace and love to all 'Demon Slayer' fans!&#x201D;\n\nWhile the original links on YouTube and X have been taken down, the fan film is still available to watch through reuploads on YouTube. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nSony Pictures released the first &#x201C;Demon Slayer&#x201D; film, &#x201C;Kimetsu No Yaiba Infinity Castle,&#x201D; in U.S. theaters on Sept. 15. The film opened to over $70 million domestically and went on to gross over $790 million worldwide.",
       "source": "Variety",
       "source_url": "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222",
@@ -80,8 +95,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 429,
-      "extracted_at": "2026-12-28T19:35:56.438214+00:00",
-      "updated_at": "2026-12-28T19:35:56.438214+00:00"
+      "extracted_at": "2026-12-28T19:55:59.577533+00:00",
+      "updated_at": "2026-12-28T19:55:59.577533+00:00"
     },
     {
       "id": "b618f54d-2643-43bd-a232-007492c65555",
@@ -115,8 +130,8 @@
     },
     {
       "id": "43b75b0e-60e3-4738-bffa-a9cd05fb37c1",
-      "title": "Emily Deschanel &#038; James Roday Rodriguez Set Sarah Smick's 'Thoughts And Prayers' Inspired By Director's Palisades Fire Experience",
-      "summary": "EXCLUSIVE: Writer-director Sarah Smick has wrapped production on her second feature, Thoughts and Prayers, inspired by her real life during the Pacific Palisades fire. The pic stars EmilyDeschanel (Bones), James Roday Rodriguez (Psych) and Emily Mitchell (The Murder ofJonBenét Ramsey), with Alanna Ubach (Euphoria) and Colleen Camp (Club Kid), who alsoexecutive produced. Shot in and […]",
+      "title": "Emily Deschanel &#038; James Roday Rodriguez Star In Sarah Smick's 'Thoughts And Prayers' Inspired By Director's Palisades Fire Experience",
+      "summary": "EXCLUSIVE: Writer-director Sarah Smick has wrapped production on her second feature, Thoughts and Prayers, inspired by her real life during the Pacific Palisades fire. The pic stars Emily Deschanel (Bones), James Roday Rodriguez (Psych) and Emily Mitchell (The Murder of JonBenét Ramsey), with Alanna Ubach (Euphoria) and Colleen Camp (Club Kid), who also executive produced. […]",
       "content": "EXCLUSIVE: Writer-director Sarah Smick has wrapped production on her second feature, Thoughts and Prayers , inspired by her real life during the Pacific Palisades fire . The pic stars Emily Deschanel ( Bones ), James Roday Rodriguez ( Psych ) and Emily Mitchell ( The Murder of JonBen&#xE9;t Ramsey ), with Alanna Ubach ( Euphoria ) and Colleen Camp ( Club Kid ), who also executive produced. Shot in and around the fire-ravaged Pacific Palisades with a local Los Angeles crew, the film takes place the day after Christmas as a mother (Deschanel) tries to break the news to her 8-year-old daughter (Mitchell) that she needs heart surgery in 48 hours. While her husband (Roday Rodriguez) tackles their dreaded insurance spreadsheet back at their rental, mother and daughter navigate the scorched streets of their one-time hometown in an after Hours-esque odyssey, eventually reuniting with him and returning to their empty lot together for the first time since the fire. Smick&#x2019;s husband, Ian Michaels, produced the film, and the story draws on their own family&#x2019;s ordeal. After an unexpected diagnosis, their young daughter underwent heart surgery, and just months later, the Palisades Fire reduced their home to a pile of ash. Deschanel has similarly personal ties to the material, having lost her childhood home in the blaze. \"This isn&#x2019;t a film about the fire itself,\" says Smick. \"It&#x2019;s about what comes after: processing the trauma and coming to terms with the terrifying uncertainty of life, with an if-I-don&#x2019;t-laugh-I&#x2019;ll-cry humor that makes us all feel less alone.\" \"I really connected to this film since my parents lost everything in the Palisades Fire,\" says Deschanel. \"The script&#x2019;s humor mixed with the overwhelming double-whammy of losing your home and facing your child&#x2019;s life-threatening health condition resonated with me and I am thrilled to work with writer/director Sarah Smick on this personal story.\" Deschanel is repped by Gersh and Principal Entertainment LA; Roday Rodriguez by CAA and Principal Entertainment LA; Mitchell by TalentWorks and Warden Talent; Ubach by Gersh and Margrit Polak Management; and Camp by Gersh. Smick and Michaels are repped by Sloane, Offer, Weber & Dern. Related Stories Casting Emily Deschanel, Ryder Allen, Carrie Brownstein & Nick Thune Among New Additions To Coming-Of-Age Dramedy 'Friend Thing' Casting Emily Deschanel To Lead NBC's Crime Drama Pilot From Dean Georgaris & John Fox",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268",
@@ -125,8 +140,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 388,
-      "extracted_at": "2026-12-28T19:29:55.238392+00:00",
-      "updated_at": "2026-12-28T19:29:55.238392+00:00"
+      "extracted_at": "2026-12-28T19:59:57.45202+00:00",
+      "updated_at": "2026-12-28T19:59:57.45202+00:00"
     },
     {
       "id": "c1fe73b5-1585-4ce1-ab6b-9980a69a58b5",
@@ -727,21 +742,6 @@
       "word_count": 640,
       "extracted_at": "2026-12-28T17:01:49.710786+00:00",
       "updated_at": "2026-12-28T17:01:49.710786+00:00"
-    },
-    {
-      "id": "65e68c72-e74c-45d5-90e8-3392c2399f48",
-      "title": "‘Digger’ Exclusive Extended Preview: Tom Cruise Grapples With Grief &#038; Inconvenient Truths",
-      "summary": "One of the year’s biggest, boldest, and most divisive cinematic swings, Alejandro G. Iñárritu’s “ Digger ” also features one of the most uncharacteristic performances of Tom Cruise’s career. An absurdist disaster comedy about an obscenely wealthy oil tycoon confronting an ecological catastrophe of his own making, the film arrives on Digital tomorrow, December 29, courtesy of Warner Bros. Home Entertainment . And to mark the occasion, The Playlist has an exclusive extended preview of the film. Continue reading ‘Digger’ Exclusive Extended Preview: Tom Cruise Grapples With Grief &#038; Inconvenient Truths at The Playlist.",
-      "content": "One of the year’s biggest, boldest, and most divisive cinematic swings, Alejandro G. Iñárritu’s “ Digger ” also features one of the most uncharacteristic performances of Tom Cruise’s career. An absurdist disaster comedy about an obscenely wealthy oil tycoon confronting an ecological catastrophe of his own making, the film arrives on Digital tomorrow, December 29, courtesy of Warner Bros. Home Entertainment . And to mark the occasion, The Playlist has an exclusive extended preview of the film. Continue reading ‘Digger’ Exclusive Extended Preview: Tom Cruise Grapples With Grief &#038; Inconvenient Truths at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/digger-exclusive-extended-preview-tom-cruise-alejandro-inarritu-20261228",
-      "published_at": "2026-12-28T17:00:00+00:00",
-      "image_url": "https://www.youtube.com/embed/RX0R-0O8dXo",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 94,
-      "extracted_at": "2026-12-28T17:03:49.910247+00:00",
-      "updated_at": "2026-12-28T17:03:49.910247+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
