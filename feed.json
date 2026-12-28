@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-28T14:12:01.853Z"
+    "updated_at": "2026-12-28T14:32:01.564Z"
   },
   "articles": [
+    {
+      "id": "9e2428a2-a996-4554-88ce-07e58c739538",
+      "title": "I Wondered Why Harry Potter Had THAT Opening Scene. What The Director Says",
+      "summary": "The new show definitely started off with a bang.",
+      "content": "Minor spoilers ahead for the season premiere of Harry Potter and the Philosopher's Stone .\n\nThe Season 1 premiere of the Harry Potter show offered an early entrance of Hermione and Ron , but also showed us the chilling night where the title character's parents were murdered by You-Know-Who. The scene starts off with muggles celebrating Halloween, with one young kid coming face to face with The Dark Lord. It's an intriguing pivot from the source material, and in a conversation with EW , director Mark Mylod expalined why writer, showrunner, and executive producer Francesca Gardiner wanted to open the show in this way. In his words:\n\nHonestly, this makes a great deal of sense. Voldemort murdering James and Lilly and failing to kill Harry is truly what sets the entire story of the Potter franchise into life. And while we'll be getting plenty of lighter fair throughout The Philosopher's Stone , this cold open set up the darker story to come, and the high stakes of He-Who-Must-Not-Be-Named.\n\nWhile Voldemort was in a shadow during this opening scene, he was still an intimidating force. Fans are eager to see what actor gets to play Voldemort, in the live-action series, and how he compared to what Ralph Fiennes does in the films. Of course, fans of the books and movies know that he doesn't full rise until The Goblet of Fire, so we might have to be patient.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/why-harry-potter-had-that-opening-scene-what-the-director-says-voldemort",
+      "published_at": "2026-12-28T14:29:32+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/268BBqdqLvxQcGekob8q4m-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 237,
+      "extracted_at": "2026-12-28T14:31:42.942302+00:00",
+      "updated_at": "2026-12-28T14:31:42.942302+00:00"
+    },
     {
       "id": "2edb220e-86e4-4c5b-8657-df9506725ce7",
       "title": "Joe Russo Teases 'Doomsday' Post-Credit Scene Means \"High Fantasy\" &#038; \"Big Swing\" For 'Avengers: Secret Wars'",
@@ -727,21 +742,6 @@
       "word_count": 755,
       "extracted_at": "2026-12-28T04:09:19.207515+00:00",
       "updated_at": "2026-12-28T04:09:19.207515+00:00"
-    },
-    {
-      "id": "30837dbd-0052-4bde-bb21-6b766e41486c",
-      "title": "23 Years Later, 'Finding Nemo's Best Quote Remains the Greatest in Disney History",
-      "summary": "A single character in the Pixar classic Finding Nemo defined the Disney legacy with a great quote.",
-      "content": "A single character in the Pixar classic Finding Nemo defined the Disney legacy with a great quote.",
-      "source": "Collider",
-      "source_url": "https://collider.com/best-disney-quote-all-time-finding-nemo",
-      "published_at": "2026-12-28T03:59:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 17,
-      "extracted_at": "2026-12-28T06:35:24.928735+00:00",
-      "updated_at": "2026-12-28T06:35:24.928735+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
