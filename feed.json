@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-28T22:46:24.434Z"
+    "updated_at": "2026-12-28T23:00:24.694Z"
   },
   "articles": [
+    {
+      "id": "753f95fa-d99c-459c-99ab-f259c19c40ac",
+      "title": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
+      "summary": "He played Private/Colonel Leslie Dancer on the mockumentary sitcom from 2015 to 2016.",
+      "content": "Daniel Lillford, best known for playing Private/Colonel Leslie Dancer on the Canadian mockumentary sitcom Trailer Park Boys , died on Dec. 25.\n\nThe show announced his death on its official Instagram, writing , \"Daniel 'Private Dancer' Lillford sadly passed away at his home on Christmas Day, surrounded by his family. Sending love from Sunnyvale to his family and friends. Rest easy, soldier.\"\n\nHis cause of death wasn't immediately available. The Hollywood Reporter has reached out to his rep for more details. Related Stories Movies Craig Baldwin, Influential Collage Filmmaker, Dies at 74 TV Marlin \"Boots\" Southerland, 'Yellowstone' Actor, Dies at 80\n\nIn August, the show revealed that Lillford was battling cancer. In an Instagram post at the time, the series asked fans for donations to help Lillford and his family, writing, \"Our buddy Daniel 'Private Dancer' Lillford is battling the worst enemy of all &#x2014; cancer. Daniel&#x2019;s medical condition is extremely serious, and for an awesome actor such as Daniel, this is a life-altering experience.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\nLillford starred in seasons nine and 10, from 2015-16, of Trailer Park Boys , which centers on three petty criminals &#x2014; Ricky (Robb Wells), Julian (John Paul Tremblay) and Bubbles (Mike Smith) &#x2014; running get-rich-quick schemes in their fictional trailer park in Nova Scotia, Canada. He played the fictional military-obsessed antagonist in both seasons.\n\nHe also reprised his role in 2020's Trailer Park Boys: The Animated Series and 2021's Trailer Park Boys: Jail .\n\nHis other on-screen credits include Diggstown , Trapped , Splinters , Swearnet , Bunker 6 , All the Wrong Reasons , Roaming , Copperhead , Drunk and on Drugs Happy Funtime Hour , Sea Wolf , Snow Angels , The Pilot's Wife , Prisoner and Carson's Law , among others.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540",
+      "published_at": "2026-12-28T22:59:41+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 311,
+      "extracted_at": "2026-12-28T23:00:04.721883+00:00",
+      "updated_at": "2026-12-28T23:00:04.721883+00:00"
+    },
     {
       "id": "fb3afae8-e12f-4522-b419-654eee7238d6",
       "title": "'The Only Living Pickpocket In New York': Read The Screenplay For Noah Segan's Bite Of A Changing Big Apple",
@@ -22,6 +37,21 @@
       "word_count": 557,
       "extracted_at": "2026-12-28T22:46:04.638521+00:00",
       "updated_at": "2026-12-28T22:46:04.638521+00:00"
+    },
+    {
+      "id": "f78a2e06-51d6-4f60-aed5-f577c94278e0",
+      "title": "I’ve Watched The Elizabeth Holmes Doc Three Times Now, And I Still Don’t Understand One Thing",
+      "summary": "Like, does her partner love it or hate it",
+      "content": "I’ve now watched You Can See Everything three times, and each time I’ve gotten something different from one of the most talked-about movies on the 2026 movie schedule . My most recent rewatch was on a flight I took for the holidays, and the first time I’ve watched it with earphones. I noticed something about Elizabeth’s Holmes partner, Billy Evans, that I hadn’t noticed before: he’s really mad through much of the production.\n\nFielder is great at getting a rise out of his subjects, but he’s also so good at making them very comfortable. It’s almost like Evans can’t decide whether he wants to be naked in a shower with the camera on him (something he insists was not his idea ) or storm off upset about whatever his last conversation with Fielder was. In the weeks and months since, Evans has praised the movie, despite coming across as a villain .\n\nI really can’t figure out what to make of Evans. Each time I’ve watched the movie, I’ve come to a different conclusion, and I guess, in the end, it’s once again why I think this movie is so brilliant. Evans was clearly upset at the end of a lot of those conversations with Fielder. Whether it was when Fielder confronted him about coming from a lot of money, or when Fielder is speaking to Holmes’ father and keeping him from joining the rest of the family outside. Evans storms off a lot.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/watched-elizabeth-holmes-doc-three-times-now-still-dont-understand-one-thing",
+      "published_at": "2026-12-28T22:45:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Mo7MBZHsQoubVEU2MndVDT-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 244,
+      "extracted_at": "2026-12-28T22:48:03.496907+00:00",
+      "updated_at": "2026-12-28T22:48:03.496907+00:00"
     },
     {
       "id": "c2423f8e-07e9-4d1c-b5e8-438db72550fc",
@@ -712,36 +742,6 @@
       "word_count": 388,
       "extracted_at": "2026-12-28T19:59:57.45202+00:00",
       "updated_at": "2026-12-28T19:59:57.45202+00:00"
-    },
-    {
-      "id": "c1fe73b5-1585-4ce1-ab6b-9980a69a58b5",
-      "title": "I Want Jordan Peele And Keegan-Michael Key To Reunite For A Horror Film. What The Latter Thinks",
-      "summary": "Could Key and Peele finally reunite?",
-      "content": "I've been hoping to see Keegan-Michael Key appear in an upcoming Jordan Peele horror movie . The two spent five seasons making some of the funniest sketches on television , and given how successfully Peele has transitioned into directing in the genre, I've always wondered what would happen if they reunited for something genuinely terrifying. Well, apparently, I'm not the only one who wants to see it happen. Key would love to make that movie, too.\n\nThat's encouraging, especially considering how long Key has been interested in the idea. Back in 2019, Key said he'd love to appear onscreen with Jordan Peele in a horror capacity . Seven years later, that enthusiasm apparently hasn't faded.\n\nI actually appreciate this answer. It would be easy for the two to reunite simply because audiences recognize their names together. I'd much rather see Peele cast Key in a role that genuinely benefits from his particular abilities. Those abilities go considerably beyond comedy.\n\nAnyone familiar with Key & Peele knows how effortlessly Key can shift between exaggerated comedy and something surprisingly unsettling. Some of their old sketches even flirted with horror , long before Peele made Get Out . Their last movie together was 2022's Wendell & Wild , which reunited them as the voices of two mischievous demons. Before that, they starred in 2016's Keanu , their last live-action movie together.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/i-want-jordan-peele-keegan-michael-key-reunion-horror-film-interview-2026",
-      "published_at": "2026-12-28T19:21:56+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/p6HqzbC8usyRKYGpcaH7K3-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 228,
-      "extracted_at": "2026-12-28T19:25:54.744592+00:00",
-      "updated_at": "2026-12-28T19:25:54.744592+00:00"
-    },
-    {
-      "id": "854e482c-502c-49db-ae95-b087a3d32833",
-      "title": "Zelda Boss Teases How the Next Game in the Series Will Be Better Than Ocarina of Time Remake",
-      "summary": "Eiji Aonuma, the longtime producer of The Legend of Zelda franchise at Nintendo, has teased how the next game in the series could make major strides from the recent remake of The Legend of Zelda: Ocarina of Time. By all accounts, Nintendo's new version of Ocarina of Time is one of the most impressive ever […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Eiji Aonuma, the longtime producer of The Legend of Zelda franchise at Nintendo, has teased how the next game in the series could make major strides from the recent remake of The Legend of Zelda: Ocarina of Time . By all accounts, Nintendo's new version of Ocarina of Time is one of the most impressive ever seen in the Zelda series, as it was able to push the graphical and performance capabilities of the franchise to new heights. Despite this, Aonuma said that he thinks the development team behind The Legend of Zelda: Ocarina of Time still hasn't taken full advantage of the Nintendo Switch 2, which leaves room for plenty of improvement with the next entry in the saga.\n\nSpeaking to Le Figaro (translated via Nintendo Everything ), Aonuma said that he believes there is still a lot of \"untapped potential\" left with the Switch 2. He went on to say that the technology the Switch 2 offers is something that he's already thinking about how to \"further leverage\" when it comes to future games. To that end, Aonuma didn't specify what exactly he wants to do with the Zelda franchise when it comes to its next installment, but he did callback to how Nintendo's past platforms have resulted in many unique and creative ideas that the development team has been able to come up with.\n\n\"I think what makes working at Nintendo so exciting is that we don’t just create games; we also think about how to best utilize the features of the new consoles the company develops,\" Aonuma said. \"This is probably one of the main reasons I’ve worked here for so long: I get to create mechanics that you can’t find anywhere else (the Wii had a gyroscope-controlled Wiimote, the Nintendo 3DS offered a 3D effect without needing 3D glasses, etc.). It’s a crucial aspect of my job, and that’s why my curiosity about new consoles is insatiable.\"\n\nWhile it's promising to hear Aonuma already talking about what could be next for Zelda, we might not see or hear anything about the next release in the series for quite some time. Given that the span between The Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom was six years, with the latter game launching in 2023, we're likely still a few years away from the next mainline Zelda title seeing the light of day.\n\nThat being said, Nintendo could always announce this new Zelda project sooner rather than later. Historically, Nintendo tends to reveal its new Zelda games years ahead of their arrival, as it gives fans something to look forward to in the far future. If this trend were to continue, it could result in Aonuma and those in charge of Zelda at Nintendo revealing or simply teasing the next entry in the series at some point in 2027. Assuming this were to happen, we'd be sure to share the news with you here on ComicBook as soon as it broke.\n\nUntil then, what do you think about this tease from Aonume when it comes to the potential of the Switch 2? And what are you hoping to see from the next entry in the Zelda series? Be sure to let me know down in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/zelda-game-new-switch-2-ocarina-of-time-remake-better-aonuma",
-      "published_at": "2026-12-28T19:17:07+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 607,
-      "extracted_at": "2026-12-28T19:17:54.884952+00:00",
-      "updated_at": "2026-12-28T19:17:54.884952+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
