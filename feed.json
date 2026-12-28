@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-28T16:54:10.070Z"
+    "updated_at": "2026-12-28T17:02:11.733Z"
   },
   "articles": [
+    {
+      "id": "4553ae79-f41e-4c62-b891-1f52eae0a2c0",
+      "title": "KevOnStage Set For Honorary Award At Hollywood Confidential’s Inaugural ‘Money Talks’ Event",
+      "summary": "EXCLUSIVE: Hollywood Confidential, the long-running event series created by author and TV producer Steve Jones, will celebrate comedian, producer, and digital media personality KevOnStage with an honorary award at the inaugural edition of a new finance-focused event strand titled Money Talks. Kevin \"KevOnStage\" Fredericks will be handed the Creator Economy Innovator Award. His wife and […]",
+      "content": "EXCLUSIVE: Hollywood Confidential , the long-running event series created by author and TV producer Steve Jones, will celebrate comedian, producer, and digital media personality KevOnStage with an honorary award at the inaugural edition of a new finance-focused event strand titled Money Talks.\n\nKevin \"KevOnStage\" Fredericks will be handed the Creator Economy Innovator Award. His wife and business partner, Melissa Fredericks, will also be honored with the Powerhouse Partnership Award. The event will take place on January 6 at Avalon Hollywood in Los Angeles.\n\nKevOnStage is one of the most prolific, multi-format digital creators, with dozens of projects currently in circulation across television, film, streaming, stand-up comedy, and podcasting, all produced through his KevOnStage Studios alongside partners such as BET and Tubi. Fredericks&#x2019; work as a producer and entrepreneur similarly spans a diverse pool of mediums. Her producing credits include Churchy, The Hospital, Safe Space, A Workplace Comedy , and Black People Don't Do Improv . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Loretta Devine To Be Honored At Hollywood Confidential With Vanguard Award News Breaking Baz: Hollywood Photographer Dafydd Jones On The Glamour Of Oscar Parties In Black And White; Sneak Peak At Jack Nicholson, Elizabeth Taylor & More\n\nThe January 6 event will feature an intimate conversation exploring how Kevin and Fredericks transformed their creative talents and digital platforms into a business, the lessons they've learned along the way, and what other creatives can take from their journey as they build in today's entertainment economy. Jones says Money Talks was created to help creatives navigate the changing entertainment business and take greater control of their financial futures. The initiative will spotlight the creators who are leading in the changing market. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n&#x201C;We're witnessing one of the biggest shifts in the history of the entertainment business,\" Jones said.\n\n&#x201C;The traditional playbook for building a career in Hollywood is being rewritten. Creators are no longer waiting for a studio, network, or production company to give them permission to succeed. They're building businesses, owning their content, developing their audiences, and creating opportunities on their own terms. We created Money Talks because creatives need to understand how to navigate this new landscape, monetize their ideas, and build something that can sustain them beyond the next deal. Financial literacy is key. It's not enough to have a seat at the table. We have to understand how to build the table, own a piece of it, and create lasting wealth from our creativity. Kevin and Melissa are showing us exactly what's possible.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nKevOnStage added: &#x201C;There&#x2019;s a rapid shift happening in the entertainment industry right now, and individual podcasters and creators are building their own pockets of audiences. I have so much gratitude for the people who always show up for you, and that community matters&#x2014;whether it&#x2019;s the audience or the people who work with you every day. I get the opportunity to create very funny content with some of the funniest people in the world. The creator economy is about community and about the everyday stuff. When budgets are dwindling and networks are changing priorities, there are still people who want to work together, and creators and entertainers who will come together for a common goal.&#x201D;\n\nMoney Talks is produced in partnership with Wells Fargo. Tickets to the event are free and available here .",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/kevonstage-hollywood-confidential-money-talks-1237259174",
+      "published_at": "2026-12-28T17:00:00+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/06/DSC04740_2.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 640,
+      "extracted_at": "2026-12-28T17:01:49.710786+00:00",
+      "updated_at": "2026-12-28T17:01:49.710786+00:00"
+    },
     {
       "id": "67e14785-24a7-4dc2-81ec-6a49958be718",
       "title": "4 Legend of Zelda Characters That Need to Be in the 2027 Movie",
@@ -101,7 +116,7 @@
     {
       "id": "7d40ce73-ad0b-4e16-aab7-941e5cddd64d",
       "title": "'Avengers: Doomsday' Directors Added 'Those Dinosaurs' to Post-Credits Scene to Make It Clear That 'Secret Wars' Will Be 'Completely Unexpected'",
-      "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. \"Avengers: Doomsday\" co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly show up in the MCU. The scene, in which a Red Hulk is mounted on a ferocious dinosaur with a group of fellow Hulk riders behind […]",
+      "summary": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters. \"Avengers: Doomsday\" co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly show up in the MCU. The scene, in which a Red Hulk is mounted on a ferocious dinosaur with a group of fellow Hulk riders behind him, […]",
       "content": "SPOILER ALERT: This article contains major spoilers for &#x201C; Avengers: Doomsday ,&#x201D; now playing in theaters.\n\n\"Avengers: Doomsday\" co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly show up in the MCU. The scene, in which a Red Hulk is mounted on a ferocious dinosaur with a group of fellow Hulk riders behind him, is a tease of what Marvel fans can expect from 2027's \"Secret Wars.\" Related Stories ‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE) 'The Pitt' Star Shawn Hatosy Joins Elisabeth Moss in 'The Break-In' Limited Series at Peacock\n\n&#x201C;Part of why those dinosaurs show up at the end of it &#x2013; it&#x2019;s two reasons. One is, &#x2018;Get ready, because things are going to get crazy,'\" Russo told CBR's Sean O'Connell . \"It&#x2019;s an announcement of where we&#x2019;re going, right? That this is going to be high fantasy. It&#x2019;s another big swing. It&#x2019;s going to be completely unexpected. Like Anthony and I said earlier in the year, we hope you walk out of it saying, &#x2018;I&#x2019;ve never seen a movie like that,&#x2019; because Battleworld is so specific and unique and compelling.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\n\"The other reason we did that tag was just to show you the level of threat that awaits the heroes who remain,\" the co-director added. \"Battleworld is a world that operates off of primacy and &#x2018;Might is Right.&#x2019; You have to survive it. Not only were the characters, were our heroes, beat to shit by the end of Doomsday, but now they have to contend with Battleworld.&#x201D;\n\nThe dinosaur post-credits scene left many \"Doomsday\" viewers with a boat load of questions. Many fans have deduced that this prehistoric area of Battleworld is Greenland, a gamma-irradiated region run by Hulks in the &#x201C;Secret Wars&#x201D; comic. It&#x2019;s unclear if the Red Hulk depicted is the same one played by Harrison Ford in &#x201C;Captain America: Brave New World&#x201D; or if it&#x2019;s a simply variant of Mark Ruffalo&#x2019;s Bruce Banner. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[320,480],[300,250],[300,251],[2,4],[4,2],[620,366],[300,450]]) .setClsOptimization(\"minsize\") ; });\n\nThe scene also became a point of contention among Marvel movie fans after Disney originally only added the post-credits scene to the screenings of \"Doomsday\" being presented in Infinity Vision. Fans expressed outrage online because they were unable to check out the scene because due to Infinity Vision screenings not being available in their areas. Fortunately, Marvel added the scene to all showings of the movie after opening weekend.\n\n&#x201C; Avengers: Secret Wars &#x201D; is slated for release on Dec. 17, 2027.",
       "source": "Variety",
       "source_url": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128",
@@ -110,8 +125,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 460,
-      "extracted_at": "2026-12-28T16:35:49.015393+00:00",
-      "updated_at": "2026-12-28T16:35:49.015393+00:00"
+      "extracted_at": "2026-12-28T16:57:49.020495+00:00",
+      "updated_at": "2026-12-28T16:57:49.020495+00:00"
     },
     {
       "id": "938c4279-0a93-4f8b-bec1-832abf68c71e",
@@ -727,21 +742,6 @@
       "word_count": 23,
       "extracted_at": "2026-12-28T12:35:38.625591+00:00",
       "updated_at": "2026-12-28T12:35:38.625591+00:00"
-    },
-    {
-      "id": "5dd41f70-7c5c-41d8-9dce-1e870a11e963",
-      "title": "Chris Pratt's Very R-Rated ‘Reacher’ Replacement Officially Hits 60-Day Streaming Streak",
-      "summary": "Chris Pratt's action-packed Prime Video series, The Terminal List, has hit a 60-day streaming streak on the streamer's viewership charts.",
-      "content": "Chris Pratt's action-packed Prime Video series, The Terminal List, has hit a 60-day streaming streak on the streamer's viewership charts.",
-      "source": "Collider",
-      "source_url": "https://collider.com/chris-pratt-the-terminal-list-season-2-streaming-success-prime-video-december-2026",
-      "published_at": "2026-12-28T11:00:12+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-28T12:35:38.630125+00:00",
-      "updated_at": "2026-12-28T12:35:38.630125+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
