@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-28T01:15:30.398Z"
+    "updated_at": "2026-12-28T01:23:42.067Z"
   },
   "articles": [
+    {
+      "id": "cc007f15-f483-4d14-8d38-ff58587999aa",
+      "title": "Luke Grimes Got Real About Why He Was VERY 'Worried' About Doing Marshals (And I Get It)",
+      "summary": "I totally see his point.",
+      "content": "Immediately on Marshals , we learned that Monica had died . That was a shock, considering Kayce’s story on Yellowstone largely revolved around his wife. So, I get why Luke Grimes was very “worried” about doing this spinoff without Kelsey Asbille’s character . Now, as Kayce’s relationship with Andrea continues to develop, the actor has gotten candid about this initial worry he had.\n\nI totally get what Grimes is saying. Kayce was a big wife guy; that was literally his whole thing on Yellowstone . He occasionally had beef with other members of the Dutton family , specifically his dad, and he sometimes got involved with the bigger drama. However, for the most part, his story almost always revolved around what was going on with him, Monica and Tate. So, what happens when Monica is out of the picture?\n\nThose new things might be Kayce and Andrea exploring a relationship. In the same interview, he did acknowledge that the will-they/won’t-they vibe between the two characters is intentional. However, it sounds like they’re in it for the slow burn. So, we’ll have to wait and see where that goes.\n\nNow, I do feel like this needs to be a big thing. As Grimes himself said, Kayce’s devotion and love for Monica were a huge deal in Yellowstone , it can’t not be a big deal on Marshals . So, when he does decide to move forward and take off his ring, I don’t think the show can be nonchalant about it. It will mark a huge turning point in his life, and much like how they handled Monica’s death, I think they need to give Kayce taking off his ring the screen time it deserves.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/luke-grimes-why-very-worried-marshals-i-get-it-monica",
+      "published_at": "2026-12-28T01:21:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/BDjgr59uPFGdyZRxRLAzkm-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 284,
+      "extracted_at": "2026-12-28T01:23:12.33482+00:00",
+      "updated_at": "2026-12-28T01:23:12.33482+00:00"
+    },
     {
       "id": "acaafc18-f124-4388-b836-9236c908321d",
       "title": "HBO’s Harry Potter Is Making One Forgotten Character Much More Important Than You Think",
@@ -727,21 +742,6 @@
       "word_count": 884,
       "extracted_at": "2026-12-27T20:33:01.639588+00:00",
       "updated_at": "2026-12-27T20:33:01.639588+00:00"
-    },
-    {
-      "id": "c5a085d7-949f-4923-b846-469c71d872a1",
-      "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
-      "summary": "'Avengers: Doomsday,' 'Toy Story 5' and 'The Devil Wears Prada 2' were among the studio's successes this year.",
-      "content": "Disney has reached a key box office milestone ahead of the year's end as Avengers: Doomsday continues its dominance.\n\nThe Walt Disney Studios surpassed $6 billion at the 2026 global box office on Sunday. This represents the sixth time that Disney has achieved this milestone, and it becomes the first studio to hit the mark this year.\n\nThis news comes as Disney and Marvel Studios' Avengers: Doomsday tallies $118 million domestically in its second weekend, adding $146 million internationally for the frame. Following its record-setting opening weekend, Doomsday' s global cume has now reached $1.545 billion to make it already the third-biggest worldwide 2026 release to date. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Movies 'Jumanji' Devours Second-Best Franchise Opening With $56M as 'Doomsday' Hits $1.5B Globally Movies 'Doomsday' Conquers Second-Best Christmas Eve With $24M as 'Jumanji' Unboxes $5M in Previews\n\nOther 2026 box office successes for Disney include Toy Story 5 earning the second-biggest domestic launch ever for an animated film before the sequel ultimately crossed $1 billion globally for its run. Disney and Pixar Animation's Hoppers was another animated hit, scoring the highest-grossing global debut for an animation title since 2017's Coco . Additionally, 20th Century Studios' The Devil Wears Prada 2 delivered a global sum that was more than double the 2006 original's lifetime total.\n\nDisney has been the No. 1 studio at the global box office for 10 of the past 11 years.\n\n\"Moviegoing is alive and well, and we're grateful to everyone who came to theaters this year,\" said Disney Entertainment, Studios chairman Alan Bergman in a statement. \"Across our seven studios, we were privileged to bring audiences a range of stories and once again saw the enduring connection between great storytelling and the big screen. We're proud of these films and thankful to the filmmakers and talent, our world-class marketing and distribution teams, and everybody who made it possible.\"",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123",
-      "published_at": "2026-12-27T20:27:50+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 332,
-      "extracted_at": "2026-12-27T20:29:01.147585+00:00",
-      "updated_at": "2026-12-27T20:29:01.147585+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
