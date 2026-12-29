@@ -5,9 +5,39 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-29T21:05:24.244Z"
+    "updated_at": "2026-12-29T21:09:19.815Z"
   },
   "articles": [
+    {
+      "id": "ee6f2add-186f-4cc3-bb36-37e7bba50bcc",
+      "title": "TV Ratings: Kennedy Center Honors Rise in Return to Sunday Berth",
+      "summary": "The show took place at an arena in Washington, D.C., as the namesake building remains closed.",
+      "content": "CBS ' telecast of the Kennedy Center Honors moved back to a Sunday night this year, and that &#x2014;&#xA0;and the large NFL and 60 Minutes lead-in that came with it &#x2014;&#xA0;helped the show improve its audience year to year.\n\nThe 49th annual honors &#x2014;&#xA0;given to singers Paul Anka and Barbara Mandrell, songwriter and lyricist David Foster, actor Andy Garcia and playwright David Mament &#x2014; averaged 3.85 million viewers for CBS, based on preliminary Nielsen ratings. The numbers include out of home viewing but not Nielsen's big data component. Related Stories TV 'Harry Potter' Premiere Sets Global Ratings Record for HBO Max STREAMING GUIDE Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free\n\nThe audience was up about 28 percent vs. the 3.01 million who watched last year's Kennedy Center Honors , which aired on Dec. 23 (a Tuesday night). As things stand, this year's special will finish well ahead of last year but sits a little behind the 2024 Kennedy Center Honors, which drew 4.1 million viewers. The big data element may push Sunday's audience up a little more; final numbers are due later in the week. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\nAiring behind CBS' late afternoon NFL broadcast and 60 Minutes likely helped the Kennedy Center Honors. Ratings for those two telecasts weren't available at publication time, but the NFL game (between the San Francisco 49ers and Kansas City Chiefs) likely drew 25 million viewers or more, which is the average for the late afternoon window on CBS and Fox this season. 60 Minutes , meanwhile, has averaged about 9.6 million viewers for episodes that followed national NFL telecasts this season.\n\nThis year's Kennedy Center Honors were not held at the actual Kennedy Center, which has been closed to the public since September. The Washington, D.C., performing arts center has been a hub of controversy during President Donald Trump's second term; Trump replaced the center's board in early 2025, which voted him as chairman and voted to add his name to the building as the \"Trump-Kennedy Center.\" That led to an exodus of donors, artists and audiences. In early December, a federal judge issued an order allowing the center's main building to close for renovations. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nThe honors were instead held at the Capital One Arena in Washington.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/kennedy-center-honors-2026-tv-ratings-1236786910",
+      "published_at": "2026-12-29T21:05:01+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 420,
+      "extracted_at": "2026-12-29T21:07:00.591169+00:00",
+      "updated_at": "2026-12-29T21:07:00.591169+00:00"
+    },
+    {
+      "id": "d8db1a47-1262-4a44-8739-afb8d405c0c9",
+      "title": "Netflix's Cliff Booth Movie Was Good...But I Miss Leonardo DiCaprio",
+      "summary": "I love Cliff Booth...but I love Rick Dalton more.",
+      "content": "When Quentin Tarantino scrapped The Movie Critic , I was super upset . That's because I thought the story of a film critic was the perfect closure to his illustrious career.\n\nYou know what's interesting? Even though Tarantino has created some great characters over the years, I can't think of one particular side character who I ever thought could carry their own movie. For example, even though Pulp Fiction is my favorite Tarantino film , I feel like all of the characters are necessary for that particular movie, and to remove any of them would make the film substantially worse. I also think John Travolta's Vincent Vega or Samuel L. Jackson 's Jules Winnfield wouldn't work in their own movie, even if they were paired together. They really just work in Pulp Fiction for me.\n\nI genuinely love Once Upon a Time…in Hollywood , but I don't think I realized how much I loved Leonardo DiCaprio in that movie until I watched this movie, as his absence was definitely felt. It's not like his character is totally forgotten, as a lot of people talk about how he's now off in Australia on a popular TV series. However, his being mentioned just makes me lament even more that he's not in this story, because I now think he was the best part about the original movie.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/netflix-cliff-booth-movie-was-good-miss-leonardo-dicaprio-brad-pitt",
+      "published_at": "2026-12-29T21:05:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/vswCEQ5KjKjyU6fDwy8m9e-1920-80.png",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 225,
+      "extracted_at": "2026-12-29T21:09:00.243995+00:00",
+      "updated_at": "2026-12-29T21:09:00.243995+00:00"
+    },
     {
       "id": "a7447d75-10e9-4d0f-8fee-827f4b63d358",
       "title": "How a Viral Scientology TikTok Challenge Led to Felony Hate Crime Charges",
@@ -176,7 +206,7 @@
     {
       "id": "881db584-4804-43a3-9cda-bf18329c7f24",
       "title": "Avengers: Doomsday Is Getting A Russo Cut Real Soon, But Not the One Marvel Fans Expected",
-      "summary": "Marve Studios Avengers: Doomsday has sparked a lot of divisive reactions within the Marvel fandom. There are many fans who believe that Doomsday was rushed and edited down to a quicker theatrical runtime to help boost the box office. As soon as the movie was released, online petitions started for a \"Russo Cut\" of Doomsday to be […]",
+      "summary": "Marvel Studios Avengers: Doomsday has sparked a lot of divisive reactions within the Marvel fandom. There are many fans who believe that Doomsday was rushed and edited down to a quicker theatrical runtime to help boost the box office. As soon as the movie was released, online petitions started for a \"Russo Cut\" of Doomsday to be […]",
       "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday has sparked a lot of divisive reactions within the Marvel fandom. There are many fans who believe that Doomsday was rushed and edited down to a quicker theatrical runtime to help boost the box office. As soon as the movie was released, online petitions started for a \"Russo Cut\" of Doomsday to be released, so that fans could see the \"real\" film.\n\nWell, it turns out that Marvel Studios did have a \"Russo Cut\" of Doomsday in the tuck – just not the one most fans were asking for. And it's going to be in theaters much sooner than you think. In fact, it will start as soon as this weekend.\n\nIt's been reported that as of New Year's Day, Friday, January 1, 2027, Marvel Studios will be adding the commentary track by directors Joe and Anthony Russo to every screening of Avengers: Doomsday . Theatergoers will be able to listen to the Russo Bros. commentary track while watching Doomsday , using the TheaterEars app. By starting the track during the film's opening, fans will be able to sync things so that the Russos are commenting in real-time with what's happening onscreen.\n\nJoe and Anthony Russo have released a statement, saying, \"Marvel fans are the most passionate audience in the world. They’ve been with these characters for years, and they notice everything. This commentary is our thank-you to them. We get to sit down in the theater with the fans, walk them through the choices behind the film and point out a few Easter eggs they might have missed the first time around.\"\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
       "source": "ComicBook.com",
       "source_url": "https://comicbook.com/movies/news/avengers-doomsday-is-getting-a-russo-cut-real-soon-but-not-the-one-marvel-fans-expected",
@@ -185,8 +215,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 323,
-      "extracted_at": "2026-12-29T20:18:59.335247+00:00",
-      "updated_at": "2026-12-29T20:18:59.335247+00:00"
+      "extracted_at": "2026-12-29T21:07:00.43645+00:00",
+      "updated_at": "2026-12-29T21:07:00.43645+00:00"
     },
     {
       "id": "89596366-94e2-4b27-8664-31f383cb7375",
@@ -727,36 +757,6 @@
       "word_count": 588,
       "extracted_at": "2026-12-29T17:54:52.746891+00:00",
       "updated_at": "2026-12-29T17:54:52.746891+00:00"
-    },
-    {
-      "id": "9faaf9cd-4db9-4eca-b02c-8dcc56987ea2",
-      "title": "Diddy's Prison Release Date Moves Up to First Week of 2028",
-      "summary": "Sean \"Diddy\" Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of […]",
-      "content": "Sean \"Diddy\" Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028.\n\nThe 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of January 22, 2028, per TMZ and prison records reviewed by Variety . His release date has been regularly changing since he was convicted on two counts of transportation to engage in prostitution in October 2025: Over the past six months alone, the date has ping-ponged from January 24 to February 20 to February 5, plus three other shifts. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Bisan Owda's Sundance Gaza Doc ‘The Storyteller’ Boarded by Dogwoof (EXCLUSIVE) Tom Brady to Narrate Global Humane Society Documentary 'Escape from Extinction: Regenesis'\n\nCombs is currently serving out the remaining year of his sentence at FCI Allenwood Low. He was moved from Fort Dix in New Jersey to his current Pennsylvania prison in Oct. 2026, roughly two weeks after NBC News reported that he had access to contraband cellphones to &#x201C;scroll Instagram and scan nude and sexually explicit photos that an old girlfriend sends him.&#x201D; On weekends, he had access to liquor that was smuggled in by guards. Following the report&#x2019;s publication, Combs was sanctioned by prison guards for &#x201C;disruptive conduct&#x201D; and was stripped of 41 days of good conduct time, delaying his release from January to March 2028.\n\nThis past October, Combs was rushed from Fort Dix to the hospital after suffering a non-life-threatening injury. &#x201C;We are aware of the reports concerning Sean Combs and are working to confirm the circumstances,&#x201D; said Combs&#x2019; rep in a statement to Variety at the time. &#x201C;Sean&#x2019;s health and well-being are our immediate concern, and we appreciate everyone who has reached out.&#x201D;",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536",
-      "published_at": "2026-12-29T17:46:34+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2025/06/GettyImages-1183500242-e1750799285124.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 326,
-      "extracted_at": "2026-12-29T17:46:56.75176+00:00",
-      "updated_at": "2026-12-29T17:46:56.75176+00:00"
-    },
-    {
-      "id": "8a65a6a4-a38b-444f-b191-1bbe0f32d78f",
-      "title": "Apple’s 700-Day Streaming Streak Proves This (Currently) 6-Part Crime Thriller Is Better Than ‘Severance’ and ‘Silo’",
-      "summary": "Apple TV's Slow Horses has officially reached a streaming milestone that proves it's better than Severance and Silo.",
-      "content": "Apple TV's Slow Horses has officially reached a streaming milestone that proves it's better than Severance and Silo.",
-      "source": "Collider",
-      "source_url": "https://collider.com/slow-horses-700-day-streaming-streak",
-      "published_at": "2026-12-29T17:45:19+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 18,
-      "extracted_at": "2026-12-29T18:36:54.062717+00:00",
-      "updated_at": "2026-12-29T18:36:54.062717+00:00"
     }
   ]
 }
