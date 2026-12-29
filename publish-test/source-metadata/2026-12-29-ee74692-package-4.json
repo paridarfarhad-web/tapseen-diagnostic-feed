@@ -1,0 +1,28 @@
+{
+  "feed_blob_sha": "ee74692b98c2deef8643ebd24344e38b25a2662e",
+  "feed_updated_at": "2026-12-29T00:10:24.941Z",
+  "articles": [
+    {
+      "slug": "tom-hanks-clint-eastwood-sully-directing-style-horses",
+      "locales": [
+        "fa",
+        "en"
+      ],
+      "sources": [
+        {
+          "feed_number": 40,
+          "article_id": "d49ef5a0-d939-4b93-8447-f02433bd61a4",
+          "source": "CinemaBlend",
+          "source_url": "https://www.cinemablend.com/movies/he-treats-his-actors-like-horses-tom-hanks-working-clint-eastwood",
+          "role": "primary"
+        },
+        {
+          "source": "BBC America — The Graham Norton Show",
+          "source_url": "https://www.youtube.com/watch?v=rBevKOiYDFc",
+          "role": "original_interview",
+          "published_at": "2016-11-30"
+        }
+      ]
+    }
+  ]
+}
