@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-29T05:50:40.484Z"
+    "updated_at": "2026-12-29T06:36:44.945Z"
   },
   "articles": [
     {
@@ -24,6 +24,36 @@
       "updated_at": "2026-12-29T05:50:22.926601+00:00"
     },
     {
+      "id": "65f3a2bb-e2be-4c28-9485-a642898fbe3d",
+      "title": "The New ‘Gremlins’ R-Rated Cut Reveals What Made the Original a Masterpiece",
+      "summary": "The recently unearthed rough cut of the original Gremlins shows a far more violent film that would have never become a PG-13 family horror classic.",
+      "content": "The recently unearthed rough cut of the original Gremlins shows a far more violent film that would have never become a PG-13 family horror classic.",
+      "source": "Collider",
+      "source_url": "https://collider.com/gremlins-rough-cut-more-violence-r-rating",
+      "published_at": "2026-12-29T05:41:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 25,
+      "extracted_at": "2026-12-29T06:36:23.570376+00:00",
+      "updated_at": "2026-12-29T06:36:23.570376+00:00"
+    },
+    {
+      "id": "f6ce29a0-cca0-4028-9830-61ce84833380",
+      "title": "16 Years Later, This 106-Minute Action Epic Remake Is the Perfect 'Odyssey' Replacement",
+      "summary": "The 2010 remake of Clash of the Titans has hit Pluto TV's top 10 movies, giving fans of The Odyssey another mythological action epic to enjoy.",
+      "content": "The 2010 remake of Clash of the Titans has hit Pluto TV's top 10 movies, giving fans of The Odyssey another mythological action epic to enjoy.",
+      "source": "Collider",
+      "source_url": "https://collider.com/clash-of-the-titans-liam-neeson-odyssey-streaming-free-pluto-tv-january-2027",
+      "published_at": "2026-12-29T05:22:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 26,
+      "extracted_at": "2026-12-29T06:36:23.578958+00:00",
+      "updated_at": "2026-12-29T06:36:23.578958+00:00"
+    },
+    {
       "id": "d1ec03d1-e963-4fe6-a982-dd9536d24135",
       "title": "Sunrise on the Reaping Just Released The Hunger Games Prequel’s Most Important Deleted Scene &#038; Fans Are Demanding a Rerelease",
       "summary": "More than a month after The Hunger Games: Sunrise on the Reaping hit theaters, Lionsgate has shared a major deleted scene from the film, and Hunger Games fans are now demanding that the movie get an extended rerelease. Sunrise on the Reaping marks the sixth Hunger Games movie, although there have actually been just five […]",
@@ -37,6 +67,21 @@
       "word_count": 667,
       "extracted_at": "2026-12-29T04:54:21.73041+00:00",
       "updated_at": "2026-12-29T04:54:21.73041+00:00"
+    },
+    {
+      "id": "f166badd-5adf-4a2b-8963-e04db3127427",
+      "title": "Netflix's Gritty 3-Season Survival Thriller Is Perfect for 'The Last of Us' Fans",
+      "summary": "The Rain is a gripping post-apocalyptic survival thriller on Netflix perfect for fans of The Last of Us.",
+      "content": "The Rain is a gripping post-apocalyptic survival thriller on Netflix perfect for fans of The Last of Us.",
+      "source": "Collider",
+      "source_url": "https://collider.com/netflix-the-rain-survival-thriller-last-of-us",
+      "published_at": "2026-12-29T04:16:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 18,
+      "extracted_at": "2026-12-29T06:36:23.584703+00:00",
+      "updated_at": "2026-12-29T06:36:23.584703+00:00"
     },
     {
       "id": "b83f594b-6a51-4dec-8e49-b90368f6a63f",
@@ -67,6 +112,21 @@
       "word_count": 851,
       "extracted_at": "2026-12-29T04:14:17.966665+00:00",
       "updated_at": "2026-12-29T04:14:17.966665+00:00"
+    },
+    {
+      "id": "6f2c0a35-12e4-44c2-8c8d-e2499dc0905e",
+      "title": "The 6 Most Disappointing Movies of 2026, Ranked",
+      "summary": "Uninspired tentpoles like Avengers: Doomsday and auteur-driven misfires like The Uprising are among the most disappointing movies of 2026.",
+      "content": "Uninspired tentpoles like Avengers: Doomsday and auteur-driven misfires like The Uprising are among the most disappointing movies of 2026.",
+      "source": "Collider",
+      "source_url": "https://collider.com/most-disappointing-movies-2026-ranked",
+      "published_at": "2026-12-29T04:12:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 19,
+      "extracted_at": "2026-12-29T06:36:23.59363+00:00",
+      "updated_at": "2026-12-29T06:36:23.59363+00:00"
     },
     {
       "id": "c76b7a4b-7fdc-43c8-9791-8ec56c16b70f",
@@ -112,6 +172,21 @@
       "word_count": 700,
       "extracted_at": "2026-12-29T03:48:16.483279+00:00",
       "updated_at": "2026-12-29T03:48:16.483279+00:00"
+    },
+    {
+      "id": "cc47f961-2635-44c6-8576-33999dc13151",
+      "title": "7 Prime Video War Movies That Are 10/10 Masterpieces",
+      "summary": "Seven war movies on Prime Video ranked, from Platoon and The Thin Red Line to Hotel Rwanda and The Hurt Locker. Find the best war movie to stream now",
+      "content": "Seven war movies on Prime Video ranked, from Platoon and The Thin Red Line to Hotel Rwanda and The Hurt Locker. Find the best war movie to stream now",
+      "source": "Collider",
+      "source_url": "https://collider.com/perfect-prime-video-war-movies",
+      "published_at": "2026-12-29T03:37:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 29,
+      "extracted_at": "2026-12-29T06:36:23.604452+00:00",
+      "updated_at": "2026-12-29T06:36:23.604452+00:00"
     },
     {
       "id": "5711cbe7-b21a-4ede-9fe5-ee6908b00b9f",
@@ -219,6 +294,21 @@
       "updated_at": "2026-12-29T02:40:13.48489+00:00"
     },
     {
+      "id": "ee2546ae-ffd6-44d9-a50c-d2b9a4375a9a",
+      "title": "Prime Video Officially Says Goodbye to Tommy Lee Jones’ Western Masterclass 'The Homesman'",
+      "summary": "Tommy Lee Jones' 2014 Western The Homesman, which he directed and stars in, deserves a viewing before it leaves Prime Video on December 31.",
+      "content": "Tommy Lee Jones' 2014 Western The Homesman, which he directed and stars in, deserves a viewing before it leaves Prime Video on December 31.",
+      "source": "Collider",
+      "source_url": "https://collider.com/tommy-lee-jones-western-the-homesman-leaving-prime-video-december-2026",
+      "published_at": "2026-12-29T02:38:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 24,
+      "extracted_at": "2026-12-29T06:36:23.612204+00:00",
+      "updated_at": "2026-12-29T06:36:23.612204+00:00"
+    },
+    {
       "id": "96f9f0e1-be4f-4695-aa18-7e035647861c",
       "title": "Gal Gadot’s DC Return Condition Hits A Lot Harder Now James Gunn Is Out",
       "summary": "What's happening next for the DCU?",
@@ -279,6 +369,21 @@
       "updated_at": "2026-12-29T02:22:12.62773+00:00"
     },
     {
+      "id": "c9736399-702c-4174-84eb-c0e56a8006a9",
+      "title": "3 Elite Prime Video Series to Binge This Week (Dec 28-Jan 1)",
+      "summary": "Make It or Break It, Good Omens, and Scarpetta make up our list of the best Prime Video shows to binge this week.",
+      "content": "Make It or Break It, Good Omens, and Scarpetta make up our list of the best Prime Video shows to binge this week.",
+      "source": "Collider",
+      "source_url": "https://collider.com/prime-video-shows-binge-december-28-2026",
+      "published_at": "2026-12-29T02:11:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 23,
+      "extracted_at": "2026-12-29T06:36:23.626286+00:00",
+      "updated_at": "2026-12-29T06:36:23.626286+00:00"
+    },
+    {
       "id": "07c2b853-f426-4b33-ad7d-cb8536806118",
       "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
       "summary": "Netflix’s next starry series continues to gather some of the top talent in Hollywood. The Corrections, based on Jonathan Franzen’s National Book Award-winning novel, will serve as the foundation of the streamer’s next literary adaptation. HBO ordered a pilot episode in 2011 that marked the first attempt to translate book to small screen, starring Ewan […]",
@@ -322,6 +427,21 @@
       "word_count": 585,
       "extracted_at": "2026-12-29T02:06:12.106572+00:00",
       "updated_at": "2026-12-29T02:06:12.106572+00:00"
+    },
+    {
+      "id": "8f7a7dd2-c290-4fbc-b974-b8fc4552a14d",
+      "title": "Apple TV’s Biggest Sci-Fi Series Just Got a Major Upgrade Ahead of Season 2",
+      "summary": "Rhea Seehorn confirms how many episodes are in Apple TV’s Pluribus Season 2, although fans still face a lengthy wait for the sci-fi hit’s return.",
+      "content": "Rhea Seehorn confirms how many episodes are in Apple TV’s Pluribus Season 2, although fans still face a lengthy wait for the sci-fi hit’s return.",
+      "source": "Collider",
+      "source_url": "https://collider.com/pluribus-season-2-episode-count",
+      "published_at": "2026-12-29T02:00:18+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 25,
+      "extracted_at": "2026-12-29T06:36:23.637156+00:00",
+      "updated_at": "2026-12-29T06:36:23.637156+00:00"
     },
     {
       "id": "5f7b9a91-9108-4b58-86cf-9c6106ababb3",
@@ -622,126 +742,6 @@
       "word_count": 378,
       "extracted_at": "2026-12-28T23:42:13.145326+00:00",
       "updated_at": "2026-12-28T23:42:13.145326+00:00"
-    },
-    {
-      "id": "b927cc3f-ade2-4098-b51f-3bfe45ed8acf",
-      "title": "Nicolas Cage’s (Very) R-Rated Action Movie Is Officially a Streaming Hit",
-      "summary": "Nicolas Cage's overlooked 2023 action thriller The Retirement Plan has found a new audience on both Netflix and Prime Video.",
-      "content": "Nicolas Cage's overlooked 2023 action thriller The Retirement Plan has found a new audience on both Netflix and Prime Video.",
-      "source": "Collider",
-      "source_url": "https://collider.com/nicolas-cage-the-retirement-plan-netflix-prime-video-streaming-success",
-      "published_at": "2026-12-28T23:40:19+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-29T00:36:08.047321+00:00",
-      "updated_at": "2026-12-29T00:36:08.047321+00:00"
-    },
-    {
-      "id": "bd0cbad9-1117-445c-98a3-855f1505e031",
-      "title": "3 Best Movies on Prime Video This Week (Dec 28-Jan 1)",
-      "summary": "West Side Story, Die Hard, and Bill & Ted Face the Music make up our list of the best Prime Video movies to watch this week.",
-      "content": "West Side Story, Die Hard, and Bill & Ted Face the Music make up our list of the best Prime Video movies to watch this week.",
-      "source": "Collider",
-      "source_url": "https://collider.com/best-movies-prime-video-week-december-28-2026",
-      "published_at": "2026-12-28T23:34:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 26,
-      "extracted_at": "2026-12-29T00:36:08.050438+00:00",
-      "updated_at": "2026-12-29T00:36:08.050438+00:00"
-    },
-    {
-      "id": "dcced943-064e-4c02-a655-f2bb05d2ca30",
-      "title": "Doomsday’s Directors Respond To Claim The MCU Can’t Work Without Robert Downey Jr.",
-      "summary": "The reason behind RDJ's return as has been debated online.",
-      "content": "Spoilers ahead for Avengers: Doomsday .\n\nDoomsday 's cast was huge , but no name was quite as exciting as Robert Downey Jr .'s. He have a chilling performance as the movie's title character, although most of it was under Doom's mask . In an interview with The New York Times , the directors asked about online claims that the MCU can't survive with the Oscar-winning actor . Joe Russo responded with:\n\nIt sounds like The Russo Brothers don't buy the idea that the shared universe can't survive without RDJ. To their credit, there is some evidence for their response. After all, Deadpool & Wolverine broke records at the box office without hide or hair of Downey. Additionally, we saw titles like Guardians of the Galaxy Vol. 3 have huge critical and box office success. Still, it's hard to deny that his inclusion in Doomsday didn't help to seriously ramp up anticipation for the blockbuster.\n\nThis aspect is something that adult fans who have been keeping up with the MCU in theaters (and streaming with a Disney+ subscription ) might forget sometimes. Namely that the shared universe is monoculture, especially when Avengers movies come out. As such, the story needs to be palatable for both kids and hardcore fans alike.\n\nSome points were made here. Particularly Thor's death scene, where he temporarily pauses when Doom is unmasked and the God of Thunder recognizes a face that resembles Tony Stark. Now that we've seen the villain (briefly) without his mask, I'm eager to see how those dynamics play out during Secret Wars . Although with the villain creating his own universe with Battleworld, it's unclear if the characters will remember what happened in the previous film.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/movies/doomsdays-directors-respond-to-claim-mcu-cant-work-without-robert-downey-jr",
-      "published_at": "2026-12-28T23:31:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/H5Ku6TYP2yHTsgvnRyD5WZ-1920-80.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 285,
-      "extracted_at": "2026-12-28T23:38:05.412692+00:00",
-      "updated_at": "2026-12-28T23:38:05.412692+00:00"
-    },
-    {
-      "id": "b1356dcc-9cdc-4104-9d19-9ceac0472c21",
-      "title": "KOTOR Remake Dev Gives Mass Effect Fans Wanting a Revival New Hope",
-      "summary": "Courtesy of BioWare Ever since BioWare shut down, Mass Effect fans have been left disappointed by the cancellation of any new projects from the studio, including a scrapped follow-up to their flagship sci-fi RPG franchise. However, development of a remake for BioWare's Star Wars: Knights of the Old Republic has given fans hope for the return of other […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Ever since BioWare shut down, Mass Effect fans have been left disappointed by the cancellation of any new projects from the studio, including a scrapped follow-up to their flagship sci-fi RPG franchise. However, development of a remake for BioWare's Star Wars: Knights of the Old Republic has given fans hope for the return of other projects from the beloved studio. In fact, creative minds behind the KOTOR remake have even expressed interest in tackling Mass Effect 's revival after their Star Wars efforts finish.\n\nSaber Interactive is the team behind the Knights of the Old Republic remake, taking over development after production started with the studio Aspyr back in 2021. After the original project associated with Sony was deemed too big for Aspyr's team, Saber got involved, announcing the revived project through a trailer shown off at the 2026 Game Awards. Through some details shared by the development team, the remake has progressed far , perhaps even releasing sooner than players would expect. Should the remake come out as soon as 2027, Saber could be open to taking on new projects.\n\nFrom what we understand right now, Knights of the Old Republic Remake is coming along nicely, with Saber far further into development than most players anticipated. The footage from the Game Awards showed that KOTOR 's revival has polished gameplay, world design, and cinematics, alongside expanded story beats promised from initial details. Extra information about the remake has shown how invested Saber Interactive is at reviving the world of Knights of the Old Republic , with the studio's reverence toward the original BioWare game showing at every step.\n\nThis made fans curious to see what Saber could do for other BioWare properties, through remaking the original Mass Effect or driving the series forward like BioWare originally intended. Aspyr hired a variety of original Knights of the Old Republic developers for its remake project - a strategy that Saber has also adopted. Saber has re-hired not just former BioWare creators, but also all surviving voice actors from the first Knights of the Old Republic , showing that they have a good relationship with those who've worked with BioWare in the past.\n\nFor players who want to see what Saber Interactive has done to bring back Knights of the Old Republic so far, check out the Game Awards footage of the remake below:\n\nThis sentiment led to Saber Interactive CEO Matt Karch talking about Mass Effect during an interview with Game File, answering questions on whether the studio would be interested in picking up the IP. Karch responded by saying Saber \"would love to maybe bring in some of the people who are experts on the franchise,\" expressing interest in the idea. Further comments by Karch stated that \"there are a lot of opportunities that are out there. More than we could ever possibly explore,\" speaking on the vast nature of the Mass Effect universe.\n\nAccording to Karch, talk about Mass Effect has already been discussed internally at Saber, even though the KOTOR remake takes top priority at the moment. The team would apparently \"love to consider something like Mass Effect ,\" but any project involving that IP would have to be handled carefully. After BioWare's closure, the franchise needs be treated with the utmost respect, based on Karch's words, both to players and the original creators who Saber seem to be working with closely for the KOTOR revival.\n\nUnfortunately, the biggest obstacle in Saber's way for Mass Effect is the company that holds the license for the IP — Electronic Arts (EA). EA has recently been folded into the much larger Savvy Entertainment company following the publisher getting bought out by the Public Investment Fund of Saudi Arabia (PIF). As a result, their continual profit-driven ideals run opposite to fan interests of seeing Mass Effect return, with EA more likely to sit on the IP rather than sell it out to anyone.\n\nThe technical director of Mass Effect , one Romain Toutain, already touched on this point, saying that \"EA never sells anything. They just shut things down and sit on their licenses.\" This paints a bleak picture for Mass Effect at first, but having a larger studio like Saber Interactive could change EA's mentality if enough money is shown. For example, should the Knights of the Old Republic Remake perform exceptionally well, the profits, notoriety, and player appeal from that remake could force EA to reconsider their position with Mass Effect .\n\nThe \"Save Mass Effect\" movement going around could also put Saber in the best position to claim Mass Effect back, provided that fans start demanding the studio's involvement . The influence Saber holds right now is questionable, as no one quite knows if KOTOR 's remake will perform beyond the lofty expectations players have set. Should Saber Interactive prove themselves as the right people to champion BioWare's projects, perhaps they will earn enough sway from Knights of the Old Republic Remake to spark Mass Effect 's eventual return.\n\nDo you think Saber should spearhead a Mass Effect remake or revival? Let us know in the comments below!\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/gaming/news/kotor-remake-dev-gives-mass-effect-fans-wanting-a-revival-new-hope",
-      "published_at": "2026-12-28T23:24:45+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 908,
-      "extracted_at": "2026-12-28T23:26:05.245405+00:00",
-      "updated_at": "2026-12-28T23:26:05.245405+00:00"
-    },
-    {
-      "id": "93c02ef7-3719-42e5-a636-9af6f6cc4a7f",
-      "title": "Apple TV Cancelled Its Best 2-Season Mystery Just as It Got to the Good Part",
-      "summary": "Apple TV cancelled Palm Royale after two seasons. Here's why Kristen Wiig's campy mystery deserved another season.",
-      "content": "Apple TV cancelled Palm Royale after two seasons. Here's why Kristen Wiig's campy mystery deserved another season.",
-      "source": "Collider",
-      "source_url": "https://collider.com/best-apple-tv-mystery-series-soap-opera-palm-royale",
-      "published_at": "2026-12-28T23:24:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 17,
-      "extracted_at": "2026-12-29T00:36:08.053051+00:00",
-      "updated_at": "2026-12-29T00:36:08.053051+00:00"
-    },
-    {
-      "id": "19c06ae7-9698-4a9c-9cb9-66da523846ca",
-      "title": "Netflix’s New WWII Streaming Hit Comes From One of Television’s Best Creators",
-      "summary": "Peaky Blinders creator Steven Knight's critically acclaimed World War II series SAS: Rogue Heroes has landed in Netflix's American Top 10.",
-      "content": "Peaky Blinders creator Steven Knight's critically acclaimed World War II series SAS: Rogue Heroes has landed in Netflix's American Top 10.",
-      "source": "Collider",
-      "source_url": "https://collider.com/sas-rogue-heroes-netflix-streaming-success-december-2026",
-      "published_at": "2026-12-28T23:20:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 21,
-      "extracted_at": "2026-12-29T00:36:08.056176+00:00",
-      "updated_at": "2026-12-29T00:36:08.056176+00:00"
-    },
-    {
-      "id": "b6699065-18c2-4986-ba34-f71a90145c69",
-      "title": "Top 10 New Winter 2027 Anime to Watch (&#038; Where to Find Them)",
-      "summary": "Image Courtesy of WIT Studio / Aniplex / NHK It's time to get ready for a whole new year of anime releases, and things are kicking off on the right foot with a strong start to the year for the Winter 2027 anime schedule. 2026 was one of the strongest years for anime in recent memory, and the hot streak is looking to continue […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google It's time to get ready for a whole new year of anime releases, and things are kicking off on the right foot with a strong start to the year for the Winter 2027 anime schedule. 2026 was one of the strongest years for anime in recent memory , and the hot streak is looking to continue with what is coming our way in the next year. As the winter slate approaches this January, there are lots of new releases that fans are going to want to keep on the lookout for over the next few months.\n\nThe Winter 2027 anime schedule is packed to the brim with a ton of new titles that fans are going to want to keep an eye out for. But while there are plenty of returns that are likely going to get all of the attention, there are some standout new anime making their debuts that you're definitely going to want to see . Read on below for ten new anime coming this January and where you'll be able to find them.\n\nRelease Date: January 12th (HIDIVE) Nikumura Q's Giant Ojosama is a wild series that is , quite literally, going to be breaking down the doors for the new year of anime. It's been a highly requested adaptation ever since the manga made its debut back in 2021, and it's hard not to see why, thanks to its outwardly hilarious premise. Oriko is the young heiress of a major company given dominion over a town that is constantly attacked by giant monsters. But when given an experimental energy drink by her butler, she's able to turn into a giant herself.\n\nNow the giant heiress fights off these giant monsters while also accidentally causing other destruction herself. It's one wacky shenanigan after another, so it's definitely going to find its place with fans when the anime hits in January. There might be a lot of new shows competing for your attention, but this one is literally too big to ignore.\n\nRelease Date: January 9th (Netflix) Keigo Shinzo's Hirayasumi is in a much different kind of situation than many of the other new anime adaptations on this list. It's not as explosive or attention-grabbing as some of the other titles hitting this January, but that is precisely why it's something you need to make sure stays on your radar. It's a quiet slice-of-life series focusing on an older protagonist who is trying to figure out where he is currently in life and what he wants to do next. But he's also in no rush to do so at the moment.\n\nWith his cousin coming to stay with him in the house he inherited from an older friend, the two of them just go about living their lives in a relaxed way while steadily moving forward into the future. It's not going to be the biggest new release of the winter by any means, but it's going to be a special one for all those who make time for it.\n\nRelease Date: January 6th (Netflix) Kureha and Bodax's Bride of the Barrier Master is helping to spark a new romance for the new year as the first major new romance title to keep an eye on. This is set in a fantasy world where Japan is held up by magical crystal pillars that must be defended from dangerous monsters at all times. Hana was cast aside as a child as she seemed weak compared to her twin sister, but suddenly unlocks a wealth of power at an older age. Wanting to hide this power and lead a quiet life, she accepts a surprise deal.\n\nWhen the head of a major family is looking for a wife with the power to cover one of the crystals in a powerful barrier, he makes a proposal to Hana. The two of them will be married, but on the condition that he pays her a healthy sum and gives her a house. It's naturally not long before the two form real romantic feelings for one another as the adventures continue. This could be a magical one.\n\nRelease Date: January 8th (HIDIVE) Hitoshi Iwaaki might be more well-known thanks to his previous work with Parasyte (which continues to be a legendary science-fiction series), but Historié is setting up to be another massive hit for the creator. The story is set in ancient Greece and follows a rising talent named Eumenes. After crossing paths with the philosopher Aristotle, Eumenes charts a new path forward for his life. Already making a name for himself due to knowledge of culture and literature, there's even more in his life that he needs to learn.\n\nThis man eventually becomes the scribe to Alexander the Great, and it's a historical fantasy that follows him as he eventually takes on this major role in history. It's a story that could be one of the most intriguing of the new year if everything works out, and already seems like a historical epic that fans are going to want to see in action.\n\nRelease Date: January 7th (Crunchyroll) We have seen a greater increase in Korean web comics getting their own anime adaptations in the last few years, and some of them have gone on to great success as seen with Solo Leveling. Though the comparisons to the most popular of these types of shows can be a bit annoying, it is the strongest example of the genre that is becoming increasingly popular with each new adaptation. But that also means there are plenty of contenders hoping to meet that expectation .\n\nShin Noah and Bill K.’s SSS-Class Revival Hunter already has a huge fanbase who have been waiting for it to get its own potential anime adaptation, and now is the chance for it to find an even bigger audience. It's set in a world where hunters go through dungeons, but the main character this time can only activate his broken power after death. Sparking a new journey to revenge and greater strength, this could be a fiery new anime to watch this January.\n\nRelease Date: January 8th (Crunchyroll) Speaking of Solo Leveling , studio A-1 Pictures is coming back this winter with a major new adaptation that could end up being one of the breakout hits for the year overall. Yukino Sonoyama's Bless is gearing up for a huge year with not only a new anime adaptation, but a new live-action series now in the works for the new year. The series takes a shonen approach as its main characters are \"fighting\" for the sake of their respective artistic dreams and must face a lot of different challenges along the way.\n\nSet in a high school known for setting up its students for success in show business, Aia wants to be a makeup artist but has been hiding that from others. When meeting his classmate Jun, who dreams of becoming a model but has hidden this from everyone too, the two decide to work together to try and accomplish their goals by growing their skills in tandem. It's a classic story, but brought to life in a whole new way.\n\nRelease Date: January 6th (Crunchyroll) Sekiro: No Defeat is a huge collaboration adapting FromSoftware's Sekiro: Shadows Die Twice game. Taking on its story with the original voice cast behind the Japanese release making their return to reprise their respective roles, Sekiro: No Defeat looks to be the most visually distinct new release of January overall. Set in Sengoku-era Japan, the series explores immortality, brutality, loyalty, and more with lots of epic action teased in each of the promotional materials revealed for the anime thus far.\n\nSekiro: Shadows Die Twice has been held in high regard as a video game title that really meets expectations, so there's hope that the anime will be able to do the same when it hits. If it can somehow capture the same excitement fans have while playing the game, we're looking at a big hit here. There's going to be a lot of pressure on this one to hit the mark this winter.\n\nRelease Date: January 4th (Crunchyroll) Welcome to Demon School, Iruma-kun is already a very successful anime franchise. Osamu Nishi's original manga series has gone on to four seasons of the TV anime and even has a new feature film in the works. But thankfully, there's still more of it coming our way in the new year with a new spinoff set in a completely different universe . Even with all of its changes, it's still going to have that spice that makes the series so special.\n\nWelcome to Demon School, Iruma-kun: IruMafia Edition is an official spinoff series that takes the franchise in a whole new direction. Rather than seeing Iruma being adopted by a demonic grandfather and attending a new demonic school, Iruma is instead adopted by a mafia boss and quickly becomes the heir to a criminal empire. With familiar faces from the original series given edgier makeovers for the new take, this is going to be an especially fun one to see play out.\n\nRelease Date: February 4th (Netflix) Eiichiro Oda's One Piece will be officially celebrating the 30th anniversary of its original manga debut next year, and there are going to be all sorts of new projects coming down the pipeline to help commemorate the occasion. The One Piece is particularly interesting as it's a fully rebooted take on the classic anime from an entirely different production studio and staff than the currently ongoing Toei Animation iteration. Going all the way back to the beginning of it all, this reboot is going to offer a way for new fans to jump in.\n\nWhat is really going to be a true test is whether or not The One Piece can help make this classic material still feel new after all this time. We've seen the East Blue saga adapted in a few different ways over the decades thus far, so this reboot is going to be a test of whether or not fans would want to see yet another showcase of the classic material.\n\nRelease Date: January 8th (Crunchyroll) Out of all of the new anime releases coming our way this January, however, there is no title that is getting as much attention as this one. Sumiko Arai’s The Guy She Was Interested In Wasn’t a Guy at All is a manga series that had a groundswell of support asking for an anime adaptation, and it's hard not to see why given the promotional materials revealed thus far. Each new trailer has gone viral with its release, so it's already dominating the conversation before it even hits.\n\nThis series sees two girls getting closer together over a shared surprise love of music, and the series sees them grow romantically as a result. The soundtrack for the anime looks to match the kind of cool vibe that the manga had, so now this will be the most complete version of the series to date.\n\nWhat new anime are you most excited to see this January as part of the Winter 2027 schedule? Let us know all of your thoughts about it in the comments.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/anime/list/top-10-new-winter-2027-anime-to-watch-where-to-find-them",
-      "published_at": "2026-12-28T23:18:00+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 1923,
-      "extracted_at": "2026-12-28T23:20:06.627274+00:00",
-      "updated_at": "2026-12-28T23:20:06.627274+00:00"
-    },
-    {
-      "id": "2bd1ee91-8945-43d5-9a64-2df9e9094867",
-      "title": "Marvel Studios Has a Solution to All Those MCU Plot Holes But It's Already Too Late",
-      "summary": "Marvel Studios Avengers: Doomsday is proving that the Marvel Cinematic Universe has gotten too big for its own good. The film has taken a lot of heat for throwing together so many characters and so much lore from Phases Four, Five, and Six of the MCU – films and streaming series that most casual fans didn't fully […]",
-      "content": "&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google Avengers: Doomsday is proving that the Marvel Cinematic Universe has gotten too big for its own good. The film has taken a lot of heat for throwing together so many characters and so much lore from Phases Four, Five, and Six of the MCU – films and streaming series that most casual fans didn't fully keep up with. That meant that there were a lot of fans in the theater asking questions about how they saw onscreen and what their backstory was, which is something that really trips up a movie that is trying to tell a relentless run-and-gun story about racing against the end of the multiverse.\n\nWell, Marvel Studios has clearly seen the issue with how some fans are struggling with Avengers: Doomsday , because now the studio is putting together a solution that will help viewers come to Marvel movies fully in the know. At least, the ones that come after Doomsday.\n\nMarvel Studios sat down with Cle Abram for a post- Doomsday interview. Abram asked point-blank if Marvel has an official franchise map that helps them keep all of the characters, lore, and continuity choices straight when attempting to make a film like Doomsday . Not only did Feige confirm that a map like that exists, but he also revealed that Marvel Studios is working on a version of that concept to share with fans as well: \"Canon Map.\"\n\n\"There are technologies coming together that the dream is to be able to do that [track continuity choices and storytelling conflicts] to pull up, access, and reference anything at any time. And we're getting close to that. It's called \"Canon Map,\" and we're working on it.\n\nWhile it sounds like a good idea for fans who jump into the first two MCU sagas (The Infinity Saga and Multiverse Saga), Feige sort of contradicts the entire reason for needing Canon Map later on in the interview. He speaks about the impending soft reboot that's being done with the MCU after Avengers: Secret Wars .\n\nBoth Marvel and DC comic books have longstanding traditions of cleaning up continuity that has become too gnarled and convoluted via big crossover events (Secret Wars and Crisis on Infinite Earths, respectively) that end by establishing a much more streamlined main timeline, with slightly remixed status quos for familiar heroes and teams.\n\nBig stories about alternate timelines, universes, or battles for the multiverse itself also tend to end with one or two character variants making it through to the main universe – like when Marvel's 2015 Secret Wars comic series ended with Miles Morales joining Peter Parker in the main Marvel universe for the first time. That's all to say: Feige and Marvel Studios are looking to reset the MCU for a new era, where all the old mess will no longer need to be explained, let alone studied in some elaborate digital map like it's an online course.\n\nAvengers: Doomsday is now in theaters.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!\n\nBy signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .",
-      "source": "ComicBook.com",
-      "source_url": "https://comicbook.com/movies/news/marvel-studios-has-a-solution-to-all-those-mcu-plot-holes-but-its-already-too-late",
-      "published_at": "2026-12-28T23:15:55+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 549,
-      "extracted_at": "2026-12-28T23:16:06.549029+00:00",
-      "updated_at": "2026-12-28T23:16:06.549029+00:00"
     },
     {
       "id": "b8e422c5-d0b3-4cb4-a400-3a8011b8a140",
