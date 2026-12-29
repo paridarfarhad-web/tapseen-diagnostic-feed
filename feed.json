@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-29T00:42:27.865Z"
+    "updated_at": "2026-12-29T00:46:31.938Z"
   },
   "articles": [
+    {
+      "id": "f19ecf45-7915-43f9-a9ca-07b4ff7c5628",
+      "title": "David Ellison Praises 'Harry Potter' Show for \"Biggest Series Premiere\" in HBO Max History",
+      "summary": "The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec. 25.",
+      "content": "The new Harry Potter television series has scored a thumbs-up from the boss.\n\nDavid Ellison , CEO of Skydance Corporation, which includes Paramount Global and Warner Bros. Discovery, took to X on Monday to praise the show after it set a new ratings high for HBO Max .\n\n\"Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher&#x2019;s Stone becoming the biggest series premiere in their history!\" he wrote. \"What a testament to @jk_rowling extraordinary imagination and the enduring magic of the world she created. Congratulations as well to our colleagues at @warnerbrostv for their contributions to this incredible achievement. Can&#x2019;t wait for you to see the rest of the season.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories TV 'Harry Potter' Premiere Sets Global Ratings Record for HBO Max TV HBO's 'Harry Potter' Audience Score Surges After Apparent Review Bombing\n\nThe first two episodes of season one, titled Harry Potter and the Philosopher&#x2019;s Stone , premiered Dec. 25 on HBO Max. Following the billion-dollar film franchise, which ran from 2001 to 2011, the series is a new adaptation of J.K. Rowling&#x2019;s books.\n\nThe Hollywood Reporter reported earlier Monday that 46.8 million people worldwide watched the first episode over its first three days of availability, shattering the previous record for a series debut set by House of the Dragon in 2022, according to the streamer's internal data. The second episode drew in 43.1 million viewers worldwide.\n\nCasey Bloys, co-chair and chief content officer of Skydance Direct-to-Consumer, also said in a statement on the show's success, \"The embrace of this story across the world exceeded even our highest expectations.\"\n\nDominic McLaughlin, Alastair Stout and Arabella Stanton star as the beloved trio Harry Potter, Ron Weasley and Hermione Granger, respectively, in the HBO Max series. Check out THR &#x2018;s Harry Potter and the Philosopher&#x2019;s Stone coverage here .",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
+      "published_at": "2026-12-29T00:45:52+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 325,
+      "extracted_at": "2026-12-29T00:46:09.855125+00:00",
+      "updated_at": "2026-12-29T00:46:09.855125+00:00"
+    },
     {
       "id": "fd06288c-99b0-43a4-ab45-ddb49e8ba258",
       "title": "Peter Jackson's 187-Minute Action Adventure Remake Is Not Going to Be Hanging Around Much Longer on Netflix",
@@ -727,21 +742,6 @@
       "word_count": 323,
       "extracted_at": "2026-12-28T21:05:59.1477+00:00",
       "updated_at": "2026-12-28T21:05:59.1477+00:00"
-    },
-    {
-      "id": "e5872909-ee9e-428b-a018-d9af3c393ba2",
-      "title": "BondIt Media Capital Closes $50 Million Credit Facility With East West Bank",
-      "summary": "EXCLUSIVE: Indie financier BondIt Media Capital has closed a $50 million commercial bank credit facility with East West Bank, expanding the firm’s capacity to finance film, television, music and digital media and positioning it to compete for larger, more complex transactions. The East West pact follows New York investment firm MEP Capital’s majority investment in […]",
-      "content": "EXCLUSIVE : Indie financier BondIt Media Capital has closed a $50 million commercial bank credit facility with East West Bank , expanding the firm&#x2019;s capacity to finance film, television, music and digital media and positioning it to compete for larger, more complex transactions.\n\nThe East West pact follows New York investment firm MEP Capital&#x2019;s majority investment in BondIt in early 2026 and complements an existing $100 million facility from insurer MassMutual.\n\nFew firms in the indie financing space have commercial bank facilities of this size, noted BondIt CEO Matthew Helderman, who co-founded the company in 2013. &#x201C;It took 13 years of literally financing hundreds of films to get the track record to get the bank to say that we are the right stewards for this amount of institutional financing. We&#x2019;d half joke that getting a bank facility was the North Star.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Buffalo 8 Distribution Acquires Feature Doc 'Ice Ice Baby - Hip Hop's 1st Global #1' -- Cannes Market Casting Matt Walsh, Jonathan Lipnicki & Geneva Carr Set Buffalo 8 Psychological Thriller 'Williston'\n\nThe facility will allow BondIt to be more competitive on an array of bigger deals by offering less expensive financing than it has been able to in the past. That&#x2019;s especially key for indie productions in a rising interest rate environment. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nBondIt generally works in the middle market &#x2013; or projects with budgets between $1 million to $30 million. Its family of companies includes indie studio and distributor Buffalo 8 , and ABS Payroll & Accounting.\n\nIn recent years, it started to move into music, live events , sports and creator economy financing with only about 50% of its portfolio currently in film and television.\n\nRecent projects include co-financing on upcoming survival thriller The Watchtower and streaming series Embassy starring Anna Kendrick, Sam Heughan and J.K. Simmons.\n\nLast year, Buffalo 8 partnered with producer-writer-director Collin Curtis to develop and package a seven-film slate. In 2025 it also inked a strategic partnership with Elements Music & Arts Festival providing capital to support an expansion of the annual August event and taking an ownership stake. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nIn 2024, BondIt entered a North American co-financing and distribution partnership with Cineverse , starting with distribution support for Terrifier 3 .",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/bondit-media-capital-credit-facility-east-west-bank-1237259232",
-      "published_at": "2026-12-28T21:00:00+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Azure-Santa-Monica-Pier-Dual-Logos-1.png",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 466,
-      "extracted_at": "2026-12-28T21:02:01.330982+00:00",
-      "updated_at": "2026-12-28T21:02:01.330982+00:00"
     },
     {
       "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
