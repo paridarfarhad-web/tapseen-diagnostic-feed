@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-29T10:26:48.804Z"
+    "updated_at": "2026-12-29T10:56:54.682Z"
   },
   "articles": [
+    {
+      "id": "793e118a-78a2-4c4e-9f03-65abb626c9d3",
+      "title": "Adam Schiff Resurrects 'The Princess Bride' Quote To Prove Dedication For Passing Federal Film Incentive",
+      "summary": "Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive. Schiff leveraged The Princess Bride to stress that even before New Year's Day, the lucrative incentive is front and center of his thinking. “The momentum we’ve built over the past few months […]",
+      "content": "Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive.\n\nSchiff leveraged The Princess Bride to stress that even before New Year's Day, the lucrative incentive is front and center of his thinking.\n\n&#x201C;The momentum we&#x2019;ve built over the past few months will carry us into 2027 with an even greater chance of success at saving America&#x2019;s greatest export,\" said Schiff in a statement quoted by news outlets. \"I am disappointed that we were not able to include this legislation in any of the end-of-year packages. But as Billy Crystal once said: there&#x2019;s a big difference between mostly dead and all dead.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Federal Film Incentive Advocates Look To 2027 As Legislation Stalls In A Lame-Duck Congress News After House Hearing, Advocates Of Film Tax Credit Still Hold Out Hope For Passage This Year, But Also Look To Next Congress\n\nThe latter remark is a reference to Crystal's character Miracle Max in 1987's The Princess Bride . Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nSchiff is one of the biggest supporters of the credit alongside fellow senators and huge stars like Ron Howard, Jeremy Renner and Sean Astin, who recently spoke to the house.\n\nThe idea is for a federal credit of 20%, possibly rising to 30% for some projects. The bill's inception harks back to frustrations that production is being outsourced to nations around the world with strong tax credits like the UK, Ireland, Hungary and Malta.\n\nThe credit's backers tried to push it through the lame-duck congress session but ran out of time. We reported two weeks ago on the credit's advocates looking to 2027 but fearing the prospect of a protracted slog through congressional committees, potential negotiations on terms and the lack of an immediate deadline.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534",
+      "published_at": "2026-12-29T10:54:34+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/09/GettyImages-1459406425.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 370,
+      "extracted_at": "2026-12-29T10:56:35.523238+00:00",
+      "updated_at": "2026-12-29T10:56:35.523238+00:00"
+    },
     {
       "id": "a62c5690-3118-40d0-972e-3ee7d0e39c54",
       "title": "Jennifer Saunders Says BBC Doesn't Have \"Will Or Money\" For Sketch Comedy Today",
@@ -727,21 +742,6 @@
       "word_count": 601,
       "extracted_at": "2026-12-29T00:28:08.06217+00:00",
       "updated_at": "2026-12-29T00:28:08.06217+00:00"
-    },
-    {
-      "id": "eac2954c-d254-4ce7-9bd4-fc7b85cff7e6",
-      "title": "‘Landman’ Star Billy Bob Thornton’s 4-Part Legal Thriller Is Officially a Netflix Hit",
-      "summary": "Landman star Billy Bob Thornton has landed another streaming hit as all four seasons of his acclaimed crime drama Goliath arrive on Netflix.",
-      "content": "Landman star Billy Bob Thornton has landed another streaming hit as all four seasons of his acclaimed crime drama Goliath arrive on Netflix.",
-      "source": "Collider",
-      "source_url": "https://collider.com/billy-bob-thornton-goliath-streaming-success-december-2026-netflix",
-      "published_at": "2026-12-29T00:20:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 23,
-      "extracted_at": "2026-12-29T00:36:08.025644+00:00",
-      "updated_at": "2026-12-29T00:36:08.025644+00:00"
     },
     {
       "id": "b8e422c5-d0b3-4cb4-a400-3a8011b8a140",
