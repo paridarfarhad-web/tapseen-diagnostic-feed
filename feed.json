@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-29T20:45:17.415Z"
+    "updated_at": "2026-12-29T21:01:18.085Z"
   },
   "articles": [
+    {
+      "id": "0a7d1b38-da07-4184-8744-47a2721f03b2",
+      "title": "‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026",
+      "summary": "Nick Cannon has a lot of children and thanks to his profligate ways he now has a big hit on Netflix. The entertainer, who has 12 children with six mothers, is the star of Raising the Cannons, which just became Netflix’s biggest new reality series of the year. In its second week on the service, […]",
+      "content": "Nick Cannon has a lot of children and thanks to his profligate ways he now has a big hit on Netflix .\n\nThe entertainer, who has 12 children with six mothers, is the star of Raising the Cannons , which just became Netflix&#x2019;s biggest new reality series of the year.\n\nIn its second week on the service, the show, which comes from Velvet Hammer Media , drew 6.6M views, taking second spot on the streamer&#x2019;s weekly English TV top ten. This was the biggest single week for any new Netflix reality series in 2026 and it also rose to number one on the U.S. TV list.\n\nIt was only behind the sixth and final season of Emily in Paris, which recorded 12.7M views in its first week. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nIn its first week, the reality show drew 3.3M views, taking it to just under 10M in two weeks.\n\nIt comes as Netflix&#x2019;s reality offering is starting to find some new hits. In late September, Wonka&#x2019;s The Golden Ticket competition series, which comes from Eureka, also debuted at number two on Netflix&#x2019;s weekly charts with 4.6M views , helping it land a second season .\n\nThat bodes well for the chances of a second season of Raising The Cannons. Bre Tiesi, one of the stars of the show (as well as Selling Sunset ), has already started the speculation after posting on TikTok that &#x201C;season 2 sheds some light on A LOT&#x201D;.\n\nRaising the Cannons is produced by Velvet Hammer Media and Panthenon Media Group. It is exec produced by Jennifer O'Connell, Rebecca Quinn, Rob Ford, Trifari Williams, Nick Alarcon, and Ariel Brozell.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729",
+      "published_at": "2026-12-29T20:45:58+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Raising_The_Cannons_n_S1_E7_00_33_07_12R.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 343,
+      "extracted_at": "2026-12-29T20:46:59.73232+00:00",
+      "updated_at": "2026-12-29T20:46:59.73232+00:00"
+    },
     {
       "id": "92097c8b-8607-4df3-9f87-8c95d46ddee5",
       "title": "Xbox Reveals Its First New Controller Releasing in 2027 (And It Looks Awesome)",
@@ -742,21 +757,6 @@
       "word_count": 1177,
       "extracted_at": "2026-12-29T17:40:52.089353+00:00",
       "updated_at": "2026-12-29T17:40:52.089353+00:00"
-    },
-    {
-      "id": "52388e8a-4efc-48da-9027-153583a38877",
-      "title": "Nathan Fillion’s ‘The Rookie’ Is Officially 2026’s Most-Watched Series",
-      "summary": "Nathan Fillion's The Rookie has officially been crowned one of the year's most-watched series.",
-      "content": "Nathan Fillion's The Rookie has officially been crowned one of the year's most-watched series.",
-      "source": "Collider",
-      "source_url": "https://collider.com/nathan-fillion-most-watched-2026-series-the-rookie",
-      "published_at": "2026-12-29T17:30:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 14,
-      "extracted_at": "2026-12-29T18:36:54.07047+00:00",
-      "updated_at": "2026-12-29T18:36:54.07047+00:00"
     }
   ]
 }
