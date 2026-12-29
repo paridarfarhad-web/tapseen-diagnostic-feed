@@ -1,0 +1,45 @@
+{
+  "feed_blob_sha": "ee74692b98c2deef8643ebd24344e38b25a2662e",
+  "feed_updated_at": "2026-12-29T00:10:24.941Z",
+  "articles": [
+    {
+      "slug": "russo-brothers-robert-downey-jr-doctor-doom-mcu-dependence",
+      "locales": [
+        "fa",
+        "en"
+      ],
+      "sources": [
+        {
+          "feed_number": 39,
+          "article_id": "0645501e-8564-4307-9a1c-971adf731352",
+          "source": "ComicBook.com",
+          "source_url": "https://comicbook.com/movies/news/joe-russo-initially-had-serious-doubts-about-robert-downey-jr-as-doctor-doom",
+          "role": "primary"
+        },
+        {
+          "feed_number": 5,
+          "article_id": "dcced943-064e-4c02-a655-f2bb05d2ca30",
+          "source": "CinemaBlend",
+          "source_url": "https://www.cinemablend.com/movies/doomsdays-directors-respond-to-claim-mcu-cant-work-without-robert-downey-jr",
+          "role": "supplementary"
+        }
+      ]
+    },
+    {
+      "slug": "mortal-kombat-3-script-lewis-tan-new-characters",
+      "locales": [
+        "fa",
+        "en"
+      ],
+      "sources": [
+        {
+          "feed_number": 33,
+          "article_id": "cd0b9e63-bc32-4314-9b7d-97b924cd7b66",
+          "source": "ComicBook.com",
+          "source_url": "https://comicbook.com/movies/news/mortal-kombat-movie-franchise-star-has-part-3-update-fans-have-been-waiting-to-hear",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}
