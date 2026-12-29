@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-29T01:20:29.611Z"
+    "updated_at": "2026-12-29T01:26:29.408Z"
   },
   "articles": [
     {
@@ -549,6 +549,21 @@
       "updated_at": "2026-12-28T22:22:02.942387+00:00"
     },
     {
+      "id": "b8e422c5-d0b3-4cb4-a400-3a8011b8a140",
+      "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
+      "summary": "An actor is suing the gaming company Rockstar Games ... claiming they used his likeness in \"Grand Theft Auto VI\" for the main character \"Boobie\" ... which he says violated the deal he signed with them. George Anthony Richardson sued the company in…",
+      "content": "An actor is suing the gaming company Rockstar Games ... claiming they used his likeness in \"Grand Theft Auto VI\" for the main character \"Boobie\" ... which he says violated the deal he signed with them. George Anthony Richardson sued the company in…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi",
+      "published_at": "2026-12-28T22:18:53+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 43,
+      "extracted_at": "2026-12-29T01:26:11.189522+00:00",
+      "updated_at": "2026-12-29T01:26:11.189522+00:00"
+    },
+    {
       "id": "7dc17902-848b-4045-a27e-30f31a5d9dc7",
       "title": "Parks And Rec’s Retta Reveals Line That’s Always Quoted At Her (And I Bet You Can Guess It)",
       "summary": "We will never forget Pawnee, Indiana.",
@@ -742,21 +757,6 @@
       "word_count": 456,
       "extracted_at": "2026-12-28T21:21:59.817723+00:00",
       "updated_at": "2026-12-28T21:21:59.817723+00:00"
-    },
-    {
-      "id": "a77515a7-c63b-4aa4-a35b-4ce98efd695c",
-      "title": "Reality TV Star Sbahle Mpisane Found Stabbed to Death on Christmas Eve",
-      "summary": "Sbahle Mpisane, a South African reality TV star and fitness influencer, was found stabbed to death in Johannesburg on Christmas Eve. Sbahle's body was found Thursday by a passerby in Brixton ... and cops say she had been stabbed. Police say a…",
-      "content": "Sbahle Mpisane, a South African reality TV star and fitness influencer, was found stabbed to death in Johannesburg on Christmas Eve. Sbahle's body was found Thursday by a passerby in Brixton ... and cops say she had been stabbed. Police say a…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/25/sbahle-mpisane-stabbed-to-death",
-      "published_at": "2026-12-25T21:56:28+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 42,
-      "extracted_at": "2026-12-26T06:03:25.430836+00:00",
-      "updated_at": "2026-12-26T06:03:25.430836+00:00"
     }
   ]
 }
