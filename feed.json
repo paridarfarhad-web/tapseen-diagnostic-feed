@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-29T15:05:02.546Z"
+    "updated_at": "2026-12-29T15:07:04.284Z"
   },
   "articles": [
+    {
+      "id": "53924ca9-5053-4966-959e-60b9c2e9d12b",
+      "title": "Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure",
+      "summary": "The theme park giant said that it would \"permanently retire\" X2 in September.",
+      "content": "Six Flags Magic Mountain will demolish the X2 roller coaster that was at the center of a firestorm earlier this year after multiple brain injury claims were made by riders of the attraction.\n\nThe theme park operator quietly shuttered the roller coaster over the summer, and in September Magic Mountain president Brian Oerding said that &#x201C;after almost 20 years, we have decided to permanently retire X2.&#x201D;\n\n\"While X2 consistently passed a multitude of safety tests, we have decided to close the ride because we believe it&#x2019;s the right thing to do,\" he added. \"Ride safety is a cornerstone of our business, and when we see guest confidence affected, we take it seriously. Our purpose is to create FUN, thrills and a lifetime of memories by creating unforgettable experiences that are underpinned by comprehensive safety policies.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\nThat permanent retirement will now include full demolition, with KTLA reporting that the park applied to Los Angeles County on Dec. 22 to demolish a steel coaster identified on the application as attraction No. 1470. The work is expected to cost $300,000, with the one year permit issued Dec. 23.\n\nIt is not clear what, if anything, Magic Mountain will construct in X2's place.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670",
+      "published_at": "2026-12-29T15:05:13+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 221,
+      "extracted_at": "2026-12-29T15:06:45.392387+00:00",
+      "updated_at": "2026-12-29T15:06:45.392387+00:00"
+    },
     {
       "id": "98f8e153-e55d-4e33-a9ce-b6c8857d16f4",
       "title": "Stephen Karpf, Co-Creator of the Soap Opera ‘Capitol,’ Dies at 86",
@@ -727,21 +742,6 @@
       "word_count": 667,
       "extracted_at": "2026-12-29T04:54:21.73041+00:00",
       "updated_at": "2026-12-29T04:54:21.73041+00:00"
-    },
-    {
-      "id": "f166badd-5adf-4a2b-8963-e04db3127427",
-      "title": "Netflix's Gritty 3-Season Survival Thriller Is Perfect for 'The Last of Us' Fans",
-      "summary": "The Rain is a gripping post-apocalyptic survival thriller on Netflix perfect for fans of The Last of Us.",
-      "content": "The Rain is a gripping post-apocalyptic survival thriller on Netflix perfect for fans of The Last of Us.",
-      "source": "Collider",
-      "source_url": "https://collider.com/netflix-the-rain-survival-thriller-last-of-us",
-      "published_at": "2026-12-29T04:16:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 18,
-      "extracted_at": "2026-12-29T06:36:23.584703+00:00",
-      "updated_at": "2026-12-29T06:36:23.584703+00:00"
     },
     {
       "id": "b8e422c5-d0b3-4cb4-a400-3a8011b8a140",
