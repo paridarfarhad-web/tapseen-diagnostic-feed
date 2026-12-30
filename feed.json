@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-30T22:32:34.670Z"
+    "updated_at": "2026-12-30T22:34:31.128Z"
   },
   "articles": [
+    {
+      "id": "cd27a213-0a0f-45a8-ac47-1ab88692fe93",
+      "title": "Clint Eastwood’s Final Resting Place Revealed",
+      "summary": "The Oscar-winning filmmaker and actor died on Dec. 22 at age 96.",
+      "content": "A week after Clint Eastwood died at the age of 96 , his final resting place has been revealed.\n\nThe four-time Oscar winner was cremated on Dec. 23, a day after he died from \"unspecified natural causes,\" according to the death certificate obtained by TMZ . His ashes were also designated to be kept at the Carmel, California, home of his longtime business manager and financial adviser, Howard Bernstein, who was also listed as his health care power of attorney.\n\nLast week, Eastwood's family announced that the legendary actor, director and producer died at his ranch in Carmel \"among the rolling hills and old growth oaks, madrones and pines.\" He rose to fame with his rugged, antihero characters across Westerns and action films , before becoming an Acadamy Award-winning filmmaker. His final direct o rial effort was 2024&#x2019;s Juror #2 . blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Movies Francesca Eastwood Reveals Last Photo She Took of Dad Clint Eastwood: \"He Doesn't Just Belong to Me, He Belongs to the Whole World\" Movies My First Produced Film Credit Was Clint Eastwood's Last: How 'Juror #2' Ended Up in His Hands\n\nTributes from across the entertainment industry poured in following his death, including from Leonardo DiCaprio, Morgan Freeman, Hilary Swank, Arnold Schwarzenegger, Steven Spielberg , Martin Scorsese, Viola Davis, Laura Dern and Emmy Rossum, among others.\n\nEastwood's children have also shared their own heartfelt tributes on social media, including Scott Eastwood , his youngest son who followed in his father&#x2019;s Hollywood footsteps. On Christmas Eve, he shared a photo of himself as a toddler on his dad&#x2019;s shoulders, with the caption, \"Thanks for all the love and support, our family can feel it.&#x201D;\n\nClint has a total of eight children, including Scott, Laurie Murray, Kimber Lynn Eastwood, Kyle Eastwood, Alison Eastwood, Kathryn Eastwood, Francesca Eastwood and Morgan Eastwood. In her own post, Francesca called him \"the best dad in the world.\"",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-dead-final-resting-place-1236787600",
+      "published_at": "2026-12-30T22:32:40+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 337,
+      "extracted_at": "2026-12-30T22:34:03.425303+00:00",
+      "updated_at": "2026-12-30T22:34:03.425303+00:00"
+    },
     {
       "id": "7b8c63a0-25c2-405b-8730-57aaa1dd7a1b",
       "title": "The (Macaulay Culkin) Reason Scarlett Johansson Was Disappointed To Be In Home Alone 3",
@@ -727,21 +742,6 @@
       "word_count": 102,
       "extracted_at": "2026-12-30T19:39:56.657697+00:00",
       "updated_at": "2026-12-30T19:39:56.657697+00:00"
-    },
-    {
-      "id": "841063d6-4d17-43a7-95d5-2f145369e9aa",
-      "title": "'Pirates Of The Caribbean 6': Margot Robbie Being Paired With \"Younger Male Lead,\" Johnny Depp Could Still Appear",
-      "summary": "Disney is looking to get another installment of their lucrative \" Pirates of the Caribbean \" franchise, and there is reporting that Margot Robbie (\"Barbie\") is still very much involved in \" Pirates of the Caribbean 6 \" as the studio is trying to find a way to properly insert Johnny Depp 's Captain Jack Sparrow. There is a minor update coming from Deadline: while they reiterate that Robbie is still poised for a major lead role, Disney and producers are going to cast a \"younger male lead\" opposite her. Continue reading 'Pirates Of The Caribbean 6': Margot Robbie Being Paired With \"Younger Male Lead,\" Johnny Depp Could Still Appear at The Playlist.",
-      "content": "Disney is looking to get another installment of their lucrative \" Pirates of the Caribbean \" franchise, and there is reporting that Margot Robbie (\"Barbie\") is still very much involved in \" Pirates of the Caribbean 6 \" as the studio is trying to find a way to properly insert Johnny Depp 's Captain Jack Sparrow. There is a minor update coming from Deadline: while they reiterate that Robbie is still poised for a major lead role, Disney and producers are going to cast a \"younger male lead\" opposite her. Continue reading 'Pirates Of The Caribbean 6': Margot Robbie Being Paired With \"Younger Male Lead,\" Johnny Depp Could Still Appear at The Playlist.",
-      "source": "The Playlist",
-      "source_url": "https://theplaylist.net/pirates-of-the-caribbean-6-margot-robbie-being-paired-with-younger-male-lead-johnny-depp-could-still-appear-20261230",
-      "published_at": "2026-12-30T19:33:59+00:00",
-      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/30141038/PIRATES-6_UPDATE_DISNEY_MARGOT-ROBBIE_JOHNNY-DEPP_CAPTAIN-JACK-SPARROW_-1024x623.jpg",
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 113,
-      "extracted_at": "2026-12-30T19:35:55.897971+00:00",
-      "updated_at": "2026-12-30T19:35:55.897971+00:00"
     },
     {
       "id": "c0cf2f32-f270-403a-9995-a7ec6568fc2c",
