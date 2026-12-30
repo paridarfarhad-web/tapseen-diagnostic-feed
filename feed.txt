@@ -1,9 +1,27 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2026-12-30T23:44:24.646Z
+Last Updated: 2026-12-30T23:50:25.710Z
 Website: https://tapseen.com
 
 ============================================================
-[1] 'Wallace &#038; Gromit' Creator Nick Park Knighted in U.K.'s New Year Honors List
+[1] Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.
+Source: Deadline | Status: expanded | Words: 199
+Published: 2026-12-30T23:49:13+00:00
+URL: https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415
+------------------------------------------------------------
+SUMMARY:
+The Rose Parade has been rained out. With a mega-storm hitting L.A. County in the final days of 2026 and the first day of 2027, the 138th procession is being postponed for the first time in the event's history, Deadline has confirmed. The plan at present is the Pasadena-based Rose Parade will now take place […]
+
+CONTENT / EXTRACTED DETAILS:
+The Rose Parade has been rained out.
+
+With a mega-storm hitting L.A. County in the final days of 2026 and the first day of 2027, the 138th procession is being postponed for the first time in the event's history, Deadline has confirmed. The plan at present is the Pasadena-based Rose Parade will now take place on January 2nd, Saturday — hopefully
+
+Having said that, sources tells me that the New Year's Day college football playoff quarterfinal between the Wake Forest Demon Deacons and the Texas Longhorns at the Rose Bowl is still on, at least for now.
+
+Rose Parade reps did not respond to Deadline's request for comment today, but more details on the status of the event are expected to be made public later Wednesday. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+============================================================
+[2] 'Wallace &#038; Gromit' Creator Nick Park Knighted in U.K.'s New Year Honors List
 Source: Variety | Status: expanded | Words: 308
 Published: 2026-12-30T23:42:12+00:00
 URL: https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581
@@ -27,7 +45,7 @@ Other honorees included former BAFTA chairs Sara Putt and John Willis, who both 
 MBEs were awarded to comedian Sarah Millican and TV host Steph McGovern.
 
 ============================================================
-[2] Variety's 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees
+[3] Variety's 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees
 Source: Variety | Status: expanded | Words: 440
 Published: 2026-12-30T23:37:30+00:00
 URL: https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550
@@ -51,7 +69,7 @@ Pegah Ahangarani, "Rehearsals For A Revolution" Stephanie Ahn, "Bedford Park" Cu
 &#x201C;One of the great joys of a film festival is discovering a director whose work you&#x2019;ll be following for years to come,&#x201D; said PSIFF Artistic Director Lili Rodriguez. &#x201C; Variety &#x2019;s 10 Directors to Watch has an incredible track record of spotting those voices early, and we&#x2019;re thrilled to celebrate this year&#x2019;s class in Palm Springs.&#x201D;
 
 ============================================================
-[3] Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’
+[4] Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’
 Source: Variety | Status: expanded | Words: 500
 Published: 2026-12-30T23:35:51+00:00
 URL: https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559
@@ -87,7 +105,7 @@ In one of the most talked-about looks, Roach dressed Zendaya at the movie&#x2019
 Watch the full Complex interview below.
 
 ============================================================
-[4] 'The Wire' Reunion Shoot Dispute Escalates as Harlem Building's Attorney Pushes Back
+[5] 'The Wire' Reunion Shoot Dispute Escalates as Harlem Building's Attorney Pushes Back
 Source: The Hollywood Reporter | Status: expanded | Words: 743
 Published: 2026-12-30T23:33:35+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/the-wire-reunion-shoot-harlem-building-attorney-push-back-1236787640
@@ -119,7 +137,7 @@ That wasn't the last word on the matter. In a statement to People on Tuesday, De
 On Wednesday, The Hollywood Reporter reached out to Anthony Prince Leslie, whose creative production house, Equator, handled the shoot, to confirm what permission was granted and by whom. This story will be updated if he replies.
 
 ============================================================
-[5] I Watched Over 100 Movies In 2026, And 3 Things About My Top 26 Surprised Me
+[6] I Watched Over 100 Movies In 2026, And 3 Things About My Top 26 Surprised Me
 Source: CinemaBlend | Status: expanded | Words: 407
 Published: 2026-12-30T23:30:00+00:00
 URL: https://www.cinemablend.com/movies/i-watched-over-100-movies-2026-things-top-26-surprised-the-end-of-oak-street-you-can-see-everything-rom-coms
@@ -145,7 +163,7 @@ Now, after I saw You Can See Everything , I immediately knew it’d be on my lis
 In both cases, my expectations for documentaries were blown out of the water.
 
 ============================================================
-[6] Indie Releases Ride Year-End Buzz Into 2027- Specialty Preview
+[7] Indie Releases Ride Year-End Buzz Into 2027- Specialty Preview
 Source: Deadline | Status: expanded | Words: 554
 Published: 2026-12-30T23:30:00+00:00
 URL: https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980
@@ -171,7 +189,7 @@ Venice-premiering Look Back , Hirokazu Kore-eda's live action film based on the 
 Confident grade-schooler Fujino draws comics for her school newspaper, earning the admiration of her classmates. When her artwork is surpassed by her reclusive peer Kyomoto, she becomes obsessed with honing her skills, eventually burning out and giving up drawing altogether. But when Fujino finally meets Kyomoto, she discovers that Kyomoto has been her devoted fan all along. Bound by their shared passion, they spend irreplaceable years drawing manga together until a fateful event changes their lives.
 
 ============================================================
-[7] 18 Best Movies Of 2026 And Where To Watch Them Right Now
+[8] 18 Best Movies Of 2026 And Where To Watch Them Right Now
 Source: Geek Vibes Nation | Status: expanded | Words: 1881
 Published: 2026-12-30T23:20:12+00:00
 URL: https://geekvibesnation.com/best-movies-of-2026-where-to-stream
@@ -265,7 +283,7 @@ For the remaining titles, check whether the retailer says “rent,” “buy” 
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[8] 5 Marvel Characters Who Were Dumb Enough to Trust Deadpool, Including 1 Who Keeps Coming Back for More
+[9] 5 Marvel Characters Who Were Dumb Enough to Trust Deadpool, Including 1 Who Keeps Coming Back for More
 Source: ComicBook.com | Status: expanded | Words: 1048
 Published: 2026-12-30T23:19:00+00:00
 URL: https://comicbook.com/comics/list/5-marvel-characters-who-were-dumb-enough-to-trust-deadpool-including-1-who-keeps-coming-back-for-more
@@ -305,7 +323,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] Game Of Thrones: Aegon’s Conquest Movie Release Date, Casting And Everything We Know
+[10] Game Of Thrones: Aegon’s Conquest Movie Release Date, Casting And Everything We Know
 Source: Geek Vibes Nation | Status: expanded | Words: 852
 Published: 2026-12-30T23:17:30+00:00
 URL: https://geekvibesnation.com/aegons-conquest-movie-release-date-cast
@@ -345,7 +363,7 @@ No official teaser or trailer for Aegon's Conquest has been released. Images cir
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[10] The 12 Best Animated Features of 2026
+[11] The 12 Best Animated Features of 2026
 Source: The Playlist | Status: summary_only | Words: 116
 Published: 2026-12-30T23:08:47+00:00
 URL: https://theplaylist.net/best-animated-films-2026-20261230
@@ -357,7 +375,7 @@ CONTENT / EXTRACTED DETAILS:
 As is often the case, many of the year’s best animated features emerged from independent studios outside the U.S., with a few notable exceptions from some of the medium’s biggest names. And while the mainstream American industry remains largely preoccupied with family-friendly entertainment and recognizable IP, filmmakers around the world continue to demonstrate the seemingly limitless expressive possibilities of animation. READ MORE: The 21 Best Movies Of 2026 From politically charged surrealism to intimate stories about grief, sexuality, and class, this year’s standouts also showcased a variety of animation techniques, from meticulously crafted stop-motion and expressive hand-drawn imagery to unconventional uses of digital technology. Continue reading The 12 Best Animated Features of 2026 at The Playlist.
 
 ============================================================
-[11] I’m Thrilled The Latest Update About The Star Trek Movie’s Characters Aligns With My Theory
+[12] I’m Thrilled The Latest Update About The Star Trek Movie’s Characters Aligns With My Theory
 Source: CinemaBlend | Status: expanded | Words: 290
 Published: 2026-12-30T23:01:00+00:00
 URL: https://www.cinemablend.com/movies/thrilled-update-star-trek-movies-characters-aligns-popular-fan-theory
@@ -375,7 +393,7 @@ In addition to the character descriptions, the writers have already compared the
 This type of story isn't unique to Crimson Tide and has often been used over the course of Star Trek 's history to the point that it's been given a name. "Badmiral" stories are Trek episodes that feature a misguided Starfleet official who is either compromised, ill-informed, or ill-intentioned and using their power to do something that others believe is wrong. It's then left to the lower officers to find a way to reason with the person in command to change their mind, or find a way to expose their bias.
 
 ============================================================
-[12] The 2023 Action Sci-Fi Sequel Fans Waited Years for Is Now a Free Streaming Hit
+[13] The 2023 Action Sci-Fi Sequel Fans Waited Years for Is Now a Free Streaming Hit
 Source: ComicBook.com | Status: expanded | Words: 655
 Published: 2026-12-30T23:00:00+00:00
 URL: https://comicbook.com/movies/news/the-2023-action-sci-fi-sequel-fans-waited-years-for-is-now-a-free-streaming-hit
@@ -399,7 +417,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[13] How To Get The Batmobile Car &#038; Custom Mods In GTA 6
+[14] How To Get The Batmobile Car &#038; Custom Mods In GTA 6
 Source: ComicBook.com | Status: expanded | Words: 856
 Published: 2026-12-30T23:00:00+00:00
 URL: https://comicbook.com/gaming/feature/how-to-get-the-batmobile-car-custom-mods-in-gta-6
@@ -437,7 +455,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[14] Where to Watch 'Wife Swap: The Real Housewives Edition' Season 2 With Lisa Barlow, Phaedra Parks and More
+[15] Where to Watch 'Wife Swap: The Real Housewives Edition' Season 2 With Lisa Barlow, Phaedra Parks and More
 Source: The Hollywood Reporter | Status: expanded | Words: 447
 Published: 2026-12-30T22:45:00+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/watch-wife-swap-real-housewives-edition-season-2-free-cast-1236786870
@@ -471,7 +489,7 @@ Learn more about each plan option, including how to build your own channel lineu
 After the trial, plans start at $54.99 for the first month and $64.99 monthly thereafter.
 
 ============================================================
-[15] Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix
+[16] Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix
 Source: Deadline | Status: expanded | Words: 1115
 Published: 2026-12-30T22:40:00+00:00
 URL: https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298
@@ -523,7 +541,7 @@ Elsewhere, Raising the Cannons became Netflix&#x2019;s biggest new reality serie
 The Christmas numbers are helpful for Netflix as is pushes back against the 2026 narrative that it is struggling with engagement and to deliver new hits (save for the Harlan Coben series I Will Find You , which was its biggest scripted hit of the year and entered its all time top ten ) as well as facing a sophomore slump for many of its titles .
 
 ============================================================
-[16] Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers
+[17] Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers
 Source: Variety | Status: expanded | Words: 337
 Published: 2026-12-30T22:40:00+00:00
 URL: https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544
@@ -547,7 +565,7 @@ Next up, Netflix will air a Week 18 game on Jan. 9 starting at 1 p.m. ET/10 a.m.
 Average minute audience viewership figures are based on Nielsen's National Live + SD in the US, which includes out-of-home viewing, NBC local-market viewing, NFL+, and mobile and web viewing across Netflix. US viewership figures include both English- and Spanish-language broadcasts. International data is based on 1st party Netflix Live + 1 data for TV, mobile and web, along with NFL-reported viewing for the NFL&#x2019;s international distributors and NFL Game Pass outside of the US.
 
 ============================================================
-[17] 5 Excellent 2026 TV Shows That You Missed, And Where to Watch Them Now
+[18] 5 Excellent 2026 TV Shows That You Missed, And Where to Watch Them Now
 Source: ComicBook.com | Status: expanded | Words: 1107
 Published: 2026-12-30T22:39:00+00:00
 URL: https://comicbook.com/tv-shows/list/5-excellent-2026-tv-shows-that-you-missed-and-where-to-watch-them-now
@@ -587,7 +605,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[18] 'The Wire' Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement
+[19] 'The Wire' Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement
 Source: Deadline | Status: expanded | Words: 414
 Published: 2026-12-30T22:37:02+00:00
 URL: https://deadline.com/2026/12/the-wire-karen-alleged-employer-weill-cornell-statement-1237260348
@@ -611,7 +629,7 @@ The photo shoot was timed to the publication of a Variety story marking the 20th
 Meanwhile, locals have vowed to hold a cookout in the area next week to remind neighbors that Harlem is a historically Black neighborhood that has been gentrified in recent years.
 
 ============================================================
-[19] Clint Eastwood’s Final Resting Place Revealed
+[20] Clint Eastwood’s Final Resting Place Revealed
 Source: The Hollywood Reporter | Status: expanded | Words: 337
 Published: 2026-12-30T22:32:40+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/clint-eastwood-dead-final-resting-place-1236787600
@@ -633,7 +651,7 @@ Eastwood's children have also shared their own heartfelt tributes on social medi
 Clint has a total of eight children, including Scott, Laurie Murray, Kimber Lynn Eastwood, Kyle Eastwood, Alison Eastwood, Kathryn Eastwood, Francesca Eastwood and Morgan Eastwood. In her own post, Francesca called him "the best dad in the world."
 
 ============================================================
-[20] The (Macaulay Culkin) Reason Scarlett Johansson Was Disappointed To Be In Home Alone 3
+[21] The (Macaulay Culkin) Reason Scarlett Johansson Was Disappointed To Be In Home Alone 3
 Source: CinemaBlend | Status: expanded | Words: 267
 Published: 2026-12-30T22:30:00+00:00
 URL: https://www.cinemablend.com/movies/macaulay-culkin-reason-scarlett-johansson-disappointed-home-alone-3
@@ -649,7 +667,7 @@ While the third movie continued the impressive gags that Home Alone is known for
 Perhaps with Macaulay Culkin reportedly working on a new Home Alone , she has a chance to live out her dream. The project, with Seth Rogen and Evan Goldberg, is in early development and not much is known about it. However, fans are already concocting unhinged Home Alone theories about what the plot could be. It’s also unknown if anyone else from the franchise will take part.
 
 ============================================================
-[21] King's New Year Honors List: Netflix UK Chief Anne Mensah And 'Wallace &#038; Gromit' Creator Nick Park Feted
+[22] King's New Year Honors List: Netflix UK Chief Anne Mensah And 'Wallace &#038; Gromit' Creator Nick Park Feted
 Source: Deadline | Status: expanded | Words: 510
 Published: 2026-12-30T22:30:00+00:00
 URL: https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071
@@ -685,7 +703,7 @@ Prime Minister Andy Burnham said: "Every day, right across Britain, people go ab
 "From those who have reached the very top of their profession to those who have spent years giving back to local communities, they all have something important in common: they've made a difference."
 
 ============================================================
-[22] Variety’s 121 Most Powerful Executives in Entertainment
+[23] Variety’s 121 Most Powerful Executives in Entertainment
 Source: Variety | Status: expanded | Words: 12022
 Published: 2026-12-30T22:25:54+00:00
 URL: https://variety.com/lists/most-powerful-executives-entertainment-variety-121
@@ -1051,7 +1069,7 @@ With the completion of the $8 billion merger between Banijay and All3Media, Bani
 If you’re in the business of game shows, then you’re in business with Fremantle. Mullin leads the production banner behind “American Idol,” “So You Think You Can Dance” and a host of game shows ranging from “The Price is Right” to “Family Feud.” On Mullin’s watch Fremantle has also expanded its efforts in scripted content.
 
 ============================================================
-[23] Every Major Horror Movie Coming In 2027: Release Date Calendar
+[24] Every Major Horror Movie Coming In 2027: Release Date Calendar
 Source: Geek Vibes Nation | Status: expanded | Words: 1752
 Published: 2026-12-30T22:19:33+00:00
 URL: https://geekvibesnation.com/2027-horror-movies-release-date-calendar
@@ -1113,7 +1131,7 @@ For franchise fans, March 12, July 30 and August 13 are three dates worth rememb
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[24] The Most-Played And Best-Selling Steam Games Of 2026
+[25] The Most-Played And Best-Selling Steam Games Of 2026
 Source: Geek Vibes Nation | Status: expanded | Words: 759
 Published: 2026-12-30T22:15:20+00:00
 URL: https://geekvibesnation.com/steam-best-selling-most-played-games-2026
@@ -1157,7 +1175,7 @@ Featured image: Forza Horizon 6. Courtesy of Xbox / Playground Games.
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[25] Winter 2027 Anime Guide: Release Dates And Where To Watch
+[26] Winter 2027 Anime Guide: Release Dates And Where To Watch
 Source: Geek Vibes Nation | Status: expanded | Words: 1142
 Published: 2026-12-30T22:14:32+00:00
 URL: https://geekvibesnation.com/winter-2027-anime-release-dates-where-to-watch
@@ -1207,7 +1225,7 @@ Winter anime is not just about keeping up with a favorite franchise. The season'
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[26] 3 Body Problem Season 2: Everything You Need To Remember Before It Returns
+[27] 3 Body Problem Season 2: Everything You Need To Remember Before It Returns
 Source: Geek Vibes Nation | Status: expanded | Words: 1083
 Published: 2026-12-30T22:14:12+00:00
 URL: https://geekvibesnation.com/3-body-problem-season-2-recap
@@ -1257,7 +1275,7 @@ While the San-Ti's description of humanity as insects was meant to intimidate, t
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[27] Pedro Pascal’s Behemoth! vs. Avengers: Doomsday: Two Very Different Box Office Stories
+[28] Pedro Pascal’s Behemoth! vs. Avengers: Doomsday: Two Very Different Box Office Stories
 Source: Geek Vibes Nation | Status: expanded | Words: 847
 Published: 2026-12-30T22:12:21+00:00
 URL: https://geekvibesnation.com/pedro-pascal-behemoth-avengers-doomsday-box-office
@@ -1297,7 +1315,7 @@ It is perfectly possible for one actor to connect with voters and critics in an 
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[28] Fortnite x Lord of the Rings: Sauron Boss Fight and How to Get the One Ring
+[29] Fortnite x Lord of the Rings: Sauron Boss Fight and How to Get the One Ring
 Source: Geek Vibes Nation | Status: expanded | Words: 686
 Published: 2026-12-30T22:12:04+00:00
 URL: https://geekvibesnation.com/fortnite-lord-of-the-rings-sauron-boss-one-ring
@@ -1335,7 +1353,7 @@ Middle-earth fans also have another reason to look ahead: Andy Serkis returns to
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[29] Best Movies of 2026 Now Streaming: 'Spider-Man: Brand New Day,' 'The Drama,' 'Obsession,' 'Project Hail Mary' and More
+[30] Best Movies of 2026 Now Streaming: 'Spider-Man: Brand New Day,' 'The Drama,' 'Obsession,' 'Project Hail Mary' and More
 Source: Variety | Status: expanded | Words: 3688
 Published: 2026-12-30T22:10:00+00:00
 URL: https://variety.com/lists/best-movies-of-2026-streaming
@@ -1439,7 +1457,7 @@ Emerald Fennell’s buzzy “Wuthering Heights” adaptation earned $241 million
 In naming “Your Mother Your Mother Your Mother” one of the best movies of 2026 , Variety film critic Guy Lodge hailed the movie as “a kinetic, exhilarating and entirely original action movie that just happens to double as a probing, soulful meditation on Muslim identity, faith and family in modern America.”
 
 ============================================================
-[30] Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit
+[31] Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit
 Source: Deadline | Status: expanded | Words: 806
 Published: 2026-12-30T22:08:59+00:00
 URL: https://deadline.com/2026/12/trump-newsom-ice-lawsuit-1237260340
@@ -1469,7 +1487,7 @@ Of course, with California about to have it's first elected Latino Governor in B
 By the time this really gets rocking in the courts after New Year's, Gavin Newsom will no longer be Governor of California. Term-limited, 59-year-old Newsom's reign ends on January 4 when 68-year-old former CA AG Becerra is sworn in as the state's 41st governor.
 
 ============================================================
-[31] MCU's X-Men Reboot Will Add Two More Fan-Favorite Superheroes to Cast, Replacing Doomsday Stars
+[32] MCU's X-Men Reboot Will Add Two More Fan-Favorite Superheroes to Cast, Replacing Doomsday Stars
 Source: ComicBook.com | Status: expanded | Words: 675
 Published: 2026-12-30T22:07:23+00:00
 URL: https://comicbook.com/movies/news/mcus-x-men-reboot-will-add-two-more-fan-favorite-superheroes-to-cast-replacing-doomsday-stars
@@ -1499,7 +1517,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri
+[33] James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri
 Source: Variety | Status: expanded | Words: 310
 Published: 2026-12-30T22:05:15+00:00
 URL: https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527
@@ -1521,7 +1539,7 @@ Her likeness, the claim alleges, was then allegedly reproduced and reused in pro
 The Walt Disney Company, Lightstorm Entertainment and multiple visual effects companies were also named in the filing.
 
 ============================================================
-[33] Marvel Favorite Reveals 2018's Wildest Sci-Fi Movie Was Supposed to Get Two Sequels
+[34] Marvel Favorite Reveals 2018's Wildest Sci-Fi Movie Was Supposed to Get Two Sequels
 Source: ComicBook.com | Status: expanded | Words: 623
 Published: 2026-12-30T22:02:12+00:00
 URL: https://comicbook.com/movies/news/marvel-favorite-reveals-2018s-wildest-sci-fi-movie-was-supposed-to-get-two-sequels
@@ -1551,7 +1569,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[34] I Think Jacob Elordi’s Worst Film Of 2026 Could’ve Been Better As A TV Series
+[35] I Think Jacob Elordi’s Worst Film Of 2026 Could’ve Been Better As A TV Series
 Source: CinemaBlend | Status: expanded | Words: 252
 Published: 2026-12-30T21:55:29+00:00
 URL: https://www.cinemablend.com/movies/opinion-jacob-elordi-worst-film-dog-stars-2026-better-tv-show-ridley-scott
@@ -1569,7 +1587,7 @@ With the way The Dog Stars ended, I had assumed Ridley Scott set the table for a
 It's a shame, really, because while I found The Dog Stars to be only OK overall, I think I would've ended up watching a sequel. There was enough there to pull me into the universe, and seeing as Jacob Elordi reads reviews , I feel confident in his ability to do what would be necessary to punch up a script for a sequel.
 
 ============================================================
-[35] Japan's Best Anime of 2026 Has Been Officially Named
+[36] Japan's Best Anime of 2026 Has Been Officially Named
 Source: ComicBook.com | Status: expanded | Words: 611
 Published: 2026-12-30T21:55:00+00:00
 URL: https://comicbook.com/anime/news/japans-best-anime-of-2026-has-been-officially-named
@@ -1595,7 +1613,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] Steam Awards 2026 - How to Vote for Your Favorite PC Games of the Year Across Every Category
+[37] Steam Awards 2026 - How to Vote for Your Favorite PC Games of the Year Across Every Category
 Source: ComicBook.com | Status: expanded | Words: 747
 Published: 2026-12-30T21:45:00+00:00
 URL: https://comicbook.com/gaming/feature/steam-awards-2026-voting-nominees
@@ -1653,7 +1671,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[37] Magnolia Pictures Acquires U.S. Rights to 'Patti Smith: Year Of Horses' Concert Documentary — Film News in Brief
+[38] Magnolia Pictures Acquires U.S. Rights to 'Patti Smith: Year Of Horses' Concert Documentary — Film News in Brief
 Source: Variety | Status: expanded | Words: 522
 Published: 2026-12-30T21:33:56+00:00
 URL: https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329
@@ -1689,7 +1707,7 @@ The narrative feature being screened is &#x201C;The Life and Deaths of Wilson Sh
 All three directors, Burstein, Arvidson and Tim Blake Nelson, will attend the festival.
 
 ============================================================
-[38] ‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism
+[39] ‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism
 Source: Deadline | Status: expanded | Words: 1197
 Published: 2026-12-30T21:30:00+00:00
 URL: https://deadline.com/2026/12/hoppers-script-read-the-screenplay-pixar-movie-1237259594
@@ -1733,7 +1751,7 @@ For Chong, Curda&#x2019;s delivery here remains one of the most moving aspects o
 It&#x2019;s a timely reminder, especially in 2026, that taking care of our planet and looking after each other might be the only way to prevent our destruction.
 
 ============================================================
-[39] Every Taylor Sheridan TV Show And Where To Watch Them In 2027
+[40] Every Taylor Sheridan TV Show And Where To Watch Them In 2027
 Source: Geek Vibes Nation | Status: expanded | Words: 1341
 Published: 2026-12-30T21:22:06+00:00
 URL: https://geekvibesnation.com/taylor-sheridan-tv-shows-where-to-watch
@@ -1787,7 +1805,7 @@ With Frisco King continuing weekly through January and Mayor of Kingstown and Ma
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[40] I Did Some Sleuthing, And I Think I Know Why Adam Levine Isn’t Back On The Voice Next Season
+[41] I Did Some Sleuthing, And I Think I Know Why Adam Levine Isn’t Back On The Voice Next Season
 Source: CinemaBlend | Status: expanded | Words: 218
 Published: 2026-12-30T21:16:31+00:00
 URL: https://www.cinemablend.com/television/sleuthing-why-adam-levine-isnt-back-the-voice-next-season
@@ -1803,7 +1821,7 @@ That reason seems to be that Maroon 5 is headed out on tour in less than a month
 Coincidentally, the coaching lineup for Season 31 was actually announced not long after the tour news was dropped, so this has been in the works for some time. Maroon 5 is set to kick off the year in South Korea on January 27 and will be playing in Japan, the Philippines, and Thailand before wrapping up in Singapore on February 12. As of now, those are the only shows Maroon 5 has scheduled for 2027, but it’s possible they could add more throughout the year.
 
 ============================================================
-[41] Amanda Seyfried Explains Why She Initially Didn't Think She Could Appear in 'Mamma Mia! 2'
+[42] Amanda Seyfried Explains Why She Initially Didn't Think She Could Appear in 'Mamma Mia! 2'
 Source: The Hollywood Reporter | Status: expanded | Words: 373
 Published: 2026-12-30T21:15:19+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/amanda-seyfried-mamma-mia-2-didnt-want-to-do-1236787542
@@ -1829,7 +1847,7 @@ The second Mamma Mia! movie was made 10 years after its predecessor, which came 
 Seyfried joked about doing a potential third Mamma Mia! during her Saturday Night Live hosting debut on Dec. 5. She said a question she "often" gets asked is, &#x201C;Will there be a Mamma Mia! 3 ? And the answer is, I hope so!&#x201D;
 
 ============================================================
-[42] Absolute Martian Manhunter Was the Best Book of 2026 and I Will Die On This Hill
+[43] Absolute Martian Manhunter Was the Best Book of 2026 and I Will Die On This Hill
 Source: ComicBook.com | Status: expanded | Words: 1312
 Published: 2026-12-30T21:13:00+00:00
 URL: https://comicbook.com/comics/feature/absolute-martian-manhunter-was-the-best-book-of-2026-and-i-will-die-on-this-hill
@@ -1867,7 +1885,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] The Best Superhero Show Of 2026 Is A Deep Cut Not Enough People Watched
+[44] The Best Superhero Show Of 2026 Is A Deep Cut Not Enough People Watched
 Source: CinemaBlend | Status: expanded | Words: 356
 Published: 2026-12-30T21:05:00+00:00
 URL: https://www.cinemablend.com/streaming-news/wonder-man-best-superhero-show-2026
@@ -1885,7 +1903,7 @@ Given my love for the Marvel Cinematic Universe, I was already curious about Won
 Fans probably know by now that Wonder Man was initially renewed for a second season in March, but that decision was reversed in July. That news is even more painful now, because Andrew Guest later revealed that Season 2 was in active development and that he’d already written the premiere episode. Disney and Marvel Studios didn’t give a formal reason for the cancellation, though reports alleged that it happened due to low viewership .
 
 ============================================================
-[44] Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’
+[45] Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’
 Source: Variety | Status: expanded | Words: 374
 Published: 2026-12-30T21:01:46+00:00
 URL: https://variety.com/2026/film/news/woody-allen-rejects-married-his-daughter-soon-yi-previn-1236986476
@@ -1909,7 +1927,7 @@ Later in the interview, Allen said that he has no excuse for his &#x201C;nastine
 &#x201C;I have no excuse except that I'm a rotten human being for my nastiness or my anti-social feelings,&#x201D; he explained. &#x201C;I was treated well. I was spoiled. My parents were great to me. My aunts and uncles were great. I always had what to eat and where to sleep, and yet I grew up with a kind of miserable nastiness that was unearned. But I don't know why.&#x201D;
 
 ============================================================
-[45] Future Accused of Sexual Assault and Battery in Domestic Violence Lawsuit
+[46] Future Accused of Sexual Assault and Battery in Domestic Violence Lawsuit
 Source: Variety | Status: expanded | Words: 449
 Published: 2026-12-30T21:01:23+00:00
 URL: https://variety.com/2026/music/news/future-accused-sexual-assault-battery-violence-lawsuit-1236986480
@@ -1931,7 +1949,7 @@ Mealy's counsel states that the aforementioned incidents were part of a cycle of
 Mealy is asking for a trial to determine general, special, statutory and punitive damages, as well as attorney's fees and costs of suit.
 
 ============================================================
-[46] Dune: Part Three Is Quietly Winning the Box Office Despite Avengers: Doomsday
+[47] Dune: Part Three Is Quietly Winning the Box Office Despite Avengers: Doomsday
 Source: ComicBook.com | Status: expanded | Words: 708
 Published: 2026-12-30T20:57:20+00:00
 URL: https://comicbook.com/movies/news/dune-part-three-is-quietly-winning-the-box-office-despite-avengers-doomsday
@@ -1961,7 +1979,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[47] New Star Trek Movie's Main Characters Teased, and They're Not Kirk and Spock
+[48] New Star Trek Movie's Main Characters Teased, and They're Not Kirk and Spock
 Source: ComicBook.com | Status: expanded | Words: 653
 Published: 2026-12-30T20:56:58+00:00
 URL: https://comicbook.com/movies/news/new-star-trek-movies-main-characters-teased-and-theyre-not-kirk-and-spock
@@ -1991,7 +2009,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[48] Why Isn't Ben Affleck Traveling The Globe Filming Like Pal Matt Damon Did For The Odyssey?
+[49] Why Isn't Ben Affleck Traveling The Globe Filming Like Pal Matt Damon Did For The Odyssey?
 Source: CinemaBlend | Status: expanded | Words: 238
 Published: 2026-12-30T20:54:00+00:00
 URL: https://www.cinemablend.com/movies/why-ben-affleck-not-traveling-globe-filming-pal-matt-damon-the-odyssey
@@ -2007,34 +2025,6 @@ He wasn't saying Nolan offered him The Odyssey . He was explaining how he'd prob
 Affleck understands why Damon went. He called a production of that scale a rare opportunity and compared its importance to his friend's breakout success with Good Will Hunting . But he also questioned which experiences actors will ultimately remember, adding:
 
 Affleck added that Damon would instead be thinking about his children, his wife and the people he loves. It's an interesting perspective from someone who's spent decades working in Hollywood. This isn't a permanent ban on traveling for work. The former Daredevil star joked that in four or five years he'd happily head to Bulgaria for a movie. As he put it, "It's this window of time right now." He wants to be present for his kids.
-
-============================================================
-[49] How 'Werwulf' Became Focus' Latest Swing to Deliver Chills
-Source: The Hollywood Reporter | Status: expanded | Words: 613
-Published: 2026-12-30T20:53:51+00:00
-URL: https://www.hollywoodreporter.com/movies/movie-news/werwulf-robert-eggers-horror-focus-features-obsession-1236786568
-------------------------------------------------------------
-SUMMARY:
-Following its success with 'Obsession,' Focus Features' president of distribution Lisa Bunnell tells The Hollywood Reporter that the plan for Robert Eggers' latest title has paid off: "We're seeing a real appetite for films that challenge expectations."
-
-CONTENT / EXTRACTED DETAILS:
-Werwulf is making noise amid the crowded holiday marketplace.
-
-Focus Features released filmmaker Robert Eggers ' latest horror title in 2,636 North American theaters on Christmas, grossing $20 million in fourth place. This places it just under the $21.6 million debut that Eggers' previous feature Nosferatu collected when Focus released it over the similar 2024 frame. Werwulf' s opening weekend audience was 57 percent male, with 67 percent of the crowd between ages 18-34.
-
-Opposite such high-profile and big-budgeted franchise features as Avengers: Doomsday , Jumanji: Open World and Dune: Part Three , Werwulf added $3 million on Monday and another $3.3 million on Tuesday to bring its domestic cume to $26.4 million. Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp lead the Werwulf cast. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', ["mid-article1","mid-articleX","mid","mid-article","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization("disable") ; }); Related Stories Movies China's Film Censors Grant 'Dune: Part Three' Last-Minute Reprieve Amid Dalai Lama Controversy Movies French Box Office Hits Post-Pandemic High in 2026
-
-"Our decision to release Werwulf over Christmas was very intentional," Focus Features president of distribution Lisa Bunnell tells The Hollywood Reporter . "We know holiday moviegoing isn't one-size-fits-all, and audiences are looking for a range of experiences. Robert Eggers delivers the kind of singular filmmaking that demands to be seen on the biggest screen possible, and Werwulf' s strong debut alongside some of the largest franchises in the marketplace is a testament to audiences' appetite for something different and original."
-
-The $50 million-budgeted horror movie about a medieval farmer and his gruesome transformation holds a 78 percent critical score on Rotten Tomatoes and earned a B CinemaScore. In his review of Werwulf , The Hollywood Reporter chief film critic David Rooney noted that Eggers "has carved a reputation for rigorous period authenticity, atmosphere you could cut with a knife, omnipresent dread and lugubriously beautiful visuals, working in fruitful collaboration with regular cinematographer Jarin Blaschke." blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', ["mid","mid-article2","mid-articleX"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article2") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization("minsize") ; });
-
-While the specialty film unit of Universal Pictures has garnered attention in recent years for such titles as BlacKkKlansman , The Holdovers , Conclave and the Downton Abbey movies, recent years have demonstrated Focus' success with genre fare like 2024's Nosferatu and May's surprise breakout smash Obsession , acquired in a bidding war out of TIFF's Midnight Madness. Focus continues to collaborate with Obsession filmmaker Curry Barker on Anything But Ghosts , with the horror-comedy movie debuting its first trailer earlier this month before hitting theaters in May.
-
-As Bunnell says of Nosferatu and Obsession , "The success of these films reinforces something we've always believed at Focus: Audiences will reward originality and filmmakers willing to take big swings. We're seeing a real appetite for films that challenge expectations and deliver distinctive theatrical experiences. It's not about leaning into any one genre but continuing to champion exceptional filmmakers and bold storytelling on the big screen."
-
-During a recent interview with THR , Eggers praised the company for believing in his singular and undeniably gruesome vision for Werwulf . THR recently reported that the director of such previous titles as The Witch , The Lighthouse and The Northman is developing a feature adaptation of Romeo and Juliet , with Focus landing the project in a bidding war.
-
-"It is remarkable that Focus greenlit this movie and are doing a wide release," the filmmaker said of Werwulf . "They have a lot of guts, and I'm grateful for their faith in me. It sounds like lip service, but if you've seen the movie, [you know] it&#x2019;s not lip service."
 
 ============================================================
 [50] 2026 Hot Shots ... 365 Days Of Hollywood's Hottest Stars!

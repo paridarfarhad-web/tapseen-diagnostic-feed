@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-30T23:44:24.645Z"
+    "updated_at": "2026-12-30T23:50:25.710Z"
   },
   "articles": [
+    {
+      "id": "ab1fba12-9837-42c8-810a-3b5f4ec7ebd5",
+      "title": "Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.",
+      "summary": "The Rose Parade has been rained out. With a mega-storm hitting L.A. County in the final days of 2026 and the first day of 2027, the 138th procession is being postponed for the first time in the event's history, Deadline has confirmed. The plan at present is the Pasadena-based Rose Parade will now take place […]",
+      "content": "The Rose Parade has been rained out.\n\nWith a mega-storm hitting L.A. County in the final days of 2026 and the first day of 2027, the 138th procession is being postponed for the first time in the event's history, Deadline has confirmed. The plan at present is the Pasadena-based Rose Parade will now take place on January 2nd, Saturday — hopefully\n\nHaving said that, sources tells me that the New Year's Day college football playoff quarterfinal between the Wake Forest Demon Deacons and the Texas Longhorns at the Rose Bowl is still on, at least for now.\n\nRose Parade reps did not respond to Deadline's request for comment today, but more details on the status of the event are expected to be made public later Wednesday. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415",
+      "published_at": "2026-12-30T23:49:13+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/LA-rain-dec-30.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 199,
+      "extracted_at": "2026-12-30T23:50:06.877506+00:00",
+      "updated_at": "2026-12-30T23:50:06.877506+00:00"
+    },
     {
       "id": "e23c2a16-e1bd-410c-a5d2-5a0856d69660",
       "title": "'Wallace &#038; Gromit' Creator Nick Park Knighted in U.K.'s New Year Honors List",
@@ -727,21 +742,6 @@
       "word_count": 238,
       "extracted_at": "2026-12-30T20:55:58.691409+00:00",
       "updated_at": "2026-12-30T20:55:58.691409+00:00"
-    },
-    {
-      "id": "661febad-2e1e-484c-a7f2-c83f8d310496",
-      "title": "How 'Werwulf' Became Focus' Latest Swing to Deliver Chills",
-      "summary": "Following its success with 'Obsession,' Focus Features' president of distribution Lisa Bunnell tells The Hollywood Reporter that the plan for Robert Eggers' latest title has paid off: \"We're seeing a real appetite for films that challenge expectations.\"",
-      "content": "Werwulf is making noise amid the crowded holiday marketplace.\n\nFocus Features released filmmaker Robert Eggers ' latest horror title in 2,636 North American theaters on Christmas, grossing $20 million in fourth place. This places it just under the $21.6 million debut that Eggers' previous feature Nosferatu collected when Focus released it over the similar 2024 frame. Werwulf' s opening weekend audience was 57 percent male, with 67 percent of the crowd between ages 18-34.\n\nOpposite such high-profile and big-budgeted franchise features as Avengers: Doomsday , Jumanji: Open World and Dune: Part Three , Werwulf added $3 million on Monday and another $3.3 million on Tuesday to bring its domestic cume to $26.4 million. Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp lead the Werwulf cast. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Movies China's Film Censors Grant 'Dune: Part Three' Last-Minute Reprieve Amid Dalai Lama Controversy Movies French Box Office Hits Post-Pandemic High in 2026\n\n\"Our decision to release Werwulf over Christmas was very intentional,\" Focus Features president of distribution Lisa Bunnell tells The Hollywood Reporter . \"We know holiday moviegoing isn't one-size-fits-all, and audiences are looking for a range of experiences. Robert Eggers delivers the kind of singular filmmaking that demands to be seen on the biggest screen possible, and Werwulf' s strong debut alongside some of the largest franchises in the marketplace is a testament to audiences' appetite for something different and original.\"\n\nThe $50 million-budgeted horror movie about a medieval farmer and his gruesome transformation holds a 78 percent critical score on Rotten Tomatoes and earned a B CinemaScore. In his review of Werwulf , The Hollywood Reporter chief film critic David Rooney noted that Eggers \"has carved a reputation for rigorous period authenticity, atmosphere you could cut with a knife, omnipresent dread and lugubriously beautiful visuals, working in fruitful collaboration with regular cinematographer Jarin Blaschke.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nWhile the specialty film unit of Universal Pictures has garnered attention in recent years for such titles as BlacKkKlansman , The Holdovers , Conclave and the Downton Abbey movies, recent years have demonstrated Focus' success with genre fare like 2024's Nosferatu and May's surprise breakout smash Obsession , acquired in a bidding war out of TIFF's Midnight Madness. Focus continues to collaborate with Obsession filmmaker Curry Barker on Anything But Ghosts , with the horror-comedy movie debuting its first trailer earlier this month before hitting theaters in May.\n\nAs Bunnell says of Nosferatu and Obsession , \"The success of these films reinforces something we've always believed at Focus: Audiences will reward originality and filmmakers willing to take big swings. We're seeing a real appetite for films that challenge expectations and deliver distinctive theatrical experiences. It's not about leaning into any one genre but continuing to champion exceptional filmmakers and bold storytelling on the big screen.\"\n\nDuring a recent interview with THR , Eggers praised the company for believing in his singular and undeniably gruesome vision for Werwulf . THR recently reported that the director of such previous titles as The Witch , The Lighthouse and The Northman is developing a feature adaptation of Romeo and Juliet , with Focus landing the project in a bidding war.\n\n\"It is remarkable that Focus greenlit this movie and are doing a wide release,\" the filmmaker said of Werwulf . \"They have a lot of guts, and I'm grateful for their faith in me. It sounds like lip service, but if you've seen the movie, [you know] it&#x2019;s not lip service.\"",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-robert-eggers-horror-focus-features-obsession-1236786568",
-      "published_at": "2026-12-30T20:53:51+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 613,
-      "extracted_at": "2026-12-30T20:54:02.968399+00:00",
-      "updated_at": "2026-12-30T20:54:02.968399+00:00"
     },
     {
       "id": "c0cf2f32-f270-403a-9995-a7ec6568fc2c",
