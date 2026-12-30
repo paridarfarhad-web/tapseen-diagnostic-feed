@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-30T13:42:09.583Z"
+    "updated_at": "2026-12-30T13:58:02.788Z"
   },
   "articles": [
+    {
+      "id": "32ee48d1-c5e1-4083-94c2-899cf19113a0",
+      "title": "'Dune: Part Three' Set For China Cinema Release After Dalai Lama Controversy",
+      "summary": "Dune: Part Three will screen in China. Agence France-Presse (AFP) and other outlets are reporting that the state-run China Movie Data Information Network has listed Denis Villeneuve's movie for general release on December 31. It supports reporting from Deadline's Anthony D'Alessandro, who wrote earlier this month that Dune: Part Three was not canceled in China. […]",
+      "content": "Dune : Part Three will screen in China.\n\nAgence France-Presse (AFP) and other outlets are reporting that the state-run China Movie Data Information Network has listed Denis Villeneuve 's movie for general release on December 31.\n\nIt supports reporting from Deadline's Anthony D'Alessandro, who wrote earlier this month that Dune: Part Three was not canceled in China. At no point did ticketing platforms pull the movie.\n\nThe China Movie Data Information Network's notice ends speculation over Dune: Part Three 's release in China amid a controversy involving the Dalai Lama. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); } Related Stories News 'Doomsday' Has Robust Second Monday Of $21M+, Ahead Of 'Spider-Man: Brand New Day' - Box Office News 'Dune: Part Three' Fastest In Franchise To Pass Imax $100 Million Mark\n\nDune's costume designer Jacqueline West has said that a robe worn by Timoth&#xE9;e Chalamet 's character Paul Atreides was inspired by the Tibetan spiritual leader. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nBeijing officially views the Dalai Lama as a political threat and a separatist, routinely protesting whenever foreign governments or public figures host or celebrate the 91-year-old.\n\nDune: Part Three 's December 21 Chinese premiere and other preview screenings were canceled without a stated reason, while Villeneuve skipped press duties in the country.\n\nWhen asked about the issue, a spokesperson for Beijing&#x2019;s foreign ministry said the Dalai Lama &#x201C;has long engaged in anti-China separatist activities.&#x201D;\n\nBut now the film looks set to make its debut in theaters, with Legendary East rather than Warner Bros. handling distribution. AFP found Dune tickets on sale from Thursday in Beijing and Shanghai.\n\nDune: Part Three , the final instalment in the epic adaptation of Frank Herbert's sci-fi books, has grossed $356.6M worldwide.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/dune-part-three-china-release-dalai-lama-controversy-1237260084",
+      "published_at": "2026-12-30T13:57:07+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB144_fa90d2-e1798637061195.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 347,
+      "extracted_at": "2026-12-30T13:57:43.199291+00:00",
+      "updated_at": "2026-12-30T13:57:43.199291+00:00"
+    },
     {
       "id": "57be320b-8093-45dc-8f8d-6098a781f858",
       "title": "For Years, I Thought John Cusack Hated Better Off Dead, But That’s Not 100% True",
@@ -742,21 +757,6 @@
       "word_count": 16,
       "extracted_at": "2026-12-30T06:37:23.830555+00:00",
       "updated_at": "2026-12-30T06:37:23.830555+00:00"
-    },
-    {
-      "id": "75185908-e175-4984-9aeb-5ced5d004377",
-      "title": "David Leitch’s ‘John Wick’-Style Crime Thriller Sets New Release Date",
-      "summary": "David Leitch's How to Rob a Bank is breaking out with a new physical release in early 2027.",
-      "content": "David Leitch's How to Rob a Bank is breaking out with a new physical release in early 2027.",
-      "source": "Collider",
-      "source_url": "https://collider.com/david-leitch-how-to-rob-a-bank-blu-ray-release-date-january-2027",
-      "published_at": "2026-12-30T02:31:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 18,
-      "extracted_at": "2026-12-30T06:37:23.834078+00:00",
-      "updated_at": "2026-12-30T06:37:23.834078+00:00"
     }
   ]
 }
