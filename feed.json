@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-30T13:29:59.725Z"
+    "updated_at": "2026-12-30T13:42:09.583Z"
   },
   "articles": [
+    {
+      "id": "57be320b-8093-45dc-8f8d-6098a781f858",
+      "title": "For Years, I Thought John Cusack Hated Better Off Dead, But That’s Not 100% True",
+      "summary": "Come on, Lane. Mellow off.",
+      "content": "As a proud member of Generation X, Better Off Dead is a movie that I can revisit over and over and over again (which you can do for free with a YouTube subscription ). It’s a touchstone movie for me, starring a true Gen X icon , John Cusack. For years, I’ve been under the impression that John Cusack didn’t like the movie and didn’t like working on the set. I don’t know what sparked it, but I recently went down a rabbit hole looking into the history of the movie and searching for Cusack’s real feelings on it. It turns out he doesn’t hate it, but I don’t think it’s fair to say he put it in his top 5, either. Here’s what I discovered.\n\nI actually didn’t know where I got the impression that Cusack hated Better Off Dead, but I think it came from an old interview with the director of the movie, Savage Steve Holland. In 2004, Holland told The Sneeze that while the two were filming the follow-up they did together, Holland did a screening for the cast. It didn’t go well, according to the director (via the Wayback Machine ):\n\nAccording to Holland, Cusack, who really does play romantic leads well, wasn’t done with his critique, either, as Holland added:\n\nSo, yeah, given that interview, I guess I wasn’t wrong to think Cusack hated the movie. The fact that it pretty much bombed at the box office (before become a true Gen X cult classic once it hit cable TV in the mid-’80s), didn’t help things between Savage and Cusack. It was so bad, Holland says in the the interview that’s its the reason he quit making movies. He’s mostly worked on children’s shows since (in addition to animating the “Whammy” on Press Your Luck ).\n\nAs I went down this rabbit hole, I found an AMA that John Cusack did on Reddit in 2013 and was asked about the movie and if he really hated it. He didn’t exactly heap praise on it, but he did clarify things a little, saying:\n\nThen, a couple of years later, Cusack appeared on the Nerdist podcast and further clarified his feelings on Better Off Dead further, saying, because he was 17 years old at the time:\n\nHe elaborated on that quite a bit, though he didn’t comment on what Holland had said about it directly. In the interview with Nerdist, Cusack explained:\n\nAgain, not a ringing endorsement, but I think it’s fair to say to say that Cusack has a much better perspective on it than he did when he was a teenager. He certainly acknowledges that people love the movie, and he seems glad about that in the interview.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/for-years-thought-john-cusack-hated-better-off-dead-not-100-percent-true-savage-steve-holland",
+      "published_at": "2026-12-30T13:35:03+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dqxruXErbTUHeqBWzvcVDe-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 454,
+      "extracted_at": "2026-12-30T13:41:41.410544+00:00",
+      "updated_at": "2026-12-30T13:41:41.410544+00:00"
+    },
     {
       "id": "49cca13b-f3d0-4eee-b21d-06825a603973",
       "title": "This Underrated Apple TV Crime Comedy Is the Perfect TV Show for GTA VI Fans",
@@ -742,21 +757,6 @@
       "word_count": 18,
       "extracted_at": "2026-12-30T06:37:23.834078+00:00",
       "updated_at": "2026-12-30T06:37:23.834078+00:00"
-    },
-    {
-      "id": "ff1e358e-8173-4729-aa51-e72f79100b79",
-      "title": "The Wild Critique The Sopranos’ Drea De Matteo Got A Week Before Landing The Show",
-      "summary": "What a mistake by her manager!",
-      "content": "Adriana La Cerva, played by Drea de Matteo, was one of the most popular characters on The Sopranos . Her tragic end is part of one of the best episodes in the show's history. Like so many actors, though, de Matteo struggled before landing the gig of a lifetime on the iconic show , which you can still check out with an HBO Max subscription . Sometimes the entertainment industry can be ugly, and even those people you think are on your side can get nasty.\n\nI’m sure, much to that manager’s chagrin, she dropped de Matteo as a client right before her former client landed a spot in the cast of what would become one of the best TV shows of all time. That can be one of the hardest things for young actors to deal with. This is your advocate in the industry! A manager is supposed to be on your side, and getting dropped by one is painful. For de Matteo, though, it worked out very much in her favor. She continued:\n\nThere is some extra poetic beauty in that: landing a role on a show called The Sopranos after being told you needed to take opera lessons and then getting fired by your manager.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/wild-critique-the-sopranos-drea-de-matteo-got-week-before-landing-show",
-      "published_at": "2026-12-30T02:31:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/Zan2FZNwPQae3ZgtyBmST6-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 208,
-      "extracted_at": "2026-12-30T02:35:13.801106+00:00",
-      "updated_at": "2026-12-30T02:35:13.801106+00:00"
     }
   ]
 }
