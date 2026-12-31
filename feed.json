@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-31T21:07:12.042Z"
+    "updated_at": "2026-12-31T21:11:15.396Z"
   },
   "articles": [
+    {
+      "id": "61caf5b7-ab9b-4fe4-b407-2b62afbf38fa",
+      "title": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63",
+      "summary": "A native of Scotland, he worked in film finance and production for more than 30 years.",
+      "content": "Stuart Pollok, a producer on films including One of the Hollywood Ten , A Quiet Passion and Crash Pad , died Nov. 25 in Los Angeles after a brief battle with diffuse midline glioma, a rare form of brain cancer, his daughter, Tess Pollok, announced. He was 63.\n\nAs president of production at Indomitable Entertainment from 2009-16, Pollok served as an executive producer on A Quiet Passion (2016), which starred Cynthia Nixon as the poet Emily Dickinson, and the comedy Crash Pad (2017), starring Domhnall Gleeson, Christina Applegate and Thomas Hayden Church. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories TV Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99 Movies Sidney Kimmel, Fashion Mogul Turned Film Financier and Producer, Dies at 98\n\nOne of the Hollywood Ten (2000), which closed the San Sebastian Film Festival, starred Jeff Goldblum as Herbert J. Biberman, a blacklisted director who managed to helm the 1954 film Salt of the Earth outside of the Hollywood studio system during the Red Scare.\n\nHe made that film through his own production company, Saltire Entertainment, which he named for the Scottish flag.\n\nBorn on Aug. 31, 1963, in Uplawmoor, Scotland, Pollok studied law at the University of Glasgow, moved to America to attend Georgetown University as a Rotary Foundation scholar and worked as a corporate attorney in New York.\n\nAt 29, while a student in USC&#x2019;s Peter Stark Producing Program, he landed a gig as an unpaid intern at Prelude Pictures and became executive vice president of the Paramount-based company in 1997, with films including Black Dog (1998) and Lost in Space (1998) made under his watch.\n\nHe lectured at USC, the University of Texas at Austin and Los Angeles Film School.\n\nIn addition to his daughter, survivors include his partner, Stephanie; his brothers, David and Murray; and many extended family members in Scotland. An event to honor his life is being planned for February.",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/stuart-pollok-dead-quiet-passion-hollywood-ten-1236788026",
+      "published_at": "2026-12-31T21:10:32+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 339,
+      "extracted_at": "2026-12-31T21:10:59.532384+00:00",
+      "updated_at": "2026-12-31T21:10:59.532384+00:00"
+    },
     {
       "id": "2397feb7-f0a7-41bd-b342-0ec11b85ecef",
       "title": "Where to Stream NBC's New Year's Eve Specials Online: 'NBC100: The Countdown' and 'A Toast to 2026!'",
@@ -727,21 +742,6 @@
       "word_count": 194,
       "extracted_at": "2026-12-31T18:26:52.144003+00:00",
       "updated_at": "2026-12-31T18:26:52.144003+00:00"
-    },
-    {
-      "id": "b3ecc4e8-31e4-46fa-a4dc-f67099f8f3b2",
-      "title": "Hallmark Is Celebrating 2027 With A Lacey Chabert Marathon, And There Are 3 Movies You Can’t Miss",
-      "summary": "I know where I'll be on January 2nd.",
-      "content": "Christmas is officially over, but that’s not stopping the Hallmark Channel from keeping the holiday spirit going as they ring in the New Year. While the channel does have a handful of new winter-themed romances hitting the 2027 TV schedule in January, I’m more excited for the Lacey Chabert Christmas movie marathon it's hosting to celebrate the start of 2027.\n\nIf you’re on the East Coast, you’re going to want to have an early lunch or a heavy brunch, so you’re able to watch A Royal Christmas when it airs at 2 p.m. ET . The holiday romance movie centers on Emily (Chabert), a Philadelphian tailor who is getting ready to spend her first Christmas with her European boyfriend, Leo (Stephen Hagan). Her excitement is extinguished when Leo reveals he’s actually the prince of the small sovereign country Cordinia and he wants to bring her home to meet his mother, Queen Isadora (Jane Seymour).\n\nIf you missed Holiday Ever After: A Disney World Wish Come True when it first aired during the Countdown to Christmas lineup and don’t have access to a Disney+ subscription , you’re in luck. The Easter egg-filled Disney World flick will be airing on the cable channel at 6 p.m. E.T .\n\nAfter a day full of Christmas movies, I'll definitely be ready to watch Chabert fall in love outside of December, which is perfect since the marathon leads up to the premiere of Venice Kiss at 8 p.m. E.T. The “Winter Escape” film centers on Leone (Chabert), a renowned art restorer who finds herself in Venice to help a Duke restore a painting in his collection.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/hallmark-celebrating-2027-lacey-chabert-marathon-3-movies-cant-miss-venice-kiss",
-      "published_at": "2026-12-31T18:23:01+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/zux6MxKEZR22xnU8pamErK-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 271,
-      "extracted_at": "2026-12-31T18:26:52.205833+00:00",
-      "updated_at": "2026-12-31T18:26:52.205833+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
