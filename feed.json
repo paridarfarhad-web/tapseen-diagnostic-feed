@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-31T20:39:15.104Z"
+    "updated_at": "2026-12-31T20:45:12.016Z"
   },
   "articles": [
+    {
+      "id": "d97e7de4-cd3d-4dd3-87f0-4d8d34b9e691",
+      "title": "A24 Buys The Los Feliz 3 Theaters In Los Angeles",
+      "summary": "In a New Year's Eve surprise, a beloved Los Angeles movie theater complex has a new owner. A24 has bought the Los Feliz 3 Cinemas, a staple of art house moviegoing for the industry-heavy Los Feliz, Silver Lake and Echo Park neighborhoods of the city. The independent venue has been owned and operated by Lance Alspaugh 's Vintage Cinemas since 1991. Alspaugh passed away in 2025. The Los Feliz 3 has been the go-to for prestige cinema in this corner of Los Angeles since Arclight Cinemas Hollywood closed during the 2020 pandemic. Continue reading A24 Buys The Los Feliz 3 Theaters In Los Angeles at The Playlist.",
+      "content": "In a New Year's Eve surprise, a beloved Los Angeles movie theater complex has a new owner. A24 has bought the Los Feliz 3 Cinemas, a staple of art house moviegoing for the industry-heavy Los Feliz, Silver Lake and Echo Park neighborhoods of the city. The independent venue has been owned and operated by Lance Alspaugh 's Vintage Cinemas since 1991. Alspaugh passed away in 2025. The Los Feliz 3 has been the go-to for prestige cinema in this corner of Los Angeles since Arclight Cinemas Hollywood closed during the 2020 pandemic. Continue reading A24 Buys The Los Feliz 3 Theaters In Los Angeles at The Playlist.",
+      "source": "The Playlist",
+      "source_url": "https://theplaylist.net/a24-buys-the-los-feliz-3-theaters-in-los-angeles-20261231",
+      "published_at": "2026-12-31T20:41:06+00:00",
+      "image_url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/31153652/losfeliz3-1024x597.jpg",
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 107,
+      "extracted_at": "2026-12-31T20:44:58.334531+00:00",
+      "updated_at": "2026-12-31T20:44:58.334531+00:00"
+    },
     {
       "id": "4438c0aa-06df-4692-94ba-d76e62a4f180",
       "title": "Thanks to Doomsday, Only 1 Movie in the All-Time Top 10 Isn't a Sequel or Part of the MCU",
@@ -727,21 +742,6 @@
       "word_count": 18,
       "extracted_at": "2026-12-31T18:38:52.844064+00:00",
       "updated_at": "2026-12-31T18:38:52.844064+00:00"
-    },
-    {
-      "id": "25916001-8f32-44cb-a3ad-a6a444a4e91d",
-      "title": "‘Donnie Darko’ Director Addresses Sequel Talks With Jake Gyllenhaal",
-      "summary": "Richard Kelly exclusively tells Collider what Jake Gyllenhaal knows about his Donnie Darko sequel plans and teases a supernatural return.",
-      "content": "Richard Kelly exclusively tells Collider what Jake Gyllenhaal knows about his Donnie Darko sequel plans and teases a supernatural return.",
-      "source": "Collider",
-      "source_url": "https://collider.com/donnie-darko-sequel-jake-gyllenhaal-return-richard-kelly",
-      "published_at": "2026-12-31T18:00:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 20,
-      "extracted_at": "2026-12-31T18:38:52.849393+00:00",
-      "updated_at": "2026-12-31T18:38:52.849393+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
