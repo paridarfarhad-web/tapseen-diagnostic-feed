@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-31T15:01:03.508Z"
+    "updated_at": "2026-12-31T15:04:59.531Z"
   },
   "articles": [
     {
@@ -22,6 +22,21 @@
       "word_count": 640,
       "extracted_at": "2026-12-31T15:00:46.290261+00:00",
       "updated_at": "2026-12-31T15:00:46.290261+00:00"
+    },
+    {
+      "id": "5530503d-cc13-42d1-85c3-c13dc2262f19",
+      "title": "David Boreanaz Explains Why The Rockford Files Reboot Made THAT Big Change To The Character",
+      "summary": "The TV legend is slipping into the truly iconic PI's shoes.",
+      "content": "Actor David Boreanaz has been a television leading man for decades now, starting with playing Angel on Buffy the Vampire Slayer and his spinoff (both of which are streaming with a Hulu subscription ). Since then he's had starring roles in more shows like Bones and Seal Team , and he's once again at the top of the call sheet for the upcoming Rockford Files reboot . I had the chance to speak with the 57 year-old actor about taking on that role, and the big change to the title character's backstory.\n\nPoints were made. Clearly David Boreanaz is invested in creating a new character, rather than simply imitating what James Garner did with the original Rockford Files series. Having Rockford be on parole while in the throws of mourning his father who died while he was in prison is a compelling way at bringing new storytelling possibilities to the beloved character.\n\nWhile some fans thought Boreanaz shouldn't do The Rockford Files , his passion for the reboot was palpable during our conversation. The acclaimed actor went on to share why the change to Jim Rockford's backstory was so helpful and inspiring while shooting the reboot's first season, offering:\n\nHaving seen the first two episodes early, I can definitely attest to this. The Rockford Files has compelling main characters, but it's also full if intriguing guest actors who bring out different sides to David Boreanaz's title character. Him being on parole also brings new stakes to each of his investigations, as he has to tread carefully as to not end up back in prison. Will he be able to bring back his PI business and clear his name throughout the season? Only time will tell.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/david-boreanaz-explains-why-the-rockford-files-reboot-made-big-change-to-character-parole",
+      "published_at": "2026-12-31T14:58:34+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/4ZNqzJYv96XoU2p8XhHFYi-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 285,
+      "extracted_at": "2026-12-31T15:04:44.12759+00:00",
+      "updated_at": "2026-12-31T15:04:44.12759+00:00"
     },
     {
       "id": "1e245855-32bc-4784-b4f7-46be923aec94",
@@ -727,21 +742,6 @@
       "word_count": 576,
       "extracted_at": "2026-12-31T04:20:17.975039+00:00",
       "updated_at": "2026-12-31T04:20:17.975039+00:00"
-    },
-    {
-      "id": "eb954065-320a-4648-80ea-a4f6b9642245",
-      "title": "‘Bridgerton’ Is Quietly Returning to Its Best Formula for Season 5",
-      "summary": "Bridgerton Season 5 will release all eight episodes at once, bringing back the show's original binge-watch format.",
-      "content": "Bridgerton Season 5 will release all eight episodes at once, bringing back the show's original binge-watch format.",
-      "source": "Collider",
-      "source_url": "https://collider.com/bridgerton-season-5-release-date-episode-binge-drop-best-formula",
-      "published_at": "2026-12-31T04:15:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 17,
-      "extracted_at": "2026-12-31T06:38:23.154736+00:00",
-      "updated_at": "2026-12-31T06:38:23.154736+00:00"
     },
     {
       "id": "5ef58cee-8d85-4186-b538-e7703ce0e2d9",
