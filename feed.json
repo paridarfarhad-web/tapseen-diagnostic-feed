@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-31T08:38:55.189Z"
+    "updated_at": "2026-12-31T09:04:48.422Z"
   },
   "articles": [
+    {
+      "id": "2355ce3a-e5b1-4e1b-bf64-e60eaba7d0a5",
+      "title": "Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer's \"Lost\" Years",
+      "summary": "Shakespeare’s Globe, the reconstructed Elizabethan playhouse on the bank of the River Thames, has appointed its first screenwriter in residence and tasked her with developing a film. Tina Gharavi, the BAFTA-nominated filmmaker behind I Am Nasrine, will explore Shakespeare’s so-called seven \"lost\" years for the feature. Bringing together archaeology, historical research, and cinematic storytelling, the […]",
+      "content": "Shakespeare&#x2019;s Globe , the reconstructed Elizabethan playhouse on the bank of the River Thames, has appointed its first screenwriter in residence and tasked her with developing a film.\n\nTina Gharavi , the BAFTA-nominated filmmaker behind I Am Nasrine , will explore Shakespeare&#x2019;s so-called seven \"lost\" years for the feature.\n\nBringing together archaeology, historical research, and cinematic storytelling, the project investigates whether Shakespeare spent time in Renaissance Rome and how those experiences might have shaped his creative imagination.\n\n\"I&#x2019;ll be working at the crossroads of theatre and film, imagining what new forms of storytelling might emerge when these worlds meet. A chance to experiment, ask awkward questions and see where they lead&#x2026;. It&#x2019;s already leading me to Rome,\" Gharavi said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"Shakespeare knew a thing or two about borrowing stories and making something unexpected from them. I&#x2019;m thrilled to be entering that conversation. Hopefully a little less Much Ado About Nothing , a little more making something&#x2026; worthwhile.\"",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587",
+      "published_at": "2026-12-31T09:02:52+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/1A61B2C1-ED24-4009-B696-9FFA0A1E231F-1.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 229,
+      "extracted_at": "2026-12-31T09:04:31.475813+00:00",
+      "updated_at": "2026-12-31T09:04:31.475813+00:00"
+    },
     {
       "id": "30a27156-7fa8-4916-acb2-c7a57b983e98",
       "title": "Robert Eggers' 'Werwulf' Denied Certification in India, Censor Board Chief Confirms",
@@ -742,21 +757,6 @@
       "word_count": 1245,
       "extracted_at": "2026-12-31T00:00:06.831385+00:00",
       "updated_at": "2026-12-31T00:00:06.831385+00:00"
-    },
-    {
-      "id": "3bec7e4d-e548-4124-ac06-442af731499b",
-      "title": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
-      "summary": "The game drew 36 million viewers, while the Bears-Packers game averaged 30.3 million, topping Fox's Seahawks-Rams game, which drew 25.6 million.",
-      "content": "Netflix received a Christmas gift this week, with its two Christmas Day games shattering records, and with its high-profile Buffalo Bills-Denver Broncos matchup becoming the most-watched streaming game of all time.\n\nNetflix says that Bills-Broncos, with its stunning fourth-quarter Bills comeback, averaged 36 million viewers, making it the most-watched NFL Christmas Day game of all time (topping 1989's Cincinnati Bengals vs. Minnesota Vikings matchup), and the most-streamed game of all time, topping this year's Packers vs. Bears Wild Card matchup. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories TV Lily Collins Shuts Down Rumors of a Mannequin in 'Emily in Paris' Car Scene Movies Netflix Oscar Hopeful 'La Bola Negra' Will Join Criterion Collection (Exclusive)\n\nPackers-Bears averaged 30.3 million US viewers, which means that Netflix now holds the top five NFL regular-season streaming games of all time, spanning all three years of its NFL Christmas Day games.\n\nNBC Sports produced both games and the pregame and postgame shows, with EverWonder Studio serving as executive producer for Netflix.\n\nFox Sports, meanwhile, had the primetime matchup between the Rams and the Seahawks, with the game averaging 25.6 million viewers. All three games were up double digits compared to last year's Christmas Day games.\n\nThe NFL has expanded its holiday game slate this year, debuting a Thanksgiving Eve game, which was also on Netflix, joining Amazon's existing Black Friday game, Thanksgiving Day matchups across its partners, and Netflix and Fox's Christmas Day lineup.\n\nIn fact, for the first time, there were NFL games five days in a row this past week, running from Christmas Eve through Dec. 28.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651",
-      "published_at": "2026-12-30T23:56:30+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 281,
-      "extracted_at": "2026-12-30T23:58:06.311946+00:00",
-      "updated_at": "2026-12-30T23:58:06.311946+00:00"
     }
   ]
 }
