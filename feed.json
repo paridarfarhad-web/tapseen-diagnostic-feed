@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-31T21:11:15.396Z"
+    "updated_at": "2026-12-31T21:23:14.243Z"
   },
   "articles": [
+    {
+      "id": "a8bca532-424a-46b8-92a1-3f3074334b0d",
+      "title": "Disney’s Iger Era Truly Ends: Ex-CEO Quotes Paul McCartney Amid \"Gratitude\"-Filled Board Exit",
+      "summary": "Former Disney CEO Bob Iger took note of his official exit from the company Thursday as he exited the company's board of directors. In an Instagram post (read it below), the executive wrote that his departure \"marks the end of my 52-year journey\" at the company. \"I am filled with gratitude &#38; optimism …. Gratitude […]",
+      "content": "Former Disney CEO Bob Iger took note of his official exit from the company Thursday as he exited the company's board of directors.\n\nIn an Instagram post (read it below), the executive wrote that his departure \"marks the end of my 52-year journey\" at the company. \"I am filled with gratitude & optimism …. Gratitude to all those I worked with over the years, & optimism about the future of the company under Josh D'Amaro and his leadership team. It's been a ride of a lifetime for me!\"\n\nHe closed with a quote from Paul McCartney's 2026 song \"Days We Left Behind\" and a New Year's wish: \"And nothing stays the same / No one needs to cry / Nothing can reclaim / The days we left behind.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News 'Hoppers': Read The Screenplay Behind Pixar's Box Office Hit That Finds Humor And Heart In Environmental Activism News L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet\n\nIger&#x2019;s board seat will be taken over by former Walmart CEO Doug McMillon . Most recently seen in the spotlight on the red carpet at the L.A. A vengers: Doomsday premiere earlier this month, Iger's message drew a quick New Year's Eve response from D'Amaro: &#x201C;From all of us, thank you Bob!&#x201D; Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nIger passed the CEO baton to D'Amaro last March in a smooth succession process that followed several dysfunctional ones with Iger at the elm. The chief exec had previously stepped down from the role in 2020, only to return three years later after the company had a bumpy period under Bob Chapek.\n\nAfter closing out his Disney tenure, Iger will hardly be leaving the spotlight. Earlier in the year, he and Thrive Capital's Josh Kushner assembled a bid for the NBA's Los Angeles Lakers . The deal, valuing the team at a record $12.5 billion, has not been approved by the league. ESPN reported Thursday that the new owners had signed a definitive purchase agreement, with official sign-off expected in early 2027.\n\nD'Amaro wasn't the only notable name in the comments under Iger's Instagram post. ABC News meterologist Ginger Zee brought things full circle for the onetime Ithaca, NY weatherman, writing, \"Thank you and sending you all the sunshine in this next chapter.\" Reddit co-founder Alexis Ohanian declared, \"Hell of a run!\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nIger, who cribbed the title of his 2019 memoir, Ride of a Lifetime , in his post, and has written another one due out in 2027. He was also the subject of two unflattering books this year, one an unauthorized biography and the other a scorched-earth account by Chapek. Neither made a major dent in his legacy.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913",
+      "published_at": "2026-12-31T21:21:18+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/08/Iger-NBA.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 538,
+      "extracted_at": "2026-12-31T21:22:59.552633+00:00",
+      "updated_at": "2026-12-31T21:22:59.552633+00:00"
+    },
     {
       "id": "61caf5b7-ab9b-4fe4-b407-2b62afbf38fa",
       "title": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63",
@@ -611,17 +626,17 @@
     {
       "id": "8a9034b3-ff19-46da-b2db-1307b926512f",
       "title": "Caroline Thompson Dies: 'Edward Scissorhands' &#038; 'The Nightmare Before Christmas' Writer Was 70",
-      "summary": "Caroline Thompson, the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick's The Nightmare Before Christmas, died Tuesday, December 29, of ALS (Amyotrophic Lateral Sclerosis) at her ranch in Santa Ynez, California. She was 70 years old. Her death was announced by her friend and publicist Jane Ayer, […]",
+      "summary": "Caroline Thompson, the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick's The Nightmare Before Christmas, died Tuesday, December 29, of ALS at her ranch in Santa Ynez, California. She was 70 years old. Her death was announced by her friend and publicist Jane Ayer, who noted that […]",
       "content": "Caroline Thompson , the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick's The Nightmare Before Christmas , died Tuesday, December 29, of ALS (Amyotrophic Lateral Sclerosis) at her ranch in Santa Ynez, California. She was 70 years old.\n\nHer death was announced by her friend and publicist Jane Ayer, who noted that Thompson, who disclosed her ALS diagnosis last July, was surrounded by loved ones when she passed.\n\nBorn in 1956 in Washington, D.C., Thompson was inspired by her favorite novel, Frankenstein , to write her own horror novel, 1983's First Born . Thompson wrote a screenplay based on the novel for director Penelope Spheeris, though the film went unproduced. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\nThe project, though, brought Thompson to Los Angeles, where she would launch her career with the screenplay for Burton's 1990 film Edward Scissorhands (co-written with Burton). The following year she co-wrote the screenplay for Barry Sonnenfeld's The Addams Family , with a steady stream of subsequent film credits including The Secret Garden, Homeward Bound: The Incredible Journey and The Nightmare Before Christmas , all in 1993. Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nShe would re-team with Burton in 2005 on Corpse Bride after directing a number of her own screenplays, including 1994's Black Beauty , 1997's Buddy , and, in 2001, the TV movie Snow White: The Fairest of Them All starring Miranda Richardson. In a statement today, Richardson said of Thompson, &#x201C;You were the loveliest spirit companion, who could laugh the heartiest of all.&#x201D;\n\nAlan Cumming, a longtime friend who worked with Thompson on Black Beauty and Buddy , said today, &#x201C;Caroline was brilliant, bonkers, beautiful&#x2026; There was nobody like her and now there&#x2019;s a big hole in a lot of people&#x2019;s lives.&#x201D;\n\nThompson's other credits include 2018's Welcome to Marwen , directed by Robert Zemeckis and starring Steve Carell. Two years later she co-wrote the screenplay for Gil Kenan's City of Embers , starring Saoirse Ronan. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThompson won the Hugo Award for Best Dramatic Presentation for Edward Scissorhands (shared with Burton) and was nominated for Hugos for The Addams Family and The Nightmare Before Christmas .\n\nFor 31 years until her passing, Thompson was married to producer Steve Nicolaides ( The Princess Bride, A Few Good Men, Boyz n the Hood, Nacho Libre , among others). She was previously married to screenwriter and novelist Henry Bromell from 1982 to 1985.\n\nToday, The ALS Foundation praised Thompson's legacy, stating that in sharing her ALS journey \"with courage, honesty, and grace,\" she \"reminded us of the beauty of human connection and the importance of treasuring every moment. Her legacy extends far beyond the screen.\"\n\nIn addition to Nicolaides, Thompson is survived by sister Dr. Virginia Thompson, brother Thomas C. Thompson III, sister-in-law Annie Thompson; nieces Emma, Yen-li, and Mei-li Thompson, and cousins John Dern, Lisa Wuthrich and Rosemary Cook Lisitano. A celebration of her life will be held in the spring of 2027.",
       "source": "Deadline",
       "source_url": "https://deadline.com/2026/12/caroline-thompson-dead-1237260827",
       "published_at": "2026-12-31T18:52:41+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/IMG_5806.jpeg",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDEDSC-FE006-1500.jpg",
       "language": "en",
       "content_status": "expanded",
       "word_count": 580,
-      "extracted_at": "2026-12-31T18:52:54.458554+00:00",
-      "updated_at": "2026-12-31T18:52:54.458554+00:00"
+      "extracted_at": "2026-12-31T21:13:00.548712+00:00",
+      "updated_at": "2026-12-31T21:13:00.548712+00:00"
     },
     {
       "id": "22917ce6-030d-42c0-9094-e0815df5ec16",
@@ -727,21 +742,6 @@
       "word_count": 17,
       "extracted_at": "2026-12-31T18:38:52.82422+00:00",
       "updated_at": "2026-12-31T18:38:52.82422+00:00"
-    },
-    {
-      "id": "1ea15960-2624-4a2a-a3a5-d6eb02b27638",
-      "title": "What Diddy’s Been Offered In The Way Of Holiday Meals This Year",
-      "summary": "Here's what the rapper reportedly had this holiday season.",
-      "content": "Sean “Diddy” Combs is once again spending the holidays in federal prison as he continues his sentence . The rapper was sentenced to 50 months in prison last October after being found guilty on two counts of transportation to engage in prostitution, and is currently expected to be behind bars until early 2028. His alleged Christmas menu has dropped amidst a “particularly reflective” time for the 57-year-old.\n\nDiddy is currently serving his time at FCI Allenwood Low in Pennsylvania, where he was transferred in late 2025 after starting his sentence at FCI Fort Dix in New Jersey. Reportedly, the rapper was getting “pampered” treatment at the first facility that allegedly included a contraband phone, a secret liquor stash and massages. At his current prison, there were apparently “no special prison activities” set up for Christmas.\n\nIn a previous report from earlier this year, we heard Diddy was spending a lot of time meditating, praying and playing basketball during his prison stint. There was also a rumor out there that he’s “handing out promises like party favors” to his fellow inmates and could be planning “his own comeback story” for once he leaves his cell.",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/streaming-news/what-sean-diddy-combs-holiday-meals-prison-2026",
-      "published_at": "2026-12-31T18:23:22+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/eQGBoZCnVwSXA67bxXE9fa-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 194,
-      "extracted_at": "2026-12-31T18:26:52.144003+00:00",
-      "updated_at": "2026-12-31T18:26:52.144003+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
