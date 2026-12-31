@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-31T19:49:16.789Z"
+    "updated_at": "2026-12-31T19:53:28.475Z"
   },
   "articles": [
+    {
+      "id": "2ae78b94-505f-47cf-9fb6-381735db8dff",
+      "title": "I Can't Get Over What Zendaya Said About Her 'Future' Plans When She Was Still On Shake It Up",
+      "summary": "This is so sweet!",
+      "content": "Zendaya 's had a big year, and doesn't look to be slowing down anytime soon.The actress starred in four films in 2026 (and had an insane filming schedule to back it up) along with doing press for the third and final season of Euphoria . She also slayed red carpet after red carpet and tied the knot with longtime partner Tom Holland . But Zendaya didn't original see her career going in this direction.\n\nJust to really give a picture of how long ago this was, it was a couple of years before she almost won Dancing With The Stars and a few more years away from her landing the Spider-Man role that made her a household name.\n\nZendaya was inspired by her parents, who both used to be teachers in Oakland, California. I would be curious if the actress did see another career path for herself as an adult or if she'd fully committed to acting by the time her brain was fully formed as an adult. Now, of course, I'd have to imagine she’s thinking less about that vocation given how massive her movie career has become. Though, her passion for working with kids never went away.\n\nZendaya’s path may not be what she once thought, but her love of working with children and her background with teacher parents is very much coming out fifteen years later. It's sweet how she remains true to herself, but also has this glitzy and glamorous career as a platform.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/movies/what-zendaya-said-future-plans-fifteen-interview-child-psychologist-shake-it-up-disney",
+      "published_at": "2026-12-31T19:49:37+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/RfPnrDZJK487Gu4yT7HjT-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 248,
+      "extracted_at": "2026-12-31T19:52:55.735945+00:00",
+      "updated_at": "2026-12-31T19:52:55.735945+00:00"
+    },
     {
       "id": "f4c15149-b050-41ff-be83-bbc695e4e1bb",
       "title": "Jill Townsend, Actress in ‘Cimarron Strip’ and ‘Alfie Darling,’ Dies at 81",
@@ -640,7 +655,7 @@
     },
     {
       "id": "d9debbfa-569a-4236-a65a-d0db79d6f670",
-      "title": "A24 Buys Movie Theater In Los Angeles",
+      "title": "A24 Buys Movie Theater in Los Angeles",
       "summary": "The venerable Los Feliz 3 Theatre was snapped up by the venture fund-backed indie studio, which will close it for renovations next fall — with American Cinematheque programming uncertain.",
       "content": "In a year that has seen encouraging signs of life in Los Angeles' boutique movie theater scene, it seems fitting that 2026 is being capped with A24 taking over a venerable cinema to refurbish and reintroduce it as part of its portfolio.\n\nA24 said on Thursday that it has closed a deal to buy the Los Feliz Theatre from Vintage Cinemas, founded by the late Lance Alspaugh and led by Victor Martinez. The company will begin to renovate the theater in fall 2027, when it will close during that process before reopening as an A24 product. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\n\"After 37 years of operating the Los Feliz Theatre, supporting independent filmmakers, and keeping the art of 35mm and 70mm exhibition alive, we are honored and proud to pass the torch to such a respected film organization like A24,\" said Victor Martinez in a statement.\n\nMartinez added, \"We know they will carry on the work we passionately built for our beloved neighborhood of Los Feliz, as well as Silver Lake and Hollywood. We're proud that Los Feliz will remain a destination for film lovers for many years to come. Lance Alspaugh always wanted to secure this building as a movie theatre forever, never to be converted into a nightclub or a furniture store. Future generations will get to enjoy a real movie theatre experience, which is exactly why we named our company Vintage Cinemas.\"",
       "source": "The Hollywood Reporter",
@@ -650,8 +665,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 252,
-      "extracted_at": "2026-12-31T18:06:51.866902+00:00",
-      "updated_at": "2026-12-31T18:06:51.866902+00:00"
+      "extracted_at": "2026-12-31T19:50:57.680164+00:00",
+      "updated_at": "2026-12-31T19:50:57.680164+00:00"
     },
     {
       "id": "b79d8ed5-d970-4a17-9d40-28c2a7980cd8",
@@ -727,21 +742,6 @@
       "word_count": 341,
       "extracted_at": "2026-12-31T17:26:53.224078+00:00",
       "updated_at": "2026-12-31T17:26:53.224078+00:00"
-    },
-    {
-      "id": "f7540440-2093-41bd-bc46-c7a1d341d379",
-      "title": "5 MCU Movies That Are Completely Unwatchable",
-      "summary": "From The Incredible Hulk to Eternals, the MCU had some dark, dark moments.",
-      "content": "From The Incredible Hulk to Eternals, the MCU had some dark, dark moments.",
-      "source": "Collider",
-      "source_url": "https://collider.com/mcu-movies-unwatchable",
-      "published_at": "2026-12-31T17:21:19+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 13,
-      "extracted_at": "2026-12-31T18:38:52.87183+00:00",
-      "updated_at": "2026-12-31T18:38:52.87183+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
