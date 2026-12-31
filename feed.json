@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2026-12-31T06:38:38.586Z"
+    "updated_at": "2026-12-31T07:42:43.177Z"
   },
   "articles": [
     {
@@ -399,6 +399,21 @@
       "updated_at": "2026-12-31T01:36:10.524388+00:00"
     },
     {
+      "id": "5ef58cee-8d85-4186-b538-e7703ce0e2d9",
+      "title": "'Wild 'n Out' Star Rip Michaels Roasts Nick Cannon Over Netflix Show",
+      "summary": "Rip Michaels is letting it rip when it comes to joking about Nick Cannon's holiday duties ... playfully roasting his buddy for juggling six different baby mamas and football team's worth of kids. We got the 'Wild 'n Ou'\" star in New York City on…",
+      "content": "Rip Michaels is letting it rip when it comes to joking about Nick Cannon's holiday duties ... playfully roasting his buddy for juggling six different baby mamas and football team's worth of kids. We got the 'Wild 'n Ou'\" star in New York City on…",
+      "source": "TMZ",
+      "source_url": "https://www.tmz.com/2026/12/30/nick-cannon-wild-n-out-costar-rip-michaels-roasts-him",
+      "published_at": "2026-12-31T01:30:37+00:00",
+      "image_url": null,
+      "language": "en",
+      "content_status": "summary_only",
+      "word_count": 45,
+      "extracted_at": "2026-12-31T07:28:25.25271+00:00",
+      "updated_at": "2026-12-31T07:28:25.25271+00:00"
+    },
+    {
       "id": "f10414df-2454-4d7d-bb13-c384802df23e",
       "title": "Final Fantasy VII Creator Feared for Years He Made a Mistake With the Game's Infamous Death",
       "summary": "Courtesy of Square Enix Final Fantasy 7 is one of the most celebrated RPGs of all time, largely due to its compelling characters and story, which inspired a whole trilogy of remakes. However, one of the biggest moments in the game almost didn't happen, at least according to someone incredibly involved with the original FF7's creation — Tetsuya Nomura. […]",
@@ -742,21 +757,6 @@
       "word_count": 16,
       "extracted_at": "2026-12-31T00:38:07.82281+00:00",
       "updated_at": "2026-12-31T00:38:07.82281+00:00"
-    },
-    {
-      "id": "c0cf2f32-f270-403a-9995-a7ec6568fc2c",
-      "title": "2026 Hot Shots ... 365 Days Of Hollywood's Hottest Stars!",
-      "summary": "Talk about a year worth double-tapping! 2026 delivered the drama, the dazzle and plenty of skin from sexy celebs like Saweetie, Amelia Gray Hamlin and Bebe Rexha -- and we've got the Hot Shots to prove it! Buck up, 'cuz this roundup is one for the…",
-      "content": "Talk about a year worth double-tapping! 2026 delivered the drama, the dazzle and plenty of skin from sexy celebs like Saweetie, Amelia Gray Hamlin and Bebe Rexha -- and we've got the Hot Shots to prove it! Buck up, 'cuz this roundup is one for the…",
-      "source": "TMZ",
-      "source_url": "https://www.tmz.com/2026/12/30/hottest-pictures-of-celebrities-and-influencers-in-2026",
-      "published_at": "2026-12-30T08:45:52+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 46,
-      "extracted_at": "2026-12-30T13:21:41.045288+00:00",
-      "updated_at": "2026-12-30T13:21:41.045288+00:00"
     }
   ]
 }
