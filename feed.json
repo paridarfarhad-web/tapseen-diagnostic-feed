@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2027-01-01T01:07:24.916Z"
+    "updated_at": "2027-01-01T01:19:26.409Z"
   },
   "articles": [
+    {
+      "id": "5a89a2ef-cbf3-4fe2-a6a6-e28d3f15ae2b",
+      "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+      "summary": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from Sutherland's arrest last Jan. 12, after an alleged assault on a rideshare driver in Hollywood. On Dec. 24, the Los Angeles County District Attorney […]",
+      "content": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from Sutherland's arrest last Jan. 12, after an alleged assault on a rideshare driver in Hollywood.\n\nOn Dec. 24, the Los Angeles County District Attorney declined to pursue felony charges against Sutherland and referred the case to the city attorney's office. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories 'The Watch: America's Nuclear Mission' Review: A Bracing Documentary Looks Behind the Curtain of America's Nuclear Deterrence 'George Michael: The Faith Tour' Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie\n\nThe rideshare driver, Rafael Manvelyan, said at the time that Sutherland threatened to kill him if he didn't immediately pull over and let him out. Manvelyan also filed a separate civil lawsuit against Sutherland, alleging that Sutherland punched him and placed him in a chokehold. The lawsuit claimed that Sutherland allegedly \"struck plaintiff in the head, face, neck and upper body with closed fists\" and that Sutherland chased him down Fairfax Avenue while threatening to kill him.\n\nSutherland, the son of actor Donald Sutherland, has previously denied all allegations in connection to the alleged assault.\n\nThe misdemeanor charges could come with up to two years of jail time and fines of approximately $10,000. The actor, known for playing Jack Bauer in \"24,\" will be arraigned Jan. 27 in Los Angeles Superior Court.\n\nSutherland's most recent credits include \"Father Joe\" and \"Brothers Under Fire\" as well as Clint Eastwood's final film \"Juror No. 2.\" He has also had recurring roles on shows including \"Designated Survivor,\" \"The Fugitive,\" \"The First Lady\" and \"Rabbit Hole.\"\n\nVariety has reached out to Sutherland's attorney for comment.",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268",
+      "published_at": "2027-01-01T01:17:36+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/12/2293629398.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 319,
+      "extracted_at": "2027-01-01T01:19:10.09385+00:00",
+      "updated_at": "2027-01-01T01:19:10.09385+00:00"
+    },
     {
       "id": "208dc4c5-36ca-4f35-bf9f-de1fbcc492e9",
       "title": "STALKER 2’s Next Chapter: Everything We Know About the 2027 Teaser",
@@ -727,21 +742,6 @@
       "word_count": 518,
       "extracted_at": "2026-12-31T21:06:59.347384+00:00",
       "updated_at": "2026-12-31T21:06:59.347384+00:00"
-    },
-    {
-      "id": "1ba8d754-9ae8-4046-8abb-43c49da8675b",
-      "title": "I Was Putting Together A Top 5 New Streaming Shows List And Realized 3 Already Got Canceled",
-      "summary": "These were gone too soon.",
-      "content": "It's been a blast following all the big TV shows this year, but before I look ahead to the 2027 TV schedule, I had to pause and give some flowers to all the new streaming shows that came out this year that I really liked. But while I was compiling my top five, I made a startling realization: over half of them have already been axed. Let's get into it.\n\n2026 was a strong year full of a long roster of solid, brand-new shows on our favorite streaming services. I know some highlights for other people were the new Game of Thrones series and Lanterns on HBO, Hulu's Furious, or Crystal Lake on Peacock. When I looked back at what I watched this year, I ended up narrowing things down to these five favorites (listed in alphabetical order):\n\nThe first of these that came out was PONIES over on Peacock. It's a thrilling spy series starring Emilia Clarke and Haley Lou Richardson, who play the wives of CIA operatives living in Moscow during the Cold War. I was instantly hooked on the stylish series and had so many questions about what happens to them after the cliffhanger finale.\n\nIt was a bummer to compile my top five new streaming shows of the year and subsequently realize that a majority of them are not coming back. Margo's Got Money Troubles and Widow's Bay are safe and have already been renewed for new seasons, but the rest I listed are already dead at their respective streaming services. I hate when shows that I thought were great are the ones to go!",
-      "source": "CinemaBlend",
-      "source_url": "https://www.cinemablend.com/television/top-5-new-streaming-shows-list-2026-3-canceled-boroughs-widows-bay-ponies-wonder-man-margos-money-troubles",
-      "published_at": "2026-12-31T21:02:00+00:00",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/DCYukjouioGGRhLxfDWSKC-1920-80.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 269,
-      "extracted_at": "2026-12-31T21:02:58.661795+00:00",
-      "updated_at": "2026-12-31T21:02:58.661795+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
