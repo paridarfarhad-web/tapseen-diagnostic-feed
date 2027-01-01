@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2027-01-01T02:31:38.473Z"
+    "updated_at": "2027-01-01T03:07:26.491Z"
   },
   "articles": [
+    {
+      "id": "f081eb61-63ea-477b-8814-386b7da62e4c",
+      "title": "Andy Cohen Details Proposal During New Year's Eve Coverage With Anderson Cooper",
+      "summary": "As Andy Cohen prepares to kiss his fiancé at midnight, CNN's New Year's Eve Live co-host is sharing his love story while ringing in 2027. On Thursday, the Emmy winner detailed his proposal to Kevin Sobieski while celebrating the new year with co-host Anderson Cooper, hours after announcing his engagement to the finance exec. \"It […]",
+      "content": "As Andy Cohen prepares to kiss his fianc&#xE9; at midnight, CNN 's New Year's Eve Live co-host is sharing his love story while ringing in 2027.\n\nOn Thursday, the Emmy winner detailed his proposal to Kevin Sobieski while celebrating the new year with co-host Anderson Cooper , hours after announcing his engagement to the finance exec.\n\n\"It was really great. I had worked out in my head what I was gonna say, and then of course I completely messed it up at the time,\" he told Cooper during the broadcast . \"I got down on my knee. I didn&#x2019;t have a ring. I gave him a watch actually.\"\n\nCohen noted that he and Sobieski developed a quick connection. \"I gotta tell you something. This is gonna sound super corny. Our first date, I looked at him and there was a moment where I looked at him and I was like, 'I think that&#x2019;s my husband.' Truly, I really did,\" he said. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\n\"When did I know? It seemed, as we were dating, in my mind, to be an inevitability that we would get married,\" added Cohen. \"And my kids absolutely love him, and he loves them. It's kind of been a very beautiful, easy thing. We haven't had a fight yet. I mean, the night is young.\"\n\nEarlier on Thursday, Cohen shared a sunset beach photo of himself proposing to Sobieski on one knee. \"We're engaged!\" he captioned the post .\n\nCohen joins longtime pal Cooper once again to host CNN's New Year's Eve Live for his 10th year.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151",
+      "published_at": "2027-01-01T03:05:15+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2254213383.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 331,
+      "extracted_at": "2027-01-01T03:07:13.415354+00:00",
+      "updated_at": "2027-01-01T03:07:13.415354+00:00"
+    },
     {
       "id": "64d28a79-b846-4d0b-81bb-54ae2dd0d40d",
       "title": "9 Video Games That Impressed Us In 2026",
@@ -206,7 +221,7 @@
     {
       "id": "66268019-4bf8-4005-bccd-69bf6a63f81c",
       "title": "Los Lobos Cofounder Louis Pérez Dies at 73",
-      "summary": "Louis Pérez, drummer, singer and multi-instrumentalist with the long-running multi-genre Los Angeles group Los Lobos, died on Thursday, the group announced on its social media platforms. No cause of death was cited; he was 73. “It is with heavy hearts that we share the news that our beloved brother Louie Pérez transitioned this afternoon.For more […]",
+      "summary": "Louie Pérez, the songwriter, guitarist, acoustic multi-instrumentalist and original drummer who led the East Los Angeles band Los Lobos to international prominence over the course of 53 years, died Thursday after suffering a stroke. He was 73. Perez had been sidelined by a heart attack earlier this year. “It is with heavy hearts that we […]",
       "content": "Louis P&#xE9;rez, drummer, singer and multi-instrumentalist with the long-running multi-genre Los Angeles group Los Lobos , died on Thursday, the group announced on its social media platforms. No cause of death was cited; he was 73.\n\n&#x201C;It is with heavy hearts that we share the news that our beloved brother Louie P&#xE9;rez transitioned this afternoon.For more than five decades, we shared a life of music, friendship, laughter and brotherhood. There are no words to express the depth of our loss. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\n&#x201C;Our hearts and all our love are with Louie&#x2019;s family during this incredibly difficult time. His spirit, his words and his music will live on forever.\n\n&#x201C;Rest easy, brother. We love you.&#x201D;",
       "source": "Variety",
       "source_url": "https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295",
@@ -215,8 +230,8 @@
       "language": "en",
       "content_status": "expanded",
       "word_count": 134,
-      "extracted_at": "2027-01-01T00:47:08.655699+00:00",
-      "updated_at": "2027-01-01T00:47:08.655699+00:00"
+      "extracted_at": "2027-01-01T02:33:15.524083+00:00",
+      "updated_at": "2027-01-01T02:33:15.524083+00:00"
     },
     {
       "id": "19fd0855-e925-4534-b5f1-bdabe9de0caf",
@@ -727,21 +742,6 @@
       "word_count": 101,
       "extracted_at": "2027-01-01T00:37:08.102577+00:00",
       "updated_at": "2027-01-01T00:37:08.102577+00:00"
-    },
-    {
-      "id": "7118564e-3274-402f-b7a9-2446d62b1248",
-      "title": "Kiefer Sutherland Hit With Battery Charge &#038; More Over Alleged Uber Driver Assault; '24' Star Looking At Jail Time If Found Guilty",
-      "summary": "In the last 24 hours the end of 2026 and the start of 2027 aren't looking so celebratory for Kiefer Sutherland. Just days after the L.A. County District Attorney declined to pursue felony charges against the 24 star over an alleged assault of an Uber driver in Hollywood at the beginning of this year, the […]",
-      "content": "In the last 24 hours the end of 2026 and the start of 2027 aren't looking so celebratory for Kiefer Sutherland .\n\nJust days after the L.A. County Distract Attorney declined to pursue felony charges against the 24 star over an alleged assault of an Uber driver in Hollywood at the beginning of this year, the L.A. City Attorney has filed criminal threats, battery, and assault likely to produce great bodily injury claims against Sutherland.\n\nIf the actor is found guilty of the misdemeanor charges, Sutherland could be looking at over two years in a county jail and fines of around $10,000. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; }); Related Stories News Kiefer Sutherland & Al Pacino Action-Thriller 'Father Joe' Gets North American Deal Festivals 'Father Joe' Review: Kiefer Sutherland Comes Out With All Guns Blazing In This Deliriously Violent Throwback Beat-'Em-Up - Venice Film Festival\n\nOn the first charge, the December 30 dated three-page filing from newly minted City Attorney Marissa Roy states: \"That on or about 01/12/2026 at and in the City of Los Angeles, in the County of Los Angeles, State of California, a misdemeanor, to wit, of Subsection (a) of Section 422 of the California Penal Code was committed by the above-named defendant(s), (whose true name(s) to affiant is(are) unknown), who at the time and place last aforesaid, did willfully threaten to commit a crime which would result in death and great bodily injury to another person, to wit, RAFAEL M., with the specific intent that the statement, made verbally, in writing, and by means of an electronic communication device, was to be taken as a threat, even if there was no intent of actually carrying it out, which, on its face and under the circumstances in which it was made, was so unequivocal, unconditional, immediate, and specific as to convey to the person threatened a gravity of purpose and an immediate prospect of execution of the threat, and thereby caused that person reasonably to be in sustained fear for his or her own safety and for his or her immediate family's safety.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nThis latest run-in with the law for the two-time Emmy winner went down in the early hours of January 12 at the intersection of Sunset Boulevard and Fairfax Avenue. Responded to a radio call regarding an assault involving a rideshare driver, the LAPD showed up at around 12:15 am PT that morning to apprehend a suspect, the cops later confirmed. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dl-mid-article-inject2-uid1' ) .setTargeting( 'pos', [\"mid-article2\",\"mid-articleX\",\"mid-article\",\"mid\",\"300x251\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[620,366]]) .exemptFromSleep() .setClsOptimization(\"minsize\") ; });\n\nThe suspect, eventually identified as Sutherland, supposedly entered the vehicle and physically assaulted the driver, the LAPD said. Sutherland was said to have been in the Uber Black and started threatening to \"kill\" and bring down blows on the driver Rafael Manvelyan if he didn't let him out ASAP. Even when Manvelyan did pull over and let Sutherland out, the Designated Survivor star allegedly chased the car down Fairfax screaming further threats at him.\n\nAt the time Sutherland was arrested on suspicion of felony criminal threats and released on $50,000 bond, according to online jail records. This summer Manvelyan took Sutherland to court, In his filing, the Uber driver claimed to have \"sustained injuries to his head, face, neck, cervical spine, right shoulder, thoracic spine, lumbar spine, nervous system, and psychological injuries, including ongoing anxiety, fear, nightmares, emotional trauma, and sleep disturbance\" from the incident.\n\nReps for Sutherland did not respond to Deadline's request for comment today on the L.A. City Attorney's filing and its charges. The City Attorney's office had no comment on the matter beyond the filing itself.",
-      "source": "Deadline",
-      "source_url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939",
-      "published_at": "2026-12-31T21:47:03+00:00",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/keifer-sutherland-sept-2026.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 675,
-      "extracted_at": "2027-01-01T00:45:08.81824+00:00",
-      "updated_at": "2027-01-01T00:45:08.81824+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
