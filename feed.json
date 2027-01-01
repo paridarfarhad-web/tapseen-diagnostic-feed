@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2027-01-01T04:35:29.878Z"
+    "updated_at": "2027-01-01T04:43:52.163Z"
   },
   "articles": [
+    {
+      "id": "44400674-cf6a-4bf9-9b2c-f2bff52c3b51",
+      "title": "Taylor Swift Delivers Surprise Message to Fans on 'Dick Clark's New Year's Rockin' Eve With Ryan Seacrest'",
+      "summary": "Taylor Swift stayed home but she still took part in ABC's \"Dick Clark's New Year's Rockin' Eve With Ryan Seacrest\" special this time around. Swift delivered a pre-recorded message for the annual ABC broadcast that rings in the new year with host Seacrest and satellite feeds in Las Vegas and Chicago. Swift wore sequined top […]",
+      "content": "Taylor Swift stayed home but she still took part in ABC's \"Dick Clark's New Year's Rockin' Eve With Ryan Seacrest\" special this time around.\n\nSwift delivered a pre-recorded message for the annual ABC broadcast that rings in the new year with host Seacrest and satellite feeds in Las Vegas and Chicago.\n\nSwift wore sequined top in the short clip that aired about 30 minutes before midnight on the eight-hour telecast.\n\n&#x201C;Hey guys, it&#x2019;s Taylor, and I just wanted to say happy new year to everybody at home watching &#x2018;New Year&#x2019;s Rockin&#x2019; Eve&#x2019; from the couch just like I am,&#x201D; Swift told viewers. &#x201C;To everybody watching live in Times Square, happy new year to Ryan, and to all the amazing performers who are going to be gracing the stage on this incredible lineup this year, I can&#x2019;t wait to watch you guys.&#x201D; blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; });\n\nSwift concluded the clip with an upbeat message for the new year.\n\n&#x201C;We&#x2019;re going to be ringing in 2027 with high hopes and good vibes, and I hope your new year is as wonderful as humanly possible. Happy New Year, you guys.&#x201D;",
+      "source": "Variety",
+      "source_url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136",
+      "published_at": "2027-01-01T04:41:15+00:00",
+      "image_url": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2305236045.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 205,
+      "extracted_at": "2027-01-01T04:43:18.695158+00:00",
+      "updated_at": "2027-01-01T04:43:18.695158+00:00"
+    },
     {
       "id": "9a86e91a-f343-4d5f-9999-28268f99598f",
       "title": "Taylor Swift Surprises New Year's Rockin' Eve Audience With Special Message",
@@ -727,21 +742,6 @@
       "word_count": 324,
       "extracted_at": "2026-12-31T22:35:02.464883+00:00",
       "updated_at": "2026-12-31T22:35:02.464883+00:00"
-    },
-    {
-      "id": "654de08e-3721-4b37-8621-beb74d866643",
-      "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
-      "summary": "A man was arrested for attempted second-degree murder after an argument over talking loudly during a. Christmas Eve movie at the Alamo Drafthouse in Westminster, Colorado. According to the Westminster Police Department, Tobi Pleasant, 44, got into an argument which escalated into a stabbing attack. At the beginning of the movie, one individual addressed the […]",
-      "content": "A man was arrested for attempted second-degree murder after an argument over talking loudly during a. Christmas Eve movie at the Alamo Drafthouse in Westminster, Colorado. According to the Westminster Police Department, Tobi Pleasant, 44, got into an argument which escalated into a stabbing attack.\n\nAt the beginning of the movie, one individual addressed the other for talking loudly, the police report said. \"After the movie, Pleasant and the victim got into a verbal argument which escalated into a physical altercation, during which one individual was stabbed.\" blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-variety-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[2,4],[4,2],[320,480],[620,366],[300,450]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’ Robert Pattinson and Matt Reeves to Produce Remake of 'The Hidden' at New Line\n\nThe victim, 36, was rushed to the hospital and is in stable condition, according to the police department. He did not know Pleasant prior to the encounter.\n\nThe victim's wife told police that she confronted Pleasant and another moviegoer for talking loudly at the beginning of the movie, according to the affidavit obtained by the Denver Post . When she asked the two if they were going to talk through the whole movie, the woman with Pleasant cursed at her.\n\nAt the end of the movie, the victim and his wife tried to exit the theater when Pleasant hit and pushed the man. According to the affidavit, the victim didn't realize he had been stabbed until the fight ended. Police said they found a knife in Pleasant's pocket and noticed blood on his clothes.\n\nPleasant was taken into custody on suspicion of attempted second-degree murder and booked into the Jefferson County Jail, where he was later released on bond. His next court appearance is set for Jan. 4, 2027.",
-      "source": "Variety",
-      "source_url": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214",
-      "published_at": "2026-12-31T22:25:51+00:00",
-      "image_url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-2.08.49-PM.jpg",
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 317,
-      "extracted_at": "2026-12-31T22:27:04.241066+00:00",
-      "updated_at": "2026-12-31T22:27:04.241066+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
