@@ -5,7 +5,7 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2027-01-01T22:15:18.908Z"
+    "updated_at": "2027-01-01T22:17:23.530Z"
   },
   "articles": [
     {
@@ -37,6 +37,21 @@
       "word_count": 890,
       "extracted_at": "2027-01-01T22:15:02.575018+00:00",
       "updated_at": "2027-01-01T22:15:02.575018+00:00"
+    },
+    {
+      "id": "278e9bef-0de6-479d-a13f-af429f791a3e",
+      "title": "It Feels Like Stephen Colbert Is In The 'I'm Doing What I Want' Portion Of His Career",
+      "summary": "Maybe the Late Show ending is not so bad after all?",
+      "content": "At first, there was shock when The Late Show with Stephen Colbert was canceled . Colbert himself seemingly went through a period of different emotions as his show got closer to its finale, and again as he cleared out his office after he was technically “fired” from CBS. However, there’s been plenty of light at the end of this tunnel, and it’s starting to feel as if Stephen Colbert is in the “doing what he wants” phase of his career.\n\nColbert’s not going to have to deal with the same sort of crazy grind he’s been used to in the past, but that doesn’t mean he’s down for the count, either.\n\nA few months back, we learned Colbert was working with his kid on another Lord of the Rings movie. While we don’t know what momentum that project has given Skydance bought out Warner Bros. and there have been some epic changes ( like James Gunn’s firing ) in its wake. However, I do think this perfectly encapsulates how he’s leaning more into passion projects.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/it-feels-like-stephen-colbert-is-in-the-im-doing-what-i-want-portion-of-his-career",
+      "published_at": "2027-01-01T22:12:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/rtyWEsamtAKWJCougzoSFh-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 175,
+      "extracted_at": "2027-01-01T22:17:01.879456+00:00",
+      "updated_at": "2027-01-01T22:17:01.879456+00:00"
     },
     {
       "id": "4b9c1c88-e038-4290-affe-593904db7b86",
@@ -727,21 +742,6 @@
       "word_count": 11,
       "extracted_at": "2027-01-01T21:45:00.864242+00:00",
       "updated_at": "2027-01-01T21:45:00.864242+00:00"
-    },
-    {
-      "id": "1c3f372f-028e-4c7d-ac7c-cca26fa5f663",
-      "title": "Jennifer Connelly’s (Very) R-Rated 130-Minute Thriller Is Officially Coming to Free Streaming 36 Years Later",
-      "summary": "Jennifer Connelly and Don Johnson’s 1990 neo-noir The Hot Spot is officially coming to free streaming today.",
-      "content": "Jennifer Connelly and Don Johnson’s 1990 neo-noir The Hot Spot is officially coming to free streaming today.",
-      "source": "Collider",
-      "source_url": "https://collider.com/the-hot-spot-free-streaming-plex-january-2027",
-      "published_at": "2027-01-01T18:00:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 17,
-      "extracted_at": "2027-01-01T21:45:00.888805+00:00",
-      "updated_at": "2027-01-01T21:45:00.888805+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
