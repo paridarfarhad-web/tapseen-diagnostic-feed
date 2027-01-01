@@ -5,7 +5,7 @@ import crypto from "node:crypto";
 const PRIMARY_API = "https://tapseen.com/api/news/feed.json?limit=50";
 const FALLBACK_API = "https://tapseen.ir/api/news/feed.json?limit=50";
 const MAX_ARTICLES = 50;
-const NEW_SOURCE_SLUGS = ["collider", "tmz"];
+const NEW_SOURCE_SLUGS = ["collider", "tmz", "dexterdaily"];
 const USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36";
 
 async function fetchWithTimeout(url, timeoutMs = 15000) {
