@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2027-01-01T17:02:02.889Z"
+    "updated_at": "2027-01-01T17:24:02.343Z"
   },
   "articles": [
+    {
+      "id": "e55110b9-c920-494e-a8a2-f883e00ee5bc",
+      "title": "Taylor Swift Always Plays Her Hits. Why We Can Thank Paul McCartney For It",
+      "summary": "Long live this mentality.",
+      "content": "If you see Taylor Swift live, you can count on her to play her greatest hits, like “Love Story,” “You Belong With Me” and “Blank Space,” to name a few. In fact, she did just that and more on every single night of the Eras Tour (which you can see with a Disney+ subscription now). Despite some of these songs being nearly two decades old, the fans still want to hear them, and she always seems more than happy to play them. It turns out, we have Paul McCartney to thank for this.\n\nTo an extent, I get why artists can be “allergic” to their hits. They play them all the time, and I’m sure they get tired of it. I’d imagine it has to feel like overhearing a song on the radio but at a much more intense level.\n\nWell, everyone say “Thank you, Paul McCartney” for teaching Taylor Swift this lesson.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/streaming-news/taylor-swift-always-plays-hits-thank-paul-mccartney",
+      "published_at": "2027-01-01T17:18:00+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/S4kwBswvjsT74FEUF4WQuZ-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 153,
+      "extracted_at": "2027-01-01T17:23:48.496664+00:00",
+      "updated_at": "2027-01-01T17:23:48.496664+00:00"
+    },
     {
       "id": "a589834f-69f2-4dd0-862e-13851d72d15a",
       "title": "5 Batman Family Members That Should Just Be Their Own Heroes By Now",
@@ -727,21 +742,6 @@
       "word_count": 1263,
       "extracted_at": "2027-01-01T12:09:41.73462+00:00",
       "updated_at": "2027-01-01T12:09:41.73462+00:00"
-    },
-    {
-      "id": "4aa8765b-155b-4dd7-975f-c88bdd81642e",
-      "title": "The 5 Best Westerns of 2026, Ranked",
-      "summary": "The five best westerns of 2026, ranked, from Russell Crowe and Ethan Hawke in The Weight to Broken Land and Normal. See which one takes the top spot.",
-      "content": "The five best westerns of 2026, ranked, from Russell Crowe and Ethan Hawke in The Weight to Broken Land and Normal. See which one takes the top spot.",
-      "source": "Collider",
-      "source_url": "https://collider.com/best-western-movies-of-2026-ranked",
-      "published_at": "2027-01-01T12:07:18+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 28,
-      "extracted_at": "2027-01-01T13:39:39.537597+00:00",
-      "updated_at": "2027-01-01T13:39:39.537597+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
