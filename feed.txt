@@ -1,9 +1,29 @@
 # TapSeen Verified News Feed (Latest 50 Articles)
-Last Updated: 2027-01-01T04:07:29.796Z
+Last Updated: 2027-01-01T04:35:29.879Z
 Website: https://tapseen.com
 
 ============================================================
-[1] Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: "Not Our Friend"
+[1] Taylor Swift Surprises New Year's Rockin' Eve Audience With Special Message
+Source: Deadline | Status: expanded | Words: 289
+Published: 2027-01-01T04:34:51+00:00
+URL: https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113
+------------------------------------------------------------
+SUMMARY:
+After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark's New Year's Rockin' Eve with Ryan Seacrest, wishing her fans "high hopes and good vibes" […]
+
+CONTENT / EXTRACTED DETAILS:
+After a big year for Taylor Swift , the newlywed graced fans with a special message to help them ring in 2027.
+
+With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark's New Year's Rockin' Eve with Ryan Seacrest, wishing her fans "high hopes and good vibes" in the New Year.
+
+"I just wanted to say happy New Year to everybody at home watching New Year's Rockin' Eve from the couch, just like I am, to everybody watching live in Times Square," she said. "Happy New Year, Ryan, and to all the amazing performers that are gonna be gracing the stage on this incredible lineup this year. I can't wait to watch you guys. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', ["mid-article1","mid","mid-articleX","mid-article","300x251","athena"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath("ros\/mid-article") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization("disable") ; });
+
+Swift added, "We're gonna be ringing in 2027 with high hopes and good vibes, and I hope your New Year is as wonderful as humanly possible. Happy New Year, you guys." Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render("connatix_contextual_player_div"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }
+
+Swift's surprise New Year's Eve appearance comes after she tied the knot with Travis Kelce at Madison Square Garden in July, as well as releasing her reissued 12th studio album The Life of a Showgirl: The Encore in September. The album earned her three Grammy nominations, in addition to two for her Toy Story 5 single "I Knew It, I Knew You."
+
+============================================================
+[2] Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: "Not Our Friend"
 Source: The Hollywood Reporter | Status: expanded | Words: 335
 Published: 2027-01-01T04:05:55+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424
@@ -27,7 +47,7 @@ After they all held up "disagree" to the statement, Cohen, looking directly into
 In 2026, AI became impossible to ignore as the technology continued to make its way into businesses, Hollywood, social media and people's everyday lives (hence Cohen's statement about talking to AI like a personal friend), as well as dominated global headlines and financial markets.
 
 ============================================================
-[2] 4 Years Ago, One of Shonen's Greatest Series Set the Standard for a Perfect Ending
+[3] 4 Years Ago, One of Shonen's Greatest Series Set the Standard for a Perfect Ending
 Source: ComicBook.com | Status: expanded | Words: 584
 Published: 2027-01-01T03:49:21+00:00
 URL: https://comicbook.com/anime/feature/4-years-ago-one-of-shonens-greatest-series-set-the-standard-for-a-perfect-ending
@@ -55,7 +75,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[3] 5 DC Characters Who Debuted in 2026 and We Want to See More of Next Year
+[4] 5 DC Characters Who Debuted in 2026 and We Want to See More of Next Year
 Source: ComicBook.com | Status: expanded | Words: 1071
 Published: 2027-01-01T03:21:00+00:00
 URL: https://comicbook.com/comics/list/5-dc-characters-who-debuted-in-2026-and-we-want-to-see-more-of-next-year
@@ -85,7 +105,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[4] Harrison Ford's 33-Year-Old Near-Perfect Conspiracy Action Thriller Is a Free Streaming Hit
+[5] Harrison Ford's 33-Year-Old Near-Perfect Conspiracy Action Thriller Is a Free Streaming Hit
 Source: ComicBook.com | Status: expanded | Words: 724
 Published: 2027-01-01T03:19:37+00:00
 URL: https://comicbook.com/movies/news/harrison-fords-33-year-old-near-perfect-conspiracy-action-thriller-is-a-free-streaming-hit
@@ -109,7 +129,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[5] Andy Cohen Details Proposal During New Year's Eve Coverage With Anderson Cooper
+[6] Andy Cohen Details Proposal During New Year's Eve Coverage With Anderson Cooper
 Source: Deadline | Status: expanded | Words: 331
 Published: 2027-01-01T03:05:15+00:00
 URL: https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151
@@ -133,7 +153,7 @@ Earlier on Thursday, Cohen shared a sunset beach photo of himself proposing to S
 Cohen joins longtime pal Cooper once again to host CNN's New Year's Eve Live for his 10th year.
 
 ============================================================
-[6] 9 Video Games That Impressed Us In 2026
+[7] 9 Video Games That Impressed Us In 2026
 Source: Deadline | Status: expanded | Words: 4400
 Published: 2027-01-01T02:30:00+00:00
 URL: https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129
@@ -239,7 +259,7 @@ MIKE DALY: When we&#x2019;re trying to discover what&#x2019;s new in combat, eve
 Once the core experience has taken shape, we identify the aspects that we can expose to options that would enable even more players to navigate the game&#x2019;s mechanics. These features range from assigning button combos to shortcuts to distinct audio cues for different types of incoming threats or opportunities. One of the things I&#x2019;m particularly proud of for Marvel&#x2019;s Wolverine is the violence and profanity filters. It was important to us to represent the level of violence inherent to the character authentically by default, which presented an accessibility challenge&#x2014;not all players can (or want to) tolerate it, and that could keep players from enjoying the game. The nature of the content caused us to rethink our settings, which were mainly focused on motor, hearing, and vision settings before. By expanding, we were able to give players more flexibility.
 
 ============================================================
-[7] Sri Ramakrishna Two-Part Biopic in the Works From 'Avijatrik' Director Subhrajit Mitra (EXCLUSIVE)
+[8] Sri Ramakrishna Two-Part Biopic in the Works From 'Avijatrik' Director Subhrajit Mitra (EXCLUSIVE)
 Source: Variety | Status: expanded | Words: 700
 Published: 2027-01-01T02:30:00+00:00
 URL: https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996
@@ -275,7 +295,7 @@ Mitra's "Avijatrik," which picks up the story of Satyajit Ray's Apu trilogy, was
 Ramakrishna has been portrayed on screen before. Mithun Chakraborty won the Indian National Film Award for best supporting actor for playing him in "Swami Vivekananda" (1998), and the Tamil-language biopic "Sri Ramakrishna Darshanam" followed in 2012.
 
 ============================================================
-[8] A 158-Minute Extended Cut of Guillermo del Toro's Epic Monster Movie Is Being Unleashed on Netflix
+[9] A 158-Minute Extended Cut of Guillermo del Toro's Epic Monster Movie Is Being Unleashed on Netflix
 Source: ComicBook.com | Status: expanded | Words: 676
 Published: 2027-01-01T02:23:00+00:00
 URL: https://comicbook.com/movies/news/a-158-minute-extended-cut-of-guillermo-del-toros-epic-monster-movie-is-being-unleashed-on-netflix
@@ -301,7 +321,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[9] With the Winter Classic, Hockey's Ready for Its Fashion Moment
+[10] With the Winter Classic, Hockey's Ready for Its Fashion Moment
 Source: The Hollywood Reporter | Status: expanded | Words: 994
 Published: 2027-01-01T02:18:22+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/style/winter-classic-style-utah-mammoth-arrival-outfits-1236787841
@@ -349,7 +369,7 @@ Among the players Vassallo helped style was 22-year-old Logan Cooley. The Pennsy
 The Mammoth won the regular season game 2-1 over the Avalanche.
 
 ============================================================
-[10] Star Wars: Ahsoka Season 2 Trailer Brings Old Heroes Back For A Dark New Fight
+[11] Star Wars: Ahsoka Season 2 Trailer Brings Old Heroes Back For A Dark New Fight
 Source: ComicBook.com | Status: expanded | Words: 451
 Published: 2027-01-01T02:05:13+00:00
 URL: https://comicbook.com/tv-shows/news/star-wars-ahsoka-season-2-trailer-brings-old-heroes-back-for-a-dark-new-fight
@@ -375,7 +395,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[11] ‘Ahsoka’ Season 2 Trailer: Rosario Dawson &#038; Hayden Christensen Return As Thrawn Threatens The New Republic
+[12] ‘Ahsoka’ Season 2 Trailer: Rosario Dawson &#038; Hayden Christensen Return As Thrawn Threatens The New Republic
 Source: The Playlist | Status: summary_only | Words: 132
 Published: 2027-01-01T01:59:19+00:00
 URL: https://theplaylist.net/ahsoka-season-2-trailer-rosario-dawson-hayden-christensen-20261231
@@ -387,7 +407,7 @@ CONTENT / EXTRACTED DETAILS:
 Nearly four years after its first season, Dave Filoni ’s “ Ahsoka ” is finally returning to Disney+ . With Filoni now in a larger leadership role at Lucasfilm , the second season should offer some indication of where the filmmaker intends to take the larger “ Star Wars ” universe. READ MORE: The 110 Most Anticipated Television Shows Of 2027 Season two finds Ahsoka Tano ( Rosario Dawson ) and her apprentice Sabine Wren ( Natasha Liu Bordizzo ) stranded on the distant planet of Peridea, while Grand Admiral Thrawn ( Lars Mikkelsen ) has returned to the galaxy to mobilize the remnants of the Empire against the New Republic. Continue reading ‘Ahsoka’ Season 2 Trailer: Rosario Dawson &#038; Hayden Christensen Return As Thrawn Threatens The New Republic at The Playlist.
 
 ============================================================
-[12] The 10 Most Expensive Magic: The Gathering Cards of 2026
+[13] The 10 Most Expensive Magic: The Gathering Cards of 2026
 Source: ComicBook.com | Status: expanded | Words: 1326
 Published: 2027-01-01T01:55:00+00:00
 URL: https://comicbook.com/collectibles/list/the-10-most-expensive-magic-the-gathering-cards-of-2026
@@ -425,7 +445,7 @@ What a year! Congratulations to The Mind Stone for its narrow victory, and congr
 Were you lucky enough to crack one of these chases? Are you excited for what the new year brings? Let us know in the comments below!
 
 ============================================================
-[13] Critic Pulls 'Harry Potter' Rotten Tomatoes Review Following Backlash for Not Watching Show
+[14] Critic Pulls 'Harry Potter' Rotten Tomatoes Review Following Backlash for Not Watching Show
 Source: The Hollywood Reporter | Status: expanded | Words: 550
 Published: 2027-01-01T01:50:09+00:00
 URL: https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378
@@ -451,7 +471,7 @@ The Hollywood Reporter reached out to Rotten Tomatoes for comment but did not he
 Protesters gathered at the world premiere of Harry Potter and the Philosopher&#x2019;s Stone in London, holding signs that read, &#x201C;Stop funding Rowling&#x2019;s hate&#x201D; and &#x201C;You&#x2019;re afraid of the wrong 1 percent.&#x201D; A person with a megaphone also led chants of &#x201C;J.K. Rowling&#x2019;s got blood on her hands.&#x201D;
 
 ============================================================
-[14] Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney
+[15] Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney
 Source: Variety | Status: expanded | Words: 319
 Published: 2027-01-01T01:17:36+00:00
 URL: https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268
@@ -475,7 +495,7 @@ Sutherland's most recent credits include "Father Joe" and "Brothers Under Fire" 
 Variety has reached out to Sutherland's attorney for comment.
 
 ============================================================
-[15] 55 Years Ago, Darkseid Made a Deal That Helped Create One of DC's Most Beloved Cult Heroes
+[16] 55 Years Ago, Darkseid Made a Deal That Helped Create One of DC's Most Beloved Cult Heroes
 Source: ComicBook.com | Status: expanded | Words: 825
 Published: 2027-01-01T01:12:00+00:00
 URL: https://comicbook.com/comics/feature/55-years-ago-darkseid-made-a-deal-that-helped-create-one-of-dcs-most-beloved-cult-heroes
@@ -507,7 +527,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[16] STALKER 2’s Next Chapter: Everything We Know About the 2027 Teaser
+[17] STALKER 2’s Next Chapter: Everything We Know About the 2027 Teaser
 Source: Geek Vibes Nation | Status: expanded | Words: 762
 Published: 2027-01-01T01:05:58+00:00
 URL: https://geekvibesnation.com/stalker-2-2027-teaser-next-chapter
@@ -549,7 +569,7 @@ The first half of 2027 already has plenty to look forward to. For more on upcomi
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[17] Bosch TV Shows In Order: Where The New Prequel Fits
+[18] Bosch TV Shows In Order: Where The New Prequel Fits
 Source: Geek Vibes Nation | Status: expanded | Words: 1206
 Published: 2027-01-01T01:05:45+00:00
 URL: https://geekvibesnation.com/bosch-tv-shows-in-order
@@ -615,7 +635,7 @@ For returning viewers, there is a useful stretch of time to catch up on Ballard 
 DC Fanboy! Superman is the greatest comic book character of all time. Favorite movies are Man of Steel, Goonies, Back To the Future
 
 ============================================================
-[18] One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now
+[19] One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now
 Source: CinemaBlend | Status: expanded | Words: 439
 Published: 2027-01-01T01:01:00+00:00
 URL: https://www.cinemablend.com/streaming-news/favorite-matt-damon-the-martian-streaming-free
@@ -633,7 +653,7 @@ The movie bounces between Mark's struggle to survive, the crew's long journey ba
 The Martian is one of those great Sunday-afternoon movies for me, and I'm already thinking I might need to do a double-feature of The Martian and Project Hail Mary sometime soon. To be clear, these two movies are not connected in terms of characters or story, they're just both based on books by Andy Weir, they both involve a guy trying not to die in space, and they're both really great. Sadly, Project Hail Mary' s not streaming for free (you can catch it streaming with an Amazon Prime subscription ), however The Martian can be streamed for free right now on Tubi . Grab some popcorn, or a few homegrown potatoes if you have them, and get to it!
 
 ============================================================
-[19] Los Lobos Co-Founder Louis Pérez Dies at 73
+[20] Los Lobos Co-Founder Louis Pérez Dies at 73
 Source: Variety | Status: expanded | Words: 134
 Published: 2027-01-01T00:45:33+00:00
 URL: https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295
@@ -651,7 +671,7 @@ Louis P&#xE9;rez, drummer, singer and multi-instrumentalist with the long-runnin
 &#x201C;Rest easy, brother. We love you.&#x201D;
 
 ============================================================
-[20] Reboot of Classic 80s Fantasy Movie Gets First Update in Years, And It Raises Major Questions
+[21] Reboot of Classic 80s Fantasy Movie Gets First Update in Years, And It Raises Major Questions
 Source: ComicBook.com | Status: expanded | Words: 604
 Published: 2027-01-01T00:44:10+00:00
 URL: https://comicbook.com/movies/news/reboot-of-classic-80s-fantasy-movie-gets-first-update-in-years-and-it-raises-major-questions
@@ -677,7 +697,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[21] ‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix Should Make a Movie About Their “Story” After Legal Battle
+[22] ‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix Should Make a Movie About Their “Story” After Legal Battle
 Source: The Hollywood Reporter | Status: expanded | Words: 466
 Published: 2027-01-01T00:41:08+00:00
 URL: https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022
@@ -701,7 +721,7 @@ THR reached out to the Osefos for comment, but did not hear back by the time of 
 The married couple's charges have been a topic on The Real Housewives of Potomac 's 11th season, which is currently airing on Bravo. Their trial was originally scheduled to begin on Jan. 25, 2027; however, it was reportedly postponed after Eddie's former defense attorney, Joe Murtha, was elected Carroll County&#x2019;s next district attorney. A new date for the trial has not yet been announced.
 
 ============================================================
-[22] Kiefer Sutherland Charged in L.A. Ride-Share Driver Altercation
+[23] Kiefer Sutherland Charged in L.A. Ride-Share Driver Altercation
 Source: The Hollywood Reporter | Status: expanded | Words: 351
 Published: 2027-01-01T00:36:36+00:00
 URL: https://www.hollywoodreporter.com/news/general-news/kiefer-sutherland-charged-l-a-ride-share-driver-altercation-1236788327
@@ -727,7 +747,7 @@ The ride-share driver, Rafael Manvelyan, filed a separate civil lawsuit against 
 Sutherland, the son of Shirley Douglas and Donald Sutherland, is known for his roles in 24 , Stand By Me , Phone Booth , The Lost Boys , Mirrors , Melancholia , Twin Peaks: Fire Walk with Me , Crazy Moon , Bright Lights , Big City , Flashback , The Flatliners and A Few Good Men , among dozens of other projects.
 
 ============================================================
-[23] Netflix’s Very R-Rated Crime Thriller Officially Adds 2 Lord of the Rings Stars
+[24] Netflix’s Very R-Rated Crime Thriller Officially Adds 2 Lord of the Rings Stars
 Source: Collider | Status: summary_only | Words: 24
 Published: 2027-01-01T00:31:19+00:00
 URL: https://collider.com/dept-q-season-2-netflix-cast-update-gaia-wise
@@ -739,7 +759,7 @@ CONTENT / EXTRACTED DETAILS:
 Netflix’s hit crime thriller Dept. Q has added six more actors to the cast of its second season, including the daughter of Emma Thompson.
 
 ============================================================
-[24] Legally Blonde Had To Use CGI To Undo An Elle Woods Prank
+[25] Legally Blonde Had To Use CGI To Undo An Elle Woods Prank
 Source: CinemaBlend | Status: expanded | Words: 339
 Published: 2027-01-01T00:30:00+00:00
 URL: https://www.cinemablend.com/movies/legally-blonde-reese-witherspoon-cgi-elle-woods-prank
@@ -757,7 +777,7 @@ Prior to the scene being cut, it would've been a funny punchline to see Aaron in
 If you look closely at the very brief portion of the scene where Aaron has his hair pulled away from his forehead, you can kind of see a sort of blur over the center of it, but I can't say I would've ever noticed that CGI had been used if I hadn't heard Witherspoon's explanation on the commentary. For as many times as I've watched ( and quoted) Legally Blonde , it's fun to learn something brand now. Plus, now I know it's there, I'm sure I'll always spot it.
 
 ============================================================
-[25] 6 Elite Musical Movies That Defined the 1970s, Ranked
+[26] 6 Elite Musical Movies That Defined the 1970s, Ranked
 Source: Collider | Status: summary_only | Words: 13
 Published: 2027-01-01T00:21:18+00:00
 URL: https://collider.com/musical-movies-defined-the-1970s-ranked
@@ -769,7 +789,7 @@ CONTENT / EXTRACTED DETAILS:
 From Cabaret to The Rocky Horror Picture Show, the '70s had us electrified.
 
 ============================================================
-[26] 5 Great 2026 Anime Sequels With Perfect Returns
+[27] 5 Great 2026 Anime Sequels With Perfect Returns
 Source: ComicBook.com | Status: expanded | Words: 1045
 Published: 2027-01-01T00:16:00+00:00
 URL: https://comicbook.com/anime/list/5-great-2026-anime-sequels-with-perfect-returns
@@ -809,7 +829,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[27] The 10 Best Crime Thriller Series of All Time, Ranked From Great to Perfect
+[28] The 10 Best Crime Thriller Series of All Time, Ranked From Great to Perfect
 Source: Collider | Status: summary_only | Words: 22
 Published: 2027-01-01T00:13:18+00:00
 URL: https://collider.com/best-crime-thriller-shows-ranked
@@ -821,7 +841,7 @@ CONTENT / EXTRACTED DETAILS:
 Dive into the greatest crime thriller TV series of all time, featuring iconic shows like The Sopranos, Breaking Bad, and Twin Peaks.
 
 ============================================================
-[28] Chappell Roan Says She Got Past 'Hell' of Writer's Block and Her Second Album Is '80% Written': 'I'm Happy Again, Therefore It's So Much Easier to Make Fun Songs'
+[29] Chappell Roan Says She Got Past 'Hell' of Writer's Block and Her Second Album Is '80% Written': 'I'm Happy Again, Therefore It's So Much Easier to Make Fun Songs'
 Source: Variety | Status: expanded | Words: 903
 Published: 2027-01-01T00:06:04+00:00
 URL: https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275
@@ -853,7 +873,7 @@ As the newsletter winds to a close, Roan suggests that she believes the public h
 "I am very grateful to people who listen to my art and who have been so respectful of my process and my boundaries and my privacy. Thank you for taking this at a slow pace and treating me like a person. I really need that and appreciate it… I think next year is going to be so amazing and I am hoping with my whole heart, for everyone's sake, we just fucking stick together and don't turn on each other and can find peace within ourselves… Thank you again for caring about my art, me as a person, and taking time to read this. See you next year!!!"
 
 ============================================================
-[29] I Was Upset Season 5 Of Bridgerton Wasn’t Eloise’s, But Now I Get It After The Boss’s Explanation
+[30] I Was Upset Season 5 Of Bridgerton Wasn’t Eloise’s, But Now I Get It After The Boss’s Explanation
 Source: CinemaBlend | Status: expanded | Words: 1345
 Published: 2027-01-01T00:01:00+00:00
 URL: https://www.cinemablend.com/streaming-news/i-upset-season-5-bridgerton-wasnt-eloises-now-i-get-it-francesca
@@ -905,7 +925,7 @@ Streaming News Bridgerton Is Finally Making The Spinoff I've Always Wanted, And 
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[30] HBO's 4-Season Crime Thriller Is So Good, Its Best Season Got a Rare 100% on Rotten Tomatoes
+[31] HBO's 4-Season Crime Thriller Is So Good, Its Best Season Got a Rare 100% on Rotten Tomatoes
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-31T23:58:18+00:00
 URL: https://collider.com/barry-hbo-crime-thriller-perfect-rotten-tomatoes-score
@@ -917,7 +937,7 @@ CONTENT / EXTRACTED DETAILS:
 HBO's Barry delivers a perfect blend of dark comedy and crime drama, with its best season earning a perfect 100% on Rotten Tomatoes.
 
 ============================================================
-[31] H.G. Wells' Great-Grandson Fixed the Biggest Problem With His Most Famous Sci-Fi Novel
+[32] H.G. Wells' Great-Grandson Fixed the Biggest Problem With His Most Famous Sci-Fi Novel
 Source: ComicBook.com | Status: expanded | Words: 782
 Published: 2026-12-31T23:50:00+00:00
 URL: https://comicbook.com/movies/feature/h-g-wells-great-grandson-fixed-the-biggest-problem-with-his-most-famous-sci-fi-novel
@@ -949,7 +969,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[32] Critic Removes Negative 'Harry Potter' Review From Rotten Tomatoes After Being Slammed for Not Watching the Show
+[33] Critic Removes Negative 'Harry Potter' Review From Rotten Tomatoes After Being Slammed for Not Watching the Show
 Source: Variety | Status: expanded | Words: 461
 Published: 2026-12-31T23:49:45+00:00
 URL: https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272
@@ -975,7 +995,7 @@ Under the heading "Misrepresentation," Rotten Tomatoes' code of conduct for crit
 Variety has reached out to Rotten Tomatoes and HBO for comment.
 
 ============================================================
-[33] The Best Horror Movies of 2026
+[34] The Best Horror Movies of 2026
 Source: The Hollywood Reporter | Status: expanded | Words: 6695
 Published: 2026-12-31T23:48:22+00:00
 URL: https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026
@@ -1143,7 +1163,7 @@ Honorable Mentions: Sweetness , Whistle , Colony , Buffet Infinity , Hallowarrio
 Coming Attractions: Looking ahead to next year, horror films on the radar include: River , Imposters , Slayground , Remain , In a Violent Nature: Part 2 , The Exorcist: Martyrs , Play House , Anything But Ghosts , The Revenge of La Llorona , Possession , Crawl 2 , A Quiet Place Part III , The Conjuring: First Communion , Molepeople , The Mummy: Book of the Dead , Sleepover , Terrifier 4 , Seasons , new installments in the Blair Witch and Paranormal Activity franchises, and the long-awaited return of Jason Voorhees to the big-screen in Jason. Plus, Martin Scorsese plans to send shivers down our spines with What Happens at Night . See you then and as always, stay scared!
 
 ============================================================
-[34] Apple TV Series Creator Wants Rhea Seehorn Back, But There’s a Catch
+[35] Apple TV Series Creator Wants Rhea Seehorn Back, But There’s a Catch
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-31T23:47:28+00:00
 URL: https://collider.com/stick-season-3-rhea-seehorn-amanda-return-update
@@ -1155,7 +1175,7 @@ CONTENT / EXTRACTED DETAILS:
 Will Rhea Seehorn return as Amanda in Stick Season 3? Creator Jason Keller addresses her future alongside Owen Wilson on Apple TV.
 
 ============================================================
-[35] A Major Star Wars Spoiler Twist Was Seemingly Revealed in New Ahsoka Season 2 Photo
+[36] A Major Star Wars Spoiler Twist Was Seemingly Revealed in New Ahsoka Season 2 Photo
 Source: ComicBook.com | Status: expanded | Words: 581
 Published: 2026-12-31T23:32:58+00:00
 URL: https://comicbook.com/movies/news/a-major-star-wars-spoiler-twist-was-seemingly-revealed-in-new-ahsoka-season-2-photo
@@ -1185,7 +1205,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[36] Amanda Seyfried Revealed Gross Way She Pulled Off Her Viral Chapped Lips In You Can See Everything
+[37] Amanda Seyfried Revealed Gross Way She Pulled Off Her Viral Chapped Lips In You Can See Everything
 Source: CinemaBlend | Status: expanded | Words: 1343
 Published: 2026-12-31T23:30:00+00:00
 URL: https://www.cinemablend.com/movies/amanda-seyfried-gross-viral-chapped-lips-you-can-see-everything
@@ -1237,7 +1257,7 @@ Movies Amanda Seyfried Confessed The Dropout Cast Hassled Her About Elizabeth Ho
 \n \n \n Unlock interactive charts \n The latest race content, interviews, features, reviews and expert buying guides, direct to your inbox!
 
 ============================================================
-[37] Alien: Romulus Sequel Gets Hopeful Update From Star After Franchise's Surprise Update
+[38] Alien: Romulus Sequel Gets Hopeful Update From Star After Franchise's Surprise Update
 Source: ComicBook.com | Status: expanded | Words: 535
 Published: 2026-12-31T23:26:18+00:00
 URL: https://comicbook.com/movies/news/alien-romulus-sequel-gets-hopeful-update-from-star-after-franchises-surprise-update
@@ -1263,7 +1283,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[38] How To Watch Saturday's Delayed Rose Parade On TV &#038; Streaming
+[39] How To Watch Saturday's Delayed Rose Parade On TV &#038; Streaming
 Source: Deadline | Status: expanded | Words: 367
 Published: 2026-12-31T23:21:22+00:00
 URL: https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012
@@ -1287,7 +1307,7 @@ Telemundo is covering the rosy spectacle live for Spanish-language viewers, with
 The late Dolly Parton will be remembered as a grand marshal of the 2027 Rose Parade. The event will honor the legendary singer-songwriter's legacy along the entire route with her music, young singers performing in her honor and her Imagination Library, which has given more than 340 million books to children worldwide.
 
 ============================================================
-[39] Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More
+[40] Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More
 Source: The Hollywood Reporter | Status: expanded | Words: 413
 Published: 2026-12-31T23:18:16+00:00
 URL: https://www.hollywoodreporter.com/lifestyle/shopping/parke-january-2027-fotm-core-mockneck-restock-discount-code-1236787880
@@ -1309,7 +1329,7 @@ As for the return of Parke's Core Collection, pieces drop online on Friday, Jan.
 For a limited time, Parke is running a " Buy Two Clips, Get One Free " promo. Add three clips to your card and the third is automatically free &#x2014; no coupon code required. Additionally, new customers who sign up for Parke emails will receive a 10 percent discount code to use on their first order.
 
 ============================================================
-[40] I’ve Seen Doomsday, And It Continues A Time-Honored Thor & Spider-Man Tradition
+[41] I’ve Seen Doomsday, And It Continues A Time-Honored Thor & Spider-Man Tradition
 Source: CinemaBlend | Status: expanded | Words: 210
 Published: 2026-12-31T23:01:00+00:00
 URL: https://www.cinemablend.com/movies/avengers-doomsday-continues-time-honored-thor-spider-man-tradition-chris-hemsworth-tom-holland
@@ -1327,7 +1347,7 @@ In Doomsday , another Spider-Man even makes an appearance by the way of Tobey Ma
 It is kind of a bummer when you think about it. Seeing Chris Hemsworth 's Thor and Spider-Man in the same scene would have been so fun, and now we might never see it. But hey, if I've learned anything from watching the MCU, it's no one is ever really dead , so who knows, maybe this tradition will be reevaluated in a future film!
 
 ============================================================
-[41] ‘Ted Lasso’ and ‘Silo’ Can’t Match Apple TV’s Near-Perfect 2026 Hit
+[42] ‘Ted Lasso’ and ‘Silo’ Can’t Match Apple TV’s Near-Perfect 2026 Hit
 Source: Collider | Status: summary_only | Words: 21
 Published: 2026-12-31T23:00:18+00:00
 URL: https://collider.com/widows-bay-apple-tv-2026-streaming-chart-ted-lasso-silo
@@ -1339,7 +1359,7 @@ CONTENT / EXTRACTED DETAILS:
 Apple TV’s Widow’s Bay ranked No. 2 among JustWatch’s most popular U.S. series of 2026, ahead of Ted Lasso and Silo.
 
 ============================================================
-[42] Banned PS2 and Original Xbox Game Set to Return After 21 Years
+[43] Banned PS2 and Original Xbox Game Set to Return After 21 Years
 Source: ComicBook.com | Status: expanded | Words: 581
 Published: 2026-12-31T22:52:53+00:00
 URL: https://comicbook.com/gaming/news/ps2-xbox-game-2005-banned-new-release
@@ -1363,7 +1383,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[43] 5 Apple TV Thriller Shows With No Bad Seasons, Ranked
+[44] 5 Apple TV Thriller Shows With No Bad Seasons, Ranked
 Source: Collider | Status: summary_only | Words: 22
 Published: 2026-12-31T22:52:18+00:00
 URL: https://collider.com/apple-tv-thriller-shows-no-bad-seasons-ranked
@@ -1375,7 +1395,7 @@ CONTENT / EXTRACTED DETAILS:
 From the crime drama Nocturne to the dystopian sci-fi series Severance, these Apple TV thriller shows don't feature a single bad season.
 
 ============================================================
-[44] The 10 Best-Loved Movies of All Time, Ranked
+[45] The 10 Best-Loved Movies of All Time, Ranked
 Source: Collider | Status: summary_only | Words: 23
 Published: 2026-12-31T22:45:19+00:00
 URL: https://collider.com/best-loved-movies-all-time-ranked
@@ -1387,7 +1407,7 @@ CONTENT / EXTRACTED DETAILS:
 From The Wizard of Oz to The Shawshank Redemption, these audience favorites show why certain films stay close to our hearts for years.
 
 ============================================================
-[45] Mortal Kombat 3 Movie Update Could Mean Great News in 2027 for Fighting Fans
+[46] Mortal Kombat 3 Movie Update Could Mean Great News in 2027 for Fighting Fans
 Source: ComicBook.com | Status: expanded | Words: 525
 Published: 2026-12-31T22:40:50+00:00
 URL: https://comicbook.com/movies/news/mortal-kombat-3-movie-update-could-mean-great-news-in-2027-for-fighting-fans
@@ -1409,7 +1429,7 @@ Get access to exclusive stories on new releases, movies, shows, comics, anime, g
 By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
-[46] Media Stocks Winners &#038; Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble
+[47] Media Stocks Winners &#038; Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble
 Source: Deadline | Status: expanded | Words: 1292
 Published: 2026-12-31T22:34:51+00:00
 URL: https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329
@@ -1465,7 +1485,7 @@ Shares of Apple, which is not in the AI hyper-scaling camp, jumped 24%.
 Also bucking the trend, Claude parent Anthropic has gained 30% since its November IPO. Amazon, riding momentum in AWS and advertising, climbed 17%, while Meta rose 7% after rolling out its most successful AI product to date, the Muse personal assistant.
 
 ============================================================
-[47] Erin Krakow Got Candid About Why Lori Loughlin’s Return To When Calls The Heart Was ‘Cathartic’
+[48] Erin Krakow Got Candid About Why Lori Loughlin’s Return To When Calls The Heart Was ‘Cathartic’
 Source: CinemaBlend | Status: expanded | Words: 324
 Published: 2026-12-31T22:30:00+00:00
 URL: https://www.cinemablend.com/television/erin-krakow-candid-lori-loughlin-return-when-calls-the-heart-cathartic
@@ -1483,7 +1503,7 @@ Just seeing Abigail stepping back into Hope Valley at the end of Season 13 had m
 As of now, it’s unknown just what is bringing Abigail back to Hope Valley, but it sounds like the wedding will not be the only thing on her mind. While Krakow understandably couldn’t get into details about what exactly Abigail will be dealing with, I wouldn’t be surprised if it played a part in why she’s back in town, even if it’s just for a little bit. Fans will just have to wait and see when Season 14 of When Calls the Heart premieres on Sunday at 8 p.m. ET on Hallmark Channel.
 
 ============================================================
-[48] Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing
+[49] Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing
 Source: Variety | Status: expanded | Words: 317
 Published: 2026-12-31T22:25:51+00:00
 URL: https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214
@@ -1503,44 +1523,6 @@ The victim's wife told police that she confronted Pleasant and another moviegoer
 At the end of the movie, the victim and his wife tried to exit the theater when Pleasant hit and pushed the man. According to the affidavit, the victim didn't realize he had been stabbed until the fight ended. Police said they found a knife in Pleasant's pocket and noticed blood on his clothes.
 
 Pleasant was taken into custody on suspicion of attempted second-degree murder and booked into the Jefferson County Jail, where he was later released on bond. His next court appearance is set for Jan. 4, 2027.
-
-============================================================
-[49] This X-Men Leader Is a Better Version of Rogue and She Deserves the Next Solo Series
-Source: ComicBook.com | Status: expanded | Words: 1263
-Published: 2026-12-31T22:25:00+00:00
-URL: https://comicbook.com/comics/feature/this-x-men-leader-is-a-better-version-of-rogue-and-she-deserves-the-next-solo-series
-------------------------------------------------------------
-SUMMARY:
-Image Courtesy of Marvel Comics The X-Men have introduced fans to some of the greatest superheroes of all time, with some of them even becoming household names, like Rogue. The Southern mutant had a unique powerset – she absorbed the powers, lifeforce, and memory of anyone she touched – that made her potent in battle but also the ultimate tragic […]
-
-CONTENT / EXTRACTED DETAILS:
-&nbsp; Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Add Us On Google The X-Men have introduced fans to some of the greatest superheroes of all time, with some of them even becoming household names, like Rogue . The Southern mutant had a unique powerset – she absorbed the powers, lifeforce, and memory of anyone she touched – that made her potent in battle but also the ultimate tragic hero. Over the years, she'd become the team's wrecking ball, thanks to stealing powers from both Carol Danvers and Wonder Man. She's an icon and one of the best X-Men to have at your side in battle. Rogue fits into a certain archetype that I like to call the "hollow wrecking ball". It's sort of like a glass cannon, but not really. Rogue's weaknesses aren't on the outside, but on the inside. It's an interesting character type, but there's another who is actually better than Rogue.
-
-I'm speaking of the incomparable Monet St. Croix, who has gone by the names Penance and M over the years (if I'm being honest, I'm not sure exactly which one she's going by now; in Krakoa, they tried to have her use Penance more, but lately it feels like she's gone back to M or Monet). She's currently a member in good-standing with the Uncanny team in Louisiana, having helped break open Greymalkin, and stood in for Rogue and Gambit along with her boyfriend Quicksilver. One of the best things about the X-Men office lately (it's definitely not the event books) is that they're giving lower-level characters solo spotlight, and I think it's time this hollow wrecking ball got her own.
-
-So, it all started with Generation X . Well, I mean, actually I should take it back to the New Mutants. The New Mutants were the third generation of X-Men, young mutants for the '80s (much like the original team was young mutants for the '60s and the second team was mostly young adult mutants, other than Wolverine, for the '70s). They would go on to become X-Force, leaving a vacuum in the X-Men universe, which is where Generation X came in. This team of millennials was the next generation of X-Men for the '90s, and they made something of a splash.
-
-The group consisted of Jubilee and new mutants (haha) Husk, Skin, Chamber, Penance, Synch, and Monet. At this point, she called herself M, and she was the princess of the team. To begin with, she was easily the most powerful. Monet had seemingly lucked out when it came to superpowers. She is super strong, invulnerable, can fly, is super fast, and has telepathic powers. She was beautiful and intelligent. She was the heavy hitter, and she knew it. She was vain and somewhat cruel, but she had a secret… well, she and Penance did.
-
-The team's first villain was Emplate, a mutant who drained the lifeforce of other mutants, and we soon learned that he was a St. Croix. He had been holding Penance, draining her energy, for years, with her escape starting the war between him and the team. However, we'd soon make a shocking discovery – Penance was actually Monet, her brother having trapped her in the red diamond form (she'd later gain the power to turn back and forth into this form). The character we thought was Monet was actually Nicole and Claudette St. Croix, who had used their gestalt powers to merge and become their sister in order to save her from their brother. Generation X was wild and awesome, and Marvel needs to bring them back immediately.
-
-After this, M would disappear with the other Generation X kids, but she'd get another chance to shine in Peter David's X-Factor reboot. David made her even more arrogant and biting than ever, but also showed why she was that arrogant – because she was that good. Over the years, she'd drift in and out of the X-books, but no one really dug into her anymore, which is a shame because there's so much there.
-
-The thing about M (or Monet or Penance) is that her weaknesses aren't as apparent as Rogue's, which has made most fans only see the arrogant ice queen who sometimes lightens up. There's another perspective on Monet, and it's the one that makes her into an amazing character – her brother Marius was a monster, so she had to become perfect. She had to live up to the expectations that her parents had for her. Add in the trauma of being Penance for years – unable to communicate and trapped in a form that wasn't her own – and you have one of the most interesting mutants ever created.
-
-Rogue is one of Marvel's best reformed villains , although if we're being honest, "reformed villain" is doing a lot of heavy lifting because she was only "evil" in her first appearance. However, Monet spent the first 40 issues of her existence as Penance, trapped in a form that wasn't her own because she was her brother's favorite meal, unable to share just what was being done to her. That's a terrifying fate for a teen and yet Monet still manages to get up and be the best superhero imaginable.
-
-Monet is a character that a lot of fans don't like, because when it comes right down to it, people don't like someone who is better than them and knows it. Monet is looked at as arrogant by a lot of readers, and that's enough for them to hate her. Some people just have a real problem with other people celebrating how great they are. They don't want more Monet despite her being a character with uncharted depths.
-
-In case you can't tell, I'm sort of a fan of Monet. I have been since I first read Generation X #1, which is why it's been so disappointing over the years. While her initial story was pretty great, taking the character in some unique directions right off the bat, later stories, other than X-Factor , pigeon-holed her as the powerful one. Instead of digging into the interesting parts of her, we went back to arrogant M, and that was the extent of the character. However, that's leaving so much on the table with her.
-
-Hollow wrecking balls work so well because you can't tell they're weak from the outside and it surprises you to see their weaknesses. Rogue works so well because she is a powerful character, but her inner turmoil makes her so much more than that. Monet has all of that as well, but we never get to see it, even when she's in a starring role. She needs a miniseries, one that lets readers spend time in her head. I love arrogant characters, but the rest of the fandom needs more than that from Monet, and it's about time she gave it to them. A miniseries is the perfect place to explore the character, showing sides of her that fans need to see. Come on, Tom, I'm sure Ashley Allen can knock a Monet series out of the park.
-
-What do you think about Monet St. Croix? Do you think she has more to her or is she just an arrogant character with no depth? Sound off in the comment section below.
-
-Get access to exclusive stories on new releases, movies, shows, comics, anime, games and more!
-
-By signing up, you confirm that you have read and agree to the Terms of Use and acknowledge our Privacy Policy .
 
 ============================================================
 [50] Suspect Arrested in West Hollywood Pipe Attack Interrupted By 'FBoy Island' Star CJ Franco
