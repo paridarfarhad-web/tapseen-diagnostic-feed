@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2027-01-01T12:09:53.223Z"
+    "updated_at": "2027-01-01T12:35:57.127Z"
   },
   "articles": [
+    {
+      "id": "203e5a5e-9499-49bd-983a-bfd53881c27d",
+      "title": "I’m Worried House Of The Dragon Will Have An Ending Like GOT. These Comments Are Helping",
+      "summary": "Will HOTD stick the landing?",
+      "content": "It's often difficult for TV shows to really end well , especially when there are tons of fans and anticipation behind them. As such, I've been worrying about House of the Dragon 's fourth and final season, especially considering what happened with Game of Thrones ' controversial ending . I'm bracing myself for possible disappointment with the series finale, but the showrunner's recent comments about Season 4 are making me feel better. At least a little.\n\nWell, that certainly feels like a good sign. The fact House of the Dragon 's final season is ahead of schedule in regards to its planning and writing feels like those behind the Game of Thrones spinoff have solid footing when it comes to what they are doing. It's worth pointing out they do have George R.R. Martin 's novels to go off of, which is something the original series didn't have during its final seasons on the air. In fact, we're still waiting on Winds of Winter , which Martin called \"13 years late\" more than a year ago now.\n\nListen, in general it certainly sounds like House of the Dragon is in good shape (even if George R.R. Martin hasn't been happy with the show ). I've personally thoroughly enjoyed the first three seasons, and I've made a mission of keeping track of which dragon belongs to who . There's been a lot of little details like this to keep me engaged, and if the fantasy drama doesn't stick the landing it won't make me dislike everything that came before. But given how GOT ended, I'd like something different this time around. I think we all would.",
+      "source": "CinemaBlend",
+      "source_url": "https://www.cinemablend.com/television/opinion-worried-house-of-the-dragon-bad-ending-game-of-thrones-showrunner-comments",
+      "published_at": "2027-01-01T12:34:33+00:00",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/YVsy3UsXFVzfGgh29ZbSwJ-1920-80.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 275,
+      "extracted_at": "2027-01-01T12:35:42.239992+00:00",
+      "updated_at": "2027-01-01T12:35:42.239992+00:00"
+    },
     {
       "id": "f2c6baae-015b-442e-95bf-0b51043f16be",
       "title": "5 TV Villains With Character Development That's Hard to Beat",
@@ -727,21 +742,6 @@
       "word_count": 604,
       "extracted_at": "2027-01-01T00:45:08.225223+00:00",
       "updated_at": "2027-01-01T00:45:08.225223+00:00"
-    },
-    {
-      "id": "4040c2ff-f60c-4cae-ab7d-9aea419bc2a4",
-      "title": "‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix Should Make a Movie About Their “Story” After Legal Battle",
-      "summary": "'The Real Housewives of Potomac' star and her husband Eddie Osefo were arrested on 16 insurance fraud charges in October 2025.",
-      "content": "Eddie Osefo, husband of The Real Housewives of Potomac star Wendy Osefo, shared a tribute post to his wife for her \"courage and bravery\" in 2026 amid the fallout from their fraud arrests , where he suggested that Netflix should make a movie to tell their story \"when the dust settles, and the truth is finally revealed.\"\n\nThe Osefos were arrested on 16 insurance fraud charges in October 2025. They allegedly provided false and misleading information leading to insurance fraud, with their criminal charges following an April 2024 home burglary reported by the Osefos, after which they allegedly made false theft claims for luxury items to their insurers. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-article-mid-article-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid-articleX\",\"mid\",\"mid-article\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[300,250],[2,2],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4],[300,251]]) .addSizeSupplement([[1030,590]]) .setClsOptimization(\"disable\") ; }); Related Stories Business Netflix Stock Fell 33 Percent This Year as It Looks to Regain Momentum Movies Margaret Cho Claims \"Very Famous\" Producer Offered Her $1 Million to Have Sex\n\nIn his Instagram post, the attorney and realtor began his post by writing, \"I love and appreciate this woman [Wendy] now more than ever for her courage and bravery standing tall this entire year in the face of insurmountable, and at times, unfair public scrutiny, hatred and vitriol without responding one time publicly. You never know how you would react when going through a storm and fire, simultaneously. So many times I wished I could be your rock and protector to shield you from the harshness of this world.\"\n\n\"We are all humans, and my hope is that we remember this humanity is at our core. Just because someone is a public figure does not mean they lose their humanity or feelings,\" Eddie continued. \"Thank you for showing everyone what strength really looks like in the face of adversity. The true Test of a Woman!\"\n\nAt the end of his post, Eddie pitched a potential Netflix project after their legal case concludes. \"As 2026 winds down and we usher in 2027, please be kind to my wife. I LOVE U @wendyosefo. When the dust settles, and the truth is finally revealed only a #NetflixMovie will be able to tell our story,\" he wrote. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article2-uid1' ) .setTargeting( 'pos', [\"mid\",\"mid-article2\",\"mid-articleX\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article2\") .addSize([[300,250],[300,251],[620,350],[2,4],[4,2],[320,480],[620,366],[300,450],[4,4]]) .setClsOptimization(\"minsize\") ; });\n\nTHR reached out to the Osefos for comment, but did not hear back by the time of publication.\n\nThe married couple's charges have been a topic on The Real Housewives of Potomac 's 11th season, which is currently airing on Bravo. Their trial was originally scheduled to begin on Jan. 25, 2027; however, it was reportedly postponed after Eddie's former defense attorney, Joe Murtha, was elected Carroll County&#x2019;s next district attorney. A new date for the trial has not yet been announced.",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022",
-      "published_at": "2027-01-01T00:41:08+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "expanded",
-      "word_count": 466,
-      "extracted_at": "2027-01-01T00:43:10.318547+00:00",
-      "updated_at": "2027-01-01T00:43:10.318547+00:00"
     },
     {
       "id": "9fbf9023-92c9-43ed-bf02-a7bef999a4c0",
