@@ -5,9 +5,24 @@
     "home_page_url": "https://tapseen.com",
     "feed_url": "https://paridarfarhad-web.github.io/tapseen-diagnostic-feed/feed.json",
     "count": 50,
-    "updated_at": "2027-01-02T01:25:22.436Z"
+    "updated_at": "2027-01-02T01:45:32.024Z"
   },
   "articles": [
+    {
+      "id": "13523780-8a21-4b3c-afa9-f4ca1a5f304f",
+      "title": "Fox 11's Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He's Talking To Thomas Lennon",
+      "summary": "Fox 11's Ross Palombo is clearly no fan of Reno 911. While doing a live weather update from the Hancock Park area Jan. 1, he turned to ask a man waiting his car if he witnessed the heavy flooding on nearby Rossmont Avenue. That man turned out to be actor Thomas Lennon, but Palombo didn't […]",
+      "content": "Fox 11's Ross Palombo is clearly no fan of Reno 911 . While doing a live weather update from the Hancock Park area Jan. 1, he turned to ask a man waiting his car if he witnessed the heavy flooding on nearby Rossmont Avenue.\n\nThat man turned out to be actor Thomas Lennon , but Palombo didn't make the connection that he was talking to Lt. Jim Dangle from the old Comedy Central sitcom. (Adding insult to injury: Lennon was literally wearing a Reno 911 lanyard). Palombo continued to press Lennon on his thoughts about the inclement weather and whether any of his property had been damaged. blogherads.adq.push(function () { blogherads .defineSlot( 'medrec', 'gpt-dsk-tab-mid-article1-uid0' ) .setTargeting( 'pos', [\"mid-article1\",\"mid\",\"mid-articleX\",\"mid-article\",\"300x251\",\"athena\"] ) .setTargeting( 'viewable', 'yes' ) .setSubAdUnitPath(\"ros\\/mid-article\") .addSize([[2,2],[300,250],[620,350],[300,251],[501,282],[3,3],[2,4],[4,2],[620,366]]) .addSizeSupplement([[1030,590]]) .exemptFromSleep() .setClsOptimization(\"disable\") ; });\n\n\"This is the worse we've seen over here,\" Lennon said. \"It's the most rain I've ever seen in 26 years.\" Watch on Deadline if ( !window.pmc.harmony?.isEventAdScheduledTime() ) { pmcCnx.cmd.push(function() { pmcCnx({ settings: { plugins: { pmcAtlasMG: { iabPlcmt: 2, } } }, playerId: '32fe25c4-79aa-406a-af44-69b41e969e71', playlistId: '0199e506-e642-7728-8264-463efe71337b', }).render(\"connatix_contextual_player_div\"); }); } else { // This should only be get called when page cache is not cleared and it's event time. window.pmc.harmony?.switchToHarmonyPlayer(); }\n\nIt wasn't until Palombo's colleague back in the studio interrupted the riveting back-and-forth to say Lennon has \"a very familiar face. Is he an actor?\"\n\nLennon remained good natured about the exchange and even thanked Palombo for being out there. \"Stay safe, go get dry and warm,\" he said, before pointing out the storm drains could use a good cleaning. Lennon expressed some skepticism, though, when Palombo said Los Angeles' new mayor has vowed to clear them up.\n\n\"What would Reno do?\" Palombo said as Lennon drove away.",
+      "source": "Deadline",
+      "source_url": "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334",
+      "published_at": "2027-01-02T01:44:17+00:00",
+      "image_url": "https://deadline.com/wp-content/uploads/2024/02/GettyImages-633610842.jpg",
+      "language": "en",
+      "content_status": "expanded",
+      "word_count": 288,
+      "extracted_at": "2027-01-02T01:45:16.101649+00:00",
+      "updated_at": "2027-01-02T01:45:16.101649+00:00"
+    },
     {
       "id": "e6f49b04-11b8-413a-9392-a1401ccd77c2",
       "title": "DC’s Doctor Strange Prototype Has Been Around Since the Golden Age and He’s Becoming the Justice League’s Main Magic Hero",
@@ -727,21 +742,6 @@
       "word_count": 1797,
       "extracted_at": "2027-01-01T19:30:55.72863+00:00",
       "updated_at": "2027-01-01T19:30:55.72863+00:00"
-    },
-    {
-      "id": "1ced5353-1baa-4104-8ee7-cf2bdb8c5898",
-      "title": "‘The Sopranos’ Meets ‘The Studio’ in Paramount+’s Gritty Crime Miniseries",
-      "summary": "The Offer stars Miles Teller as Al Ruddy, the producer who navigates studio politics and Mafia pressure to get The Godfather made.",
-      "content": "The Offer stars Miles Teller as Al Ruddy, the producer who navigates studio politics and Mafia pressure to get The Godfather made.",
-      "source": "Collider",
-      "source_url": "https://collider.com/the-sopranos-meets-the-studio-paramount-plus-miniseries-the-offer",
-      "published_at": "2027-01-01T19:28:19+00:00",
-      "image_url": null,
-      "language": "en",
-      "content_status": "summary_only",
-      "word_count": 22,
-      "extracted_at": "2027-01-01T21:45:00.82813+00:00",
-      "updated_at": "2027-01-01T21:45:00.82813+00:00"
     },
     {
       "id": "c481278f-9c44-49db-a512-a1ebed178ab5",
